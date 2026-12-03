@@ -14,9 +14,7 @@ from dictionary import Quad, cof, det, grid_data, lift, matrix
 I = tuple(range(3))
 PERMS = tuple(permutations(I))
 PAIRS = tuple(combinations(I, 2))
-SEEDS = (VECTORS.parents[1] /
-         '2026-11-29-read-https-lefttosolve-com-p-ca2093da/open-math-agents/.oma/'
-         'semi-magic-cubes/seeds-20000.txt')
+SEEDS = Path(__file__).resolve().parents[3] / "evidence/seeds-20000.txt"
 
 
 def valuation(n, p):

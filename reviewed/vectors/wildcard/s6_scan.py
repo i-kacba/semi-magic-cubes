@@ -17,8 +17,9 @@ Run:  nice -n 19 python3 -B s6_scan.py [seeds] [max_seeds]
 """
 import math
 import sys
+from pathlib import Path
 
-DEFAULT = "seeds-20000.txt"
+DEFAULT = Path(__file__).resolve().parents[3] / "evidence/seeds-20000.txt"
 path = sys.argv[1] if len(sys.argv) > 1 else DEFAULT
 LIMIT = int(sys.argv[2]) if len(sys.argv) > 2 else 10**9
 B = 20000

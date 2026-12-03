@@ -14,7 +14,7 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 VEC = HERE.parent
 _F = runpy.run_path(str(VEC / 'foundations' / 'check.py'))
-SEEDS = HERE / "seeds-20000.txt"
+SEEDS = Path(__file__).resolve().parents[3] / "evidence/seeds-20000.txt"
 I3 = range(3)
 PERMS = list(permutations(I3))
 

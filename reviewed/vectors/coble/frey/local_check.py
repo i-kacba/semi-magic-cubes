@@ -8,8 +8,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'foundations'))
 from check import grids, zcube
 
-SEEDS = (Path(__file__).resolve().parents[4] / '2026-11-29-read-https-lefttosolve-com-p-ca2093da'
-         / 'open-math-agents/.oma/semi-magic-cubes/seeds-20000.txt')
+SEEDS = Path(__file__).resolve().parents[4] / "evidence/seeds-20000.txt"
 
 
 def ordp(n, p):

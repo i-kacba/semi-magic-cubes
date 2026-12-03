@@ -1162,8 +1162,6 @@ Record each new mathematical claim with its quantifiers in Lean when it is devel
 
 Earlier written arguments and search logs throughout this directory remain research material until a Lean declaration covers their exact statements. Prioritize the older claims used as dependencies. The original existence problem remains open.
 
-Run Lean checks for this problem in the original environment. The shared slot uses the pinned Lean 4.33.1 checkout and watches the parent lease and STOP. For a targeted check, pass its module name to `bin/build-module`. To check the indexed modules in import order, use the following command.
-
 See the [Lean replay instructions](../LEAN.md).
 
 ## Equivalent search for three translated triples

@@ -13,8 +13,7 @@ from check import grids, zcube  # run this script as __main__
 
 IJ = list(combinations(range(3), 2))
 PERMS = list(permutations(range(3)))
-SEEDS = (HERE.parents[2] / "2026-11-29-read-https-lefttosolve-com-p-ca2093da"
-         / "open-math-agents/.oma/semi-magic-cubes/seeds-20000.txt")
+SEEDS = Path(__file__).resolve().parents[3] / "evidence/seeds-20000.txt"
 
 
 def lam(a):
