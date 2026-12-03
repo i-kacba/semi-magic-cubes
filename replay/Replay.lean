@@ -1,9 +1,9 @@
 import FirstAxialGap
 import WholeSquareDistinctValueCounts
+import WholeSquareHeronTwoLineHeight
 import WholeSquareOffJJets
 import WholeSquareOffJRank
 import WholeSquareOuterSlopeSharpGrid
-import WholeSquareRarityCalibration
 import Lean.Util.CollectAxioms
 
 /-! Representative results and finite certificates, with a transitive axiom check. -/
@@ -23,7 +23,7 @@ run_cmd do
       ``OMA.SemiMagicCubes.OffJ.residual_coefficients,
       ``OMA.SemiMagicCubes.WholeSquareOuterSlopeSharpGrid.whole_grid_lcm,
       ``OMA.SemiMagicCubes.WholeSquareOuterSlopeSharpGrid.whole_grid_product,
-      ``OMA.WholeSquareRarityCalibration.totals700] do
+      ``OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.projective_pair_height] do
     let axioms ← collectAxioms theoremName
     let unexpected := axioms.filter fun axiomName => !allowed.contains axiomName
     unless unexpected.isEmpty do

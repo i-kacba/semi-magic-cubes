@@ -19,20 +19,26 @@ Elan selects Lean `v4.33.1` (commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`).
 
 ## What the default build checks
 
-The default target builds the following modules and their imports, then checks the transitive axiom dependencies of selected results. The permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. [Replay target](replay/Replay.lean)
+The default target builds 54 library modules, including imports, then checks the transitive axiom dependencies of 11 selected results. The permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. [Replay target](replay/Replay.lean)
 
 - The equivalence of the upstream statement with an additive grid and with translated triples, and the known eight-cube partial square with its failed entry. [Additive grid](lean/AdditiveGrid.lean) · [Partial example](lean/ResearchClaims.lean)
 - The first axial-gap obstruction through 3367, including the finite certificate, and the restriction on the number of distinct entries in any nonzero rational square. [Gap obstruction](lean/FirstAxialGap.lean) · [Distinct entries](lean/WholeSquareDistinctValueCounts.lean)
-- The two relative height bounds on primitive full grids, the degree-four rank-35 certificate and jet identities at the finite off-J audit, and the paired closure counts at the stated caps. [Height bounds](lean/WholeSquareOuterSlopeSharpGrid.lean) · [Rank](lean/WholeSquareOffJRank.lean) · [Jets](lean/WholeSquareOffJJets.lean) · [Closure counts](lean/WholeSquareRarityCalibration.lean)
+- The relative height bounds on primitive full grids from the outer slope denominators and from two projective Fermat-line coefficient triples. [Slope bounds](lean/WholeSquareOuterSlopeSharpGrid.lean) · [Two-line height](lean/WholeSquareHeronTwoLineHeight.lean)
+- The degree-four rank-35 certificate and the jet identities at the finite off-J audit. [Rank](lean/WholeSquareOffJRank.lean) · [Jets](lean/WholeSquareOffJJets.lean)
 
 Formal Conjectures provides the open theorem declaration. The reductions use its proposition through `type_of%`. Several other files formalize implications from named arithmetic or geometric hypotheses. The declarations state these hypotheses and the scope of each finite certificate.
+
+For this release, the default target passed on x86-64 Linux. The direct `+WholeSquareHeronTwoLineHeight` build took 5 min 20 s with prebuilt dependencies and some local imports already compiled. The final default build took 32 s after the earlier stages had populated the local build outputs. Initial builds take longer.
 
 To build a particular module and its imports, pass the basename with a `+` prefix. To request all modules in the library, use its Lake target.
 
 ```sh
 env LEAN_NUM_THREADS=2 lake build +SparseGapCompletion
+env LEAN_NUM_THREADS=2 lake build +WholeSquareRarityCalibration
 env LEAN_NUM_THREADS=1 lake build SemiMagicCubes
 ```
+
+`SparseGapCompletion` checks the larger axial-gap bound. `WholeSquareRarityCalibration` checks the paired closure counts with the shipped sparse difference certificates. The census target includes a long kernel calculation. This packaging replay sampled the default target, and the original audit records the paired closure checks. [Paired closure certificate](lean/WholeSquareRarityCalibration.lean) · [Original census audit](evidence/WholeSquareRarityCalibration.kernel.log)
 
 The full target includes expensive finite computations. Reduce `LEAN_NUM_THREADS` to `1` when memory limits are tight. A single Lean process importing all of Mathlib can use several GiB of RAM.
 
