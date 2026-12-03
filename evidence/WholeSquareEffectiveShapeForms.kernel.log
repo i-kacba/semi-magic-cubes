@@ -1,0 +1,89 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3dae0cc01b725cabc5601f3142b8cf4de1952ca8b8a59fbb736d094da215347b  src/WholeSquareEffectiveShapeForms.lean
+Checking WholeSquareEffectiveShapeForms
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.form_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.common_form_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.form_unit_at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.local_all_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.local_all_forms_integer_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.three_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.three_forms_eliminate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.height_of_full_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.cubic_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.ordinary_gap_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.height_of_ordinary_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.height_of_one_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.triple_ratio_supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.height_of_phase_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.ordered_phase_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.three_primes_phase_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.height_of_two_moving_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.nine_vandermonde_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.scale_le_width_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.scale_eighth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.height_of_subcritical_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.height_of_power_saving_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.small_scale_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.offset_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.grid_height_of_two_moving_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.mem_widthPrimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.grid_height_from_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveShapeForms.mem_boundedTranslations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,28 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+1aa338ed7a55e23ca5d1d8b051a2ce4be9280c4a7179fc3a7bfda821bd0ed26c  src/WholeSquareHeronLineCofactor.lean
+Checking WholeSquareHeronLineCofactor
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.normalized_column_gcd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.opposite_gcd_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.opposite_cube_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.opposite_cube_dvd_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.common_modulus_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.primitive_common_modulus_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.mixed_cube_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineCofactor.sparse_uncovered_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+bdd41aceb43824f778dde21baf8cff1f5132397db4f7e0684a6be16fcb889d64  build/WholeSquareHeronLineCofactor.olean

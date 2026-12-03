@@ -1,0 +1,25 @@
+93160a2f8ff2799cc402b2fabd6438a52e97f412175e89445b30bca5d0dec5cc  src/WholeSquareRepeatedPhaseHeight.lean
+63043b7ff9b7a0a647e8da07050873f964562b0e2f41bd93e68df33346a1c585  src/WholeSquareRepeatedPhase.lean
+b3ef0f3da0513d5ecdd8f7bfb04f55282c657dfd48e7039726473b558dc03d85  build/WholeSquareRepeatedPhase.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRepeatedPhaseHeight
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.cross_product_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.cross_unequal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.cross_short_gap_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.repeated_content_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.joint_norm_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d33c80a2a07eac319dea5ef75ce512a6f2a30e2c7d9ae80b9a111c65a3bbb6f6  build/WholeSquareRepeatedPhaseHeight.olean

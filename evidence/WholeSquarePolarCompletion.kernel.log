@@ -1,0 +1,49 @@
+147d1f644bbf420f20f676b498b21846bbf1de06045f6d86bc51fdb363943091  src/WholeSquarePolarThue.lean
+68e798c03948a4325f990d2ce0817343adca3201f8c2fc450952012a401627a6  src/WholeSquarePolarCompletion.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquarePolarThue
+'OMA.SemiMagicCubes.WholeSquarePolarThue.row_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.numerator_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.multiplier_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.width_of_nonfirst_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.width_of_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.height_of_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.height_of_transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarThue.elementary_height_of_transversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePolarCompletion
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.other_shared_le_marked_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.shared_bound_of_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.shared_bound_of_supplied_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.row_mem_lineTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.height_of_polar_and_transversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.normalized_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.height_of_any_polar_and_transversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.crossed_polar_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.crossed_polar_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarCompletion.exact_polar_cross_search' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

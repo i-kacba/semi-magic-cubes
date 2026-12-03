@@ -1,0 +1,11 @@
+source pairs ((72, 115), (165, 178), (618, 619))
+integral alternative 675 678 missing 543202659
+secant pair (0, 1) missing cube False
+secant pair (0, 2) missing cube False
+secant pair (1, 2) missing cube False
+fixed integer translates: 2 (64 certified divisors)
+3P pairs [(131884234569239868315343973, 822321630624669936587285054), (834081856456811831813247476, 1042818743636360457104764547), (3382567045557009195344451389, 3398623729186205243443798856)]
+secant pair (0, 1) missing cube False
+secant pair (0, 2) missing cube False
+secant pair (1, 2) missing cube False
+fixed integer translates: 2 (12288 certified divisors)

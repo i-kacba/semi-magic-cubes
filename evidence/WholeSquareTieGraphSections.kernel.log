@@ -1,0 +1,73 @@
+Exit status 0
+Parent lease True age seconds 413
+46590b5f20d97c5403b3d993a3511cd294dce41d170ac042b8e247f8ecbeff63  src/WholeSquareTieGraphSections.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieGraphSections
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.shifted_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.first_finite_branch' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.first_pole_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.second_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.third_finite_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.third_residue' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.constant_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.constant_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.two_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.zero_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.untied_shared_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.untied_shifted_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.crossed_entry_ordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.normalized_two_forces_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.affine_branch_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.simple_zeros_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.three_overlaps_saturate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.four_cycles_are_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.crossed_flex_chambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.flex_bits' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.one_support_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.graph_counts' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.index_four_curves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.rank_one_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieGraphSections.finite_from_finite_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

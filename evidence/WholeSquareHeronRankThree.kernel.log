@@ -1,0 +1,46 @@
+{"beat": 1796229340, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+c0a3a806aba8b1be45f444e3110355259c3891dd3b82a66db1d4d808b7cc49ee  src/WholeSquareHeronRankThree.lean
+Checking WholeSquareHeronRankThree
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.rank_three_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.flex_inertia_no_empty_line' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.higher_cayley_order' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.highest_slot_impossible' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.cubic_shift_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.no_fourth_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.matched_minimal_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.mixed_cross_arm_impossible' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.permutation_contact_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.cross_contact_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.inversion_cross_levels' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.flex_cross_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.mixed_contact_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.inversion_branch_cap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.weighted_flex_jacobian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.all_origin_local_order' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.all_origin_contact_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.origin_only_total' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.low_genus_needs_ramification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThree.low_genus_fixed_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

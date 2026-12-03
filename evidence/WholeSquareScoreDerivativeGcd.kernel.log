@@ -1,0 +1,13 @@
+Exit: 0
+Local source SHA-256 matches the checked remote source.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+d80a9e2cf09e43c16825a4408d4d5c0ceb2447519c9e0c7237be2508f1cc8ef5  src/WholeSquareScoreDerivativeGcd.lean
+Checking WholeSquareScoreDerivativeGcd
+'OMA.SemiMagicCubes.WholeSquareScoreDerivativeGcd.fourth_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreDerivativeGcd.sharp_at_each_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

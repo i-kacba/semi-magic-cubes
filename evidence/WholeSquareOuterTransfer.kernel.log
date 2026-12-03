@@ -1,0 +1,11 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+b52e7d0a33192f8a77a44c8e88d3fac37ce7694944cc1103534c9b18f2ec45af  src/WholeSquareOuterTransfer.lean
+Checking WholeSquareOuterTransfer
+'OMA.SemiMagicCubes.WholeSquareOuterTransfer.height_of_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTransfer.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTransfer.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTransfer.seventh_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTransfer.height_at_hundred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

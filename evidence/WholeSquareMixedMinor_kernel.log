@@ -1,0 +1,22 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareMixedMinor
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.normalized_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.grid_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.magnitude_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.magnitude_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.minor_pos_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.minor_pos_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedMinor.mixed_product_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+86c9701444c41df751cb1a64acd95b17fd2650e0275846c485016ccd47329b41  src/WholeSquareMixedMinor.lean
+35f6b77c1b5b2c5467ad5244199a829579cf1ee9f192aac1153ceae8f267050b  build/WholeSquareMixedMinor.olean
+e617b4070a03bab907f73770ecb083401606bc85048558818b8dbfa2f357e8b9  src/WholeSquareMixedMinor.md
+e02108684ebd745fd7d96c0142c314b77334e98a4456df11fa2ce6ce8f5dd352  src/RootDeterminantUpper.lean
+647f9c13c33c302fbf0107b40d74ba8a16f8a1999b1e54cbb808882f10f4e65a  src/SixGapProduct.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  src/ResearchClaims.lean

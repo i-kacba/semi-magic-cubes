@@ -1,0 +1,14 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Checking Fixed3367Rank
+'OMA.SemiMagicCubes.Fixed3367Rank.first_finite_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Rank.reflected_finite_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Rank.no_nonzero_relation_mod_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Rank.all_cubes_iff_kummer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Rank.elliptic_kummer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Rank.twist_isogeny_square' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Rank.kummer_decompositions' depends on axioms: [propext, Classical.choice, Quot.sound]

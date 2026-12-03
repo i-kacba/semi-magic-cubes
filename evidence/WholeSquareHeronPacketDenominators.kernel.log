@@ -1,0 +1,35 @@
+Exit status: 0
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d001b87d62738c77e934a62f4dec53681d72f9d73a490084d759238deac6ed6c  src/WholeSquareHeronPacketDenominators.lean
+Checking WholeSquareHeronPacketDenominators
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.forward_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.no_forward_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.heron_single_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.max_pair_exponent' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.packet_depths' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.packet_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.packet_product_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.packet_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.ordinary_packet_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.packet_uniform_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.parallel_height_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPacketDenominators.all_unit_seed' depends on axioms: [propext, Quot.sound]

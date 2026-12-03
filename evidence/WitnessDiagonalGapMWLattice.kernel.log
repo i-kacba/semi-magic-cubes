@@ -1,0 +1,35 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+90dc3fa6de9ff4ab677d89566eccd68e1004f9afaef07fc34ba038279c4e996b  WitnessDiagonalGapMWLattice.lean
+b294cba92634809107b8b9d568d4ca14541607709b9291fc39907362bb14a378  WitnessDiagonalGapMWLatticeCertified.lean
+9d1d94ea0b4a538c2a30d176a40570757809ad7852f0d3e0a108215b3201c8ef  WitnessDiagonalGapMWLatticeControls.lean
+6769d03ae06dc5875ce126b2fb908699c4f2161140b2ed331a0c53385ea9a2f0  WitnessDiagonalGapMWLattice.py
+f04b11fb6df59e35dd65f91ce1f27c5638bbb35f81ac769162919a0cf1141bd1  WitnessDiagonalGapMWLattice.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDiagonalGapMWLattice
+'OMA.WitnessDiagonalGapMWLattice.local_period' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.cached_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.scan_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.scan_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalGapMWLatticeCertified
+'OMA.WitnessDiagonalGapMWLattice.marks_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.period_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.periods_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.first_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.second_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.box_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.box_results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.no_first_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.no_second_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalGapMWLatticeControls
+'OMA.WitnessDiagonalGapMWLattice.first_positives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.all_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.control_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.control_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLattice.control_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

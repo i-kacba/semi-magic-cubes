@@ -1,0 +1,25 @@
+symbol column 4 whole zero-padded 113 over 157 small 10 over 11
+pair ranks Counter({(2, 3): 10})
+deficient pairs []
+repeated signatures n>=3 [((31,), 3, 1, 2), ((13,), 3, 0, 1), ((7, 37, 241), 3, 3, 3), ((7, 31, 97), 3, 2, 3), ((7, 31, 397), 3, 3, 3)]
+symbol column 6 whole zero-padded 113 over 157 small 10 over 11
+pair ranks Counter({(2, 3): 10})
+deficient pairs []
+repeated signatures n>=3 [((31,), 3, 1, 2), ((13,), 3, 0, 1), ((7, 37, 241), 3, 3, 3), ((7, 31, 97), 3, 2, 3), ((7, 31, 397), 3, 3, 3)]
+constant-distinct observed 34 expected 20.267489711934157 sd 3.2983211299236603 P_ge 0.00013453632644638754 P_le 0.9999503736035924 P_two 0.00019479483777804234
+unmasked-local observed 34 expected 30.987800759596222 sd 4.191920956100271 P_ge 0.26956214486077557 P_le 0.8010842383277422 P_two 0.47400323097030356
+mask-local observed 34 expected 39.062962310723385 sd 4.251041147274027 P_ge 0.9076205016872021 P_le 0.140475167821274 P_two 0.2888240567534598
+small distinct 331 203 expected 215.26097626862764 P_two 0.08393175406598477 original 450 318 expected original 329.7155217231731
+large distinct 405 138 expected 135.0 P_two 0.7520018327396637 original 408 141 expected original 136.0
+prime 7 n 55 obs 49 P_two 1.0
+prime 13 n 13 obs 13 P_two 1.0
+prime 19 n 60 obs 40 P_two 0.877915265072353
+prime 31 n 46 obs 18 P_two 0.0034752475269284057
+prime 37 n 31 obs 21 P_two 0.3678015917473188
+prime 43 n 33 obs 17 P_two 0.09071410513509075
+prime 61 n 22 obs 12 P_two 1.0
+prime 67 n 19 obs 8 P_two 0.44040246027902763
+prime 73 n 12 obs 6 P_two 0.775167746364113
+prime 79 n 10 obs 7 P_two 0.09792876461894469
+prime 97 n 30 obs 12 P_two 0.45852323204253514
+finite census {7: Counter({'compact_cover': 49869, 'unit_cover': 45927, 'DS_unit_cover': 45927, 'compact_base': 43, 'unit_base': 7}), 13: Counter({'compact_cover': 328347, 'unit_cover': 321489, 'DS_unit_cover': 321489, 'compact_base': 97, 'unit_base': 49}), 19: Counter({'compact_cover': 904257, 'unit_cover': 702027, 'DS_unit_cover': 675783, 'compact_base': 395, 'unit_base': 107}), 31: Counter({'compact_cover': 4208085, 'unit_cover': 3667599, 'DS_unit_cover': 3529818, 'compact_base': 1129, 'unit_base': 559}), 37: Counter({'compact_cover': 7644591, 'unit_cover': 7433613, 'DS_unit_cover': 7407369, 'noncoincident_PQ_DS_unit_cover': 236196, 'compact_base': 1457, 'unit_base': 1133}), 43: Counter({'compact_cover': 12323313, 'unit_cover': 11776995, 'DS_unit_cover': 11639214, 'noncoincident_PQ_DS_unit_cover': 472392, 'compact_base': 2389, 'unit_base': 1795}), 61: Counter({'compact_cover': 38090547, 'unit_cover': 35121033, 'DS_unit_cover': 34254981, 'noncoincident_PQ_DS_unit_cover': 3306744, 'compact_base': 7549, 'unit_base': 5353}), 67: Counter({'compact_cover': 52776981, 'unit_cover': 49804551, 'DS_unit_cover': 48938499, 'noncoincident_PQ_DS_unit_cover': 6377292, 'compact_base': 9799, 'unit_base': 7591}), 73: Counter({'compact_cover': 69204267, 'unit_cover': 63333333, 'DS_unit_cover': 62283573, 'noncoincident_PQ_DS_unit_cover': 8503056, 'compact_base': 13865, 'unit_base': 9653}), 79: Counter({'compact_cover': 90967833, 'unit_cover': 88461963, 'DS_unit_cover': 88068303, 'noncoincident_PQ_DS_unit_cover': 15352740, 'compact_base': 15499, 'unit_base': 13483}), 97: Counter({'compact_cover': 186071715, 'unit_cover': 168256845, 'DS_unit_cover': 164635173, 'noncoincident_PQ_DS_unit_cover': 36846576, 'compact_base': 36985, 'unit_base': 25645})}

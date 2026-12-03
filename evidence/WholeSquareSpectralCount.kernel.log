@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+cc25ccc919a1373825541a69a68e465777f6acf051427b60eb5db9a0d3117933  src/WholeSquareSpectralCount.lean
+Checking WholeSquareSpectralCount
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.marks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.valid_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.physical_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.model_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.spectral_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.odd_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.split_sextic_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.spectral_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.spectral_profile_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.total_budget' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.lift_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.lift_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.encodeLift_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.lift_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.lift_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.lift_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.lift_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralCount.class_menu_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

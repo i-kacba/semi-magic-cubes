@@ -1,0 +1,24 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6165be3cb8fc26a2be2a138b2ef059fcf1fe7394479b0b24cbae79208724d8de  src/WholeSquareCorePhaseIntegrality.lean
+cf71f84c7bb8668420b6939542129664a4721775c5cc11380c4b3a26a7ca69bd  src/WholeSquareCoreFiniteTangents.lean
+Checking WholeSquareCorePhaseIntegrality
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.common_linear_divisor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.common_cubic_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.exact_gap_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.three_phase_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.three_phase_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.diagonal_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.ratio_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseIntegrality.phase_denominator_depth' depends on axioms: [propext, Quot.sound]
+bb066db38452e3f9218a2080b8d48aa947a659519f3a86107c4ffab5b9c24f15  build/WholeSquareCorePhaseIntegrality.olean

@@ -1,0 +1,15 @@
+d64eceec44404e3bd8b702d65bbc3896015eb3a7b304e43ac1515f9199e753cf  src/WholeSquareRamifiedNonunitsFour.lean
+180f3afdc907b73236055155aedea7f251a70c389b193e645e8f85c8dc93cd01  src/WholeSquareRamifiedNonunits.lean
+525c98617d30a61a60b7ca3dedf75e880b70a13cef200b23d78e81297cb7f459  build/WholeSquareRamifiedNonunits.olean
+78a5cb4eb6ef6209fdcb5fe5321a53595cdcc7e3b067ba66e1d20489cb86f0bb  src/WholeSquareMixedDivisors.lean
+6a0a57166659e72aecc159d24a4304c0a2b96a7d2c8d86930121b059120a9c7e  src/EdgeProductThreeValuation.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRamifiedNonunitsFour
+'OMA.SemiMagicCubes.WholeSquareRamifiedNonunits.four_support_residual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+0a33f41ea9478e0a14b19923c885d1021636a5e035d719cda11a5226e20af2f0  build/WholeSquareRamifiedNonunitsFour.olean

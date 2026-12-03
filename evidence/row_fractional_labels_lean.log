@@ -1,0 +1,5 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+74483833ecdae4e70867b7a46db41b323b164a4c3d512156c80122a26bd5ccd5  RowLabelDenominatorsHeight.lean
+f6af452bb40f4979940834d76ae645e9af296df730daf479973e305fb39a301e  RowFractionalLabels.lean
+'OMA.SemiMagicCubes.RowFractionalLabels.finite_height_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowFractionalLabels.finite_starts' depends on axioms: [propext, Classical.choice, Quot.sound]

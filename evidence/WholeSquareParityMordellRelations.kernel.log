@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3343ff4a3dfddf085ef379e0060369d7f4c8c863b4c89f0c8a8156006c95a50d  src/WholeSquareParityMordellRelations.lean
+Checking WholeSquareParityMordellRelations
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.affine_vieta' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.trace_quartic' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.ordinate_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.reconstruction_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.trace_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.scaled_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.odd_tie_equation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.chord_x_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.chord_y_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.chord_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.chord_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.repeated_vieta' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.repeated_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.secant_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.line_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.real_sum_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellRelations.mark_sum_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

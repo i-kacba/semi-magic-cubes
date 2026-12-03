@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ccee99e1615c68cd1ba8455f3be5521fa52fab9b7134cc5b3f6fad04cc5bc6c3  src/WholeSquareOuterSlopeCharts.lean
+Checking WholeSquareOuterSlopeCharts
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.chart_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.chart_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.chart_pair_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.ninth_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.ninth_scale_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.diameter_reordering' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.primitive_reordering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.omitted_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeCharts.remove_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

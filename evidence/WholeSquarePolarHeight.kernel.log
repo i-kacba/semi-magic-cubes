@@ -1,0 +1,6 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+4dd42efaab7983639c3d28bf2fdee6e212a0c5cde5d8693ef0fa9f6577314334  src/WholeSquarePolarHeight.lean
+'OMA.SemiMagicCubes.WholeSquarePolarHeight.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarHeight.inverse_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarHeight.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

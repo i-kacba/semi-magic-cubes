@@ -1,0 +1,5 @@
+== lake env lean ../semi-magic-cubes/RectangleQuotientRank.lean (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release), 2026-11-30T20:25Z)
+'OMA.SemiMagicCubes.RectangleQuotientRank.x_eq_zero_of_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRank.not_pos_of_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRank.points_of_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0, 62 s wall

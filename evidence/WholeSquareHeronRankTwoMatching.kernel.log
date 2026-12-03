@@ -1,0 +1,32 @@
+{"beat": 1796222610, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+a3b19725700f2a80cd0394d658d1ca4e854969a16d141f8c53ce2dfb68ab8082  src/WholeSquareHeronRankTwoMatching.lean
+Checking WholeSquareHeronRankTwoMatching
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.footprint_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.two_poles_with_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.one_pole_sum_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.three_pole_cubic_one_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.phase_order_exceeds_pole' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.dependent_tangent_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.determinant_annihilates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.bounded_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.primitive_sixth_difference_unit' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.add_packet_dimension' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.common_action_stabilizes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.quotient_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoMatching.smooth_quotient_thresholds' depends on axioms: [propext, Quot.sound]

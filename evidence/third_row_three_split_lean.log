@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ThirdRowThreeSplit.lean sha256 1820db5bb02e6cb5716f750c8076c3a697b6d2e3be448d17c91b7df6fb4501d3
+'OMA.SemiMagicCubes.ThirdRowThreeSplit.compatible_iff_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowThreeSplit.compatible_iff_of_sieves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

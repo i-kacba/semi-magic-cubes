@@ -1,0 +1,11 @@
+== root numbers  w(A) = w(E/Q) * w(E/K) for the trace-zero parts
+  H1 t = -257908/1147:  w(E/Q) = 1  w(E/K) = 1  w(trace-zero) = 1
+  H1 t = 262496/1147:  w(E/Q) = 1  w(E/K) = 1  w(trace-zero) = 1
+  H2 t = 64477/16406:  w(E/Q) = 1  w(E/K) = -1  w(trace-zero) = -1
+  H2 t = 1147/16406:  w(E/Q) = -1  w(E/K) = 1  w(trace-zero) = -1
+  H3 t = 262496/64477:  w(E/Q) = 1  w(E/K) = 1  w(trace-zero) = 1
+  H3 t = -4588/64477:  w(E/Q) = -1  w(E/K) = -1  w(trace-zero) = 1
+== QA, QB on C1: 1 1
+   QA via Hessian pair agrees: 1
+== 2 points; rank of their images in prod E+(F_l)/2 over 30 primes: 2
+   height matrix on E'(K)-images (E+ heights / 3): [17.286425568943865046709545584211859506, -2.5744369027356687086247355701175311867; -2.5744369027356687086247355701175311867, 23.186952791051931021498973054510758285]

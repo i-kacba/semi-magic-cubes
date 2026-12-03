@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+effdf16594ea2c0126454a742f0e141d0c00b286d3bc1f79de571ef002dbc4f7  src/WholeSquareSexticReciprocityMatrix.lean
+6e387e28524f152444c808ba370b0f8d7f50ccea21b4f2ddaf3d5a79c2e5e44c  src/WholeSquareSexticFourDisks.lean
+Checking WholeSquareSexticReciprocityMatrix
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.sum_global_symbols' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.conductor_row_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.valuation_row_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.neutral_conductor_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.cubical_evaluation_neutral' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.mem_common_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.product_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.rank_from_symbol_kernels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticReciprocityMatrix.example_coupled_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticFourDisks
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.residue_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.residue_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.flip_preserves_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.zero_value_branch' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.permuted_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.rank_two_of_four_disks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFourDisks.budget_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

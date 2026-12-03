@@ -1,0 +1,31 @@
+6b66a772d24d929e32a85c8b42862182415a02a6319f11b8d540a6b72887b655  src/WholeSquareRungeJointBudget.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareRungeJointBudget
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.score_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.edge_cofactor_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.whole_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.weighted_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.cubic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.strip_weighted_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.strip_weighted_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.min_quadratic_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.residual_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeJointBudget.common_residual_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

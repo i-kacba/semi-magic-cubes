@@ -1,0 +1,6 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/ExclusiveDiagonalHeightRow.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 19282315e56fa2ae61f4a0ab11bc8fc88e9617948487508d3a99b0dd5e21a740; imports: ExclusiveDiagonalHeight.lean sha256 8cf8136020c621390f409a7c134efe1c9297d2340d842d3329836fb6bab14224; ExclusiveDiagonalTranslation.lean sha256 34c9ccf504794c4ca67f00d4db29f19834c838ecbf7fe7c75745b8dbedaf4c60; ExclusiveDiagonalReductionRow.lean sha256 85df0eb6ace03b277343ce4af28feff848a5b54aa56c416504fb39613a68d6a0; import closures built from this folder into an independent scratch olean directory, all 50 dependency oleans newer than their sources; run under a 4 GiB cgroup cap without swap)
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightRow.finiteIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightRow.row_not_781' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=9
+# cgroup_memory_peak_MB=1590

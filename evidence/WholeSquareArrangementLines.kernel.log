@@ -1,0 +1,48 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+8696daec72567f66423f0ee498cc7d408b4d8937abac75d68a1e7b1da4a88e6d  src/WholeSquareArrangementLines.lean
+caa2a46c73987c9f5f34768badda59784bc9b98908817253080b00d0231ba8b5  src/PlaneEquation.lean
+7bc64aeebd53ca1665d1802410f71ce60e7023a3b182530dc9ee81a23204760e  src/AdditiveGrid.lean
+Checking WholeSquareArrangementLines
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.additive_magic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.common_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.directions_of_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.one_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.three_form_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.support_normal_form' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.frame_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.grouped_containment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.no_positive_grouped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.three_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.no_small_value_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.physical_value_line_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.line_genus_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.branch_iff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.low_genus_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementLines.conic_three_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

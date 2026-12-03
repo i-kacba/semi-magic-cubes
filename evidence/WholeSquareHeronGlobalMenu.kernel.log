@@ -1,0 +1,28 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d88e4f3c68a0062568d047c73da952a9ca9192f2d2c183f49e34ed07472b0e63  src/WholeSquareHeronGlobalMenu.lean
+13684c275610b728061536cd257ed13f3c98085f2fca3b779830f743460ad55e  build/WholeSquareHeronGlobalMenu.olean
+Checking WholeSquareHeronGlobalMenu
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.raw_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.raw_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.signed_extraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.model_at_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.decode_packets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.candidates_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.explicit_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.menu_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.support_to_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronGlobalMenu.finite_iff_tame_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

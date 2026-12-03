@@ -1,0 +1,15 @@
+== RowThreeSplitLocalSieve
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+imports: RowThreeSplitMasks (built from the committed source), RowThreeSplitCharts olean from /tmp/semi-magic-local-nine.mr24KJrr with its full import chain
+sha256 RowThreeSplitLocalSieve.lean bc814ab2dc949e5955f8b4e82f5ef3317892d49e45844dee8af4ab801e13c780
+sha256 RowThreeSplitCharts.lean 211ae725c4dd69c738d174978852f57e3bc780fc7805a26d22e8fa96e5e2c29e
+sha256 RowThreeSplitMasks.lean 86440339616bda068affd604aa68bcde182c846e2261c2578e727e93eee60571
+'OMA.SemiMagicCubes.RowThreeSplitLocalSieve.table_check' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RowThreeSplitLocalSieve.allowed_of_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m33.969s
+user	0m28.854s
+sys	0m5.645s
+exit 0

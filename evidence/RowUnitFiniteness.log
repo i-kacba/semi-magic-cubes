@@ -1,0 +1,4 @@
+'OMA.SemiMagicCubes.RowUnitFiniteness.supportedGrids_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowUnitFiniteness.supportedGrids_ncard_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

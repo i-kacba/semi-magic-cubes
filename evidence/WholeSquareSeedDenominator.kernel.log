@@ -1,0 +1,11 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+8bb648d42d49da9aa380ca2a4a6e0e511bb9a9a0b285aa357635f8aa27432f06  src/WholeSquareSeedDenominator.lean
+Checking WholeSquareSeedDenominator
+'OMA.SemiMagicCubes.WholeSquareSeedDenominator.search_721' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSeedDenominator.roots_of_nonsplit_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSeedDenominator.third_shift_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

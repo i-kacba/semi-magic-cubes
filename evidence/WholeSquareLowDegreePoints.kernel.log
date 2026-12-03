@@ -1,0 +1,42 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+4c84193e859f45998ea1a2cff020db8a1d65c3ea58014432eb1494b9e51fa5a9  src/WholeSquareLowDegreePoints.lean
+b5aeb2d8e1e6a552562f158df0d6d9ef3ce8bd04a8b19dd490b6553057a37431  src/WitnessTripleContact.lean
+Checking WholeSquareLowDegreePoints
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.power_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.cubic_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.cubic_prime_certificates' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.frame_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.quadratic_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.recover_from_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.discriminant_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.quadratic_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.quadratic_grid_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.quadratic_cube_parts' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.real_quadratic_nonvertical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.quotient_good_reductions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.sextic_bezout_mod_five' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLowDegreePoints.ellipse_recovery_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+710c27314af7d2643c175a8ccacea4d219c7c9a43cf417dbc8d0dbf4c2d9fa04  build/WholeSquareLowDegreePoints.olean

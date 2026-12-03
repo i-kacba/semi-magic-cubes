@@ -1,0 +1,36 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b71060410cc809fe8025c37468794698cfba70c86a3942469b95b299427730fe  src/WholeSquareRungeCredit.lean
+316fa87f240bf5177f308b786c94d6cc162ed0cb9f53cf6dc9379b862de7732f  src/WholeSquareRungeCreditGrid.lean
+d9eda87a4a1cc46be9803b80b37343ec333669932d9ceb02aa43dd42b6d9baa0  src/WholeSquareRungeCreditEight.lean
+6a765ad848e618e58b46dc2e033ff505de1eb37d24b8170cab9b51ea5c4876e0  src/WholeSquareRungeTerminal.lean
+Checking WholeSquareRungeCredit
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.external_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.determinant_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.credit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.perpendicular_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.wide_eight_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungeCreditGrid
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.strip_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.transverse_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungeTerminal
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.quartic_input_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.full_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.terminal_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.terminal_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.terminal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.tenth_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.score_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungeCreditEight
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.interior_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.eight_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.Joint.eight_axes' depends on axioms: [propext, Classical.choice, Quot.sound]

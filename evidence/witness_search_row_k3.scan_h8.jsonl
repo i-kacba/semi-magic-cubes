@@ -1,0 +1,549 @@
+{"mu": "1/3", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "3", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "1/4", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "3/4", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "4/3", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "4", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "1/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "3/7", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "4/7", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "7/4", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "7/3", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "1/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "4/9", "rho": {"31": 20, "43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "7/9", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "9/7", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "9/4", "rho": {"31": 20, "43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "9", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "1/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "7/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "12/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "13/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "13/9", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "13/7", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "13/4", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "13/3", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "13", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "1/16", "rho": {"31": 20, "43": 20, "61": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "3/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "7/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "9/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "13/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "16/9", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "16/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "16/3", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "16", "rho": {"31": 20, "43": 20, "61": 20, "67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "19/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "19/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "19/9", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "19/7", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "19/4", "rho": {"31": 20, "43": 20, "61": 20, "67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "19/3", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "21/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "21/4", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "1/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "3/25", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "4/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "7/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "9/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "12/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "13/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "16/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "19/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "21/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "25/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "25/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "25/9", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "25/7", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "25/4", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "25/3", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "27/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "27/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "27/7", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "27/4", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "28/25", "rho": {"61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "28/9", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "28/3", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "31/25", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "31/16", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "31/12", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "31/9", "rho": {"43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "31/7", "rho": {"67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "31/4", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "31/3", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "1/36", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "7/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "13/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "19/36", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "25/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "31/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "36/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "36/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "37/36", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "37/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "37/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "37/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "37/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "37/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "37/4", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "37/3", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "39/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "39/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "39/7", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "39/4", "rho": {"43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "43/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "43/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "43/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "43/12", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "43/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "43/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "43/4", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "48/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "48/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "1/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "3/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "4/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "9/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "12/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "13/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "16/49", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "19/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "25/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "27/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "31/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "36/49", "rho": {"31": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "37/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "39/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "43/49", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "48/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "49/36", "rho": {"31": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "49/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "49/16", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "49/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "49/9", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "49/4", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "52/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "52/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "52/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "52/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "57/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "57/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "57/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "57/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "57/4", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "61/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "61/36", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "61/25", "rho": {"31": 20, "43": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "61/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "61/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "61/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "61/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "63/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "63/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "1/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "3/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "7/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "9/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "13/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "19/64", "rho": {"67": 20, "73": 20, "79": 20, "97": 18}, "closed_by": 97, "candidate": false}
+{"mu": "21/64", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "25/64", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "27/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "31/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "37/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "39/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "43/64", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "49/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "57/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "61/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "63/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "64/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "64/25", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "64/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "64/7", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "67/64", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "67/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "67/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "67/25", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "67/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "67/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "67/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "67/7", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "73/64", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "73/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "73/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "73/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "73/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "73/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "73/9", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "73/7", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "75/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "75/49", "rho": {"31": 20, "61": 20, "73": 20, "79": 18}, "closed_by": 79, "candidate": false}
+{"mu": "75/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "76/49", "rho": {"31": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "76/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "76/9", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "76/7", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "79/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "79/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "79/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "79/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "79/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "79/9", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "79/7", "rho": {"43": 20, "61": 20, "67": 20, "73": 20, "97": 18}, "closed_by": 97, "candidate": false}
+{"mu": "81/64", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "81/49", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "81/25", "rho": {"31": 20, "43": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "81/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "84/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "91/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "91/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "91/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "91/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "91/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "91/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "93/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "93/49", "rho": {"43": 20, "61": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "93/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "93/16", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "93/7", "rho": {"61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "97/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "97/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "97/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "97/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "97/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "97/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "97/9", "rho": {"67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "100/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "100/9", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "103/64", "rho": {"61": 20, "67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "103/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "103/36", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "103/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "103/16", "rho": {"73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "103/12", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "103/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "108/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "108/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "109/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "109/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "109/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "109/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "109/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "109/9", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "111/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "111/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "111/25", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "111/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "112/25", "rho": {"31": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "112/9", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "117/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "117/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "117/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "117/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "121/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "121/49", "rho": {"43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "121/36", "rho": {"31": 20, "43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "121/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "121/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "121/9", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "124/49", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "124/25", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "124/9", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "127/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "127/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "127/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "127/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "127/16", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "127/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "129/64", "rho": {"31": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "129/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "129/25", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "129/16", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "133/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "133/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "133/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "133/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "133/12", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "133/9", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "139/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "139/49", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "139/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "139/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "139/16", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "144/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "144/25", "rho": {"43": 20, "61": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "147/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "147/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "147/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "148/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "148/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "151/64", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "151/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "151/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "151/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "151/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "156/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "156/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "157/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "157/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "157/36", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "157/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "157/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "163/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "163/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "163/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "163/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "163/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "169/64", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "169/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "169/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "169/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "169/12", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "171/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "171/49", "rho": {"43": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "171/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "172/49", "rho": {"61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "172/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "175/64", "rho": {"31": 20, "43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "175/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "175/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "181/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "181/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "181/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "183/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "183/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "183/25", "rho": {"67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "183/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "189/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "189/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "189/16", "rho": {"31": 20, "73": 20, "79": 20, "97": 18}, "closed_by": 97, "candidate": false}
+{"mu": "192/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "192/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "193/64", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "193/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "193/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "193/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "193/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "196/25", "rho": {"31": 20, "43": 20, "61": 20, "67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "199/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "199/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "199/16", "rho": {"31": 20, "67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "201/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "201/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "201/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "201/16", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "208/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "208/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "211/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "211/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "211/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "211/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "211/16", "rho": {"31": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "217/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "217/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "217/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "217/16", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "219/64", "rho": {"43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "219/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "223/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "223/49", "rho": {"67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "225/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "225/16", "rho": {"31": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "228/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "228/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "229/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "229/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "229/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "237/64", "rho": {"31": 20, "43": 20, "61": 20, "67": 20, "73": 20, "97": 20, "103": 18}, "closed_by": 103, "candidate": false}
+{"mu": "241/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "241/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "241/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "241/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "241/16", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "243/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "243/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "243/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "244/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "244/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "247/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "247/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "247/36", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "247/25", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "252/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "256/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "256/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "259/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "259/36", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "259/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "268/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "268/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "271/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "271/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "273/64", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "273/25", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "277/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "277/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "279/64", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "279/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "279/25", "rho": {"61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "283/64", "rho": {"31": 20, "67": 20, "79": 18}, "closed_by": 79, "candidate": false}
+{"mu": "291/64", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "291/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "292/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "292/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "300/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "301/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "301/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "301/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "304/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "304/25", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "307/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "307/49", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "307/36", "rho": {"73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "307/25", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "309/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "309/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "309/25", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "313/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "313/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "313/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "316/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "316/25", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "324/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "324/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "325/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "325/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "325/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "331/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "333/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "336/25", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "343/64", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "343/36", "rho": {"61": 20, "67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "343/25", "rho": {"31": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "349/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "349/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "349/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "349/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "361/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "361/49", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "363/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "363/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "364/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "367/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "367/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "367/36", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "372/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "379/64", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "379/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "379/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "381/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "381/49", "rho": {"31": 20, "43": 20, "61": 20, "73": 20, "103": 18}, "closed_by": 103, "candidate": false}
+{"mu": "381/25", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "387/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "387/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "388/49", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "399/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "400/49", "rho": {"43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "403/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "412/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "417/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "421/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "421/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "421/36", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "427/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "427/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "432/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "433/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "433/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "433/36", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "436/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "439/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "439/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "441/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "444/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "457/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "457/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "457/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "463/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "463/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "463/36", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "468/49", "rho": {"43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "469/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "481/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "481/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "481/36", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "484/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "496/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "499/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "507/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "507/49", "rho": {"61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "508/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "511/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "513/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "513/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "516/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "523/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "523/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "525/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "543/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "543/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "553/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "553/36", "rho": {"31": 20, "43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "556/49", "rho": {"67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "559/64", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "559/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "571/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "571/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "576/49", "rho": {"43": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "589/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "589/49", "rho": {"61": 20, "67": 20, "73": 18}, "closed_by": 73, "candidate": false}
+{"mu": "592/49", "rho": {"61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "597/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "597/49", "rho": {"31": 20, "43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "601/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "601/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "604/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "607/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "607/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "613/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "613/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "619/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "624/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "628/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "637/64", "rho": {"61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "651/64", "rho": {"61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "652/49", "rho": {"31": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "657/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "669/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "669/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "675/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "676/49", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "679/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "688/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "691/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "703/64", "rho": {"31": 20, "43": 20, "61": 18}, "closed_by": 61, "candidate": false}
+{"mu": "703/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "709/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "709/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "711/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "732/49", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "739/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "757/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "757/49", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "763/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "769/64", "rho": {"31": 20, "43": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "775/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "777/64", "rho": {"43": 20, "61": 20, "67": 18}, "closed_by": 67, "candidate": false}
+{"mu": "793/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "813/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "817/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "819/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "849/64", "rho": {"43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "871/64", "rho": {"31": 18}, "closed_by": 31, "candidate": false}
+{"mu": "889/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "931/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "937/64", "rho": {"31": 20, "43": 18}, "closed_by": 43, "candidate": false}
+{"mu": "993/64", "rho": {"43": 20, "61": 18}, "closed_by": 61, "candidate": false}

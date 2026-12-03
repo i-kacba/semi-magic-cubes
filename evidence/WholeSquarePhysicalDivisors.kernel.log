@@ -1,0 +1,35 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e8594c93cdb9541efdb9e2904a1cca89e5acc3d403b243482f9fc63652fe700d  src/WholeSquarePhysicalDivisors.lean
+Checking WholeSquarePhysicalDivisors
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.some_forgetting_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.rectangle_line_nontorsion' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.adjunction_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.generic_cross_ratio_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.positive_double_transposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.reciprocal_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.reciprocal_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.no_rational_reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.fermat_product_reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.physical_reciprocal_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalDivisors.fixed_shape_quotient_ages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

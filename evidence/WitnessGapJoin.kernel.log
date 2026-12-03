@@ -1,0 +1,152 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+536fd3f5225aceab10f3c3e880707833bed4c99dbf701496a55dca5c802084c7  WitnessTaxicabGraph.data.json
+baac1ff4e43e33d4ae60826e5aee3b507c684e93d30d054d346aec59fddde335  WitnessTaxicabGraph.kernel.log
+581d8dffbae181ed8b21c0c7611cdf88cd3dce07dae1e55302e5e01a7051c96c  WitnessGapJoin.lean
+1b2d3ef9659ebed9fc54e942b4a4c2f1aad931c94907be37113d235592de1517  WitnessGapJoinBlock0.lean
+bdb3695dc7caa3fc6e497867a1ec798f8a87bbbc978e33d192aa313e1c5559c8  WitnessGapJoinBlock1.lean
+54578932bbd8c28cdfc225e670e57a24c8f665fd08d7167889cbe261c06a847b  WitnessGapJoinBlock10.lean
+e2388b8bf9be5ebc3d85113d9ef63887585f71438fefea8f9943c9c484dd061a  WitnessGapJoinBlock11.lean
+34886746f6965886409a9ae09c7353d1cd9c9ecb4dbeaee03be9454f8792eea0  WitnessGapJoinBlock12.lean
+6bcc0dd5e7facdfdc73a97b18d81079981599fc6e51db4197cc9e10b663e1619  WitnessGapJoinBlock13.lean
+7a65cafaa884aa8c6eb6d8715e72803998fdff1a3c1183cfa716e4b213a333d5  WitnessGapJoinBlock14.lean
+90d407c6302f63f2a28952446fb12ae103a2a1ef83574ba0a3cc215a03c421ef  WitnessGapJoinBlock15.lean
+218de9226a8e4ab3ccd95efe4749c721835a717579c05c9669faff5404468219  WitnessGapJoinBlock2.lean
+89345e8c3a2d2fb0a8dffd3e849d863d6b0551c6299200fb0b50f292a7055735  WitnessGapJoinBlock3.lean
+6f8996f19ea2a64f2341242a6e439947c9a7b63acc389a2fcb0a8190306d9328  WitnessGapJoinBlock4.lean
+4add9fe0e51ecf8bbb96ad134da4db3bee54f62a79b2fcb909a3dc78918392b8  WitnessGapJoinBlock5.lean
+b251690befbb1641fc6fb14636876c1deb88dbadd46c93c206d12d5ca779f986  WitnessGapJoinBlock6.lean
+32623c8213b786229e9183cbd6b943b67f7acde892a2563be7493ad135d8d7f1  WitnessGapJoinBlock7.lean
+be4d96ce79648f22de3780b1de37684c5b98f5528eb19933fe477a0e9a2148e8  WitnessGapJoinBlock8.lean
+bccedcc14360871979cba810fbe07387d3ddae0e9cb9a88adef060a8fe267fe1  WitnessGapJoinBlock9.lean
+cf71064066a688365501d48ce0499b80d07cff42f4656a601ecb1918b70e2b7c  WitnessGapJoinCertificate.lean
+7be0b6d1c612a540cec67c1cce6bc80f932185da8563331fc1e5d40278f8d7d9  WitnessGapJoinCertified.lean
+07273c0db53cac62ace5192b85877ca545a6c7601674d83c3975aadb2ac86691  WitnessGapJoinFresh.lean
+bd88fee0a041964b96af9a7e56bb13ad827760f0a796c220c282ef6ca04db2ef  WitnessGapJoinScope.lean
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+2631029fe5fa5c12b23b58a38cb992cc6b13bc6ee848bfa36947f7e5c6e5f34d  WitnessGapJoinEmit.py
+7dab48a5c4a2a60841b6da359a12895e7d981af69af92b3b558631b912650ac8  WitnessGapJoinFresh.py
+2803bf79db1d3ab3e1a85f13925e9406aa425de281a1606580ee6b342059dc7b  WitnessGapJoinFresh.scan.jsonl
+a4de49dd6ea01c301da53cd11255176517646c8a2dae26885d9746c22b299c75  WitnessGapJoin.data.json
+75e73f6a3c9adab10abdacabeb74214bf78d0257f76a52a98fe65b5955e297d1  WitnessGapJoin.scan.jsonl
+d6f9289b72df4b4af82b0cd0c369d00a4284686fdb9ea4ee7adc1d86adc7b26b  WitnessGapJoin.modules
+
+Lean kernel and #print axioms
+Checking WitnessGapJoin
+'OMA.WitnessGapJoin.gap_eq' depends on axioms: [propext]
+'OMA.WitnessGapJoin.lower_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.representations_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.mem_scope' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessGapJoin.scan_roster' depends on axioms: [propext, Quot.sound]
+Checking WitnessGapJoinScope
+'OMA.WitnessGapJoin.pairs_complete' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessGapJoin.queries_complete' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessGapJoin.only_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.no_checkpoint_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessGapJoinBlock0
+'OMA.WitnessGapJoin.shard0' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard1' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard2' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard3' depends on axioms: [propext]
+Checking WitnessGapJoinBlock1
+'OMA.WitnessGapJoin.shard4' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard5' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard6' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard7' depends on axioms: [propext]
+Checking WitnessGapJoinBlock2
+'OMA.WitnessGapJoin.shard8' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard9' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard10' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard11' depends on axioms: [propext]
+Checking WitnessGapJoinBlock3
+'OMA.WitnessGapJoin.shard12' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard13' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard14' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard15' depends on axioms: [propext]
+Checking WitnessGapJoinBlock4
+'OMA.WitnessGapJoin.shard16' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard17' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard18' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard19' depends on axioms: [propext]
+Checking WitnessGapJoinBlock5
+'OMA.WitnessGapJoin.shard20' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard21' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard22' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard23' depends on axioms: [propext]
+Checking WitnessGapJoinBlock6
+'OMA.WitnessGapJoin.shard24' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard25' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard26' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard27' depends on axioms: [propext]
+Checking WitnessGapJoinBlock7
+'OMA.WitnessGapJoin.shard28' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard29' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard30' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard31' depends on axioms: [propext]
+Checking WitnessGapJoinBlock8
+'OMA.WitnessGapJoin.shard32' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard33' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard34' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard35' depends on axioms: [propext]
+Checking WitnessGapJoinBlock9
+'OMA.WitnessGapJoin.shard36' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard37' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard38' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard39' depends on axioms: [propext]
+Checking WitnessGapJoinBlock10
+'OMA.WitnessGapJoin.shard40' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard41' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard42' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard43' depends on axioms: [propext]
+Checking WitnessGapJoinBlock11
+'OMA.WitnessGapJoin.shard44' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard45' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard46' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard47' depends on axioms: [propext]
+Checking WitnessGapJoinBlock12
+'OMA.WitnessGapJoin.shard48' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard49' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard50' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard51' depends on axioms: [propext]
+Checking WitnessGapJoinBlock13
+'OMA.WitnessGapJoin.shard52' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard53' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard54' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard55' depends on axioms: [propext]
+Checking WitnessGapJoinBlock14
+'OMA.WitnessGapJoin.shard56' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard57' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard58' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard59' depends on axioms: [propext]
+Checking WitnessGapJoinBlock15
+'OMA.WitnessGapJoin.shard60' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard61' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard62' depends on axioms: [propext]
+'OMA.WitnessGapJoin.shard63' depends on axioms: [propext]
+Checking WitnessGapJoinCertificate
+'OMA.WitnessGapJoin.scans_exact' depends on axioms: [propext]
+'OMA.WitnessGapJoin.catalog_counts' depends on axioms: [propext]
+'OMA.WitnessGapJoin.triple_rosters' does not depend on any axioms
+'OMA.WitnessGapJoin.joins_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessGapJoinCertified
+'OMA.WitnessGapJoin.catalog_complete' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessGapJoin.primary_mark' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessGapJoin.matched_pair_is_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.no_taxicab_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.self_shift_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.triple_indices' does not depend on any axioms
+Checking WitnessGapJoinFresh
+'OMA.WitnessGapJoin.freshBlock0' depends on axioms: [propext]
+'OMA.WitnessGapJoin.freshBlock1' depends on axioms: [propext]
+'OMA.WitnessGapJoin.freshBlock2' depends on axioms: [propext]
+'OMA.WitnessGapJoin.freshBlock3' depends on axioms: [propext]
+'OMA.WitnessGapJoin.freshBlock4' depends on axioms: [propext]
+'OMA.WitnessGapJoin.freshBlock5' depends on axioms: [propext]
+'OMA.WitnessGapJoin.first_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.fresh_roster' depends on axioms: [propext]
+'OMA.WitnessGapJoin.fresh_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.fresh_no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessGapJoin.fresh_no_taxicab' depends on axioms: [propext, Classical.choice, Quot.sound]

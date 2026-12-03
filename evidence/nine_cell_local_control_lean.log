@@ -1,0 +1,16 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+'OMA.SemiMagicCubes.NineCellLocalControl.eight_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.NineCellLocalControl.no_unit_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.NineCellLocalControl.nine_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.NineCellLocalControl.translate_iff_proper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.NineCellLocalControl.integer_multiplier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.NineCellLocalControl.rational_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.NineCellLocalControl.scale_free_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

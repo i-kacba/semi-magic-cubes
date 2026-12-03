@@ -1,0 +1,45 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+b901d6bdc606889bc6a54b8f39eab352ef9d3e01d92a91effb9089d7a9e9e2b5  WitnessMovingDiagonalSections.lean
+8224ca3fd3172bbfaea293cd8c19928a155512529eca4450ad4950e9088f962e  WitnessMovingDiagonalSectionsRepeat.lean
+ced707237c39c5414a10d526af5bcfc91ae4c5666d5dc8f2a9f62d65c3c8e8af  WitnessMovingDiagonalSectionsCertified.lean
+80d69e752f50baa618d07e01322e03e321d24ee958d44201437296c89058f099  WitnessMovingDiagonalSections.py
+36cb94aebddd8415d081d64d70e5485c9b2c06062cd5684087ffc6a02b9172e2  WitnessMovingDiagonalSections.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessMovingDiagonalSections
+'OMA.WitnessMovingDiagonalSections.quotient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.quotient_degenerations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.moving_tangent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.moving_tangent_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.slope_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.positive_linear_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.quadratic_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.slope_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMovingDiagonalSectionsRepeat
+'OMA.WitnessMovingDiagonalSections.line_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.tangent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.secant_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.tangent_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.secant_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.repeated_axis_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.starts_on_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.repeat_seed_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.operations_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMovingDiagonalSectionsCertified
+'OMA.WitnessMovingDiagonalSections.t_parameter_mem' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.integral_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.section_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.linear_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.exact_linear_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.no_lift_in_linear_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.ratio_parameter_mem' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.operations_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.repeat_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.no_lift_in_repeat_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.control_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingDiagonalSections.control_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

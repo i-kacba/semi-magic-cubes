@@ -1,0 +1,81 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+c10edbecd265be81f6338b4a7d98ad4d40c20d3f6e518d273c309ffc80c13cf4  src/SlopeQuarticEffective.lean
+060ae783abedede487dbbaadc8aa42f34b643d548976a432ac96f13d6e323638  src/SlopeQuarticEffectiveBalance.lean
+bebd5f555b6608589e5bfa5df8d5742078ef53ae4df6062e4a88c582dae7de89  src/SlopeQuarticEffectiveCusps.lean
+6e529e1278dabdecc78b7a808df88e4e99a79be1a8c59c4ff8c838ac4d71d960  src/SlopeQuarticEffectiveJacobian.lean
+2673d25f97be05896d889818604d216e9de61642bf417d82e4036a730ca7b310  src/SlopeQuarticEffectivePair.lean
+ed420fe8c25d1e02947b4c8f3cc98e861d57fde730a4dc80de084e8412168dae  src/SlopeQuarticEffectivePrimes.lean
+d1424f05e8e96ad3e1ad9fe6c202e9aff48dc3fbb4059a2cb71342becec6b8be  src/SlopeQuarticEffectivePrym.lean
+d4e48bba1e12ef935c2aa39816ac9328a3481c4b9f196f34ab0804f6c7fdfaa6  src/SlopeQuarticEffectiveTriple.lean
+Checking SlopeQuarticEffective
+'OMA.SemiMagicCubes.SlopeQuarticEffective.incompatible_pair_mod_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.marked_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.integral_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.beta_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.no_rational_zero_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.quotient_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.incompatible_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticEffectivePair
+'OMA.SemiMagicCubes.SlopeQuarticEffective.two_square_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.complementary_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.arch_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.arch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.cubic_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.slope_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticEffectiveTriple
+'OMA.SemiMagicCubes.SlopeQuarticEffective.pair_remainder' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.paired_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.triangle_disagreement' does not depend on any axioms
+'OMA.SemiMagicCubes.SlopeQuarticEffective.two_zero_factors' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.exceptional_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.norm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.all_slopes_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SlopeQuarticEffectivePrimes
+'OMA.SemiMagicCubes.SlopeQuarticEffective.signs_at_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.power_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.leading_factors' depends on axioms: [propext, Quot.sound]
+Checking SlopeQuarticEffectiveBalance
+'OMA.SemiMagicCubes.SlopeQuarticEffective.sign_orbit_sizes' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.rr_degree' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.mass_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.missing_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.grid_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticEffectiveCusps
+'OMA.SemiMagicCubes.SlopeQuarticEffective.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.all_slopes_decrease' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.minus_one_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffective.coprime_boundaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticEffectiveJacobian
+'OMA.SemiMagicCubes.SlopeQuarticEffectiveJacobian.quartic_to_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffectiveJacobian.reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffectiveJacobian.independent_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SlopeQuarticEffectivePrym
+'OMA.SemiMagicCubes.SlopeQuarticEffectivePrym.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffectivePrym.cube_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffectivePrym.tame_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffectivePrym.reduce_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffectivePrym.four_reductions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticEffectivePrym.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

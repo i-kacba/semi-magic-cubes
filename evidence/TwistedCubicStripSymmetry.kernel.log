@@ -1,0 +1,21 @@
+8bc2e572da6af6fce83f83a8b9d9aa7c4238e1b01867014e809caef56add0951  src/TwistedCubicStripSymmetry.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking TwistedCubicStripSymmetry
+'OMA.SemiMagicCubes.TwistedCubicStripSymmetry.seven_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicStripSymmetry.row_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicStripSymmetry.reduce_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicStripSymmetry.reduce_strip_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicStripSymmetry.difference_pencil_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicStripSymmetry.coprime_square_even_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicStripSymmetry.rational_ordinate_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

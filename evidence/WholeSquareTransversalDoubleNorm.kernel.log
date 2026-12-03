@@ -1,0 +1,89 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+a11d5ccf46f1cbaab58975119647707f1f0b63f2d6472dcd6808bc5c2f211b97  src/WholeSquareTransversalDoubleNorm.lean
+6d73c4ebf569d34e532d6d7bf1aead5c3e4af80cbb1fa8c02d9133a4551ec66e  src/WholeSquareTransversalDoubleNormPrime.lean
+8de79174bafd9270ca61062fe0640c59dab5dc2b47ecc6902e229f531a61b67a  src/WholeSquareTransversalDoubleNormGrid.lean
+0e4bbbbfeae687cb92821b55c126b0d3d21d31f10edd20c37b3791e409b59194  src/WholeSquareTransversalDoubleNormHeight.lean
+bee78ea2fc9a8d173aa5721689526da78a1d276f3cee7ad2ef65eaa434c1d18b  src/WholeSquareScoreFermatDefects.lean
+be50d6671ff4d8558ce40d68ae540efc5f43b80952a085cb687ca5dd9e3c12c3  src/WholeSquareCyclicGrowth.lean
+Checking WholeSquareTransversalDoubleNormHeight
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.fermat_cube_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.fermat_root_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.narrow_fourth_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.balanced_block_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTransversalDoubleNormAudit
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.sum_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.common_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.Reduced.gap_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.fermat_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.same_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.distinct_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.constant_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.balanced_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.repeated_phase_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.repeated_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.score_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.score_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.prime_patterns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.grid_prime_patterns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.grid_unit_phase_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.grid_ramified_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.grid_balanced_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.fermat_cube_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.fermat_root_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.narrow_fourth_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalDoubleNorm.balanced_block_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit code 0

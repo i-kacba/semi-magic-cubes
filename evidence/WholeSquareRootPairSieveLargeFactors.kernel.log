@@ -1,0 +1,46 @@
+eac7c134afd67b7bd5d7f6c05caee137d58c8e62d6705e4b085d2be60c9be1c0  src/WholeSquareRootPairSieveLargeFactors.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRootPairSieveLargeFactors
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.common_norm_lt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_prime_gap_squarefree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_primes_gap_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_prime_depth_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_support_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+eac7c134afd67b7bd5d7f6c05caee137d58c8e62d6705e4b085d2be60c9be1c0  src/WholeSquareRootPairSieveLargeFactors.lean
+28bdc88fd99b02d56d4a55166d5fc6bf9fd505b70d3095b23ae04e08ff53bc39  build/WholeSquareRootPairSieveLargeFactors.olean
+
+Checking WholeSquareRootPairSieveLargeFactors
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.common_norm_lt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_prime_gap_squarefree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_prime_gap_lt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_primes_gap_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_prime_depth_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_support_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+7f7c3a31e2070e3ba650c34ef299a0300883bd37a18c631aa821fde76c79ad48  src/WholeSquareRootPairSieveLargeFactors.lean
+9026d0e2346188f789de828660bd4e5977c4f1236118fbeb426b748fe21607c6  build/WholeSquareRootPairSieveLargeFactors.olean

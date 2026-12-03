@@ -1,0 +1,36 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+7cdafde2dc73b4e21216dddebc87a4b49b2694ec36a454b9decbcba979b29a34  src/WholeSquareAxialRelationTails.lean
+2cf1bc2590538168eca09afadf0ae7332c99334de4a737cdaea04f3a88bb106d  build/WholeSquareAxialRelationTails.olean
+Checking WholeSquareAxialRelationTails
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.small_middle_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.repeated_type_divisibility' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.band_ratio_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.ordered_truncated_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.middle_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.root_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.invariant_differential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.ordered_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.endpoint_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.no_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.mass_ratio_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRelationTails.mass_ratio_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

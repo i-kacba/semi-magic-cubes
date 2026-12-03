@@ -1,0 +1,23 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareNinthCornerCover
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.corner_both_sides' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.border_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.border_reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.chart_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.integral_lift_in_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.simple_order_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.quadratic_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.cubic_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthCornerCover.derivative_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3c7eaf2e58539caf180910a58fd8eee372ff263e40d90735da033396d6ae5974  src/WholeSquareNinthCornerCover.lean

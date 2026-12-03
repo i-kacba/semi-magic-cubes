@@ -1,0 +1,35 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.symmetric_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.arc_cubes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.symmetric_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.arc_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.arc_rectangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.arc_packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.arc_transpose' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.arc_dual_leading' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.diagonal_cross_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.off_diagonal_cross_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.rectangle_projective' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.packet_projective' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.residue_cube_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.packet_units_at_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.arc_norm_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.conjugate_ne_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronJointSelmer.packet_margin_fill' depends on axioms: [propext]

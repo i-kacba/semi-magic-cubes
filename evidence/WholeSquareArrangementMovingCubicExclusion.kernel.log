@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ef5876667f2b6706ebc488d0254d3c9b9233995952f8191bef544ac2e55677dc  src/WholeSquareArrangementMovingCubicExclusion.lean
+8f6b1b16804af748e3bea7eec5007ef45733c985c047640e7f04604ce90c9156  src/WholeSquareArrangementMovingCensusCoverage.lean
+4cb97dbe5530f2d99531b09321e485dbfcf46729eafcc6c38be6ebeb6a59e975  src/WholeSquareArrangementMovingCensus.lean
+Checking WholeSquareArrangementMovingCubicExclusion
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubicExclusion.pure_not_on_mixed_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubicExclusion.disconnected_test_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubicExclusion.normalized_cubic_excluded_of_replay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

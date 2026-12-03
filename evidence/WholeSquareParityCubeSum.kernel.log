@@ -1,0 +1,39 @@
+Exit status: 0
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+75bbfb71a82423733a421c379e878ce200b6064dcc7073ef9910c5126a604ab6  src/WholeSquareParityCubeSum.lean
+Checking WholeSquareParityCubeSum
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.fermat_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.velu_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.no_rational_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.no_four_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.no_four_cube_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.sum_from_positive_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.velu_sign_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.mixed_velu_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.positive_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.positive_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.twist_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.vandermonde_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.conclusion_from_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.grid_conclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityCubeSum.grid_has_conclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

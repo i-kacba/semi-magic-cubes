@@ -1,0 +1,21 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ThirdRowOneSplitBounds.lean sha256 4caeb24ad990e527fff905de8a34726f5c0c434901f154be53ca8b3b1d8d1bf0
+'OMA.SemiMagicCubes.ThirdRowOneSplit.inert_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThirdRowOneSplit.lean sha256 89bdfb88cd77b62f431cf642e6bfc723928e40db41b3a4894cb2783a00f57c09
+'OMA.SemiMagicCubes.ThirdRowOneSplit.compatible_iff_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.first_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.mixed_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.second_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.two_split_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+RowTwoSplitBound.lean sha256 df662f16b8dbe1924137659afb5a2ac412f3a1f5866d7c5caaf4bc28297e0282
+'OMA.SemiMagicCubes.RowTwoSplitBound.row_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowTwoSplitBound.supported_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowTwoSplitBound.compatible_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowTwoSplitBound.difference_times_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowTwoSplitBound.two_split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+RowThreeSplitLines.lean sha256 09d463e7e1e1fda048b2cf7124f5681db44ef7551cfef110f0983aa64407368e
+'OMA.SemiMagicCubes.RowThreeSplitLines.triple_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitLines.row_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitLines.finite_lines' depends on axioms: [propext, Classical.choice, Quot.sound]

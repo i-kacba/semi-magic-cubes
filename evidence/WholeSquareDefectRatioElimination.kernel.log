@@ -1,0 +1,75 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+031090ce6ccefbc3fee79752cae0e9a9f232625965e8026b5cec8f00e20ae0d0  src/WholeSquareDefectRatioElimination.lean
+Checking WholeSquareDefectRatioElimination
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.resultant_equations' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.denominator_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.minor_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.three_rows_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.anchor_rank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.adjacent_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.scale_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.adjacent_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.band_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.shape_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.shape_denominator_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.grid_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.corner_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.gradient_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.exceptional_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.special_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.special_level_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.adjacent_determines_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.finite_adjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.adjacent_M_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.adjacent_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.mobius_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.cross_ratio_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDefectRatioElimination.mobius_gap_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

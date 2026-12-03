@@ -1,0 +1,74 @@
+trial 0: penalty 1.2704e+01
+trial 1: penalty 3.3834e+01
+trial 2: penalty 1.2249e+01
+trial 3: penalty 5.3878e+01
+trial 4: penalty 2.0656e+01
+trial 5: penalty 2.5270e+01
+trial 6: penalty 1.9333e+01
+trial 7: penalty 3.9284e+01
+trial 8: penalty 2.3220e+01
+trial 9: penalty 5.0784e+01
+trial 10: penalty 4.7330e+01
+trial 11: penalty 2.7570e+01
+trial 12: penalty 3.3471e+01
+trial 13: penalty 2.2297e+01
+trial 14: penalty 3.0799e+01
+trial 15: penalty 4.4995e+01
+trial 16: penalty 2.6067e+01
+trial 17: penalty 1.2776e+01
+trial 18: penalty 2.3177e+01
+trial 19: penalty 1.0992e+01
+trial 20: penalty 4.6713e+01
+trial 21: penalty 4.5192e+01
+trial 22: penalty 3.1830e+01
+trial 23: penalty 1.5950e+01
+trial 24: penalty 3.6464e+01
+trial 25: penalty 2.0667e+01
+trial 26: penalty 2.1705e+01
+trial 27: penalty 7.2306e+01
+trial 28: penalty 4.0719e+01
+trial 29: penalty 2.8192e+01
+trial 30: penalty 2.0309e+01
+trial 31: penalty 2.4309e+01
+trial 32: penalty 1.8548e+01
+trial 33: penalty 2.5784e+01
+trial 34: penalty 7.9932e+00
+trial 35: penalty 1.3336e+01
+trial 36: penalty 1.1005e+00
+trial 37: penalty 7.3648e+01
+trial 38: penalty 4.5543e+01
+trial 39: penalty 4.4724e+01
+trial 40: penalty 3.1798e+01
+trial 41: penalty 4.0495e+01
+trial 42: penalty 1.9643e+01
+trial 43: penalty 2.7471e+01
+trial 44: penalty 1.7592e+01
+trial 45: penalty 3.8037e+01
+trial 46: penalty 6.5968e+01
+trial 47: penalty 2.4084e+01
+trial 48: penalty 4.2554e+01
+trial 49: penalty 7.3824e+01
+trial 50: penalty 6.7292e+00
+trial 51: penalty 3.7896e+01
+trial 52: penalty 3.3991e+01
+trial 53: penalty 3.3237e+01
+trial 54: penalty 2.2129e+01
+trial 55: penalty 3.9892e+01
+trial 56: penalty 3.8827e+01
+trial 57: penalty 4.8478e+00
+trial 58: penalty 4.5110e+01
+trial 59: penalty 5.4657e+01
+# r=2 kinds=('single', 'all') trials=60
+sorted penalties (smallest 15): [ 1.1005   4.84783  6.72917  7.99319 10.99236 12.24888 12.70436 12.77613
+ 13.33633 15.94951 17.59172 18.5482  19.333   19.64325 20.30905]
+median penalty: 29.49565590198419
+best near-solution:
+  h = [[1.061, 1.099, 1.298], [0.678, 0.707, 0.998], [0.846, 0.937, 1.108]]
+  V = [[-1.02, 0.14], [-1.042, 0.119], [-0.962, -0.61], [-0.81, 0.147], [-0.828, 0.147], [-0.788, -0.615], [-0.904, 0.17], [-0.953, 0.17], [-0.872, -0.59]]
+  masses: [('single(1, 2)(0, 0)', 0.861), ('single(2, 2)(0, 0)', 0.817), ('single(0, 2)(0, 0)', 0.784), ('single(2, 0)(0, 0)', 0.691), ('single(2, 1)(0, 0)', 0.68), ('single(1, 1)(0, 0)', 0.667), ('single(0, 0)(0, 0)', 0.635), ('single(0, 1)(0, 0)', 0.626), ('single(1, 0)(0, 0)', 0.624), ('single(0, 2)(0, 1)', 0.15), ('single(0, 2)(1, 0)', 0.125), ('single(2, 0)(1, 2)', 0.118), ('single(1, 2)(0, 1)', 0.115), ('single(1, 0)(0, 1)', 0.111), ('single(2, 2)(0, 1)', 0.107), ('single(0, 0)(1, 1)', 0.104), ('single(2, 2)(1, 0)', 0.1), ('single(0, 2)(1, 2)', 0.1), ('single(0, 1)(1, 1)', 0.082), ('single(1, 2)(1, 0)', 0.071), ('single(0, 0)(1, 0)', 0.067), ('single(1, 0)(1, 0)', 0.064), ('single(0, 0)(0, 1)', 0.058), ('single(1, 0)(1, 1)', 0.057), ('single(0, 1)(0, 1)', 0.054), ('single(0, 1)(1, 0)', 0.049), ('single(0, 1)(1, 2)', 0.049), ('single(2, 1)(0, 1)', 0.048), ('single(2, 1)(1, 2)', 0.043), ('single(2, 0)(0, 1)', 0.035), ('single(1, 1)(0, 1)', 0.035), ('single(2, 0)(1, 1)', 0.034), ('single(1, 2)(1, 1)', 0.027), ('single(2, 1)(1, 0)', 0.024), ('single(2, 2)(1, 2)', 0.017), ('single(0, 0)(1, 2)', 0.014), ('all', 0.014), ('single(0, 2)(1, 1)', 0.013), ('single(1, 0)(1, 2)', 0.009), ('single(1, 1)(1, 0)', 0.007), ('single(1, 1)(1, 2)', 0.007), ('single(2, 0)(1, 0)', 0.006), ('single(1, 2)(1, 2)', 0.005), ('single(1, 1)(1, 1)', 0.004), ('single(2, 1)(1, 1)', 0.004), ('single(2, 2)(1, 1)', 0.001)]
+  forced exact relations (0): []
+  residual norms: h 0.2253  g 0.4269  hard 0.1947  soft 0.2016
+
+real	2m37.950s
+user	2m36.324s
+sys	0m0.621s

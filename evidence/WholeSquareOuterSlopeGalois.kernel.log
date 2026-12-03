@@ -1,0 +1,32 @@
+Exit status: 0
+Pinned Lean: 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+SHA-256 of checked sources (local and remote match)
+18932415a13e69e40e76d550201b6ba8740f3872b6f4f5f787b3bda5366a2a3e  src/WholeSquareOuterSlopeGalois.lean
+81d6ca4294f92726b9de5f5cee4c6a58791b64e930a98cc87f82b36e33ead8f6  src/WholeSquareOuterSlopeFibers.lean
+
+Checking WholeSquareOuterSlopeGalois
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.lift_iff_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.cubic_trace_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.disc_squareclass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.lift_at_23' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.fixed_corners_at_61' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.distinct_cell_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareOuterSlopeGalois.0.OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.swap_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGalois.full_rotation_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

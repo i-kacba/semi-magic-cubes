@@ -1,0 +1,65 @@
+Each module was checked separately. Final exit status for each listed source is 0.
+The original B and C blocks timed out at 45 seconds (status 124). The checked B1–B3
+and C1–C3 modules replace them. The final totals check had a 25-second limit.
+
+Lean 4.33.1 arm64-apple-darwin24.6.0 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+9e5bb0daefd824b552863ec547c034086658858cd85f26d8c86d5a5ff06039f2  src/WholeSquareRarityMaskedSparse.lean
+ad33db9a7935673dd0fce73d09721df79ff0e86eb2b34fd9aeca5921f50fdb3b  src/WholeSquareRarityMaskedSparseRoster.lean
+716721debd96a4d68df2b8d1800de17b1cd976cc3c6717d1858144c2f4f2b28e  src/WholeSquareRarityMaskedSparseA.lean
+454474dbcaabb816ccee93b4fe820f6573d4f50bb9a53386930b4a52946baf54  src/WholeSquareRarityMaskedSparseB1.lean
+83f25b84d68cb5153656a966d6ed16a11961ea66c54fbe924f79644bbab69a2b  src/WholeSquareRarityMaskedSparseB2.lean
+0adc3b61a4d639f0613c93677a2c0e0699523f5278f3defbcb7b510d50a8f3cb  src/WholeSquareRarityMaskedSparseB3.lean
+a23ad2acb826bf525ac8d4178f18e94b28aa8f0f26e56e6f6ae8959b8e1967c6  src/WholeSquareRarityMaskedSparseC1.lean
+5ae7ed702d56068f9878edc217b3820c64a5f86fc873aea0ef0a4e401a3d44c0  src/WholeSquareRarityMaskedSparseC2.lean
+6c43fd3707a078a7b7f90d23fc9c9eaa9bb9ae421af4eb952f8208b7bc5082ae  src/WholeSquareRarityMaskedSparseC3.lean
+e8a693d0e32fb7a4e5f17b941cea7bc20a7f3190caec926597d6fb4da96a51b1  src/WholeSquareRarityMaskedSparseTotals.lean
+
+Structural census inputs and their hashes are listed in WholeSquareRarityMaskedCensus.kernel.log.
+
+#print axioms results, grouped by source module.
+Sparse: certified_difference, marks_true, union_core_exact, union_list_exact
+  [propext, Classical.choice, Quot.sound]
+SparseRoster: roster_exact
+  [propext]
+SparseA: partA_checked
+  [propext]
+SparseA: partA_row, partA_column
+  [propext, Classical.choice, Quot.sound]
+SparseB1: partB1_checked
+  [propext]
+SparseB1: partB1_row, partB1_column
+  [propext, Classical.choice, Quot.sound]
+SparseB2: partB2_checked
+  [propext]
+SparseB2: partB2_row, partB2_column
+  [propext, Classical.choice, Quot.sound]
+SparseB3: partB3_checked
+  [propext]
+SparseB3: partB3_row, partB3_column
+  [propext, Classical.choice, Quot.sound]
+SparseC1: partC1_checked
+  [propext]
+SparseC1: partC1_row, partC1_column
+  [propext, Classical.choice, Quot.sound]
+SparseC2: partC2_checked
+  [propext]
+SparseC2: partC2_row, partC2_column
+  [propext, Classical.choice, Quot.sound]
+SparseC3: partC3_checked
+  [propext]
+SparseC3: partC3_row, partC3_column
+  [propext, Classical.choice, Quot.sound]
+
+Final module output:
+'_private.WholeSquareRarityMaskedSparseTotals.0.OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.Sparse.entries_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.Sparse.row_union_803' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.Sparse.column_union_2024' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

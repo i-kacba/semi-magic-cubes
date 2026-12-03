@@ -1,0 +1,9 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+a2d59848b2ac81eb5871b9a14db1ad6aa7219c930e87170d3fcbfc1f7b7a9751  src/WholeSquareGapRemainder.lean
+Checking WholeSquareGapRemainder
+'OMA.SemiMagicCubes.WholeSquareGapRemainder.after_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapRemainder.complementary_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapRemainder.every_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

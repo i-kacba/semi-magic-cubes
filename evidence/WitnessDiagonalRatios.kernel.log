@@ -1,0 +1,35 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+fc209b2ccffd962a455645bf74634535c314b4c505bb3917b17924493beb1b91  WitnessDiagonalRatios.lean
+c21cbfe339042589d61fe30a1e0906e3096a2fccf5b7794384ab00b0f9f76c8f  WitnessDiagonalRatiosCertified.lean
+40b872a4a99adf9bd16a88faf1283e105918dbeb23ad1369fcbc1a623ebed754  WitnessDiagonalRatios.py
+eb926558655246fc54621860f28efc49a651798b74d9cdf23b7a469bcb61bbb4  WitnessDiagonalRatios.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDiagonalRatios
+'OMA.WitnessDiagonalRatios.seed_on_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.chart_on_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.rectangle_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.chart_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.integer_cube_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.equal_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.chart_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalRatiosCertified
+'OMA.WitnessDiagonalRatios.parameter_mem' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalRatios.passes_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.seed_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.parameter_counts' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalRatios.all_checked' depends on axioms: [propext]
+'OMA.WitnessDiagonalRatios.no_cube_in_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.lane_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalRatios.local_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.lane_checked' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalRatios.no_cube_in_lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.control_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.control_local' depends on axioms: [propext]
+'OMA.WitnessDiagonalRatios.control_no_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalRatios.control_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

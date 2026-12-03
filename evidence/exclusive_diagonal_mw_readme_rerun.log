@@ -1,0 +1,26 @@
+== rank_one_sieve.py
+(7, 1, 1) modulus 5040 survivors by torsion [0, 0, 0] empty at 421
+[[], [], []]
+(1, 7, 1) modulus 65520 survivors by torsion [1, 0, 0] empty at None
+[[65519], [], []]
+== rank_two_sieve.py 1406
+163 moduli 1260 1260 survivors 30
+71 moduli 1260 1260 survivors 14
+73 moduli 1260 1260 survivors 0
+final survivors 0
+== rank_two_sieve.py 3926
+index prime exclusions {2: 23, 3: 11, 5: 89, 7: 41, 11: 197, 13: 43, 17: 509, 19: 199, 29: 521, 31: 379}
+11 moduli 2 2 survivors 4
+5 moduli 6 6 survivors 0
+final survivors 0
+== rank_three_sieve.py
+421 moduli 1260 1260 1260 survivors 52129
+23 moduli 2520 2520 1260 survivors 140266
+29 moduli 2520 2520 1260 survivors 57176
+331 moduli 2520 2520 1260 survivors 8876
+433 moduli 2520 2520 1260 survivors 0
+final survivors 0
+
+real	0m2.035s
+user	0m1.924s
+sys	0m0.068s

@@ -1,0 +1,17 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+'OMA.WitnessFermatCycle.three_gap_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.threeCheck0' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.threeCheck1' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.threeCheck2' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.threeCheck3' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.threeCheck4' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.threeCheck5' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.signed_cubes_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.signed_cube_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.signed_unit_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.signed_equal_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.three_pair_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.no_three_anchor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.anchored_three_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.anchored_power_three' depends on axioms: [propext, Classical.choice, Quot.sound]

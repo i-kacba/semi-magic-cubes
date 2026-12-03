@@ -1,0 +1,29 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Lookup directories prepended to lake env LEAN_PATH:
+
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalHeightRow.olean ../semi-magic-cubes/ExclusiveDiagonalHeightRow.lean
+19282315e56fa2ae61f4a0ab11bc8fc88e9617948487508d3a99b0dd5e21a740  ExclusiveDiagonalHeightRow.lean
+165c3469dbf0f6fe48bb0b0651f3aa107e56d847ee227cfd774ae864f2b17552  /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalHeightRow.olean
+8cf8136020c621390f409a7c134efe1c9297d2340d842d3329836fb6bab14224  ExclusiveDiagonalHeight.lean
+34c9ccf504794c4ca67f00d4db29f19834c838ecbf7fe7c75745b8dbedaf4c60  ExclusiveDiagonalTranslation.lean
+85df0eb6ace03b277343ce4af28feff848a5b54aa56c416504fb39613a68d6a0  ExclusiveDiagonalReductionRow.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightRow.finiteIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightRow.row_not_781' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalSix.olean ../semi-magic-cubes/ExclusiveDiagonalSix.lean
+ac4ba486e8650d487086a72c9dc50a8c639cd1010e1769952ffcd6b17aa4b011  ExclusiveDiagonalSix.lean
+0396b1c99d6fe0d8bc947bf52cb1c3b5a6c2f9ee4cbaaca180313ee088c06432  /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalSix.olean
+165c3469dbf0f6fe48bb0b0651f3aa107e56d847ee227cfd774ae864f2b17552  /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalHeightRow.olean
+19282315e56fa2ae61f4a0ab11bc8fc88e9617948487508d3a99b0dd5e21a740  ExclusiveDiagonalHeightRow.lean
+b5c712aa1ee0066c52e4369539b5ccf87c5cb9a11ae9cc19602d2014eccec0ea  /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalImageCriterion.olean
+53616794b5c2329e91c194f80a0a357667b3804ef7de250e460d4e1b4e183e43  ExclusiveDiagonalImageCriterion.lean
+7cf14e6bc555744ae2cfbe9729588666d3e8278071f60ef1707ce26277a8016b  ExclusiveDiagonalTwoIdealNonsquare.lean
+3ae3d2c5767cac315e3d31dffa2cbc1303c4fef5ce08026a5969513ee1e1719b  ExclusiveDiagonalSignatureRow.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.weak2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.image_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.row_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

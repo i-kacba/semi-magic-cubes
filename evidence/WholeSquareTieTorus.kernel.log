@@ -1,0 +1,16 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+86a27fbe30fa8517aa36456853869d28f666ed8d489d9881cc3fb6d3aca532b3  src/WholeSquareTieTorus.lean
+'OMA.SemiMagicCubes.WholeSquareTieTorus.signed_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.cayley_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.flex_abscissae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.flex_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.positive_excludes_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.grid_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WholeSquareTieTorus.0.OMA.SemiMagicCubes.WholeSquareTieTorus.physical_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.grid_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.finite_tied' depends on axioms: [propext, Classical.choice, Quot.sound]

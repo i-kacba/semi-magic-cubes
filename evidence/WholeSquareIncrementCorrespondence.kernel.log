@@ -1,0 +1,29 @@
+WholeSquareIncrementCorrespondence compiled successfully before the downstream check.
+Audited declarations: 8
+Parent lease True age seconds 227
+3616c8ef75ea2edf8d31781755b9a928e00370c8e7ebf6902aaac3a79ce32ac7  src/WholeSquareIncrementCorrespondence.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareIncrementCorrespondence
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.full_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.projective_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.common_cube_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.root_divisor_from_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.split_phase_seven' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.first_swap_lift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.first_swap_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementCorrespondence.first_swap_degree' depends on axioms: [propext]

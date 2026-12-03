@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+97a587b74205422712e01ee3fe9060505a27f91f341667a5f1254280ad83bcf2  src/WholeSquareRunge.lean
+ed72264707030a983367a4843b1c6565ef0a7d3e68a5d10911b44006a306d728  src/WholeSquareRungeCRT.lean
+b70e279c5fb07e731e60b9bf4b4f2ef7dd861d7865b80a5a6ceb563a343853f2  src/WholeSquareRungeGrid.lean
+ee6651a18885a2ae74bb54178f6da0877641921af41f5d732f04a4b11d83f12b  src/WholeSquareRungeHeight.lean
+709fc0b192c5aa7954dd7d6e5df7c26403c73185df32b1cb0a9086b598aab12c  src/WholeSquareRungePhases.lean
+66a283d2843e8f1599e8202b7f648716a878de6a89ca90599cfbe469ef1492d5  src/WholeSquareRungeRatio.lean
+Checking WholeSquareRunge
+'OMA.SemiMagicCubes.WholeSquareRunge.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.data_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.spread_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.denominator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungeHeight
+'OMA.SemiMagicCubes.WholeSquareRunge.one_branch_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.divisor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.missing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungePhases
+'OMA.SemiMagicCubes.WholeSquareRunge.phase_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungeGrid
+'OMA.SemiMagicCubes.WholeSquareRunge.one_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.one_row_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.omitted_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.strip_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.strip_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungeRatio
+'OMA.SemiMagicCubes.WholeSquareRunge.residual_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.simultaneous_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.reduced_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.content_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.ratio_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.ratio_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.parallel_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRungeCRT
+'OMA.SemiMagicCubes.WholeSquareRunge.CRT.affine_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.CRT.split_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.CRT.all_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.CRT.phase_patterns' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRunge.CRT.local_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRunge.CRT.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]

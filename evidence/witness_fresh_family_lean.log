@@ -1,0 +1,21 @@
+# lake env lean ../semi-magic-cubes/WitnessFreshFamily.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 a89b2912f7859338fb615cb9a906436d6fc2d92574377fd47a384ca125da301d)
+'OMA.WitnessFreshFamily.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.corner_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.corner_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.neg_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.row_R1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.row_R2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.row_R3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.col_C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.col_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.col_C3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.WR1_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.family_R1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.ninth_R1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.GR1_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.box_R1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.example_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFreshFamily.example_eight_cubes' depends on axioms: [propext]
+'OMA.WitnessFreshFamily.example_ninth_not_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=91

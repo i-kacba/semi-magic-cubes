@@ -1,0 +1,18 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d9f7d1ec874f4b97f72bc84081f2d1dabb01f3afb1ec087fc91e68de26466963  src/WholeSquareDistinctValueCounts.lean
+0483759b031141178b623c3a81d267e3b5649b19f4542d8dd2d7a169760cdbee  build/WholeSquareDistinctValueCounts.olean
+Checking WholeSquareDistinctValueCounts
+'OMA.SemiMagicCubes.WholeSquareDistinctValueCounts.card_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDistinctValueCounts.three_by_three_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDistinctValueCounts.semi_magic_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDistinctValueCounts.seven_forces_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

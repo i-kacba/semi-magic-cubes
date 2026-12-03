@@ -1,0 +1,21 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+From .oma/formal-conjectures under lake env with the indexed dependencies on LEAN_PATH:
+nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/ResidualSlopeDivisors.olean ../semi-magic-cubes/ResidualSlopeDivisors.lean
+dbf251e8447b788bcb80b5770ecbd2239c70272c6c1bb5b7e487023c83561297  ResidualRowDenominator.lean
+92e27fa02557cf550d63c15742df5041ce17291c9f003663e416fb7d32af9076  RowDifferenceLabelHeightNorm.lean
+412d5e76d08b8eb66b24a2b304a27fc1380ce903e8da60025c5f93166c0e2c6d  ResidualSlopeDivisors.lean
+1b7e8fafbe8902a56f16b27ac58e9ba334895a2264858878d39141fba802e019  /tmp/semi-magic-local-nine.mr24KJrr/ResidualSlopeDivisors.olean
+'OMA.SemiMagicCubes.ResidualSlopeDivisors.slope_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualSlopeDivisors.reduced_sum_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ResidualSlopeDivisors.denominator_cube_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ResidualSlopeDivisors.cube_dvd_slopeMultiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ResidualSlopeDivisors.mem_candidateDenominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ResidualSlopeDivisors.reduced_sum_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+1820db5bb02e6cb5716f750c8076c3a697b6d2e3be448d17c91b7df6fb4501d3  ThirdRowThreeSplit.lean
+bc814ab2dc949e5955f8b4e82f5ef3317892d49e45844dee8af4ab801e13c780  RowThreeSplitLocalSieve.lean
+450fc76ef1f47e79807f113c44010d9d990a648400b20970971187801e806eb5  ThirdRowFourPrimes.lean
+'OMA.SemiMagicCubes.ThirdRowFourPrimes.root_den_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowFourPrimes.compatible_iff_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowFourPrimes.four_split_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

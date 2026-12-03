@@ -1,0 +1,9 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+74f9ece031077e91ec00844ff188498fedf8f83cca8b0d33ea20ae2c35f0c0db  src/WholeSquareStrip728.lean
+Checking WholeSquareStrip728
+'OMA.SemiMagicCubes.WholeSquareStrip728.control_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrip728.control_gap_gcd' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareStrip728.control_rectangles' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareStrip728.full_gap_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrip728.cubic_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,29 @@
+ab77f795e054abaf1ea51e027aab8280aca9c9d011dc16e800221bc3192edb0e  src/WholeSquareMixedColumnCarrierCommon.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareMixedColumnCarrierCommon
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.common_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.common_prime_to_entries_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.actual_content_power_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.other_column_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.actual_content_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.product_cube_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ab77f795e054abaf1ea51e027aab8280aca9c9d011dc16e800221bc3192edb0e  src/WholeSquareMixedColumnCarrierCommon.lean
+1724dad833c6ec0a1da6e50a0a86bcafe4d7c8bf98c76d6a548033aaf18f8854  build/WholeSquareMixedColumnCarrierCommon.olean

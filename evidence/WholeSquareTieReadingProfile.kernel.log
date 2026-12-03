@@ -1,0 +1,25 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3de21bcbd4e6c3d6bc0909fe963f126854f705eadd82795ece6e426af3471725  src/WholeSquareTieReadingProfile.lean
+6e766eeee6d4ec2aec7e4c16e06774f0e2c5ec36a635b66b78ab7b96a019b8ff  src/WholeSquareTieEllipticPair.lean
+e393ced92493c7c66d34e437cedbc45606bb5e2542384118f4f264b4a6d15c7d  src/WholeSquareBandNumerator.lean
+cb900a09565f8bfa21b1fd994e380688d6533eca665548ab28917488a6731069  build/WholeSquareTieReadingProfile.olean
+Checking WholeSquareTieReadingProfile
+'OMA.SemiMagicCubes.WholeSquareTieReadingProfile.content_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieReadingProfile.large_content_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieReadingProfile.physical_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieReadingProfile.plane_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieReadingProfile.modulus_dvd_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieReadingProfile.common_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieReadingProfile.modulus_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

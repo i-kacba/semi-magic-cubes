@@ -1,0 +1,24 @@
+8ae34eec980771bf551ae2761737552e446dbc22d09cefc78dea6b89792a97c2  src/WholeSquareRootPairSieveIsolation.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRootPairSieveIsolation
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.no_large_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.no_large_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_power_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_prime_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8ae34eec980771bf551ae2761737552e446dbc22d09cefc78dea6b89792a97c2  src/WholeSquareRootPairSieveIsolation.lean
+f1bcc1c52138094d3b9fc1ab527c1b30509b3b32e89c3a5906ba64f43a8fcc31  build/WholeSquareRootPairSieveIsolation.olean

@@ -1,0 +1,22 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+9afd8a83cf30bf1ba4fa29ea26d061595cde482f6c94a4e1290bd0c563d8fb47  src/WholeSquareHeronTwistCount.lean
+Checking WholeSquareHeronTwistCount
+'OMA.SemiMagicCubes.WholeSquareHeronTwistCount.key_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwistCount.count_of_fibre_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwistCount.elementary_rank_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwistCount.polynomial_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwistCount.elementary_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwistCount.subpower_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+245712f2e2d6cd6d03fc2132af8a13a7954b72b2c423ea2d5ab02ff14a1ae8b9  build/WholeSquareHeronTwistCount.olean

@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+dd6cf3b3d500bb36ba6841536678a8fae7a8d5d12642a9189e751cb9e540f417  src/WholeSquareAspectResidual.lean
+Checking WholeSquareAspectSteps
+'OMA.SemiMagicCubes.WholeSquareAspectSteps.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAspectSteps.aspect_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareAspectResidual
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _mp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OMA.SemiMagicCubes.WholeSquareAspectResidual.aspect_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

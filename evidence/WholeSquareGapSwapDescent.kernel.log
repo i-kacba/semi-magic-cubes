@@ -1,0 +1,23 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+3b576bbd5e38af8864e41957965d4d0d34581132ac9a10a7b6137018bc1bc782  src/WholeSquareGapSwapDescent.lean
+Checking WholeSquareGapSwapDescent
+'_private.WholeSquareGapSwapDescent.0.OMA.SemiMagicCubes.WholeSquareGapSwapDescent.matching_cases' depends on axioms: [propext]
+'_private.WholeSquareGapSwapDescent.0.OMA.SemiMagicCubes.WholeSquareGapSwapDescent.sorted_mixed_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapSwapDescent.observed_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapSwapDescent.minimum_observed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapSwapDescent.no_support_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapSwapDescent.minimum_eq_of_same_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapSwapDescent.exact_divisor_starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapSwapDescent.exact_cyclic_start' depends on axioms: [propext, Quot.sound]

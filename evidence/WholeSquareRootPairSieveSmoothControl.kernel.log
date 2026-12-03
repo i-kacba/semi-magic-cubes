@@ -1,0 +1,13 @@
+249e1f6ddbc3c8c2edae5fe7ab2d10858a218ef0c0047b91b7c244ab37e76708  src/WholeSquareRootPairSieveSmoothControl.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRootPairSieveSmoothControl
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.SmoothControl.gap_sum' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.SmoothControl.smooth_gap_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+249e1f6ddbc3c8c2edae5fe7ab2d10858a218ef0c0047b91b7c244ab37e76708  src/WholeSquareRootPairSieveSmoothControl.lean
+15e188aac0cc6d8ae1363245d7007982508a186b9679c005659a94e71cab97bc  build/WholeSquareRootPairSieveSmoothControl.olean

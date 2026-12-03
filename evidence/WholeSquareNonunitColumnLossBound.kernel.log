@@ -1,0 +1,21 @@
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Source SHA-256: 1ffb538ca78ce980c8c42bc70457f25f2cd3abe6724c2a7a87298129c3bf82c5
+Exit status: 0
+
+Checking WholeSquareNonunitColumnLossBound
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLossBound.polynomial_model_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLossBound.factor_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLossBound.credit_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLossBound.inert_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLossBound.residual_valuation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

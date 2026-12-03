@@ -1,0 +1,72 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f81d594c525f58b2af00abce90fe51dbdbc5be16ca0ab9a3502e3d5a1ef1ff4e  src/WholeSquarePlaneFibreEffectivity.lean
+Checking WholeSquarePlaneFibreEffectivity
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.gap_eq_common_numerators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.common_numerator_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.common_numerator_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.branch_unit_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.singleton_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.two_nonunits_survive_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.every_triple_has_new_step_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.rectangle_j_nonintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.rectangle_j_rational_nonintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.five_branch_characters_swapped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.six_branch_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.odd_character_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.inversion_genus_arithmetic' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.repeated_rectangle_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.block_dihedral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.rooted_reflection_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.picard_reflection_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.picard_hyperflex_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.two_map_degree_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.two_map_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.positiveCube_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.mem_boundedParameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFibreEffectivity.enumerate_of_two_maps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

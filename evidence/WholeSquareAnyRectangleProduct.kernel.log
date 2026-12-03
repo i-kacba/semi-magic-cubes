@@ -1,0 +1,23 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+31fe5269ca79cd5ecc5a9ecdea0bfd9717d0b0802a4ded54ff2d8f2072e853d3  src/WholeSquareAnyRectangleProduct.lean
+Checking WholeSquareAnyRectangleProduct
+'OMA.SemiMagicCubes.WholeSquareAnyRectangleProduct.rectangle_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAnyRectangleProduct.level_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAnyRectangleProduct.regular_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAnyRectangleProduct.finite_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAnyRectangleProduct.shifted_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAnyRectangleProduct.finite_iff_one_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAnyRectangleProduct.intercept' depends on axioms: [propext, Classical.choice, Quot.sound]

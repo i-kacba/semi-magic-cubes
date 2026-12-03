@@ -1,0 +1,12 @@
+delta endpoint values (rounded for display) [-2.872521449612, 1.661045756772]
+D + residual [-1.615856450894, 1.091121336717] diagonal [-0.521587162321, 0.366204096223] sum [-4.488377900506, 2.752167093490]
+D - residual [-1.599971420927, 1.059351276783] diagonal [-0.505702132354, 0.366204096223] sum [-4.472492870539, 2.720397033555]
+Words independently matched 457 max index 34
+Distinct absolute indices 184 max index 17
+Repeated absolute index 273
+Words attaining gmax exactly 0.074 0
+Index at least 19 40 largest gmax (1, 1, -19) 2504983/18500000 0.13540448648648648
+Words with gmax > 0.15 153 max index 17
+Index at most 6 164
+Index at least 7 293 largest gmax (1, 1, -7) 192691/500000 0.385382
+At g <= 0.3854, H(Y) < 38.134014382 (display), H(r) < 9 (certified)

@@ -1,0 +1,38 @@
+Lean: 4.33.1 (slot toolchain)
+Exit status: 0
+Source SHA-256 (matches local):
+40a73dc9dc0c21ab188ebe20933136b7244c825eb885ac7ac20400144893bc44  src/WholeSquareMixedVandermonde.lean
+861d0173d26ce98260ee25b0e48ea1fca81ec3d4cb100c58bea765a560471a6c  src/WholeSquareMixedVandermondeArithmetic.lean
+
+Checking WholeSquareMixedVandermonde
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.corner_minor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.polynomial_minor_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareMixedVandermondeArithmetic
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.credit_of_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.inert_unit_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.residual_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.residual_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.residual_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.inert_unit_not_dvd_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.exists_uncovered_residual_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.residual_dvd_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedVandermonde.uncovered_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

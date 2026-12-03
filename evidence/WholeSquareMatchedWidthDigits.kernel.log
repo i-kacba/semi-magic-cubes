@@ -1,0 +1,62 @@
+All modules compiled successfully at their recorded source hashes.
+Audited declarations: 18
+
+585d86332c53961bfe36a61e80722c761c0a39522de013ef2888e8ac6cefbef8  src/WholeSquareMatchedWidthDigits.lean
+0232c55ddfb818a03296e981704be8696b6933d008728662dc07846ca32cb6fb  src/WholeSquareMatchedWidthCredit.lean
+6ca8bf057ed55eefc75753b551ce7636a10c17b2f00b38de34feaf8b4e42011f  src/WholeSquareMatchedSupportBudget.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareMatchedWidthDigits
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthDigits.scaled_exists' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthDigits.width_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthDigits.width_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthDigits.simple_width_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthDigits.outer_inert_dvd_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMatchedWidthCredit
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthCredit.digit_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthCredit.weighted_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthCredit.double_support_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedWidthCredit.simple_width_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMatchedSupportBudget
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.local_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.specified_relative_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.union_count_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.union_menu_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.conditional_height' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.unit_read_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.extra_direction_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.fixed_twist_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedSupportBudget.remaining_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

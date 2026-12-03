@@ -1,0 +1,179 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+78f375e9f7c855fb0a2ea7577eb83cbafd5c8ea9289505a975aa56798b7f5e1c  src/WholeSquareStrictSquareMarks.lean
+Checking WholeSquareStrictSquareMarks
+((153, 0, 0), (816, 144, 306), 3060, 1883, 2573)
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.invariant_on_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.moving_legendre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.rank_certificate' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.triple_star_certificate' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.matching_nine_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.nine_mordell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.nine_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.two_prime_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.bounded_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_three_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.flex_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.cube_four_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.x_pole_count' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.three_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.matching_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.matching_genus' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.adjacent_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.forward_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.valuation_collision' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_outgoing' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_incoming' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_mixed' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_mutual' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.fourth_incoming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.pole_count' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.maximal_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.norm_ne_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.no_cross_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.transverse_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.scores_above_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.reverse_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.flex_stabilizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.derivative_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.cross_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.finite_from_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+((153, 0, 0), (816, 144, 306), 3060, 1883, 2573)
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.invariant_on_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.moving_legendre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.fourth_incoming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.pole_count' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.maximal_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.norm_ne_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.no_cross_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.transverse_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.scores_above_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.reverse_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.flex_stabilizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.derivative_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.cross_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.finite_from_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.flex_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.cube_four_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.x_pole_count' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.three_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.matching_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.matching_genus' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.adjacent_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.forward_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.valuation_collision' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_outgoing' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_incoming' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_mixed' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.closure_mutual' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.incoming_three_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.two_prime_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.bounded_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.matching_nine_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.nine_mordell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.nine_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.rank_certificate' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareStrictSquareMarks.triple_star_certificate' depends on axioms: [propext, Quot.sound]

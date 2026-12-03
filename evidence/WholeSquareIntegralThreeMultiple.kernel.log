@@ -1,0 +1,15 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+1894be59b67a15f779b1b232a43224e87d58d61faed09ecc4a1867ea77202e3d  src/WholeSquareIntegralThreeMultiple.lean
+Checking WholeSquareIntegralThreeMultiple
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.scaled_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.scaled_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.integral_scaled_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.scaled_pole_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.scaled_pole_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.twelve_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.twelve_reductions' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.twelve_torsion_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralThreeMultiple.six_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

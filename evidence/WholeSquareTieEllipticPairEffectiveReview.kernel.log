@@ -1,0 +1,49 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+776a2647f96a74348a9511512a8b0e994df363f3646513dfe038256a4c29ccd1  src/WholeSquareTieEllipticPairEffectiveReview.lean
+Checking WholeSquareTieEllipticPairEffectiveReview
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.natural_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.natural_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.natural_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.affine_doubling_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.reciprocal_doubling_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.three_adic_doubling_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.archimedean_point_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.doubled_limit_squeeze' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.product_point_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.ambient_quadric_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.signed_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffectiveReview.projective_height_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+49c8ef2ec107375a25e68d88c2a58fa196018db91b2526d39875bc4b134f6217  src/WholeSquareTieEllipticPairEffective.lean
+6e766eeee6d4ec2aec7e4c16e06774f0e2c5ec36a635b66b78ab7b96a019b8ff  src/WholeSquareTieEllipticPair.lean
+d4950b8d1a82d7f7204eba4033da6de69c972fdce90ab7d538f4a6c5a0650b87  src/WholeSquareSixShiftClassification.lean
+15968d2f64d025fd0a856f8b2ec86701a2b9f790cd86ccbc87a41c23ab7791d5  src/WholeSquareSixShiftCanonical.lean
+f88142dfc2fdab7144ab2daf35b28f8d7e7fa9b03744de9a7cf64c334aca282a  src/WholeSquareSixShiftArithmetic.lean
+72ca149d4b582689dfa6b619caa721c4d7cb5145ee2b1ff0b41d3e112146afb7  src/ExclusiveDiagonalHeightArith.lean
+$ result: exit 0; nonempty .olean; identical verified source hashes in local checkout

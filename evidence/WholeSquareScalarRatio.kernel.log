@@ -1,0 +1,133 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+23655eaf7c954c29688aa354d3fed4d6b5b058a16bc37f720018631fb7f1473c  src/WholeSquareScalarSecant.lean
+b7b2c213d5e354f6b57c0eae5003e1d65f050244be3643101ba328dd2c274a1f  src/WholeSquareScalarGeometry.lean
+a23856ca3ea91e641856ea4acd2211ed6441964a66efb589175d7ae7ef838997  src/WholeSquareScalarCharacters.lean
+bfccdee9bd6ef5781141c2af2be62d232603a33909741c8be08aae0d233c61b4  src/WholeSquareScalarMonodromy.lean
+31af97ffd3f0812f5834a7781738fded451809c8f787934dea299f9d1932da86  src/WholeSquareScalarOrbit.lean
+363c1fae87e04c3bb554e5544ae52f90251354ecbc884afd4ca4e808d2ce97fc  src/WholeSquareScalarEqualFiniteness.lean
+Checking WholeSquareScalarSecant
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.no_three_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.horizontal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.third_same_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.third_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.no_four_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.no_vand_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.line_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.chord_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarSecant.third_scale_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareScalarGeometry
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.centered_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.affine_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.centered_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.physical_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.gap_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.hyperplane_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.conic_split' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.quartic_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.quadric_section' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.incidence_budget' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.ordered_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarGeometry.genus_counts' does not depend on any axioms
+Checking WholeSquareScalarCharacters
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.axial_ratio_unramified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.axial_ratio_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.positive_segre' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.quintuple_inertia' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.general_chern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.split_chern' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.generic_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.split_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.quadric_grid' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.first_jet' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarCharacters.nef_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareScalarMonodromy
+'OMA.SemiMagicCubes.WholeSquareScalarMonodromy.equal_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMonodromy.norm_circle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMonodromy.harmonic_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMonodromy.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMonodromy.disjoint_or_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMonodromy.disjoint_monodromy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMonodromy.scalar_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareScalarOrbit
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.inert_norm_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.excluded_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.norm_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.chord_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.cube_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.orbit_polynomial' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.orbit_trace' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.critical_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.oval_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.equal_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarOrbit.norm_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareScalarEqualFiniteness
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.transpose_orientation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.one_fermat_radical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.config_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.finite_equal_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.finite_equal_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.maximal_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.row_pencil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.fermat_pencil' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.marked_values' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.inversion_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.harmonic_ties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.reflected_mark' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.eisenstein_mod_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.two_small_intersections' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.reflected_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarEqualFiniteness.finite_from_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

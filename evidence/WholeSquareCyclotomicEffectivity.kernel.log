@@ -1,0 +1,48 @@
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+5f580c82c3255337173836b71dae7ed7511287881d9590e3c8a1294eb2cb9611  src/WholeSquareCyclotomicEffectivity.lean
+Checking WholeSquareCyclotomicEffectivity
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.fermat_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.norm_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.local_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.avoids_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.descent_coefficients' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.phi_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.cofactor_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.twist_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.radical_dvd_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.class_menu_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.radical_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.abc_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.all_scale_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.pair_cube_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.local_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicEffectivity.rank_zero_descent_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

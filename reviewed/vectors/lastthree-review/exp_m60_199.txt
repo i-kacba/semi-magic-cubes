@@ -1,0 +1,8 @@
+d=199 off=0 m=12 start 110592
+  m=12 primes<= 500 (+[]): [(5, 55296), (7, 27648), (11, 3008), (13, 1504), (19, 928), (23, 696), (53, 618), (59, 374), (71, 366), (107, 346), (109, 251), (167, 191), (181, 182), (191, 164), (307, 110), (433, 54)]
+  m=12 survivors 54
+  m=12 equals boundary formula: False; boundary size 48; non-boundary survivors 6; missing boundary 0
+d=199 off=0 m=60 start 843750
+  m=60 primes<= 1500 (+[]): [(29, 62250), (31, 4218), (59, 2774), (61, 1210), (179, 1202), (1439, 1200)]
+  m=60 survivors 1200
+  m=60 equals boundary formula: True; boundary size 1200; non-boundary survivors 0; missing boundary 0

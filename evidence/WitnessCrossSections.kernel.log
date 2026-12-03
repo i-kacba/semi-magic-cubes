@@ -1,0 +1,90 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+e15f101b3808a1a0a67ef3bf2b935386b2e33f6209a02f6be494fd860b3eb48e  src/WitnessCrossSections.lean
+ac45d0456f9f58aa2eba95f916ddc5d04e167984ac878f1c8cde88ab90324db1  src/WitnessCrossSectionsScope.lean
+9354202ae55704ed53f25f2b9b5b04fe42ae1d7f0f1ee857a774f2310e7bc31c  src/WitnessCrossSectionsCertified.lean
+35e56945387be1469b807055b5bfb8e901fcc48299f9dcb5c990713c62bd10b2  src/WitnessCrossSections.py
+a63b8b94bc060af9a026c5ecc5a5d46a227356871ad240d4907fb06334e869e4  src/WitnessCrossSectionsEmit.py
+db6a5bd5eb858a187efe3ed8fb4962e4379eb43558b2dfcaa5f9ce47380e3e76  src/WitnessCrossSectionsFresh0.lean
+e9ef631ee1acc8582ecf72abb28d63e1aadc294aceadeea7527f524a70612ddc  src/WitnessCrossSectionsFresh1.lean
+1febbb90d7e9263ace18ee0052f9a48d4702b544d77f114d99e828fb5be6a8bb  src/WitnessCrossSectionsFresh2.lean
+43a8e3b9709636e389f42e03f9864c1588d35025f7fc43fea6b5d3fd51b26520  src/WitnessCrossSectionsFresh3.lean
+2f0419acb3d80add063c0cfb01f3fd3752814cec6cc6c950aee234f98b2ca298  src/WitnessCrossSectionsP1930.lean
+98df9bbf0620c133e21627c366ff13a06824c29d019bc0f93c92a716e23015b7  src/WitnessCrossSectionsP1931.lean
+3f083323e916fc327932d67d801f52d7cb567bacd57b7fdde6086f9dc6592ee7  src/WitnessCrossSectionsP1932.lean
+e18670736b9351fe6ea496fefb664de02af867192bb1712508f010232b9aebbb  src/WitnessCrossSectionsP1933.lean
+caeb0c12138871818ec617e9f458c3796ed5af4bcac7cfd640d1df26e44c31a3  src/WitnessCrossSectionsR120.lean
+43e87be4d5a9cea670e9eac1080f285af752ba0a6e2d4a127feac3e229dac3be  src/WitnessCrossSectionsR121.lean
+b02b2112ff291ac1c0df9db820b84a043a9929ada3fdd546077132395ad04a87  src/WitnessCrossSectionsR122.lean
+0a34220438ec60c8f7788b4105154031106c42a8d8f778484cbdfdc9082a5583  src/WitnessCrossSectionsR123.lean
+
+2026-12-01T14:59:38Z WitnessCrossSectionsFresh0
+Checking WitnessCrossSections
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessCrossSections.mem_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.section_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.mem_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.setup_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.matching_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.opened_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossSectionsScope
+'OMA.WitnessCrossSections.matched_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.old_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.old_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossSectionsFresh0
+'OMA.WitnessCrossSections.fresh0_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:59:53Z WitnessCrossSectionsFresh1
+Checking WitnessCrossSectionsFresh1
+'OMA.WitnessCrossSections.fresh1_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:00:05Z WitnessCrossSectionsFresh2
+Checking WitnessCrossSectionsFresh2
+'OMA.WitnessCrossSections.fresh2_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:00:11Z WitnessCrossSectionsFresh3
+Checking WitnessCrossSectionsFresh3
+'OMA.WitnessCrossSections.fresh3_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:00:21Z WitnessCrossSectionsP1930
+Checking WitnessCrossSectionsP1930
+'OMA.WitnessCrossSections.p1930_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:00:26Z WitnessCrossSectionsP1931
+Checking WitnessCrossSectionsP1931
+'OMA.WitnessCrossSections.p1931_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:00:31Z WitnessCrossSectionsP1932
+Checking WitnessCrossSectionsP1932
+'OMA.WitnessCrossSections.p1932_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:00:36Z WitnessCrossSectionsP1933
+Checking WitnessCrossSectionsP1933
+'OMA.WitnessCrossSections.p1933_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:01:18Z WitnessCrossSectionsR120
+Checking WitnessCrossSectionsR120
+'OMA.WitnessCrossSections.r120_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:01:23Z WitnessCrossSectionsR121
+Checking WitnessCrossSectionsR121
+'OMA.WitnessCrossSections.r121_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:01:29Z WitnessCrossSectionsR122
+Checking WitnessCrossSectionsR122
+'OMA.WitnessCrossSections.r122_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:01:33Z WitnessCrossSectionsR123
+Checking WitnessCrossSectionsR123
+'OMA.WitnessCrossSections.r123_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossSectionsCertified
+'OMA.WitnessCrossSections.checked_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.only_seed_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.no_open_diagonal_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.old_control_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossSections.no_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,119 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+9c10b6956b1f10a3f51383e565855560545edf6f1a3dd4ef9255b4238b9c76a5  src/WholeSquareMatchedPointSurface.lean
+37e62c3e47831a577a88554d85738af0623c27da94410236f0e79b1e9356c277  src/WholeSquareMatchedAxisOrbits.lean
+0aa2e49f74165b918ec731ca6e896c01818ce05059991222fdd80f67cfd278dc  src/WholeSquareMatchedAxisBridge.lean
+Checking WholeSquareMatchedPointSurface
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.finite_marked_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.common_branch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.pencil_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.matched_twist_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.character_degrees' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.degree_two_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.diagonal_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.absolute_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.recovered_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.fermat_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.fermat_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.level_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedPointSurface.branch_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMatchedAxisOrbits
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.anchored_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.matched_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.line_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.line_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.form_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.rectangle_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.support_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.primitive_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.line_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.elliptic_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.cross_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.corner_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.line_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.moving_forces_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.group_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.oriented_edge' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.fixed_middle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.cube_corner_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.euler_excludes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.fixed_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.common_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisOrbits.supported_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMatchedAxisBridge
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.profile_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.profile_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.profile_excludes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.normalized_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.physical_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.normalized_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.two_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedAxisBridge.marked_class_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

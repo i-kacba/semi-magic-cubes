@@ -1,0 +1,51 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+From .oma/formal-conjectures, using lake env and the locally built imports on LEAN_PATH:
+  nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+
+ee7d129a7af0ad9b6eed48e91074ffe8821c344c2d7036aae00e1313daacca8f  SlopeNonsplitWindow.lean
+55bae37825c7c731aa8dfe3e3a75a258bfdb37e1a04146bc3f27c59f8e1283a8  /tmp/semi-magic-local-nine.mr24KJrr/SlopeNonsplitWindow.olean
+9357175f7f7db433f1f7a02614c4a2862e6829f3a4abf2ad4fe3ec4dddb6e00b  SlopeComplementFactors.lean
+f84e814bbdb8fbfee4100384c989f0ecd66dd85cdb9161f2cf54185a5d60aae7  /tmp/semi-magic-local-nine.mr24KJrr/SlopeComplementFactors.olean
+1b4af4b42a32eb58b1743b8c9acc1665c14b0fbbee498dd8eaff5b0638480ffa  SlopeGapGrid133.lean
+bdf611722c8e43bfe20dafa675a1b109b8ad2a1ef8887e5505b2495e99dc53bd  /tmp/semi-magic-local-nine.mr24KJrr/SlopeGapGrid133.olean
+5e8dd5851442a4038320519250026db32290d47a4423aeaee2f1bb3bdc1ce0cf  SlopeComplementExamples.lean
+c72abdc9e1d58cfef40f024360c59807474136f20d1cffdf2e9ca70f40c9bce9  /tmp/semi-magic-local-nine.mr24KJrr/SlopeComplementExamples.olean
+056472c3d30d196ba61abfa1f6f75d9c82ba85c2898677a6099063442b778a6b  SlopeGapGrid133Primes.lean
+ef3996073c3b406d95e00f7af8a0a81e932e331083e01d0f30dbfc7aadbe387b  /tmp/semi-magic-local-nine.mr24KJrr/SlopeGapGrid133Primes.olean
+
+SlopeComplementFactors
+'OMA.SemiMagicCubes.SlopeComplementFactors.excess_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeComplementFactors.excess_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeComplementFactors.complement_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeComplementFactors.forces_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeGapGrid133
+'OMA.SemiMagicCubes.SlopeGapGrid133.square_on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeGapGrid133.grid_iff_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeGapGrid133.grid_iff_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeGapGrid133.third_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeGapGrid133.triple_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeComplementExamples
+'OMA.SemiMagicCubes.SlopeComplementExamples.complement_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeComplementExamples.geometric_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeComplementExamples.deficit_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeGapGrid133Primes
+'OMA.SemiMagicCubes.SlopeGapGrid133Primes.grid_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeGapGrid133Primes.window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeGapGrid133Primes.window_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeGapGrid133Primes.third_prime_or_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

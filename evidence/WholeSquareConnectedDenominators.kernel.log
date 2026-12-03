@@ -1,0 +1,22 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+4e2bb463132156c41bb375bfccb3b38b279085d1e0ee146f4bc594f5001010ab  src/WholeSquareConnectedDenominators.lean
+Checking WholeSquareConnectedDenominators
+'OMA.SemiMagicCubes.WholeSquareConnectedDenominators.four_denominator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareConnectedDenominators.connected_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareConnectedDenominators.connected_lcm_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareConnectedDenominators.connected_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareConnectedDenominators.cross_connects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareConnectedDenominators.height_dvd_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

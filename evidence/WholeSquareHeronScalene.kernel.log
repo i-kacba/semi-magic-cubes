@@ -1,0 +1,26 @@
+4258055aca524e7faa4d8b8b9046e8695db7e0987f4da0f043b1573cf3572f25  src/WholeSquareHeronScalene.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeronScalene
+'OMA.SemiMagicCubes.CubeProgressions.rational_cube_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.some_row_scalene' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.fermat_line_of_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.parallel_no_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.opposite_no_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.unique_nonscalene' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.scalene_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.physical_scalene_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.coefficient_no_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.isosceles_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronScalene.isosceles_split' depends on axioms: [propext, Classical.choice, Quot.sound]

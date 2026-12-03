@@ -1,0 +1,8 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+0574b6cc77d770a1476f164ca716a592d8c4755eedc98ab74db5262a9f12e6ec  src/WholeSquareSubcriticalGap.lean
+Checking WholeSquareSubcriticalGap
+'OMA.SemiMagicCubes.WholeSquareSubcriticalGap.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSubcriticalGap.finite_of_power_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

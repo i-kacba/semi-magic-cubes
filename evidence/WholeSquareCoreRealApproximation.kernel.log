@@ -1,0 +1,50 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+51a62f02b6e1bbb65a0c3b29345887d44f8e37eee09e0407d9a18712bc934da7  src/WholeSquareCoreRealApproximation.lean
+5c57eae3f32716b7086b710a09ea3c8ac7a6e1d4a03f361026201446ab15aefb  src/WholeSquareFixedCoreFibre.lean
+Checking WholeSquareCoreRealApproximation
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.column_value_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.joint_cube_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.tangent_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.height_sixth_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.lower_mark_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.column_mark_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.lower_mark_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.integer_mark_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.tangent_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.tangent_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.cleared_tangent_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.cube_error_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.scaled_cube_error_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreRealApproximation.anchored_height_sixth_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8eecb0d10ba39c1de3ed5c2fea887de90ff207c55cf80994342920a2129da41f  build/WholeSquareCoreRealApproximation.olean

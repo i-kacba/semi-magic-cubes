@@ -1,0 +1,9 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+e81e5c57f1166b5b9463e627259412c7b4f263176836fd1cded20d37cbd424f3  src/WholeSquareTwoAgreements.lean
+Checking WholeSquareTwoAgreements
+'OMA.SemiMagicCubes.WholeSquareTwoAgreements.square_dvd_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoAgreements.joint_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoAgreements.joint_delta' depends on axioms: [propext, Classical.choice, Quot.sound]

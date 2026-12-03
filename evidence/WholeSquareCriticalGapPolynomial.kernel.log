@@ -1,0 +1,28 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+70e178b463b4a080794ae707ead64e8b8061ede7db664f6f79cba093aaa67de7  src/WholeSquareCriticalHeronZero.lean
+73a2449bff2272c4cf169da421c97301f0dfbc221003d5d1ec08f5727b062e40  src/WholeSquareCriticalHeronNonzeroBounds.lean
+26ca40936c458ac184912129dcb4ecc6318318c48658d632de6ce58d2a93a88d  src/WholeSquareCriticalHeronNonzero.lean
+c387d6d4601819c68cc051c85301cb5f2cfc773108861dace16bdf76ae9fec5f  src/WholeSquareCriticalGapPolynomial.lean
+<stdin>:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.SemiMagicCubes.WholeSquareCriticalHeron.square_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeron.square_pair_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeron.grid_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.grid_height_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalGapPolynomial.bounded_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalGapPolynomial.height_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalGapPolynomial.gap_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalGapPolynomial.height_of_supercritical_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

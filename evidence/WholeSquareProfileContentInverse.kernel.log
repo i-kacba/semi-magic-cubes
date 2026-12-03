@@ -1,0 +1,44 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f96fd226f1ff67d70cbeec1e22a11f8c08026e3e0f0d424be6945de3292b40c4  src/WholeSquareProfileContentInverse.lean
+3de21bcbd4e6c3d6bc0909fe963f126854f705eadd82795ece6e426af3471725  src/WholeSquareTieReadingProfile.lean
+d72a21d5e51fad2a60a04f18a0e2ae60563de1c75d9c5846a425b176a353b29c  src/WholeSquareRectangleDefectLedger.lean
+6123afb4565acc74bf7d312b28325c430b4bc3701b00da0d1ebb7cc959248f2f  src/WholeSquarePhysicalScale.lean
+385b4951ad9dafc843545ce9f496a154b4a9340ae3ee12bad5e8e3265abdbb47  src/WholeSquareNormGapLcm.lean
+Checking WholeSquareProfileContentInverse
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.height_from_smaller_axis_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.height_from_row_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.height_from_col_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.row_branch_invisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.exact_common_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.residual_depth_visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.core_dvd_profileBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.cell_dvd_profile_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.least_numerator_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.actual_numerator_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProfileContentInverse.common_numerator_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+e4547d04efec94ea4a77db218ce2d20967feffb58737419bbb58a7b8729df237  build/WholeSquareProfileContentInverse.olean

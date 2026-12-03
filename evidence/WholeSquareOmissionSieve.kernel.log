@@ -1,0 +1,41 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+
+3887bff62749815d1ede0ce9cf74ec84e26de6f8758ebe1817754fd4935afdb0  src/WholeSquareOmissionSieve.lean
+c33950613601c4cd5463fec408561b9164f7465da934eae27cb61a5938749166  src/WholeSquareOmissionSieveLayers.lean
+2e9b926a39ab89dc96a8be59b4cd320edf22ab259d3ff7caa9cb06b35dfc6f3a  src/WholeSquareOmissionSievePhases.lean
+9f3041aa77aa53aebd974d0134f31581a36cce7ec2385b7a9ad778ed9c238f94  src/WholeSquareOmissionSieveNormSaving.lean
+
+Checking WholeSquareOmissionSieve
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.affine_pair_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.weighted_pair_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.pair_cube_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.common_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.common_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.common_dvd_normCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.common_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieve.full_depth_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+WholeSquareOmissionSieve exit 0
+
+Checking WholeSquareOmissionSieveLayers
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveLayers.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveLayers.fibre_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveLayers.unit_collision_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveLayers.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveLayers.simultaneous_cube_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveLayers.full_depth_vandermonde' depends on axioms: [propext, Classical.choice, Quot.sound]
+WholeSquareOmissionSieveLayers exit 0
+Checking WholeSquareOmissionSievePhases
+'OMA.SemiMagicCubes.WholeSquareOmissionSievePhases.balanced_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSievePhases.balanced_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSievePhases.phase_detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSievePhases.cubic_degree_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+WholeSquareOmissionSievePhases exit 0
+
+Checking WholeSquareOmissionSieveNormSaving
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveNormSaving.common_packet_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveNormSaving.common_cubed_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmissionSieveNormSaving.primitive_common_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+WholeSquareOmissionSieveNormSaving exit 0
+

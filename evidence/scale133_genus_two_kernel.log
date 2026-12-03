@@ -1,0 +1,61 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+982d6fca7b1f5c9220502732ed2eafeb9dabf703a62e12c9e14fff2642291d06  Scale133GenusTwo.lean
+52c4585f6967d24025dcf123a310f7d5e66aa007c78ca898ad21e991d819cc58  Scale133GenusTwoPoints.lean
+1f4ec42a59ec7d6b3747109fe1672441865030dee06eb847390c5ac5a1ecd8ed  Scale133GenusTwoHeight.lean
+2a5f11ebbdbd98480b069e8087001e4ef1710e2297f875566af158201ddf7e3b  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo.olean
+9d9ee99d24fa7b9ea598516b97e9e57943233607d6c11387ced6c6fad9f4c15d  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoPoints.olean
+9636efb6674066f610fd8c9457149570bc4330b91d03db30208c9dbf481b596c  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoHeight.olean
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+lean -j 1 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo.olean ../semi-magic-cubes/Scale133GenusTwo.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133GenusTwo.fiber_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.quotient_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.recover_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.compatible_iff_quotients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+lean -j 1 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoPoints.olean ../semi-magic-cubes/Scale133GenusTwoPoints.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133GenusTwo.elliptic_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.elliptic_inverse_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.sextic_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.same_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.conjugate_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.unique_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.known_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.only_known_at_known_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+lean -j 1 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoHeight.olean ../semi-magic-cubes/Scale133GenusTwoHeight.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133GenusTwo.largest_numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.abscissa_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.marked_thresholds' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133GenusTwo.height_from_marked_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.height_from_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.separation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133GenusTwo.height_of_three_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

@@ -1,0 +1,4 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+'OMA.SemiMagicCubes.TripleUniversal.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TripleUniversal.lowest_base_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TripleUniversal.density' depends on axioms: [propext, Classical.choice, Quot.sound]

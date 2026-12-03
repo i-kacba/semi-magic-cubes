@@ -1,0 +1,24 @@
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2ce978be1d82152d2b24e72b8dbfcba9fdb47806d7d7e6c84c331652491540b3  src/WholeSquarePivotSlopes.lean
+Checking WholeSquarePivotSlopes
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.slope_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.slope_pair_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.grid_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.single_slope_normal_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.common_branch' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.grid_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.finite_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.finite_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.transpose_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.finite_global_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.balanced_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotSlopes.control_points_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,60 @@
+Each module compiled at the recorded source hash.
+Audited declarations: 18
+
+56d0d25719adc8728c76528b409113233965a3c30cc1ef06cf9907e378c578b2  src/WholeSquareSimultaneousPell.lean
+384e0c6309cbf9e77a9897e23e70f62b2524e22764432611e76f8a212c2d556a  src/WholeSquareSimultaneousPellControl.lean
+322c41b4fc0288a9b61c0c9db384fcddd3157a62548a4affb732a663c94b8185  src/WholeSquareSimultaneousPellClose.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSimultaneousPellControl
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.control_additivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.control_strips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.control_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.control_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.control_no_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSimultaneousPell
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.midpoint_identity' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.norm_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.common_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.norm_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.grid_pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.both_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.additive_iff_strips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.ninth_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.height_lt_trace_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.first_vertical_controls_far_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.grid_height_of_pell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSimultaneousPellClose
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.error_from_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSimultaneousPell.grid_height_of_close_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

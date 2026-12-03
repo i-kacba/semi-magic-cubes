@@ -1,0 +1,15 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareFourCubeInteger
+'OMA.SemiMagicCubes.WholeSquareFourCubeInteger.primitive_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourCubeInteger.smaller_of_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourCubeInteger.no_four_from_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourCubeInteger.rational_of_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+162a3972a2dbd2a9f47ed36237c8df6598f09cdcaf4d36bcbf79afa543cea7c9  src/WholeSquareFourCubeInteger.lean

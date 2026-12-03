@@ -1,0 +1,27 @@
+{
+  "fixed_sum": {
+    "records_by_source": {
+      "box_B100000": 841,
+      "fresh_lambda_1000": 4,
+      "fresh2_round12": 5,
+      "band_1e5_1e6_round13": 3465
+    },
+    "distinct_primitive_hole_keys": 4315,
+    "distinct_recorded_cores": 4098,
+    "min_height": 619,
+    "max_height": 3147984580,
+    "recorded_height_at_most_700": 4,
+    "recorded_height_at_most_700_and_core_at_most_180": 2
+  },
+  "euler": {
+    "records": 60,
+    "distinct_primitive_hole_keys": 60,
+    "min_height": 1258,
+    "max_height": 30366862
+  },
+  "round11": {
+    "crossings": 898947,
+    "crossings_with_recorded_eight": 5888,
+    "eight_records": 7982
+  }
+}

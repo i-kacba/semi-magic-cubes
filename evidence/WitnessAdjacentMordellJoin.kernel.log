@@ -1,0 +1,28 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+1a7420d40be69a8490aa5f9f799683f02ae80a50601687b77c297214e17009ab  WitnessAdjacentMordellJoin.lean
+1492c3f10ae0a132f8a6ecb107365c85a93a36df8ed9dea397f87c7db446c7f1  WitnessAdjacentMordellBridge.lean
+ec1753423cbcd06d6cd57a97956e9b2cd5a764a01bb83622f34d1ae8327ae043  WitnessAdjacentMordellJoin.py
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessAdjacentMordellBridge
+'OMA.WitnessAdjacentMordellJoin.word_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.projection_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.no_new_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessAdjacentMordellAuditR81
+'OMA.WitnessAdjacentMordellJoin.words_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.join_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.word_count' does not depend on any axioms
+'OMA.WitnessAdjacentMordellJoin.joined_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.word_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.projection_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentMordellJoin.no_new_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+8a01c5615acdcad91fde76ac13a1e772e1a2291d2e9442317b41b7aa27867e3a  WitnessSynchronizedBandShift.scan.jsonl
+3836db8c00671ffc692813a711e78c618825ad4ea03daae2480387393f2e21fc  WitnessAdjacentMordellJoin.scan.jsonl
+

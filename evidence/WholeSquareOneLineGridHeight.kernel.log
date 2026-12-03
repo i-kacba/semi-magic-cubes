@@ -1,0 +1,29 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareOneLineGridHeight
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.parts_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.other_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.split_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.split_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.retained_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.two_shifts_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.width_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.width_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.split_overlap_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.line_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.transverse_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.transverse_content_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.transverse_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.crossed_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+3388aa7950a56a94f8de7ef3b44d03f23f2e585dd41be8ed3f607c5ae22a5e82  src/WholeSquareOneLineGridHeight.lean

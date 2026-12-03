@@ -1,0 +1,26 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+379f102d4623b1f4ab430eb08246378e771d1cb75b581c14ed5a578b2df5fb4c  WitnessNormDoubleJoin.lean
+d46e053cbf524f5ccc3d6a2206e65979a3f59feae77c10026ea8c10f26d13417  WitnessNormDoubleJoin.py
+f8e4c1af89a6da0cfc23b4500456aa908bd701d8beee906a2a0fdc9e7517e2de  WitnessSingleSecantCosetsGeometry.lean
+1dc0f21e98103818bc808706b659b5c5935286b07ad57166321464248f2d5e17  WholeSquareBiaxialDescentMap.lean
+dfed62a05b060dff0262ced8e02e68b9756a037a4fddb54ba4865a52e630ef89  WitnessNormDoubleJoin.scan.jsonl
+b3b5d7c94928c2f13c1cba2a6b883b31e8cb7accb125fae5c2ce2b86cf6c970c  axial-secant-archive-data/primitive-grids.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessNormDoubleJoin
+'OMA.WitnessNormDoubleJoin.norm_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.labels_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.frame_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.split_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.distinct_from_middle' depends on axioms: [propext]
+'OMA.WitnessNormDoubleJoin.primary_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.transverse_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.control_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.local_no_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNormDoubleJoin.control_no_second_half' depends on axioms: [propext, Classical.choice, Quot.sound]

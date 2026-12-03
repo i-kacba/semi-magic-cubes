@@ -1,0 +1,25 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release), checked olean and kernel axiom reports
+command (from .oma/formal-conjectures): lake env lean -j 1 -R ../semi-magic-cubes -o <tmp>/TangentGridRigidity.olean ../semi-magic-cubes/TangentGridRigidity.lean
+9e00ab5d9dac53cb9b4aceae0236b7ed96e555a5003ca7c0c681b5ff2a5644a5  TangentGridRigidity.lean
+'OMA.SemiMagicCubes.TangentGridRigidity.cone_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.polar_zero' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.polar_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.row_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.cone_grid_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.tangent_grid_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.X_pow_three_dvd_rectanglePoly_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.X_pow_three_dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.line_contact_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.genuine_tangent_line_contact_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.jet_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 (89s), olean written

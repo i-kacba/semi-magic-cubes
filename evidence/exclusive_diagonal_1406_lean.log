@@ -1,0 +1,154 @@
+# file sha256: ExclusiveDiagonal1406Curve.lean 83a0cfcc0a8c08f9611a7a17122870fc9fd86b15b8cb6e8bb7369ef733926170; ExclusiveDiagonal1406Sieve.lean f5121a7955b2a0082e4a76a6a853817aec4ea2359e764e637f6f0704a4e3fc46; ExclusiveDiagonal1406Bridge.lean 86a6ef29e5fef79df985a4cbd0070023ba0caffc61b3a6d82780ff94a2ec6a6f; ExclusiveDiagonal1406HeightArith.lean 05b8185753cc1101aeed7c25463734d1c90c2c1abf892fd854033d980e0e5b54; ExclusiveDiagonal1406Height.lean 07b9d5bc37b30f6ec2ec5ceba88ac8f10b886176e3ed4e0687a72a5f22ec5d3e; ExclusiveDiagonal1406Exact.lean 16d6ca1eafcd4158faa5ec44a35ad5aadff49f7c951fd9bf044c074a953720fb; ExclusiveDiagonal1406Translation.lean e45035774510025105669cb9cb3b4a76391e9ee9902430dc47953c3ed5bc3cfa; ExclusiveDiagonal1406TranslationWeak.lean 45c06371c1b7aa8fc6fae6974b73f6ce2af92466acbfee94e17208f983462c0e; ExclusiveDiagonal1406Row.lean 889f5efaddba96d9302a3cc4fa5e76efec015d3c2c61def3562548e16628366c
+Checking ExclusiveDiagonal1406Curve
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Curve.tors3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Curve.red_P2_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Curve.class_in_pE6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Curve.sat_trivial6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal1406Sieve
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Sieve.res193' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Sieve.cert2' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Sieve.cert3' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Sieve.gen6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Sieve.rowU193' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Sieve.sieve' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Sieve.sieve_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal1406Bridge
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Bridge.R_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Bridge.R_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal1406HeightArith
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406HeightArith.ident_b6' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406HeightArith.triple_height6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonal1406Height
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Height.triple_bound3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Height.heightDescent3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Height.finiteIndex_of_weak3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonal1406Exact
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Exact.exact_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Exact.exact_class0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal1406Translation
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Affine.addX, curve_a₁, curve_a₂, add_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Affine.addX, curve_a₁, curve_a₂, mul_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Translation.H_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Translation.K_R' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Translation.S_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Translation.transl_S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Translation.transl_mS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonal1406TranslationWeak
+  IsCyclotomicExtension {3} ℚ (CyclotomicField 3 ℚ)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+  he
+has type
+  (↑a - ↑b * η3) * δ ^ 3 = ↑(a - b) * (η3 ^ 2 * 1976836) * γ ^ 3
+but is expected to have type
+  (↑a - ↑b * hζ.toInteger) * δ ^ 3 = ↑(a - b) * (hζ.toInteger ^ 2 * 1976836) * γ ^ 3
+in the application
+  ExclusiveDiagonal1406Exact.exact_class0 hζ h hH hab hx hδ he
+  he
+has type
+  (↑a - ↑b * η3) * δ ^ 3 = ↑(a - b) * (4 * (-7229 + 7357 * η3)) * γ ^ 3
+but is expected to have type
+  (↑a - ↑b * hζ.toInteger) * δ ^ 3 = ↑(a - b) * (4 * (-7229 + 7357 * hζ.toInteger)) * ?m.447 ^ 3
+in the application
+  transl_S hζ h hH hw hab hx hy hxS hδ he
+  he
+has type
+  (↑a - ↑b * η3) * δ ^ 3 = ↑(a - b) * (4 * (7357 - 7229 * η3)) * γ ^ 3
+but is expected to have type
+  (↑a - ↑b * hζ.toInteger) * δ ^ 3 = ↑(a - b) * (4 * (7357 - 7229 * hζ.toInteger)) * ?m.478 ^ 3
+in the application
+  transl_mS hζ h hH hw hab hx hy hxS hδ he
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406TranslationWeak.weak3_of_descent' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406TranslationWeak.finiteIndex_of_descent' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Traceback (most recent call last):
+    build(module)
+    ~~~~~^^^^^^^^
+    newest = max(newest, build(dep))
+                         ~~~~~^^^^^
+    subprocess.run(["lean","-j","1","-s","65536","-R",str(base),"-o",str(output),str(source)],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   cwd=fc,env=env,check=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+       68.89 real        50.03 user        17.56 sys
+          8155136000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             3801767  page reclaims
+                8092  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3511  voluntary context switches
+               70710  involuntary context switches
+           464505599  instructions retired
+           220151818  cycles elapsed
+            12042696  peak memory footprint
+Checking ExclusiveDiagonal1406TranslationWeak
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406TranslationWeak.weak3_of_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406TranslationWeak.finiteIndex_of_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonal1406Row
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Row.not_37_1_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Row.row_not_37_1_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Row.row_not_37_1_38_of_weak3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Row.row_not_37_1_38_of_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+        9.44 real         4.35 user         4.52 sys
+          6184239104  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              955333  page reclaims
+                8556  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  61  voluntary context switches
+               10278  involuntary context switches
+           419669069  instructions retired
+           162089556  cycles elapsed
+            10715616  peak memory footprint

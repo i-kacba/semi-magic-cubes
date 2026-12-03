@@ -1,0 +1,41 @@
+-199|1|y^3 - 21*y - 24|disc=5373|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=597 597
+-188|1|y^3 - y^2 - 5*y + 3|disc=564|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=141 141
+-182|1|y^3 - 27*y - 2|disc=19656|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=2184 2184
+-157|1|y^3 - 39*y - 56|disc=16956|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=1884 1884
+-156|1|y^3 - 12*y - 10|disc=4212|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=13 13
+-139|1|y^3 - 15*y - 19|disc=3753|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=417 417
+-118|1|y^3 - 21*y - 30|disc=12744|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=1416 1416
+-109|1|y^3 - 15*y - 8|disc=11772|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=1308 1308
+-107|1|y^3 - y^2 - 4*y + 1|disc=321|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=321 321
+-104|1|y^3 - 9*y - 2|disc=2808|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=312 312
+-87|1|y^3 - 12*y - 13|disc=2349|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=29 29
+-83|1|y^3 - 9*y - 5|disc=2241|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=249 249
+-59|1|y^3 - 9*y - 7|disc=1593|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=177 177
+-38|1|y^3 - 18*y - 16|disc=4104|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=456 456
+-31|1|y^3 - 6*y - 1|disc=837|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=93 93
+-29|1|y^3 - 15*y - 6|disc=3132|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=348 348
+-23|1|y^3 - 6*y - 3|disc=621|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=69 69
+29|1|y^3 - y^2 + 2*y + 1|disc=-87|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-87 -87
+33|1|y^3 + 6*y - 1|disc=-891|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-11 -11
+60|1|y^3 - 3*y - 8|disc=-1620|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-20 -20
+68|1|y^3 + 6*y - 6|disc=-1836|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-51 -51
+68|2|y^3 - y^2 + y - 3|disc=-204|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-51 -51
+68|3|y^3 + 3*y - 8|disc=-459|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-51 -51
+68|4|y^3 - 6*y - 10|disc=-1836|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-51 -51
+74|1|y^3 - y^2 + 9*y + 3|disc=-888|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-888 -888
+82|1|y^3 - y^2 - 12|disc=-984|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-984 -984
+83|1|y^3 - y^2 - 6|disc=-996|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-996 -996
+96|1|y^3 - 3*y - 10|disc=-648|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-8 -8
+105|1|y^3 - 12*y - 19|disc=-2835|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-35 -35
+109|1|y^3 - y^2 - 2*y - 3|disc=-327|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-327 -327
+117|1|y^3 + 9*y - 3|disc=-3159|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-39 -39
+117|2|y^3 - 9*y - 15|disc=-3159|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-39 -39
+117|3|y^3 + 3*y - 3|disc=-351|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-39 -39
+117|4|y^3 - 9*y - 24|disc=-3159|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-39 -39
+137|1|y^3 - y^2 + 5*y - 2|disc=-411|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-411 -411
+148|1|y^3 + 3*y - 12|disc=-999|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-111 -111
+172|1|y^3 - y^2 + y - 9|disc=-516|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-516 -516
+173|1|y^3 - y^2 - 4*y + 7|disc=-519|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-519 -519
+181|1|y^3 - y^2 + 2*y - 5|disc=-543|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-543 -543
+182|1|y^3 - y^2 + 13*y - 9|disc=-2184|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-2184 -2184
+199|1|y^3 - y^2 + 13*y + 3|disc=-2388|tors=[3]|galois=0|disc/(-3d) square=1|coredisc=-2388 -2388

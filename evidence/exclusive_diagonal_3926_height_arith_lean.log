@@ -1,0 +1,9 @@
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926HeightArith.triple_height_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926HeightArith.ident_b3' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926HeightArith.triple_height3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0 seconds=19
+# cgroup_memory_peak_MB=3667

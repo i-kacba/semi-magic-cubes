@@ -1,0 +1,11 @@
+Toolchain: leanprover/lean4:v4.33.1
+Lean: arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release
+FormalConjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256: daf990b36fef2828bb1c2152d2a5c2a4c6dde719cde84c3fa63df8d834742287
+Exit status: 0
+
+Checking WholeSquareTransversalSpreadReal
+'OMA.SemiMagicCubes.WholeSquareTransversalSpreadReal.fixed_mixed_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

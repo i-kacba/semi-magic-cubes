@@ -1,0 +1,32 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Exit status: 0
+
+SHA-256 of checked sources (local and remote match)
+c6640c94ebe2ac6c0df83294d49f0411d854dfede15a954f90f788e5c6d56cb4  src/WholeSquarePerpendicularLabelHeight.lean
+8c36646d1e76454358818fad1b546493d3e560d6b19b89ebb0eefb717cdfe54a  src/WholeSquarePerpendicularLabel.lean
+3abf399a0097bd0083d9198a4d4453bc6ff21f4d2e5fe80698f979441d4f8e99  src/RationalGapDenominator.lean
+
+Kernel output
+Checking WholeSquarePerpendicularLabelHeight
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.clear_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.endpoint_divisibilities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.corner_ratio_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.anchored_contents_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.two_rectangle_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.anchored_axes_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,30 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+095b96eb1042d4f0b2bf5c30be4d812088eb23149e07199b49684e9f338f0893  src/WholeSquareCoreChamberSpacing.lean
+29686e9125cc7a1140ba4d702233f1a96ad8e633fe146423da943369f3df4003  build/WholeSquareCoreChamberSpacing.olean
+51a62f02b6e1bbb65a0c3b29345887d44f8e37eee09e0407d9a18712bc934da7  src/WholeSquareCoreRealApproximation.lean
+8eecb0d10ba39c1de3ed5c2fea887de90ff207c55cf80994342920a2129da41f  build/WholeSquareCoreRealApproximation.olean
+baf45167873365380570383d763f5f18cb28eb694f71df9d80850ccca6b6bd63  src/WholeSquareFixedCoreEnumeration.lean
+6da7727380fb7f69803e3c63e3aa5cba72e56f9545831af589a6e21d94e8c24e  build/WholeSquareFixedCoreEnumeration.olean
+247afde3f271bcca5f720ec2b100c287b5c3a4761279588c18269639d430b705  src/WholeSquareRelativeContentIncidence.lean
+4c3ab96c1526e4e0d3a6894c7af6e29c04a018f8733ef01ecc96ef2a3151d650  build/WholeSquareRelativeContentIncidence.olean
+Checking WholeSquareCoreChamberSpacing
+'OMA.SemiMagicCubes.WholeSquareCoreChamberSpacing.reduced_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreChamberSpacing.pole_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreChamberSpacing.parameter_root_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreChamberSpacing.root_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreChamberSpacing.denominator_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreChamberSpacing.unique_in_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

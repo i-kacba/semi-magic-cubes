@@ -1,0 +1,124 @@
+Commit lines after Lean are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+8d02ba62d76f422a3c78854b4a17ac523247367cba8409455ddbc13380005354  src/WholeSquarePolarTaylor.lean
+02179feb1f800d67e5c36bad8759572fca5f18ce0a7280f5c6357b07596580f7  src/WholeSquarePolarNewton.lean
+a109ca4d5b036a1e2f8a428e1e848b192a893bbdac65247a0f24640a77cb6277  src/WholeSquarePolarComplement.lean
+c39b6e388b5a28fc3126e5a08ca62889e2c58b3f72a4d57c5763edf535daee57  src/WholeSquarePolarRemainder.lean
+Checking WholeSquarePolarRemainder
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f, l, firstIndex, Matrix.cons_val_one, Matrix.cons_val_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f, l, firstIndex, Matrix.cons_val_zero, Matrix.cons_val_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f, l, firstIndex, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.line_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.cube_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.combine_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.defect_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.vandermonde_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.determinant_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.tail_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.gap_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.normalized_newton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.normalized_tail_newton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.residual_divisor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarRemainder.divisor_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquarePolarComplement
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.inverse_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.recover_sum_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.near_maximal_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.inverse_height_with_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.near_gap_cofactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.common_gap_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.crossed_with_inverse_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.tail_vs_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.same_physical_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.polar_tail_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.parallel_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarComplement.retained_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Taylor and Newton output from the preceding slot check.
+Both earlier source hashes were identical to the final hashes above.
+
+Checking WholeSquarePolarTaylor
+'OMA.SemiMagicCubes.WholeSquarePolarTaylor.derivative_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarTaylor.mixed_residual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePolarNewton
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquarePolarNewton.polynomial_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNewton.entry_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNewton.determinant_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

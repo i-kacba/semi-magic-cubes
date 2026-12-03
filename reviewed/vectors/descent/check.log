@@ -1,0 +1,9 @@
+First grid P, Q, D: (0, 1147627, 307173627) (-373248, -4492125, -236029032) -233349566335403570674885634751
+First row ratio primitive polynomial: 2034349071506653357000 -1706750205789326311989 395744371869141504000 h(r): 24.532231427009897
+First row ratio norm: 395744371869141504/2034349071506653357
+Norm valuation at 23: -3
+Ratio degrees and heights, depths 1 through 3: [(6, 8.177410475669966), (18, 2.7258034918899887), (54, 0.9086011639633296)]
+First grid projective heights (cells, marked), common ideal norm: 20.112993029263052 29.607286482850913 2196862636
+{'grids': 400, 'distinct cells': 400, 'discriminant positive': 257, 'discriminant negative': 143, 'equal complete pairs': 0, 'complete pairs': 2400, 'four standard classes independent': 400, 'affine rank 4 after artificial completion': 400, 'affine rank 4 before artificial completion': 400, 'tested residue roots': 800}
+Tame example (P,Q,(p,i,j,cell root,valuations)): ((0, 3056473, 296392473), (-1685159, -54010152, -10941048), (37, 0, 2, 222, [3, 0, 0]))
+Wild example (P,Q,(i,j,cell root,valuations)): ((0, 3056473, 3905299216), (-1685159, -54010152, -10941048), (1, 0, 168, [4, 1, 1]))

@@ -1,0 +1,43 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Exit status: 0
+
+SHA-256 of checked sources (local and remote match)
+16c02b9758cc49f563882a34913abefaaf8ec427aa6ea3be90d6fefa834ea49f  src/WholeSquareFarArmStepsAdaptive.lean
+79ff31760afb8eddcb6c2a71b0a3a60aaad6350ff2f2cf1ae3c1ce8f9be198de  src/WholeSquareFarArmStepsLeading.lean
+d048e2b011f9d16b6c32ad24be74a9f156229814ca888bdfdf1c1d3125caf22b  src/WholeSquareFarArmStepsControl.lean
+7683db380a2e71fa127d113fe66d463e13b40a50fcf74afcce2df3bf3e43f199  src/WholeSquareFarArmSteps.lean
+
+Kernel output
+Checking WholeSquareFarArmStepsAdaptive
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.bounded_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.incident_choice_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.bounded_reselection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.outside_gap_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.reselect_of_aspect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.height_of_quadratic_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.reselect_of_low_horizontal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.height_of_bounded_low_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.five_cube_complements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.five_cube_ratio_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

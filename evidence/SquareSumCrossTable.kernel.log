@@ -1,0 +1,21 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+bfed5a2e2cf7f44154b835dfba2eb856f105d58068d42a63702d13dd3507df34  src/SquareSumCrossTable.lean
+74afe3a7ea5dba3bed8f69ac46f0b637b315773d9d2a9cc6a24f9920435d6ac6  build/SquareSumCrossTable.olean
+Checking SquareSumCrossTable
+'OMA.SemiMagicCubes.SquareSumCrossTable.line_sums' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SquareSumCrossTable.sum_eq' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.second_eq' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.cubic_shift' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.column_products' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.row_products' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.cross_entry' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.cross_entry_gaps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.block_sum' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SquareSumCrossTable.cube_gap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.cross_entry_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.gram_entry' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.pairing_squares' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.linked_vertical_gaps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SquareSumCrossTable.example_values' depends on axioms: [propext, Quot.sound]

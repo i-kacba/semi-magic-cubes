@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f75da555d6a582b3012d07f6a0a5e2c3f5b1e315ec624823229ec5c47348fb86  src/WholeSquareMixedCubicMarks.lean
+Checking WholeSquareMixedCubicMarks
+'OMA.SemiMagicCubes.WholeSquareMixedCubicMarks.exceptional_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicMarks.five_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicMarks.menu_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicMarks.reach_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicMarks.covered_band' depends on axioms: [propext, Classical.choice, Quot.sound]

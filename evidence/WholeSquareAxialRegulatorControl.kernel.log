@@ -1,0 +1,54 @@
+{"beat": 1796204955, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+c224fd5d70ac04405d33b060821a67f75f6656908fe77bb9f297f478b58f7f35  src/WholeSquareAxialRegulatorControl.lean
+Checking WholeSquareAxialRegulatorControl
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.distinct_gap_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.largest_gap_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.distinct_cell_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.horizontal_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.vertical_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.affine_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.affine_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.cube_tail_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.cube_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.private_character' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.diagonal_regulator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.diagonal_shortest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.correlation_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.sample_cube_free_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.sample_eight_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.sample_nonsecant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRegulatorControl.sample_missing_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,42 @@
+{"beat": 1796213780, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+a10db323d54fcd04ec3b85255468a974566f08abe46e4411952d5de40d36d186  src/WholeSquareUnitaryFiveControl.lean
+Checking WholeSquareUnitaryFiveControl
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.value_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.chart_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.disc_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.exact_local_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.disc_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.unit_norm_square_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.ratio_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.ratio_non_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.quadratic_generator_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.rectangles_are_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.no_common_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryFiveControl.no_table_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

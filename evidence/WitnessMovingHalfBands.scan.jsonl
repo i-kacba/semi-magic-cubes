@@ -1,0 +1,10 @@
+{"records": [31, 36], "r75_first_gaps": [1412774811, 2555854513, 2610084897, 3393520137, 21446223552, 27324412992, 33317744607, 105443078832]}
+{"chart": [31, 0], "marks": [[564, 1080], [792, 1164], [5472, 5484]], "old_H": -178181101}
+{"chart": [31, 0], "stats": {"halves": 12, "labels": 144, "positive_halves": 2, "inadmissible": 19, "eligible": 5, "bad_half": 120}}
+{"chart": [31, 1], "marks": [[564, 792], [1080, 1164], [107, 683]], "old_H": 163667507904}
+{"chart": [31, 1], "stats": {"halves": 12, "labels": 144, "positive_halves": 3, "eligible": 13, "inadmissible": 23, "bad_half": 108}}
+{"chart": [36, 0], "marks": [[708, 2344], [2354, 2946], [3812, 4080]], "old_H": 140172000687}
+{"chart": [36, 0], "stats": {"halves": 12, "labels": 144, "bad_half": 96, "positive_halves": 4, "eligible": 17, "inadmissible": 31}}
+{"chart": [36, 1], "marks": [[708, 2354], [2344, 2946], [5199, 5351]], "old_H": 55038588416}
+{"chart": [36, 1], "stats": {"halves": 12, "labels": 144, "bad_half": 108, "positive_halves": 3, "eligible": 13, "inadmissible": 23}}
+{"total": {"halves": 48, "labels": 576, "positive_halves": 12, "inadmissible": 96, "eligible": 48, "bad_half": 432}, "distinct_gap_pairs": 48, "first_gaps": 4, "control": {"chart": [31, 1], "indexes": [0, 1, 7], "rows": [["107", "683"], ["803232/469", "819804/469"], ["564", "792"]], "column": ["256905940723/50151108", "260066318515/50151108"], "gap": "317386944", "shift": "16955807733830380891569379172289451/126136738494493409051712", "forced": "16978437439700414319320761518807979/126136738494493409051712", "fail": 13, "certificate": {"prime": 31, "orders": [6, 2], "reductions": [[21, 16], [22, 0], [9, 30]]}}}

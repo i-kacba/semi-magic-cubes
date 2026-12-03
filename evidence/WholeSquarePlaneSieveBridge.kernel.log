@@ -1,0 +1,16 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+867e1ab9929c8008bfb589e72991ef517a5196b52793f489034fdc8e31c55aaf  src/WholeSquarePlaneSieveBridge.lean
+49c8ef2ec107375a25e68d88c2a58fa196018db91b2526d39875bc4b134f6217  src/WholeSquareTieEllipticPairEffective.lean
+24f288e7f7c13bb0092aa38d73f06bff4fc402c840478da8f50d4676f22829c8  build/WholeSquarePlaneSieveBridge.olean
+Checking WholeSquarePlaneSieveBridge
+'OMA.SemiMagicCubes.WholeSquarePlaneSieveBridge.distinct_arms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneSieveBridge.physical_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneSieveBridge.no_plane_of_empty_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

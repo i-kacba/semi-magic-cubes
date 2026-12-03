@@ -1,0 +1,19 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+32d8be2344a6c3ea2b30174f67253e39f53a009e5d357924bb8c29334ec8062d  src/WholeSquareJointResidual.lean
+Checking WholeSquareJointResidual
+'OMA.SemiMagicCubes.WholeSquareJointResidual.det_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.detPart_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.beyond_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.factor_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.delta_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.beyond_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.beyond_avoids_det_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.gap_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.beyond_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.beyond_dvd_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointResidual.escaping_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

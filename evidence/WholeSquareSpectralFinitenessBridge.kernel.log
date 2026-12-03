@@ -1,0 +1,85 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareSpectralFinitenessBridge
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.overlap_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.infinity_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.chart_jacobians' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.spectral_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.spectral_coefficients' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.ordinate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.specAbscissae_iff_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.affine_branch_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.specAbscissae_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.spectral_chart_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.minus_one_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.zero_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.spectral_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.finite_from_norm_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.finite_small_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFinitenessBridge.finite_iff_common_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ac587a720f3ba0669bd98bef9d92593b871743dddda807f8f4ab760d74d58186  src/WholeSquareSpectralFinitenessBridge.lean
+Checking WholeSquareSpectralSexticAtlas
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.chartBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.root_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.rescaleEquiv_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.reverse_laurent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.overlapAlgebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.cech_constant_coboundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.cech_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.cech_coboundary_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.cech_coefficients_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.cech_mem_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSexticAtlas.cech_finrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f17b3c2b711b570b9c586134e6d38066c8afecbbc99c52bdb58e9b14df5ca515  src/WholeSquareSpectralSexticAtlas.lean

@@ -1,0 +1,15 @@
+Toolchain: leanprover/lean4:v4.33.1
+FormalConjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256: 6f563a55a3b1f29ab786cf0c549044f8a7d00399cee122c730ef1a5c2dfae0d1
+
+Checking WholeSquareFarLineDiagonal
+'OMA.SemiMagicCubes.WholeSquareFarLineDiagonal.common_power_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarLineDiagonal.common_power_lt_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarLineDiagonal.common_power_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

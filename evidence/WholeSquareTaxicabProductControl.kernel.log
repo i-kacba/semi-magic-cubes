@@ -1,0 +1,10 @@
+Checking WholeSquareTaxicabProductControl
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.test_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.midpoint_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.shape_from_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

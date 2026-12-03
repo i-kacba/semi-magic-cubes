@@ -1,0 +1,47 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ff7051bb51c076197ddf5ece2991e13e1f6ce229a99b47ae76457284b89229e9  src/WholeSquareFixedSectionEffective.lean
+Checking WholeSquareFixedSectionEffective
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.exterior_scales_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.section_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.nonminimum_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.nonminimum_inversion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.last_inversion_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.exterior_root_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.nonminimum_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.complementary_transversal_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.section_surface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.single_pair_thue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.thue_gap_noncube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.single_pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.boundary_radicals' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSectionEffective.minimal_real_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

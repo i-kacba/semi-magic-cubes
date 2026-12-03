@@ -1,0 +1,20 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+0bc9de4360f67847f1d0ed85812c1b357cd61972f4151011a56c85931e593f68  src/WholeSquareSplitQuarticCofactor.lean
+Checking WholeSquareSplitQuarticCofactor
+'OMA.SemiMagicCubes.WholeSquareSplitQuarticCofactor.step_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitQuarticCofactor.weighted_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitQuarticCofactor.quartic_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitQuarticCofactor.cubic_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitQuarticCofactor.cubic_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

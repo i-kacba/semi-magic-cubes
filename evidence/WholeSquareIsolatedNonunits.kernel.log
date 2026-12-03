@@ -1,0 +1,24 @@
+d124f8c395d373ad235099ad8304b75e3ac6eb7e49a07188dee1e39bc7b94616  src/WholeSquareIsolatedNonunits.lean
+a4da77b55890ff54ac09f7d10ba6b3da40594195c6444c2a34fe0b6bcaf22580  src/WholeSquareThreeMixed.lean
+484d04bb8acbf10d11028443d7b97df9428defa89748ec3398c5a98374835819  src/WholeSquareUniformGap.lean
+46a8680299201703ed6c57e45fdd2bb2cbc6ac108dd24d06abc042cd89c7b01f  src/ThreeGapDeterminant.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareIsolatedNonunits
+'OMA.SemiMagicCubes.WholeSquareIsolatedNonunits.root_interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIsolatedNonunits.credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIsolatedNonunits.valuation_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIsolatedNonunits.residual_not_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIsolatedNonunits.residual_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c862ccb6f2e9dbef6e9f871bfbb91b09942a9d0934d13a84c90fa9714ad9b3d8  build/WholeSquareIsolatedNonunits.olean

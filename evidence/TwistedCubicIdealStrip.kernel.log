@@ -1,0 +1,10 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e7b1231d5fb874b0b1e1c1b6b0f6846ad49d249ada76b94a76b8f7948530d75b  src/TwistedCubicIdealStrip.lean
+Checking TwistedCubicIdealStrip
+'OMA.SemiMagicCubes.TwistedCubicIdealStrip.remaining_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicIdealStrip.no_rational_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicIdealStrip.rational_ordinates_of_common_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,56 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+From .oma/formal-conjectures under lake env with the indexed dependencies on LEAN_PATH, in the order below:
+  nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+
+01f0ac35302276dcb51231e4668101322948b379262b4d753c575cb939493427  SlopeQuarticLocalClasses.lean
+50945e1a328c5b112697b02f336a8ffea3d76d6b07f6eb964d87c1c01d2807f7  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticLocalClasses.olean
+63c7e02017797059e12a79060015469ad94b393a990f5a8a65b82942e10ccba9  EdgeProductGluing.lean
+692a8c66e64123e78f67a4fb51c9204927e29f94acd6d893646b217af7016b6e  /tmp/semi-magic-axial.SLG7bA2O/EdgeProductGluing.olean
+d0e64f080b98cb4ae7e302b0f8ca541e45b53bfa0eab0a4217b6d3908c7ef6e0  DeterminantCredit.lean
+20e7d02f9c6b8963767a8b389fd332a2fc8fc77a201f17f4f95ef15a376af912  /tmp/semi-magic-axial.SLG7bA2O/DeterminantCredit.olean
+8b4f4028a1edbb350dad6d9991d7043c275a39f2c590d7650564b0ad20b60781  SlopeInertGapValuation.lean
+da1aa2368beff17827a457ee393896eb7c81767af0886366a4e5c013d627b70e  /tmp/semi-magic-local-nine.mr24KJrr/SlopeInertGapValuation.olean
+a985ff015bdc1bc43927a99bcf916a60d73a137b01b72d8181dccf48f00a4edc  SlopeInertGapDirections.lean
+6f8cf0199ef95ab8b50fa32e630afd7bcff53e45d9e4559436184a5085ce3495  /tmp/semi-magic-local-nine.mr24KJrr/SlopeInertGapDirections.olean
+bebd094be9acddddc6dcf615c4f9677f0913ffb323c1f5cb9f27cb05a75be677  SlopeNonsplitDenominators.lean
+e158c635c399372de1e95618a83993aa38c618c0ca37896f28130f0424bf0b6c  /tmp/semi-magic-local-nine.mr24KJrr/SlopeNonsplitDenominators.olean
+61176e49341b7028e8c4e212fb0a5bbe590effcd835afcbaf38c99b12d1216d5  SlopeNonsplitGrid.lean
+e55fe4808fb6fee088f20fea6b2355b70bc4a01e77b17201ec046c6190093a44  /tmp/semi-magic-local-nine.mr24KJrr/SlopeNonsplitGrid.olean
+ee7d129a7af0ad9b6eed48e91074ffe8821c344c2d7036aae00e1313daacca8f  SlopeNonsplitWindow.lean
+55bae37825c7c731aa8dfe3e3a75a258bfdb37e1a04146bc3f27c59f8e1283a8  /tmp/semi-magic-local-nine.mr24KJrr/SlopeNonsplitWindow.olean
+
+SlopeInertGapValuation
+'OMA.SemiMagicCubes.SlopeInertGapValuation.normStep_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeInertGapValuation.gap_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeInertGapValuation.gap_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeInertGapValuation.row_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeInertGapDirections
+'OMA.SemiMagicCubes.SlopeInertGapDirections.depth_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeInertGapDirections.row_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeInertGapDirections.pair_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeInertGapDirections.joint_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeInertGapDirections.scale133_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeNonsplitDenominators
+'OMA.SemiMagicCubes.SlopeNonsplitDenominators.ternary_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeNonsplitDenominators.row_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeNonsplitDenominators.row_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeNonsplitGrid
+'OMA.SemiMagicCubes.SlopeNonsplitGrid.denominator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeNonsplitGrid.finite_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeNonsplitGrid.only_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeNonsplitGrid.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeNonsplitWindow
+'OMA.SemiMagicCubes.SlopeNonsplitWindow.numerator_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeNonsplitWindow.consecutive_requires_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

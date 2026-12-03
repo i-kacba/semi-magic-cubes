@@ -1,0 +1,539 @@
+# control_target_small: C: s^2 = 16t^6 + 96t^3 + 9  (PARI 2.19 via cypari2; scripts reproduced at the end)
+# K = Q(y), y^3 = 6, m = y/2, alpha = 2m^2; E: Y^2 = X^3 + 9X^2 - 36X + 36 (= [0,0,0,-63,198], X -> X - 3)
+# phi1(t,s) = (6mt/(t+m)^2, 3s/(2(t+m)^3));  R = phi1(1,11);  T3 = (0,6)
+
+## [rank] trace-zero check, torsion of E(K)  (sieve0.gp)
+alpha = 2m^2 check: Mod(0, y^3 - 6)
+R on E(K): 1  T3 order: 3
+E(K) torsion: [3, [3], [[0, -6]]]
+trace phi1(1,11) (complex): [-1.5829386773719414856 E76 + 3.430973936050604825 E76*I, -7.276050220943692971 E114 + 1.0030902665457299791 E114*I]
+trace phi1(2, s) (complex): [-1.0768023185411446668 E76 - 3.5261847192264360479 E75*I, -5.512684209322488791 E113 + 1.0727462560412761119 E114*I]
+roots in L: 3
+exact trace phi1(1,11): [0]   trace phi1(1,-11): [0]
+
+## [rank] 2-Selmer over Q (validation; expect dim 1 = rank E(Q))  (sel2b.gp, BASEPOL = y)
+A-primes over each K-prime: [2, 1, 2]
+dim A(S,2) generators: 7  S-class group [1, [], []]
+norm-kernel dim: 3
+expected local dims: [2, 0, 1]
+v above 2 (e,f)=(1,1): local image dim 2 / 2 after 48 tries
+v above 3 (e,f)=(1,1): local image dim 0 / 0 after 0 tries
+v above 5 (e,f)=(1,1): local image dim 1 / 1 after 21 tries
+real places of A: 1
+Selmer group size: 2  => dim 1
+E0(Q) generators: [[-9, 6]]
+generator [-9, 6] locally in image everywhere: 1; globally a square in A: 0
+
+## [rank] 2-Selmer over K  (sel2b.gp, BASEPOL = y^3 - 6)
+A-primes over each K-prime: [2, 1, 2, 2]
+dim A(S,2) generators: 12  S-class group [1, [], []]
+norm-kernel dim: 6
+expected local dims: [4, 0, 1, 1]
+v above 2 (e,f)=(3,1): local image dim 4 / 4 after 876 tries
+v above 3 (e,f)=(3,1): local image dim 0 / 0 after 0 tries
+v above 5 (e,f)=(1,1): local image dim 1 / 1 after 78 tries
+v above 5 (e,f)=(1,2): local image dim 1 / 1 after 18 tries
+real places of A: 1
+Selmer group size: 4  => dim 2
+E0(Q) generators: [[-9, 6]]
+generator [-9, 6] locally in image everywhere: 1; globally a square in A: 0
+
+## [rank] class group certification (cert.gp)
+certify K: 1
+certify A: 1
+
+## [rank] independent points over K (ksearch.gp)
+points over K with irrational x: List([[Mod(3*y^2 + 6*y + 3, y^3 - 6), Mod(-9*y^2 - 18*y - 48, y^3 - 6)], [Mod(-2/3*y^2 - 4/3*y + 3, y^3 - 6), Mod(-2*y^2 - 4*y - 10/3, y^3 - 6)]])
+on curve: 1
+height matrix: [4.6937800263293622493671031513542988809, 2.350988701644575016 E-38; 2.350988701644575016 E-38, 2.8795095294100014711947970761101355439] det 13.515784314769726205805239621216128789
+
+## [consistency] Frobenius traces a_q(J) = chi_rho(q) a_q(E), torsion bound for J (lcheck.py; evidence only)
+trace mismatches a_p(J) vs a_p(E0)*chi_rho: []
+gcd of #J(F_q) over good q < 280: 9 Mat([3, 2])
+
+## [Coleman at 7] annihilating differential from the three conjugates of phi1 (coleman7.gp)
+cube roots of 3/4 in Q_7 (mod 7): [5, 6, 3]~
+lambda_j: valuations [1, 1, 2]  sum O(7^29)
+omega = (a + b t) dt/s with v(a)=1 v(b)=1
+normalized reduction: a = 4  b = 1  zero at t = 3
+
+## [Coleman at 7] q-adic zero counts per residue disk (runchab.py 7; evidence for the need of a sieve)
+7 disks 10 wrong counts 4 [(2, 3, 0, 1, '2'), (2, 4, 0, 1, '2'), (4, 3, 0, 1, '2'), (4, 4, 0, 1, '2')] time 0
+
+## [sieve] data at 7 (sieve7.gp)
+#E(F_7) = 9  group [3, 3]
+pr1: m mod pr = 5  Rbar = [2, 1] (order 3)  T3bar = [0, 6]
+pr2: m mod pr = 3  Rbar = [2, 6] (order 3)  T3bar = [0, 6]
+pr3: m mod pr = 6  Rbar = [0] (order 1)  T3bar = [0, 6]
+P=[0, 3]  images [[0, 6], [0, 6], [0, 6]]  dlogs[tau=0,1,2] per pr [[-1, 0, -1], [-1, 0, -1], [-1, 0, -1]]
+P=[0, 4]  images [[0, 1], [0, 1], [0, 1]]  dlogs[tau=0,1,2] per pr [[-1, -1, 0], [-1, -1, 0], [-1, -1, 0]]
+P=[1, 3]  images [[2, 6], [2, 1], [0]]  dlogs[tau=0,1,2] per pr [[2, -1, -1], [2, -1, -1], [0, -1, -1]]
+P=[1, 4]  images [[2, 1], [2, 6], [0]]  dlogs[tau=0,1,2] per pr [[1, -1, -1], [1, -1, -1], [0, -1, -1]]
+P=[2, 3]  images [[0], [2, 6], [2, 1]]  dlogs[tau=0,1,2] per pr [[0, -1, -1], [1, -1, -1], [-1, -1, -1]]
+P=[2, 4]  images [[0], [2, 1], [2, 6]]  dlogs[tau=0,1,2] per pr [[0, -1, -1], [2, -1, -1], [-1, -1, -1]]
+P=[4, 3]  images [[2, 1], [0], [2, 6]]  dlogs[tau=0,1,2] per pr [[1, -1, -1], [0, -1, -1], [-1, -1, -1]]
+P=[4, 4]  images [[2, 6], [0], [2, 1]]  dlogs[tau=0,1,2] per pr [[2, -1, -1], [0, -1, -1], [-1, -1, -1]]
+P=["inf", 1]  images [[0, 6], [0, 6], [0, 6]]  dlogs[tau=0,1,2] per pr [[-1, 0, -1], [-1, 0, -1], [-1, 0, -1]]
+P=["inf", -1]  images [[0, 1], [0, 1], [0, 1]]  dlogs[tau=0,1,2] per pr [[-1, -1, 0], [-1, -1, 0], [-1, -1, 0]]
+
+## [sieve] 3-saturation certificate and torsion bound (sat3.gp)
+certificate: q=89 pr.f=1 E(F_pr) = [99]  3-part 3^2 cyclic; ord(Rbar) = 99
+certificate: q=107 pr.f=1 E(F_pr) = [117]  3-part 3^2 cyclic; ord(Rbar) = 117
+certificate: q=167 pr.f=1 E(F_pr) = [153]  3-part 3^2 cyclic; ord(Rbar) = 153
+gcd of #E(F_pr) over good pr | q < 200: 3
+
+## [sieve] full sieve runs (sieverun.gp): sanity run over all disks at 7, then the four extra disks
+=== sanity: all disks at 7 (known points must survive) ===
+q=7: orders over pr|7 [3, 3, 1] residue degrees [1, 1, 1]  N=3  |S|=4  S=[[0, 1], [0, 2], [1, 0], [2, 0]]
+q=11: orders [2, 2] f=[1, 2]  M=6  |S|=4  S=[[0, 1], [0, 2], [1, 0], [5, 0]]
+q=13: orders [39] f=[3]  M=78  |S|=16
+q=17: orders [12, 48] f=[1, 2]  M=624  |S|=24
+q=19: orders [129] f=[3]  M=26832  |S|=168
+q=37: orders [16, 16, 8] f=[1, 1, 1]  M=26832  |S|=112
+q=53: orders [48, 96] f=[1, 2]  M=53664  |S|=112
+=== extra disks t = 2, 4 at 7 ===
+q=7: orders over pr|7 [3, 3, 1] residue degrees [1, 1, 1]  N=3  |S|=0  S=[]
+no admissible (j, tau) at 7: done
+
+## Appendix: scripts
+
+### sieve0.gp
+\\ Basic data over K = Q(y), y^3 = 6, m = y/2, alpha = 2 m^2.  phi1(t,s) = (6mt/(t+m)^2, 3s/(2(t+m)^3)).
+K = nfinit(y^3 - 6);
+Ew = [0,9,0,-36,36];
+EK = ellinit(Ew, K);
+m = Mod(y/2, K.pol);
+phi1(t, s) = [6*m*t/(t+m)^2, 3*s/(2*(t+m)^3)];
+R = phi1(1, 11);
+T3 = [0, 6];
+print("alpha = 2m^2 check: ", (2*m^2)^2 - 3*m);
+print("R on E(K): ", ellisoncurve(EK, lift(R)), "  T3 order: ", ellorder(EK, T3));
+print("E(K) torsion: ", elltors(EK));
+\\ trace of phi1(P) over the three conjugates is constant: check numerically at P = (1,11) and (2, sqrt F(2)) over C
+{
+my(rts = polroots(z^3 - 3/4), EC = ellinit(Ew));
+my(tr(t, s) = my(S = [0]); for (j = 1, 3, my(mj = rts[j]); S = elladd(EC, S, [6*mj*t/(t+mj)^2, 3*s/(2*(t+mj)^3)])); S);
+print("trace phi1(1,11) (complex): ", tr(1, 11));
+my(t = 2, s = sqrt(16*t^6 + 96*t^3 + 9));
+print("trace phi1(2, s) (complex): ", tr(t, s));
+}
+\\ exact trace over the splitting field L of z^3 - 3/4
+{
+my(Lp = polredbest(polcompositum(z^3 - 3/4, z^2 + z + 1)[1]), L = nfinit(subst(Lp, z, w)));
+my(rts = nfroots(L, z^3 - 3/4), EL = ellinit(Ew, L));
+print("roots in L: ", #rts);
+my(tr(t, s) = my(S = [0]); for (j = 1, 3, my(mj = Mod(rts[j], L.pol)); S = elladd(EL, S, lift([6*mj*t/(t+mj)^2, 3*s/(2*(t+mj)^3)]))); S);
+print("exact trace phi1(1,11): ", tr(1, 11), "   trace phi1(1,-11): ", tr(1, -11));
+}
+
+### sel2b.gp
+\\ 2-Selmer group of E0: y^2 = x^3 - 63x + 198 over K = Q(cbrt 6).
+\\ Sel ⊂ kerN(N: A(S,2) -> K*/K*^2), A = K[x]/(f), S = places above 2,3,5,
+\\ cut out by the local images at the places of K above 2,3,5 and the real place.
+setrand(12345);
+K = bnfinit(BASEPOL, 1);
+f = x^3 - 63*x + 198;
+rnf = rnfinit(K, f);
+A = bnfinit(rnf.polabs, 1);
+th0 = rnfeltreltoabs(rnf, x);            \\ root of f, absolute form in A
+up(c) = rnfeltup(rnf, c);                  \\ K -> A
+SK = concat([idealprimedec(K, 2), idealprimedec(K, 3), idealprimedec(K, 5)]);
+SA = concat([idealprimedec(A, 2), idealprimedec(A, 3), idealprimedec(A, 5)]);
+\\ which A-primes lie over which K-prime: w | v iff up(element of v \ other primes) in w
+lies(w, v) = {
+  my(p = v.p, others = select(u -> u != v, idealprimedec(K, p)));
+  my(fa = matrix(1 + #others, 2));
+  fa[1, 1] = v; fa[1, 2] = 1;
+  for (k = 1, #others, fa[k + 1, 1] = others[k]; fa[k + 1, 2] = 0);
+  my(g = idealappr(K, fa));
+  w.p == p && nfeltval(A, up(g), w) > 0
+};
+WS = vector(#SK, i, select(w -> lies(w, SK[i]), SA));
+print("A-primes over each K-prime: ", apply(v -> #v, WS));
+\\ global generators of A(S,2): torsion, fundamental units, S-units
+SU = bnfsunit(A, SA);
+gens = concat([[A.tu[2]], A.fu, SU[1]]);
+gens = apply(g -> Mod(lift(g), A.pol), gens);
+print("dim A(S,2) generators: ", #gens, "  S-class group ", SU[5]);
+\\ K(S,2) coordinates of norms
+UK = bnfunits(K, SK);
+normvec(g) = {
+  my(n = rnfeltnorm(rnf, rnfeltabstorel(rnf, g)));
+  my(e = bnfisunit(K, n, UK));
+  if (e == [], error("norm not an S-unit"));
+  e % 2
+};
+NV = vector(#gens, j, normvec(gens[j]));
+M = Mat(NV) * Mod(1, 2);
+kerN = matker(M);
+print("norm-kernel dim: ", #kerN);
+cand(e) = prod(j = 1, #gens, gens[j]^lift(e[j]));
+\\ local tests
+issq(a, w) = nfislocalpower(A, w, lift(a), 2);
+allsq(a, ws) = { for (k = 1, #ws, if (!issq(a, ws[k]), return(0))); 1 };
+inspan(a, B, ws) = {
+  forvec(e = vector(#B, i, [0, 1]),
+    my(b = a * prod(i = 1, #B, B[i]^e[i]));
+    if (allsq(b, ws), return(1)));
+  0
+};
+\\ local images from random local points
+\\ dim E(K_v)[2] + [K_v:Q_2][v|2]; roots of f in K_v = A-primes over v of relative degree 1
+expdim = vector(#SK, i, my(v = SK[i], r = #select(w -> w.e*w.f == v.e*v.f, WS[i])); if (r == 0, 0, r == 1, 1, 2) + if (v.p == 2, v.e*v.f, 0));
+print("expected local dims: ", expdim);
+locim = vector(#SK, i, []);
+fK(c) = c^3 - 63*c + 198;
+{
+for (i = 1, #SK,
+  my(v = SK[i], ws = WS[i], tries = 0);
+  while (#locim[i] < expdim[i] && tries < 20000,
+    tries++;
+    my(k = random(9) - 4, c = (random(41) - 20 + (random(41) - 20) * y + (random(41) - 20) * y^2) * v.p^k);
+    my(fc = fK(Mod(c, K.pol)));
+    if (fc == 0, next);
+    if (!nfislocalpower(K, v, lift(fc), 2), next);
+    my(a = Mod(lift(up(c)), A.pol) - th0);
+    if (!inspan(a, locim[i], ws), locim[i] = concat(locim[i], [a])));
+  print("v above ", v.p, " (e,f)=(", v.e, ",", v.f, "): local image dim ", #locim[i], " / ", expdim[i], " after ", tries, " tries"));
+}
+\\ real place of A: the unique real root of A.pol
+realpos(a) = nfeltsign(A, lift(a), 1) > 0;
+print("real places of A: ", A.r1);
+{
+sel = [];
+forvec(e = vector(#kerN, i, [0, 1]),
+  my(ee = sum(i = 1, #kerN, e[i] * kerN[, i]));
+  my(a = cand(ee));
+  if (!realpos(a), next);
+  my(ok = 1);
+  for (i = 1, #SK, if (!inspan(a, locim[i], WS[i]), ok = 0; break));
+  if (ok, sel = concat(sel, [ee])));
+print("Selmer group size: ", #sel, "  => dim ", round(log(#sel) / log(2)));
+}
+
+\\ sanity: the rational generator of E0(Q) must give a nontrivial Selmer class
+{
+my(EQ = ellinit([0,0,0,-63,198]), G = ellrank(EQ)[4]);
+print("E0(Q) generators: ", G);
+for (k = 1, #G,
+  my(P = G[k], a = Mod(P[1], A.pol) - th0);
+  my(ok = realpos(a));
+  for (i = 1, #SK, if (!inspan(a, locim[i], WS[i]), ok = 0));
+  print("generator ", P, " locally in image everywhere: ", ok, "; globally a square in A: ", #nfroots(A, varhigher("U")^2 - lift(a)) > 0));
+}
+
+### cert.gp
+K = bnfinit(y^3 - 6, 1);
+f = x^3 - 63*x + 198;
+rnf = rnfinit(K, f);
+A = bnfinit(rnf.polabs, 1);
+print("certify K: ", bnfcertify(K));
+print("certify A: ", bnfcertify(A));
+
+### ksearch.gp
+K = nfinit(y^3 - 6);
+E = ellinit([0,0,0,-63,198], K);
+T = varhigher("T");
+found = List();
+{
+for (d = 1, 6, for (a = -40, 40, for (b = -12, 12, for (c = -6, 6,
+  if (b == 0 && c == 0, next);
+  my(xx = Mod((a + b*y + c*y^2) / d^2, y^3 - 6));
+  my(fx = xx^3 - 63*xx + 198);
+  if (fx == 0, next);
+  my(r = nfroots(K, T^2 - lift(fx)));
+  if (#r, listput(found, [xx, Mod(r[1], y^3-6)]); if (#found >= 6, break(4)))))));
+print("points over K with irrational x: ", found);
+}
+{
+if (#found,
+  my(P = [lift(found[1][1]), lift(found[1][2])], G = [-9, 6]);
+  print("on curve: ", ellisoncurve(E, P));
+  \\ height pairing over K to test independence from the rational generator
+  print("height matrix: ", ellheightmatrix(E, [P, G]), " det ", matdet(ellheightmatrix(E, [P, G]))));
+}
+
+### lcheck.py
+import cypari2
+p = cypari2.Pari(); p.allocatemem(10**9)
+F = p("16*x^6+96*x^3+9")
+E0 = p.ellinit([0,0,0,-63,198])
+mism = []; tor = 0
+for q in p.primes(60)[3:]:  # skip 2,3,5
+    q = int(q)
+    cp = p.hyperellcharpoly(p(f"Mod(1,{q})*(16*x^6+96*x^3+9)"))   # charpoly of Frobenius on J(C) mod q
+    aJ = -int(p.polcoef(cp, 3))
+    a = int(p.ellap(E0, q))
+    # Frobenius class in Gal(Q(cbrt 6, w)/Q): order 2 if q = 2 mod 3; trivial if 6 is a cube mod q; else order 3
+    if q % 3 == 2: chi = 0
+    else: chi = 2 if int(p(f"ispower(Mod(6,{q}),3)")) else -1
+    if aJ != a * chi: mism.append((q, aJ, a, chi))
+    n = int(p.subst(cp, 'x', 1))
+    tor = n if tor == 0 else int(p.gcd(tor, n))
+print("trace mismatches a_p(J) vs a_p(E0)*chi_rho:", mism)
+print("gcd of #J(F_q) over good q < 280:", tor, p.factor(tor))
+
+### coleman7.gp
+\\ Independent Coleman check at 7 using only phi1 and its three conjugates (7 splits completely in K).
+p = 7; PR = 30;
+Ew = ellinit([0,9,0,-36,36]);
+LF = truncate(ellformallog(Ew, 3*PR, 'w));
+lg(P) = {
+  if (P == [0], return(0));
+  my(n = p + 1 - ellap(Ew, p), Q = ellmul(Ew, P, n));
+  if (Q == [0], return(0));
+  if (valuation(Q[1], p) >= 0, error("not in kernel"));
+  subst(LF, 'w, -Q[1]/Q[2]) / n
+};
+ms = polrootspadic(z^3 - 3/4, p, PR);
+print("cube roots of 3/4 in Q_7 (mod 7): ", apply(r -> lift(Mod(truncate(r), 7)), ms));
+ph(mj, t, s) = if (valuation(t + mj, p) >= PR - 2, [0], [6*mj*t/(t+mj)^2, 3*s/(2*(t+mj)^3)]);
+\\ lambda_j(D0), D0 = [(1,11) - (1,-11)]: phi image = 2*phi(1,11)
+lam = vector(3, j, 2*lg(ph(ms[j], 1 + O(p^PR), 11)));
+print("lambda_j: valuations ", apply(x -> valuation(x, p), lam), "  sum ", lam[1] + lam[2] + lam[3]);
+\\ omega = lam2*eta1 - lam1*eta2, eta_j = -2 m_j (t - m_j) dt/s  =>  coefficient of t and constant
+b = -2*(lam[2]*ms[1] - lam[1]*ms[2]); a = 2*(lam[2]*ms[1]^2 - lam[1]*ms[2]^2);
+v = min(valuation(a, p), valuation(b, p));
+print("omega = (a + b t) dt/s with v(a)=", valuation(a, p), " v(b)=", valuation(b, p));
+print("normalized reduction: a = ", lift(Mod(truncate(a/p^v), 7)), "  b = ", lift(Mod(truncate(b/p^v), 7)), "  zero at t = ", lift(Mod(truncate(-a/b), 7)));
+
+### chab3.gp
+\\ Chabauty-Coleman for C: s^2 = 16t^6 + 96t^3 + 9 at a good prime q with cbrt(6) in Q_q.
+Fpol(t) = 16*t^6 + 96*t^3 + 9;
+E0w = ellinit([0,9,0,-36,36]);
+E1w = ellinit([0,9,0,60,100]);
+PR = 30;
+LF0 = truncate(ellformallog(E0w, 3*PR, 'w));
+LF1 = truncate(ellformallog(E1w, 3*PR, 'w));
+strass(ser) = {
+  my(v = vector(PR - 2, j, valuation(polcoef(ser, j - 1), q)), mn = vecmin(v), N = 0);
+  for (j = 1, #v, if (v[j] == mn, N = j - 1));
+  N
+};
+ph1(t, s) = if (valuation(t + m, q) >= PR - 2, [0], [6*m*t/(t+m)^2, 3*m^2*s/(al*(t+m)^3)]);
+ph2(t, s) = if (valuation(t - m, q) >= PR - 2, [0], [10*m*t/(t-m)^2, 5*m^2*s/(al*(t-m)^3)]);
+lg(E, L, P) = {
+  if (P == [0], return(0));
+  my(n = q + 1 - ellap(E, q), Q = ellmul(E, P, n));
+  if (Q == [0], return(0));
+  if (valuation(Q[1], q) >= 0, error("not in kernel"));
+  my(zz = -Q[1]/Q[2]);
+  subst(L, 'w, zz) / n
+};
+FF(P1, P2) = l2*lg(E0w, LF0, elladd(E0w, P1, ellneg(E0w, B1))) - l1*lg(E1w, LF1, elladd(E1w, P2, ellneg(E1w, B2)));
+setup(qq) = {
+  q = qq;
+  my(r = polrootspadic(y^3 - 6, q, PR));
+  if (#r == 0, return(0));
+  m = r[1]/2; al = r[1]^2/2;
+  B1 = ph1(1 + O(q^PR), 11); B2 = ph2(1 + O(q^PR), 11);
+  l1 = 2*lg(E0w, LF0, B1); l2 = 2*lg(E1w, LF1, B2);
+  1
+};
+\\ returns [number of disks whose Strassmann count differs from the number of known points, details]
+chab(qq) = {
+  if (!setup(qq), return("no cube root"));
+  my(res = List(), bad = 0);
+  for (t0 = 0, q - 1,
+    my(v = Mod(Fpol(t0), q));
+    if (v == 0, return("Weierstrass point mod q"));
+    if (!issquare(v), next);
+    my(sr = lift(sqrt(v)));
+    for (k = 0, 1,
+      my(s0 = if (k, q - sr, sr), t1 = t0 + O(q^PR), s1 = sqrt(Fpol(t1)));
+      if (valuation(s1 - s0, q) < 1, s1 = -s1);
+      my(c0 = FF(ph1(t1, s1), ph2(t1, s1)));
+      my(tt = t1 + q*'z + O('z^PR), ss = sqrt(Fpol(tt)));
+      if (valuation(polcoef(ss, 0) - s1, q) < PR - 2, ss = -ss);
+      my(ser = c0 + intformal(-(al/m) * (l2*(tt - m) - l1*(tt + m)) / ss * q, 'z));
+      my(known = (t0 == 0 && (s0 == 3 || s0 == q - 3)) || (t0 == 1 && (s0 == 11 % q || s0 == (q - 11) % q)));
+      my(N = strass(ser));
+      listput(res, [t0, s0, known, N]);
+      if (N != known, bad++)));
+  for (k = 0, 1,
+    my(sg = if (k, -1, 1), P1 = [0, sg*12*m^2/al], P2 = [0, sg*20*m^2/al]);
+    my(c0 = FF(P1, P2));
+    my(tau = q*'z + O('z^PR), S = sg*sqrt(16 + 96*tau^3 + 9*tau^6));
+    my(ser = c0 + intformal((al/m) * (l2*(1 - m*tau) - l1*(1 + m*tau)) / S * q, 'z));
+    my(N = strass(ser));
+    listput(res, ["inf", sg, 1, N, valuation(c0, q)]);
+    if (N != 1, bad++));
+  [bad, Vec(res)]
+};
+
+### chab4.gp
+\\ per-disk Chabauty counts; setup(q) from chab3.gp must be called first
+diskN(t0, s0) = {
+  my(t1 = t0 + O(q^PR), s1 = sqrt(Fpol(t1)));
+  if (valuation(s1 - s0, q) < 1, s1 = -s1);
+  my(c0 = FF(ph1(t1, s1), ph2(t1, s1)));
+  my(tt = t1 + q*'z + O('z^PR), ss = sqrt(Fpol(tt)));
+  if (valuation(polcoef(ss, 0) - s1, q) < PR - 2, ss = -ss);
+  my(ser = c0 + intformal(-(al/m) * (l2*(tt - m) - l1*(tt + m)) / ss * q, 'z));
+  [strass(ser), valuation(c0, q)]
+};
+infN(sg) = {
+  my(P1 = [0, sg*12*m^2/al], P2 = [0, sg*20*m^2/al]);
+  my(c0 = FF(P1, P2));
+  my(tau = q*'z + O('z^PR), S = sg*sqrt(16 + 96*tau^3 + 9*tau^6));
+  my(ser = c0 + intformal((al/m) * (l2*(1 - m*tau) - l1*(1 + m*tau)) / S * q, 'z));
+  [strass(ser), valuation(c0, q)]
+};
+
+### runchab.py
+import cypari2, sys, time
+p = cypari2.Pari(); p.allocatemem(6*10**8)
+p('read("chab3.gp")'); p('read("chab4.gp")')
+for q in [int(a) for a in sys.argv[1:]]:
+    t = time.time()
+    if not int(p(f"setup({q})")): print(q, "no cube root of 6", flush=True); continue
+    if any(int(p(f"Mod(Fpol({t0}),{q})==0")) for t0 in range(q)): print(q, "Weierstrass point mod q", flush=True); continue
+    bad = []; total = 0
+    for t0 in range(q):
+        v = p(f"Mod(Fpol({t0}),{q})")
+        if not int(p.issquare(v)): continue
+        sr = int(p.lift(p.sqrt(v)))
+        for s0 in (sr, q - sr):
+            known = (t0 == 0 and s0 in (3 % q, (q - 3) % q)) or (t0 == 1 and s0 in (11 % q, (q - 11) % q))
+            N, v0 = p(f"diskN({t0}, {s0})")
+            total += 1
+            if int(N) != int(known): bad.append((t0, s0, int(known), int(N), str(v0)))
+    for sg in (1, -1):
+        N, v0 = p(f"infN({sg})")
+        total += 1
+        if int(N) != 1: bad.append(("inf", sg, 1, int(N), str(v0)))
+    print(q, "disks", total, "wrong counts", len(bad), bad[:6], "time", round(time.time() - t), flush=True)
+
+### sieve.gp
+\\ Mordell-Weil sieve for C: s^2 = 16t^6 + 96t^3 + 9 through phi1: C -> E (over K = Q(cbrt 6)).
+\\ For P in C(Q): phi1(P) = j*R + tau*T3 with j in Z_(L) (L = primes prime to the index n of R),
+\\ tau in Z/3.  Reduction at every prime pr of K above q must match phibar(Pbar) for ONE Pbar in C(F_q).
+K = nfinit(y^3 - 6);
+Ew = [0,9,0,-36,36];
+mK = Mod(y/2, K.pol);
+R = lift([6*mK/(1+mK)^2, 3*11/(2*(1+mK)^3)]);
+Fq(t) = 16*t^6 + 96*t^3 + 9;
+
+prdata(pr) = {
+  my(modP = nfmodprinit(K, pr), g = nfmodpr(K, y, modP), one = g^0);
+  my(E = ellinit(Ew, g));
+  my(Rb = if (nfeltval(K, R[1], pr) < 0, [0], [nfmodpr(K, R[1], modP), nfmodpr(K, R[2], modP)]));
+  my(Tb = [0*one, 6*one], mb = nfmodpr(K, y/2, modP));
+  [E, Rb, Tb, mb, one, ellorder(E, Rb)]
+};
+\\ phi1 reduced at pr, at an affine point (t,s) of C(F_q) or at infinity (t = "inf", s = sign)
+phibar(D, t, s) = {
+  my(E = D[1], mb = D[4], one = D[5]);
+  if (type(t) == "t_STR", return([0*one, s*6*one]));
+  my(tt = t*one);
+  if (tt + mb == 0, return([0]));
+  [6*mb*tt/(tt + mb)^2, 3*s*one/(2*(tt + mb)^3)]
+};
+\\ points of C(F_q): [t, s] with t, s integers mod q, plus ["inf", +-1]
+cpoints(q) = {
+  my(L = List());
+  for (t = 0, q - 1,
+    my(v = Mod(Fq(t), q));
+    if (v == 0, listput(L, [t, 0]); next);
+    if (issquare(v), my(r = lift(sqrt(v))); listput(L, [t, r]); listput(L, [t, q - r])));
+  listput(L, ["inf", 1]); listput(L, ["inf", -1]);
+  Vec(L)
+};
+\\ discrete log of W in <Rb> (or -1)
+dlog(D, W) = {
+  my(E = D[1], Rb = D[2], o = D[6]);
+  if (o == 1, return(if (W == [0], 0, -1)));
+  my(j = elllog(E, W, Rb, o));
+  if (ellmul(E, Rb, j) == W, j, -1)
+};
+\\ allowed set at q: list of [j mod N, tau, Pbar], N = lcm of orders of Rbar over pr | q
+allowed(q, filt) = {
+  my(PR = idealprimedec(K, q), DS = vector(#PR, i, prdata(PR[i])));
+  my(N = lcm(vector(#DS, i, DS[i][6])), A = List());
+  foreach (cpoints(q), P,
+    if (!filt(P), next);
+    for (tau = 0, 2,
+      my(c = Mod(0, 1), ok = 1);
+      for (i = 1, #DS,
+        my(D = DS[i], W = elladd(D[1], phibar(D, P[1], P[2]), ellmul(D[1], D[3], -tau)));
+        my(j = dlog(D, W));
+        if (j < 0, ok = 0; break);
+        my(cj = Mod(j, D[6]));
+        if (lift(c - cj) % gcd(c.mod, cj.mod) != 0 && c.mod > 1, ok = 0; break);
+        c = if (c.mod == 1, cj, chinese(c, cj)));
+      if (ok, listput(A, [lift(c), c.mod, tau, P]))));
+  [N, Vec(A), apply(D -> D[6], DS), apply(pr -> pr.f, PR)]
+};
+\\ combine a set S = [M, list of [j mod M, tau]] with allowed data at q
+combine(S, Aq) = {
+  my(M = S[1], N = Aq[1], M2 = lcm(M, N), out = Map());
+  foreach (S[2], s,
+    foreach (Aq[2], a,
+      if (a[3] != s[2], next);
+      my(g = gcd(M, a[2]));
+      if ((s[1] - a[1]) % g != 0, next);
+      my(c = chinese(Mod(s[1], M), Mod(a[1], a[2])));
+      \\ lift to modulus M2 (a[2] divides N; c.mod = lcm(M, a[2]) may be < M2)
+      forstep (k = lift(c), M2 - 1, c.mod, mapput(out, [k, s[2]], 1))));
+  [M2, Vec(apply(v -> v, Vec(Mat(out)[, 1])))]
+};
+
+### sieve7.gp
+read("sieve.gp");
+{
+my(PR = idealprimedec(K, 7), DS = vector(#PR, i, prdata(PR[i])));
+my(E7 = ellinit(Ew, 7));
+print("#E(F_7) = ", ellcard(E7), "  group ", ellgroup(E7));
+for (i = 1, #DS, print("pr", i, ": m mod pr = ", DS[i][4], "  Rbar = ", DS[i][2], " (order ", DS[i][6], ")  T3bar = ", DS[i][3]));
+foreach (cpoints(7), P,
+  my(imgs = vector(#DS, i, phibar(DS[i], P[1], P[2])));
+  my(sub = vector(#DS, i, my(D = DS[i]); vector(3, tau, dlog(D, elladd(D[1], imgs[i], ellmul(D[1], D[3], -(tau - 1)))))));
+  print("P=", P, "  images ", imgs, "  dlogs[tau=0,1,2] per pr ", sub));
+}
+
+### sat3.gp
+read("sieve.gp");
+\\ 3-saturation certificate: a good prime pr of K where E(F_pr) has cyclic 3-part of order >= 9 and
+\\ Rbar - eps*T3bar is not in 3 E(F_pr) for eps = 0,1,2.
+in3(E, P, e) = { if (P == [0], return(1)); valuation(ellorder(E, P), 3) < e };
+{
+my(found = 0);
+forprime (q = 7, 2000,
+  if (1620 % q == 0, next);
+  foreach (idealprimedec(K, q), pr,
+    if (pr.f > 2, next);
+    my(D = prdata(pr), E = D[1], G = ellgroup(E), e = valuation(ellcard(E), 3));
+    if (e < 2 || (#G >= 2 && G[2] % 3 == 0), next);
+    my(ok = 1);
+    for (eps = 0, 2, if (in3(E, elladd(E, D[2], ellmul(E, D[3], -eps)), e), ok = 0));
+    if (ok, print("certificate: q=", q, " pr.f=", pr.f, " E(F_pr) = ", G, "  3-part 3^", e, " cyclic; ord(Rbar) = ", D[6]); found++);
+    if (found >= 3, break(2))));
+}
+\\ torsion of E(K): gcd of #E(F_pr) over good primes of K of small norm
+{
+my(g = 0);
+forprime (q = 7, 200, if (1620 % q == 0, next);
+  foreach (idealprimedec(K, q), pr, g = gcd(g, ellcard(prdata(pr)[1]))));
+print("gcd of #E(F_pr) over good pr | q < 200: ", g);
+}
+
+### sieverun.gp
+read("sieve.gp");
+toS(A) = [A[1], vecsort(apply(a -> [a[1], a[3]], A[2]), , 8)];
+run(filt, qs, Mmax) = {
+  my(A7 = allowed(7, filt), S = toS(A7));
+  print("q=7: orders over pr|7 ", A7[3], " residue degrees ", A7[4], "  N=", A7[1], "  |S|=", #S[2], "  S=", if (#S[2] <= 12, S[2], "..."));
+  if (#S[2] == 0, print("no admissible (j, tau) at 7: done"); return(S));
+  foreach (qs, q,
+    my(A = allowed(q, P -> 1));
+    if (lcm(S[1], A[1]) > Mmax, next);
+    S = combine(S, A);
+    print("q=", q, ": orders ", A[3], " f=", A[4], "  M=", S[1], "  |S|=", #S[2], if (#S[2] <= 12, Str("  S=", S[2]), ""));
+    if (#S[2] == 0, break));
+  S
+};
+qs = select(q -> q > 7, primes([8, 400]));
+print("=== sanity: all disks at 7 (known points must survive) ===");
+S1 = run(P -> 1, qs, 10^5);
+print("=== extra disks t = 2, 4 at 7 ===");
+S2 = run(P -> type(P[1]) != "t_STR" && (P[1] == 2 || P[1] == 4), qs, 10^5);

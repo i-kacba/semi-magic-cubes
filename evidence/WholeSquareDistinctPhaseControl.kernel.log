@@ -1,0 +1,19 @@
+9b1e21b0984b350774b5def2a514481d924d8855b0a05e290b518527c75325cc  src/WholeSquareDistinctPhaseControl.lean
+0e7f4bb9c9503b1513cea239ade7f95997ca197be46b5a1fb20f7fbb3fc10d52  src/WholeSquareSplitPhaseLocal.lean
+d7e02c8cdfb6288d9d53b406483b6523b4f2b91c1febe7b4a6f27563cf1d07b8  build/WholeSquareSplitPhaseLocal.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareDistinctPhaseControl
+'OMA.SemiMagicCubes.WholeSquareDistinctPhase.controls_distinct31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDistinctPhase.product_pencil_obstruction31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDistinctPhase.opposite_secant31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+abd95298ed4eb582ae630922bc901da3304392bcda4bc772f7a8229c7f9db204  build/WholeSquareDistinctPhaseControl.olean

@@ -1,0 +1,44 @@
+== CubeRectangle
+'OMA.SemiMagicCubes.six_dvd_mixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.mixed_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.mixed_square_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.product_nine_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.primitive_pair_residue_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RationalGapDenominator
+'OMA.SemiMagicCubes.RationalGapDenominator.root_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.rect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.rational_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.rational_split_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== BoundedGapDenominators
+'OMA.SemiMagicCubes.BoundedGapDenominators.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.BoundedGapDenominators.inert_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.BoundedGapDenominators.split_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.BoundedGapDenominators.two_split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.BoundedGapDenominators.scaled_of_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.BoundedGapDenominators.rational_two_split_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.BoundedGapDenominators.eight_cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightCubeDescent
+'OMA.SemiMagicCubes.EightCubeDescent.e0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.EightCubeDescent.e1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.EightCubeDescent.split_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.EightCubeDescent.no_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.EightCubeDescent.eight_cube_no_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.EightCubeDescent.no_rational_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.EightCubeDescent.eight_cube_no_rational_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.EightCubeDescent.eight_cube_not_fixedGapGrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== done

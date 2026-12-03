@@ -1,0 +1,34 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+0f91d3169a30465ad612a376172f9a038fa35a0f949e084bb6236e691c0d7b0e  src/WholeSquareIntegralSumDescent.lean
+896f50067ced588e6ce4e4531eb176e13e877aafc8b66d0acc8458e76617c10a  src/WholeSquareIntegralSumGrowth.lean
+fd23138415d366245b26aa596a840edb37a3bf1ddf651345ccbce6535deb259b  src/WholeSquareIntegralSumBalance.lean
+
+Checking WholeSquareIntegralSumDescent
+'OMA.SemiMagicCubes.WholeSquareIntegralSumDescent.e_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumDescent.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquareIntegralSumGrowth
+'OMA.SemiMagicCubes.WholeSquareIntegralSumGrowth.abscissae' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquareIntegralSumBalance
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.UnitMask.two_nonunits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.UnitMask.unique_unit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.cubic_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.integral_tie_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.no_rational_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.common_point_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.primitive_triple_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.signed_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.physical_chord_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.two_nonunit_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.normalized_root_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSumBalance.shared_root_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquareIntegralSum
+569024aed3844f162da09322ab6e61f556efd2744cbac3a696c9d81782df96fe  src/WholeSquareIntegralSum.lean
+'OMA.SemiMagicCubes.WholeSquareIntegralSum.second_sum_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSum.grid_sum_ne_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralSum.no_integral_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+Final wrapper exit status: 0

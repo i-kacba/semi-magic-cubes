@@ -1,0 +1,5 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+SeedUnitRows.lean sha256 2310a2e7f788b00d14e14c638360bc495347545ad5c55c888829e5f3d3689249
+'OMA.SemiMagicCubes.SeedUnitRows.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+SeedUnitExample.lean sha256 aacb9fe577ad18eff414ea11eb167936b601cc5d7c1e410e21797205458c3b04
+'OMA.SemiMagicCubes.SeedUnitExample.example_columns' depends on axioms: [propext]

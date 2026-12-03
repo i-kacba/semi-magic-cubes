@@ -1,0 +1,18 @@
+D_beta (section 3) F = 5*u**3 - 33*u**2*v + 18*u*v**2 + 5*v**3 - 5*x**3
+  start c=-2: root=(-2, -12, -2) on_curve=True tangent_at_O=False
+  start c=10: root=(10, -10, -4) on_curve=True tangent_at_O=False
+  start c=17: root=(17, -16, -15) on_curve=True tangent_at_O=True
+  det(O, P-2, P10) = 0
+  det(O, P-2, P17) = 84
+  det(O, P10, P17) = 168
+type-a class 1 F = 5*u**3 + 18*u**2*v - 33*u*v**2 + 5*v**3 - 5*x**3
+  start c=-20: root=(-20, -20, -12) on_curve=True tangent_at_O=False
+  start c=-34: root=(-34, -32, -2) on_curve=True tangent_at_O=False
+  start c=4: root=(4, -24, -20) on_curve=True tangent_at_O=False
+  det(O, P-34, P-20) = -24
+  det(O, P-34, P4) = -96
+  det(O, P-20, P4) = -336
+type-a class 2 F = 255*u**3 - 608*u**2*v - 157*u*v**2 + 255*v**3 - 255*x**3
+  start c=76: root=None on_curve=False tangent_at_O=False
+  start c=-44: root=None on_curve=False tangent_at_O=False
+  start c=34: root=None on_curve=False tangent_at_O=False

@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Commands (from .oma/formal-conjectures, $out holding SeedUnitRows.olean): lake env lean -R ../semi-magic-cubes -o $out/<module>.olean ../semi-magic-cubes/<module>.lean for SavedSeedCompletionData, then SavedSeedCompletion
+seeds-20000.txt sha256 2f34e17e4ff4957a1ab66b9006d343a5d0143ec027a525f814a6731ffa0805d9
+saved_seed_completion.py sha256 ff48a1b5af53e971b263ce8e5e9762af288d3175b49f695df6cc02214a04b70e
+SeedUnitRows.lean sha256 2310a2e7f788b00d14e14c638360bc495347545ad5c55c888829e5f3d3689249
+SavedSeedCompletionData.lean sha256 03411a294f81d3769853d8de22673afd0bca26e94ab61af3aaa28e15b5ff0e49
+SavedSeedCompletion.lean sha256 e16509dcc29421611a8e6c973f4e757490717e0c7f2152548d71e9eb667da6ca
+Generator (regenerated output identical to SavedSeedCompletionData.lean): pairs=6355 chunks=32 primes=564 divisors=335064 cross_gcds_equal=6
+SavedSeedCompletionData: exit 0, wall 48s, peak RSS kB 702160
+SavedSeedCompletion: exit 0, wall 2038s, peak RSS kB 3622008
+Kernel computation: decide +kernel on ok0 .. ok31 (200 pairs each, last 155), rows_length, primeList_trial, dvd_F_check; no native_decide, no sorry. Compiler output follows (no warnings):
+'OMA.SemiMagicCubes.SavedSeedCompletion.two_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SavedSeedCompletion.not_pairwise_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SavedSeedCompletion.not_pairwise_coprime_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

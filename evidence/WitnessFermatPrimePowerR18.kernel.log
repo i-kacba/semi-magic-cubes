@@ -1,0 +1,11 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Checking WitnessFermatPrimePower
+'OMA.WitnessFermatCycle.loss_increasing' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.signed_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.signed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.signed_root_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.no_signed_anchor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.lift_equal_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.local_signed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.anchored_split_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+6579df7a70e0aac49d424d641cf1b76f9aeb309c2d9430fe08d609d8d90c4fe7  src/WholeSquareRootPairSieveNormBudget.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRootPairSieveNormBudget
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.axis_norm_step_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.axis_norm_divisor_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.axis_norm_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.joint_norm_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_part_dvd_joint_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_part_norm_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6579df7a70e0aac49d424d641cf1b76f9aeb309c2d9430fe08d609d8d90c4fe7  src/WholeSquareRootPairSieveNormBudget.lean
+cf3fa69355a4420ef70c134303a5a36ea4048b424f008ae4719d4a8cbe87b9f7  build/WholeSquareRootPairSieveNormBudget.olean

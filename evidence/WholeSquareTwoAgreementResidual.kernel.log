@@ -1,0 +1,19 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+f2845418840146876d91239a3538cc24c3b4e096eac2e2943abcc92da68de11a  src/WholeSquareTwoAgreementResidual.lean
+Checking WholeSquareTwoAgreementResidual
+'OMA.SemiMagicCubes.WholeSquareTwoAgreementResidual.delta_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoAgreementResidual.gap_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoAgreementResidual.selected_prime_absent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoAgreementResidual.gap_of_linear_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoAgreementResidual.finite_of_linear_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

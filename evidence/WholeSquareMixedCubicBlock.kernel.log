@@ -1,0 +1,36 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareMixedCubicBlockRatios
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockRatios.marks_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockRatios.ratio_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockRatios.signed_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockRatios.mixed_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockRatios.noncube_of_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMixedCubicBlock
+'_private.WholeSquareMixedCubicBlock.0.OMA.SemiMagicCubes.WholeSquareMixedCubicBlock.fixed_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlock.two_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlock.finite_ratio_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlock.finite_fixed_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlock.finite_five_mixed_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoRectangleLines.finite_two_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8fdfe9497708e926b1cb524838a9ca6bc8e2ea866a9cde87d251e5f46b51942b  src/WholeSquareMixedCubicBlockRatios.lean
+406d9346791ae18bd0bfd8286cb1ea354c5940f265c6707f544e640c73f65810  src/WholeSquareMixedCubicBlock.lean

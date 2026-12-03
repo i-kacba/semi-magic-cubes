@@ -1,0 +1,44 @@
+Local source SHA-256 bf9a2cac7ee2c9d1d110b1014f06ae12b7ab8040570cb7923e8de2a043e2b079
+1796216368
+{"beat": 1796216303, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+bf9a2cac7ee2c9d1d110b1014f06ae12b7ab8040570cb7923e8de2a043e2b079  src/WholeSquareRarityCuspCount.lean
+6622562a12cc8d28d6b59f31e534810f9094a4746f072b834721cadd47421c62  src/WholeSquareRarityCusp.lean
+Checking WholeSquareRarityCuspCount
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.exact_minimum_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.inert_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.first_row_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRarityCuspCount.0.OMA.SemiMagicCubes.WholeSquareRarityCuspCount.exact_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRarityCuspCount.0.OMA.SemiMagicCubes.WholeSquareRarityCuspCount.outer_of_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRarityCuspCount.0.OMA.SemiMagicCubes.WholeSquareRarityCuspCount.row_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.heightSteps_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.dyadic_power_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.step_resultant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.content_dvd_stepProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.content_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.six_root_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspCount.cusp_axes_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+bf9a2cac7ee2c9d1d110b1014f06ae12b7ab8040570cb7923e8de2a043e2b079  src/WholeSquareRarityCuspCount.lean
+Exact local source matched before and after the forced build

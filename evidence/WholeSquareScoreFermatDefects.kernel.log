@@ -1,0 +1,29 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+bee78ea2fc9a8d173aa5721689526da78a1d276f3cee7ad2ef65eaa434c1d18b  src/WholeSquareScoreFermatDefects.lean
+Checking WholeSquareScoreFermatDefects
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.physical_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.physical_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.complement_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.defect_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.mixed_defect_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.incident_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.mixed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.mixed_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFermatDefects.defect_product_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

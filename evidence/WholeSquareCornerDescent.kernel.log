@@ -1,0 +1,57 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+7eaa467549076aa6e84d6b9a2e4bde9b576b64d52c0cc9d570905e46f93fef69  src/WholeSquareCornerDescent.lean
+aa60712e25c18c2c1b419582917f539fe3bdde11d7b3c8496f3a2ed9c03a8706  src/WholeSquareCornerDescentControl.lean
+a3e95d36f8671c5cb8d96ca39b830b6d087bd95305b77122dd3ea6c8419789bb  src/WholeSquareCornerDescentGrid.lean
+caa13d14ed0a2e32c5df3a112183af7a6ac07bc512a99c79a699145abe864b0d  src/WholeSquareCornerDescentPairs.lean
+6b88f6642c4fcd8db1f34afc41d76a236fef0e2c74a26a715630bd7f685332a9  src/WholeSquareCornerDescentProduct.lean
+Checking WholeSquareCornerDescent
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.four_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.reduced_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.reduced_pos' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.adjacent_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.unchanged_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.strict_height_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCornerDescentGrid
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.full_rect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.integral_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.closure_rectangle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.unchanged_transversal' depends on axioms: [propext, Quot.sound]
+Checking WholeSquareCornerDescentProduct
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.product_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.row_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.triple_cube_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.triple_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareCornerDescentPairs
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.row_pair_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.overlap_cube_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.corner_pairs_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.all_pairs_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareCornerDescentControl
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.eight_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.eight_face_disagrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.local_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.local_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.local_value_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.comparable_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.local_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerDescent.varying_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,71 @@
+Each module compiled at the recorded source hash.
+Audited declarations: 21
+
+6f6dd0ccc85c71ccdd57a8a775f778502c145f8e45ed5bcbe8dca865c6744884  src/WholeSquarePellAdaptiveSpreads.lean
+b49e125738360bf9aa38f7a054a97ce43188502707ac1888c6bbadfe74a1ba31  src/WholeSquarePellAdaptiveSpreadsGate.lean
+bf5818121663854289b35b2217a0905bdc855040d7d0bc8a39ecd663976950ca  src/WholeSquarePellAdaptiveSpreadsShallow.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquarePellAdaptiveSpreads
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.content_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.content_dvd_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.normalized_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.joint_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.normalized_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.normalized_spread_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.height_after_primitive_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePellAdaptiveSpreadsGate
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.reduced_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.square_pair_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.gate_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.failed_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.curvature_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.two_outer_failures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.corner_minor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.outer_minor_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.ninth_minor_change' depends on axioms: [propext, Quot.sound]
+Checking WholeSquarePellAdaptiveSpreadsShallow
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.outer_gate_cross_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.both_outer_gates_shallow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.shallow_normalized_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellAdaptiveSpreads.two_gate_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

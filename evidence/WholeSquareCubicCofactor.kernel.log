@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+eb0e20fbdf2728143cc7788e6fd61e3eaec67efb7a7b60dd71cb89b25c3fea2b  src/WholeSquareCubicCofactor.lean
+Checking WholeSquareCubicCofactor
+'OMA.SemiMagicCubes.WholeSquareAspectSteps.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAspectSteps.aspect_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAspectResidual.aspect_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCofactor.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCofactor.height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCofactor.height_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCofactor.finite_of_cubic_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

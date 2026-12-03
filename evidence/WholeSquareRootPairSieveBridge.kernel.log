@@ -1,0 +1,21 @@
+94859f9522cc7b99f27e2b1d3d1a11641d97c4b9aa1b9531b9ac54b1ec10a783  src/WholeSquareRootPairSieveBridge.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRootPairSieveBridge
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_small_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.largePart_prime_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.large_part_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.small_part_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+94859f9522cc7b99f27e2b1d3d1a11641d97c4b9aa1b9531b9ac54b1ec10a783  src/WholeSquareRootPairSieveBridge.lean
+2287efb928966c5fbe84577e8721c74a1813186270597f6efdcca806d004f8a8  build/WholeSquareRootPairSieveBridge.olean

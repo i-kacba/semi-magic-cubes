@@ -1,0 +1,41 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+06ac8a17e8a815f4678cd71eb5b00a05df1094bca9d2f8661ce950b63144388a  WitnessOuterTwistPoints.py
+3d7afc14369d8389da6942254bc7b8ff0145f24d0b7fbabf7ca1ce1ff1ab07aa  WitnessOuterTwistCosets.py
+80a3e502a56ac1be71e174df087caea48193ebcec19165b17f9dd687652ead32  WitnessOuterTwistHalves.py
+520af636482a6d50e1472cc1ae3307225bbe6390c3434fe95ce530556c201a6a  WitnessOuterTwistLattice.py
+c2751b6410afce520794466e5de1f1746d74fee846c80762e1e7671106878a6b  WitnessOuterTwistLattice.lean
+ba254faa68c5ca3b1f2d3550c130df6636c377fe3ad2fb5b8e1091df9b74a2a5  WitnessOuterTwistOddCoset.lean
+caa9316d7dbdc28a7d27a3779e17b9b0f0d4ada39e95cbe827895afbb4f2a231  WitnessTranslatedHalfSecants.py
+de27057c745f7f8803d05f16d060473482fe1ad528378c3f27a1af0754301b29  witness_fixed_sum.eight_cube.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessOuterTwistLattice
+'OMA.WitnessOuterTwistLattice.common_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistLattice.halved_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistLattice.donors_in_common_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistLattice.donor_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistLattice.donor_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistLattice.tested_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessOuterTwistLattice.lattice_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistLattice.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistLattice.cross_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessOuterTwistOddCoset
+'OMA.WitnessOuterTwistOddCoset.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistOddCoset.word_in_halved_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistOddCoset.excludes_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistOddCoset.completion_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOuterTwistOddCoset.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+0905f21a56f0c5c731c08dab9734dc8ec0a8d62a547e0f056957d0eb0ca38678  WitnessMovingBandCollisions.scan.jsonl
+8a01c5615acdcad91fde76ac13a1e772e1a2291d2e9442317b41b7aa27867e3a  WitnessSynchronizedBandShift.scan.jsonl
+85dec39557c004dfa45e682726a68f157dbfaab33e5ea4837575d1fd951f4af1  WitnessShiftGenusTwoContacts.scan.jsonl
+6ea338b2a4285a965e6a7a183e511dcc8375539649332276c38c9219ae96acb4  WitnessOuterTwistPoints.scan.jsonl
+a154ee52dd83b369acb883af9f1dc107b146eeed042c9d6a57a8033c1793582a  WitnessOuterTwistCosets.scan.jsonl
+3c803111bd61e3a7c857247fdcd7d8a829e011163a053a0a3ccefecdf8239454  WitnessOuterTwistHalves.scan.jsonl
+62c13da87fe6b2342860fac22c0ed9effc9426c690b2a8a69ed43197554cb5f2  WitnessOuterTwistLattice.scan.jsonl
+
+

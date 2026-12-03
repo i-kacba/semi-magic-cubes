@@ -1,0 +1,3 @@
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Exact.exact_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Exact.exact_class0' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0 seconds=16

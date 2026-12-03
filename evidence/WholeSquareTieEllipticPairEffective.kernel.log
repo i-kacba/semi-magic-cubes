@@ -1,0 +1,39 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+49c8ef2ec107375a25e68d88c2a58fa196018db91b2526d39875bc4b134f6217  src/WholeSquareTieEllipticPairEffective.lean
+6e766eeee6d4ec2aec7e4c16e06774f0e2c5ec36a635b66b78ab7b96a019b8ff  src/WholeSquareTieEllipticPair.lean
+d4950b8d1a82d7f7204eba4033da6de69c972fdce90ab7d538f4a6c5a0650b87  src/WholeSquareSixShiftClassification.lean
+Checking WholeSquareTieEllipticPairEffective
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.sum_equation_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.product_equation_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.sum_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.product_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.index_surface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.finite_mark_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.plane_finite_from_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.surface_boundary' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.boundary_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.height_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairEffective.indices_of_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

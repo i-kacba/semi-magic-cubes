@@ -1,0 +1,47 @@
+{"beat": 1796218826, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+25bb77eafc7fc51d150a54c03492b0c0cdbe33c4ac4244c6b3a6831a2b7ca4be  src/WholeSquareRarityDilation.lean
+Checking WholeSquareRarityDilation
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.dilation_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.shifted_cube_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.nonrational_phase_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.product_collision_param' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.prime_zero_residue' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.prime_product_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.diagonal_of_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.coherent_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.coherent_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.coherent_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.coherent_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.normalized_row_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.rational_error_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.approximant_integer_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.half_integer_rounding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.arc_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityDilation.half_integer_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

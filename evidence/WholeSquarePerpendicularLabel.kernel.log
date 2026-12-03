@@ -1,0 +1,48 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Module produced its .olean. The grouped invocation continued to the independent height module.
+
+SHA-256 of checked sources (local and remote match)
+8c36646d1e76454358818fad1b546493d3e560d6b19b89ebb0eefb717cdfe54a  src/WholeSquarePerpendicularLabel.lean
+e17ace4794f1a24fa33b6390019b26842ed6b0fc00114a1827372511b5d1e27e  src/WholeSquareLineDifference.lean
+919c58a637773a746941f070e989b32e34e1ff4be2148cffdf0255720384037c  src/CubeRectangle.lean
+
+Kernel output
+Checking WholeSquarePerpendicularLabel
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.chord_endpoints' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.coordinates_from_vieta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.raw_label_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.paired_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.recover_antisymmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.normalized_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.nondegenerate_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.ratioPolynomial_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.ratioPolynomial_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.compatible_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.affine_difference_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.actual_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

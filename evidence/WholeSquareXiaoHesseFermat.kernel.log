@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+e65cd5073f6198f7e10b7dab411773f92d2adbb8c0b7616c244fd38e11f1e94c  src/WholeSquareXiaoHesseFermat.lean
+Checking WholeSquareXiaoHesseFermat
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseFermat.small_support_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseFermat.coupled_fermat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseFermat.large_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseFermat.scales_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseFermat.scale_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseFermat.coordinate_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseFermat.distinct_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

@@ -1,0 +1,6 @@
+da8bca45dc24a80e42a928dbe9cd6ef59ebe83c035f1ca09b12a2613b0f36edc  src/WholeSquareArrangementConics.scan.py
+c32c12b6a6e63b7211f9eb61acd805625828b43556ed502b73546bf6f9ec6889  src/WholeSquareArrangementConicsData.lean
+minimal masks [1, 3, 7, 10, 14, 27, 63, 78, 84, 118]
+triples with a minimal mask 1926
+nonempty proper zero masks: 126
+eligible triples, row conflict, two-row conflict, survivors: [7539, 7229, 310, 0]

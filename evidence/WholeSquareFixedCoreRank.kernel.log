@@ -1,0 +1,27 @@
+{"beat": 1796203273, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+f7e6fa588ea225b4e3b574fba97f467793700a803033982dfa0e1bdadad9f9c1  src/WholeSquareFixedCoreRank.lean
+Checking WholeSquareFixedCoreRank
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.axial_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.physical_axial_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.isogeny_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.genus_ten_selmer_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.rank_from_support' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.doubling_zero_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.unit_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.opposite_branch_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.collision_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.four_rank_floor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.torsion_collision' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.separated_control_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreRank.separated_control_torsion_bounds' does not depend on any axioms

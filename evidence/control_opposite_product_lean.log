@@ -1,0 +1,170 @@
+== Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+== sequential lean -R ../semi-magic-cubes -o (from .oma/formal-conjectures via lake env), fresh olean dir, 2026-12-01T00:53Z
+== sources (sha256):
+   63c99e0e3cdb3f44  ResearchClaims.lean
+   86bf6557aa4bbb62  RectangleQuotient.lean
+   eea734e2e143ee34  ShapeTranslate.lean
+   cee525fe86359c0e  FourRectangles.lean
+   e882af99f04e3aa2  WitnessSearch.lean
+   36afe9fbc22fe9ec  CommonBaseProducts.lean
+   e314e0be91165e35  ControlGlobalObstruction.lean
+   0100b059fffec97e  ControlOppositeProduct.lean
+   a268c86278c79f48  ControlOppositeProductLocal.lean
+== ResearchClaims
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_missing_cell' depends on axioms: [propext, Quot.sound]
+exit=0 (13s)
+== RectangleQuotient
+'OMA.SemiMagicCubes.RectangleQuotient.from_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.rectangle_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.rectangle_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.grid_ratio_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.eight_ratio_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (131s)
+== ShapeTranslate
+'OMA.SemiMagicCubes.ShapeTranslate.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.abscissa_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.marked_abscissa_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.rectangle_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.base_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.base_of_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.recover_grid_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.first_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.first_last_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_points_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_points_do_not_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.first_points_do_not_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (215s)
+== FourRectangles
+'OMA.SemiMagicCubes.FourRectangles.point_at_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourRectangles.eight_points_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourRectangles.diagonal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourRectangles.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourRectangles.realizable_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (232s)
+== WitnessSearch
+'OMA.WitnessSearch.rectangle_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.eq_rectGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.weierstrass_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.pair_of_weierstrass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.trivial_not_injective' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessSearch.sieve_step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.sieve_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.cert_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.cert_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.cert_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.cert_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.control_trivial_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.dependent_marked_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.official_of_nat_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.official_of_rat_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.euler_identity' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessSearch.fS_eight_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.checkBox_20' depends on axioms: [propext]
+'OMA.WitnessSearch.checkInterval_200' depends on axioms: [propext]
+'OMA.WitnessSearch.certified_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_no_cube_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_no_cube_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_case_19_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSearch.fS_witness_proves_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (319s)
+== CommonBaseProducts
+'OMA.SemiMagicCubes.CommonBaseDenominator.triple_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CommonBaseDenominator.shape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CommonBaseDenominator.small_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (76s)
+== ControlGlobalObstruction
+'OMA.SemiMagicCubes.ControlGlobalObstruction.four_cubes_iff_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.signed_rectangle_forces_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.signed_scale_zero_of_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.norm_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.diagonal_mod_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.forced_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.point_of_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.corner_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.point_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.rectangle_forces_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.pattern_forces_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.grid_excludes_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.control_forces_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.excluded_of_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlGlobalObstruction.reduction_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 (78s)
+== ControlOppositeProduct
+'OMA.SemiMagicCubes.ControlOppositeProduct.f_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.val_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.divisible_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.eq_zero_of_weak2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.weak2_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.no_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProduct.four_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (33s)
+== ControlOppositeProductLocal
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.residue_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.exists_cube_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.local_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.not_inClass_47' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.not_inClass_53' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.two_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.not_inClass_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.descentTrivial_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.no_point_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.excluded_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.grid_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ControlOppositeProductLocal.four_cubes_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 (85s)
+== done 2026-12-01T01:13Z
+rc=0

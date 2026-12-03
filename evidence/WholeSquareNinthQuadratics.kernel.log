@@ -1,0 +1,73 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+16b38e5065622ccd1aae9df7286b3db0b973b3ecad6390c720813e4c491532a6  src/WholeSquareNinthQuadratics.lean
+Checking WholeSquareNinthQuadratics
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.elliptic_perimeter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.ordered_perimeter_resultants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.local11_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.cubic_resultant_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.centered_square_defect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.centered_physical_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.ordered_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.positive_secant_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.approximation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.cofactor_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.four_cofactor_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.secondary_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.secant_content_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.secondary_denominator_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.monic_cofactor_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.monic_no_full_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.full_monic_no_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.completion_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.full_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.shared_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.quotient_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.divide_common_cubic' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.discriminant_defect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.four_physical_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.prescribed_square_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.resultant_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.secant_from_defect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.secant_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.two_resultants_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.secant_elimination' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.linear_cofactor' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.cubic_cofactor_specialization' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.cubic_cofactor_at_zero' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareNinthQuadratics.local_no_derivative_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

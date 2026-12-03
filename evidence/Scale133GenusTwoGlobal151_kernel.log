@@ -1,0 +1,101 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+109a33bf26e270f9a9b60325e9ec9a4ab6660ad1676ce29cd03c68da7732c3c4  Scale133GenusTwoGlobal151Local.lean
+be84fe382a31467aac869fdb8985bf4991b81e6220f8e17a6fb15e1e66c2adff  Scale133GenusTwoGlobal151Places.lean
+5ca2777d60529e1933c29cdd8eb160e96a296e23c86d474d21b8fe910f3e14a9  Scale133GenusTwoGlobal151Descent.lean
+e7e060098ea4ac89f5a9e7b496dbbc0078e6104fbff682f18c1f5ce80d299076  Scale133GenusTwoGlobal151Three.lean
+84880ec81ad0485c0c3d9b9160b9c63fd9a227cf4dd1211ea1c6eaf33b50df18  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobal151Local.olean
+613a240c66cb5c65ccc75dcb24d4da08037235edd3b10bd23392d71ded4ad267  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobal151Places.olean
+36c023ddf23588bd5a135bb999c9b1b07f188ceecf78888ce705542d6603b74f  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobal151Descent.olean
+955215b5a5de8664115f8e40d42f35e455783b6f5baac1b7ba662889cbf91260  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobal151Three.olean
+
+Command run sequentially from .oma/semi-magic-cubes, substituting each module name for MODULE.
+Imports use the checked objects recorded in Scale133GenusTwoGlobal_kernel.log and its dependencies.
+
+set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+python - MODULE <<'WATCH'
+import json,os,signal,subprocess,sys,time
+from pathlib import Path
+name=sys.argv[1]; root=Path('../semi-magic-cubes'); flags=(root/'../beat.json',root/'lease-beat.json')
+def stopped(): return not all(json.loads(p.read_text()).get('ok') for p in flags) or any(p.exists() for p in [root/'STOP',root/'../STOP'])
+if stopped(): raise SystemExit('STOP')
+cmd=['nice','-n','15','lean','-j','1','-M','8192','-s','65536','-R',str(root),'-o','/tmp/oma-supported-shapes.Jr4ljYyk/'+name+'.olean',str(root/(name+'.lean'))]
+p=subprocess.Popen(cmd,start_new_session=True); start=time.monotonic(); peak=0
+try:
+ while p.poll() is None:
+  stats={l.split(':')[0]:int(l.split()[1]) for l in Path('/proc/'+str(p.pid)+'/status').read_text().splitlines() if l.startswith(('VmRSS:','VmSwap:'))}
+  peak=max(peak,sum(stats.values()))
+  if stopped(): raise RuntimeError('STOP')
+  if sum(stats.values())>7100*1024: raise RuntimeError('RSS + swap exceeded 7100 MiB')
+  if time.monotonic()-start>1200: raise RuntimeError('time limit 1200s')
+  time.sleep(1)
+ print('exit',p.returncode,'seconds',round(time.monotonic()-start,1),'peak RSS+swap MiB',peak//1024,flush=True)
+ sys.exit(p.returncode)
+finally:
+ if p.poll() is None: os.killpg(p.pid,signal.SIGTERM); p.wait()
+WATCH
+LEAN
+
+Scale133GenusTwoGlobal151Local
+'OMA.SemiMagicCubes.Scale133Global.At151.k_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.k_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.k_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.k_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.hensel_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.small_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.small_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.square_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.simple_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.local_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 6840
+
+Scale133GenusTwoGlobal151Places
+'OMA.SemiMagicCubes.Scale133Global.At151.unit_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.disc_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.division_root_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.residue_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.cube_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.maps_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.embeddings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.mapped_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.all_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 10.0 peak RSS+swap MiB 6834
+
+Scale133GenusTwoGlobal151Descent
+'OMA.SemiMagicCubes.Scale133Global.At151.translate_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.translate_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.two_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.restriction_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.delta_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.soluble_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.upper_of_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.c_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.rhs_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_insoluble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.excluded_quadrics' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 13.0 peak RSS+swap MiB 6858
+
+Scale133GenusTwoGlobal151Three
+'OMA.SemiMagicCubes.Scale133Global.At151.tau_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.tau_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.tauInt_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.residue_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.residue_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.digits_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.residue_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.place_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At151.passes_iff_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 6854

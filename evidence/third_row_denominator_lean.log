@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ThirdRowDenominator.lean sha256 a1ff9f484fbeb95128b5166f29e3c0bd2cf720bf4d56e93fe59d95320bf54518
+'OMA.SemiMagicCubes.ThirdRowDenominator.root_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowDenominator.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowDenominator.split_prime_of_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThirdRowSmallDenominator.lean sha256 bd00438f0caa24675f8ce616a592db6ce38e27d6b7426734babf232291dc945b
+'OMA.SemiMagicCubes.ThirdRowDenominator.small_root_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowDenominator.small_base_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeRootPrimePower.lean sha256 bac1b4e9b90698cdec9a89e98fde30647cb009a0ac07111eec78b1139e01977c
+'OMA.SemiMagicCubes.ThreeRootPrimePower.difference_or_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThreeRootPrimePower.power_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThirdRowPrimePower.lean sha256 353e88fde6827d683817ac9f78254f9b93e46a6fd26fbf24b7792c6c1478d444
+'OMA.SemiMagicCubes.ThirdRowDenominator.third_denominator_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowDenominator.row_prime_power_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowDenominator.prime_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowDenominator.no_prime_power_of_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

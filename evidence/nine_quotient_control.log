@@ -1,0 +1,79 @@
+# controls
+kacperA cells [0, 3, 231, 60, 63, 291, 130, 133, 361] distinct True AP-free True
+  face m/n=20/1 on_curve=True rank=[1, 1] x(2P)=-384357/3481
+  face m/n=5/19 on_curve=True rank=[1, 1] x(2P)=771787467/310249
+  face m/n=20/77 on_curve=True rank=[2, 2] x(2P)=5071254147/292681
+  face m/n=70/3 on_curve=True rank=[1, 1] x(2P)=-3002813/3481
+  face m/n=35/114 on_curve=True rank=[2, 2] x(2P)=31688409/841
+  face m/n=10/33 on_curve=True rank=[2, 2] x(2P)=1718035/529
+  face m/n=130/3 on_curve=True rank=[2, 2] x(2P)=-13877/49
+  face m/n=65/114 on_curve=True rank=[2, 2] x(2P)=31451831882953/916030756
+  face m/n=130/231 on_curve=True rank=[3, 3] x(2P)=13175587363/78961
+  reciprocal m/n=1/20 rank=[1, 1] rootno=-1 torsion=3
+  reciprocal m/n=19/5 rank=[0, 0] rootno=1 torsion=3
+  reciprocal m/n=77/20 rank=[1, 1] rootno=-1 torsion=3
+  reciprocal m/n=3/70 rank=[0, 0] rootno=1 torsion=3
+  reciprocal m/n=114/35 rank=[2, 2] rootno=1 torsion=3
+  reciprocal m/n=33/10 rank=[2, 2] rootno=1 torsion=3
+  reciprocal m/n=3/130 rank=[1, 1] rootno=-1 torsion=3
+  reciprocal m/n=114/65 rank=[0, 0] rootno=1 torsion=3
+  reciprocal m/n=231/130 rank=[1, 1] rootno=-1 torsion=3
+kacperB cells [0, 1, 14, 45, 46, 59, 105, 106, 119] distinct True AP-free True
+  face m/n=45/1 on_curve=True rank=[1, 1] x(2P)=-1815/16
+  face m/n=45/13 on_curve=True rank=[1, 1] x(2P)=-21021/25
+  face m/n=45/14 on_curve=True rank=[1, 1] x(2P)=3767817/2809
+  face m/n=60/1 on_curve=True rank=[1, 1] x(2P)=-1156173/2209
+  face m/n=60/13 on_curve=True rank=[1, 1] x(2P)=-17505933/11881
+  face m/n=30/7 on_curve=True rank=[1, 1] x(2P)=795/121
+  face m/n=105/1 on_curve=True rank=[1, 1] x(2P)=-175893/169
+  face m/n=105/13 on_curve=True rank=[2, 2] x(2P)=4882081113363/44262409
+  face m/n=15/2 on_curve=True rank=[1, 1] x(2P)=817788/1849
+  reciprocal m/n=1/45 rank=[0, 0] rootno=1 torsion=3
+  reciprocal m/n=13/45 rank=[1, 1] rootno=-1 torsion=3
+  reciprocal m/n=14/45 rank=[1, 1] rootno=-1 torsion=3
+  reciprocal m/n=1/60 rank=[1, 1] rootno=-1 torsion=3
+  reciprocal m/n=13/60 rank=[0, 0] rootno=1 torsion=3
+  reciprocal m/n=7/30 rank=[2, 2] rootno=1 torsion=3
+  reciprocal m/n=1/105 rank=[0, 0] rootno=1 torsion=3
+  reciprocal m/n=13/105 rank=[0, 0] rootno=1 torsion=3
+  reciprocal m/n=2/15 rank=[1, 1] rootno=-1 torsion=3
+# filter
+N=100: fraction of root number -1 0.491, both orientations 0.244; AP-free nine-distinct shapes with all 18 root numbers -1: 428; smallest [(139, (5, 53, 34, 47)), (139, (5, 53, 47, 34)), (139, (34, 47, 5, 53)), (139, (34, 47, 53, 5))]
+# points for shape18 (5,53,34,47)
+  m=34 n=5 rank=[1, 1] X=166464/529 Y=-345472912/12167
+  m=34 n=53 rank=[1, 1] X=57340645657643235559995100800/149635692942201680920489 Y=14179969367421403899109225123264347092888336/57883235475243412095335003211765013
+  m=34 n=58 rank=[1, 1] X=932640/121 Y=-2323692512/1331
+  m=47 n=5 rank=[1, 1] X=14871617565/4813636 Y=2050133240597005/10561117384
+  m=47 n=53 rank=[1, 1] X=14943301824/863041 Y=3163469335882220/801765089
+  m=47 n=58 rank=[1, 1] X=15038872/35721 Y=-3954942722312/6751269
+  m=81 n=5 rank=[1, 1] X=3240 Y=-257580
+  m=81 n=53 rank=[1, 1] X=8161714674765/31651876 Y=-24508421815308852933/178073454376
+  m=81 n=58 rank=[1, 1] X=62507376/25 Y=497197286424/125
+  m=5 n=34 rank=[1, 1] X=9239568/49 Y=-28849867544/343
+  m=53 n=34 rank=[1, 1] X=24413572596523927800/41769500734526161 Y=-3772078979082789896298952873784/8536678511548931271922841
+  m=58 n=34 rank=[1, 1] X=17496295330560/7384480489 Y=449671893304551821408/634570561861237
+  m=5 n=47 rank=[1, 1] X=13347972508588300979522773708425/4037618578874666578042206784 Y=130268817849501223458464062671573008157124384325/256559402306592033275884843434474602173952
+  m=53 n=47 rank=[1, 1] X=60489/16 Y=-69524045/64
+  m=58 n=47 rank=[1, 1] X=233461228966509648/14335666345009 Y=194920237596417076396832704/54278373691791291223
+  m=5 n=81 rank=[1, 1] X=51568435648/40284409 Y=-82442081033805716/255685143923
+  m=53 n=81 rank=[1, 1] X=303809022248324315271833507852702822666518411228096/299058609039904081998829549674199670167887723225 Y=-189290492669285769180921206567864860443098837045778155950618351876413741935444/163543942724098655801634684430846522945331278405483478689734226883995875
+  m=58 n=81 rank=[1, 1] X=7756301646509824/49352844025 Y=807522096547168416430768/10963981064373875
+# marked points for shape18
+  m=34 n=5 marked s (1 < |s|, height <= 800): []
+  m=34 n=53 marked s (1 < |s|, height <= 800): []
+  m=34 n=58 marked s (1 < |s|, height <= 800): []
+  m=47 n=5 marked s (1 < |s|, height <= 800): []
+  m=47 n=53 marked s (1 < |s|, height <= 800): []
+  m=47 n=58 marked s (1 < |s|, height <= 800): []
+  m=81 n=5 marked s (1 < |s|, height <= 800): ['11/9']
+  m=81 n=53 marked s (1 < |s|, height <= 800): []
+  m=81 n=58 marked s (1 < |s|, height <= 800): []
+  m=5 n=34 marked s (1 < |s|, height <= 800): []
+  m=53 n=34 marked s (1 < |s|, height <= 800): []
+  m=58 n=34 marked s (1 < |s|, height <= 800): []
+  m=5 n=47 marked s (1 < |s|, height <= 800): []
+  m=53 n=47 marked s (1 < |s|, height <= 800): []
+  m=58 n=47 marked s (1 < |s|, height <= 800): []
+  m=5 n=81 marked s (1 < |s|, height <= 800): []
+  m=53 n=81 marked s (1 < |s|, height <= 800): []
+  m=58 n=81 marked s (1 < |s|, height <= 800): []

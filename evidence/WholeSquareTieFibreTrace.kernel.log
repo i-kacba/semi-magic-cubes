@@ -1,0 +1,42 @@
+Exit status 0
+Parent lease True age seconds 236
+def3a5a1cc789bee671d2edcf79327841f43a344ea0a222851615175ce797a47  src/WholeSquareTieFibreTrace.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieFibreTrace
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.character_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.elliptic_and_full_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.genus_and_quotient_degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.base_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.inverse_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.twist_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.aligned_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.paired_radicals' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.elliptic_coordinates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.common_twist' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.remove_cube_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.sextic_equation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.trivalent_component_genus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.alternating_boundary_genus' does not depend on any axioms

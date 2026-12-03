@@ -1,0 +1,136 @@
+PARI stack size set to 8589934592 bytes, maximum size set to 8589934592
+{
+ "G_leading": "17*mu^9 + 129*mu^6 + 69*mu^3 + 1",
+ "sections": [
+  {
+   "section": "+1(O*O)",
+   "deg_w": 16,
+   "lift_sqfree_degree": 33,
+   "lift_genus": 16
+  },
+  {
+   "section": "-1(O*O)",
+   "deg_w": 76,
+   "lift_sqfree_degree": 153,
+   "lift_genus": 76
+  },
+  {
+   "section": "+2(O*O)",
+   "deg_w": 121,
+   "lift_sqfree_degree": 243,
+   "lift_genus": 121
+  },
+  {
+   "section": "-2(O*O)",
+   "deg_w": 241,
+   "lift_sqfree_degree": 483,
+   "lift_genus": 241
+  },
+  {
+   "section": "+3(O*O)",
+   "deg_w": 316,
+   "lift_sqfree_degree": 633,
+   "lift_genus": 316
+  },
+  {
+   "section": "-3(O*O)",
+   "deg_w": 496,
+   "lift_sqfree_degree": 993,
+   "lift_genus": 496
+  },
+  {
+   "section": "+4(O*O)",
+   "deg_w": 601,
+   "lift_sqfree_degree": 1203,
+   "lift_genus": 601
+  },
+  {
+   "section": "-4(O*O)",
+   "deg_w": 841,
+   "lift_sqfree_degree": 1683,
+   "lift_genus": 841
+  }
+ ],
+ "lines": {
+  "count": 2017,
+  "histogram_B3_le_6": {
+   "fiber (a + b = mu e) B3=0 B2=0": 2,
+   "fiber (a + b = mu e) B3=3 B2=2": 85,
+   "inside a branch locus": 1,
+   "other B3=0 B2=4": 1,
+   "other B3=6 B2=4": 1
+  },
+  "other_lines_B3_le_6": [
+   {
+    "line": [
+     -2,
+     1,
+     0
+    ],
+    "B3": 6,
+    "B2": 4,
+    "M_orders": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "lift_orders": [
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "line": [
+     -1,
+     1,
+     0
+    ],
+    "B3": 0,
+    "B2": 4,
+    "M_orders": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "lift_orders": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   }
+  ]
+ }
+}

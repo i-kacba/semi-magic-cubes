@@ -1,0 +1,41 @@
+-199|1|y^3 - 21*y - 24|cand=9|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 3, 1, 1, 0]]|chars=131|selmer_bound=1|point passes local tests=1
+-188|1|y^3 - y^2 - 5*y + 3|cand=10|local=[[2, 3, 1, 2, 4], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=131|selmer_bound=1|point passes local tests=1
+-182|1|y^3 - 27*y - 2|cand=10|local=[[2, 1, 1, 1, 1], [2, 2, 1, 1, 2], [3, 3, 1, 2, 1]]|chars=129|selmer_bound=1
+-157|1|y^3 - 39*y - 56|cand=9|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 3, 1, 1, 0]]|chars=130|selmer_bound=1
+-156|1|y^3 - 12*y - 10|cand=9|local=[[2, 3, 1, 2, 4], [3, 3, 1, 1, 0]]|chars=129|selmer_bound=0
+-139|1|y^3 - 15*y - 19|cand=8|local=[[2, 1, 3, 1, 3], [3, 3, 1, 1, 0]]|chars=135|selmer_bound=1|point passes local tests=1
+-118|1|y^3 - 21*y - 30|cand=9|local=[[2, 1, 1, 1, 1], [2, 2, 1, 1, 2], [3, 3, 1, 1, 0]]|chars=134|selmer_bound=1|point passes local tests=1
+-109|1|y^3 - 15*y - 8|cand=9|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 3, 1, 1, 0]]|chars=128|selmer_bound=1
+-107|1|y^3 - y^2 - 4*y + 1|cand=9|local=[[2, 1, 3, 1, 3], [3, 2, 1, 1, 0], [3, 1, 1, 1, 0]]|chars=133|selmer_bound=1|point passes local tests=1
+-104|1|y^3 - 9*y - 2|cand=10|local=[[2, 1, 1, 1, 1], [2, 2, 1, 1, 2], [3, 3, 1, 2, 1]]|chars=135|selmer_bound=1|point passes local tests=1
+-87|1|y^3 - 12*y - 13|cand=9|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 3, 1, 1, 0]]|chars=131|selmer_bound=0
+-83|1|y^3 - 9*y - 5|cand=9|local=[[2, 1, 3, 1, 3], [3, 3, 1, 2, 1]]|chars=130|selmer_bound=1|point passes local tests=1
+-59|1|y^3 - 9*y - 7|cand=9|local=[[2, 1, 3, 1, 3], [3, 3, 1, 2, 1]]|chars=132|selmer_bound=1|point passes local tests=1
+-38|1|y^3 - 18*y - 16|cand=10|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 3, 1, 2, 1]]|chars=136|selmer_bound=1|point passes local tests=1
+-31|1|y^3 - 6*y - 1|cand=9|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 3, 1, 1, 0]]|chars=133|selmer_bound=1|point passes local tests=1
+-29|1|y^3 - 15*y - 6|cand=10|local=[[2, 1, 1, 1, 1], [2, 2, 1, 1, 2], [3, 3, 1, 2, 1]]|chars=136|selmer_bound=1|point passes local tests=1
+-23|1|y^3 - 6*y - 3|cand=10|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 3, 1, 2, 1]]|chars=131|selmer_bound=1|point passes local tests=1
+29|1|y^3 - y^2 + 2*y + 1|cand=8|local=[[2, 1, 3, 1, 3], [3, 2, 1, 1, 0], [3, 1, 1, 1, 0]]|chars=137|selmer_bound=1|point passes local tests=1
+33|1|y^3 + 6*y - 1|cand=8|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 3, 1, 1, 0]]|chars=135|selmer_bound=1|point passes local tests=1
+60|1|y^3 - 3*y - 8|cand=8|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 3, 1, 1, 0]]|chars=135|selmer_bound=1|point passes local tests=1
+68|1|y^3 + 6*y - 6|cand=8|local=[[2, 3, 1, 2, 4], [3, 3, 1, 1, 0]]|chars=135|selmer_bound=0
+68|2|y^3 - y^2 + y - 3|cand=9|local=[[2, 3, 1, 2, 4], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=137|selmer_bound=1|point passes local tests=1
+68|3|y^3 + 3*y - 8|cand=8|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 3, 1, 1, 0]]|chars=135|selmer_bound=0
+68|4|y^3 - 6*y - 10|cand=8|local=[[2, 3, 1, 2, 4], [3, 3, 1, 1, 0]]|chars=133|selmer_bound=2|point passes local tests=1
+74|1|y^3 - y^2 + 9*y + 3|cand=9|local=[[2, 1, 1, 1, 1], [2, 2, 1, 1, 2], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=134|selmer_bound=1|point passes local tests=1
+82|1|y^3 - y^2 - 12|cand=9|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=133|selmer_bound=0
+83|1|y^3 - y^2 - 6|cand=9|local=[[2, 1, 1, 1, 1], [2, 2, 1, 1, 2], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=134|selmer_bound=1|point passes local tests=1
+96|1|y^3 - 3*y - 10|cand=8|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 3, 1, 1, 0]]|chars=138|selmer_bound=1|point passes local tests=1
+105|1|y^3 - 12*y - 19|cand=8|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 3, 1, 1, 0]]|chars=131|selmer_bound=1|point passes local tests=1
+109|1|y^3 - y^2 - 2*y - 3|cand=8|local=[[2, 1, 3, 1, 3], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=133|selmer_bound=0
+117|1|y^3 + 9*y - 3|cand=7|local=[[2, 1, 3, 1, 3], [3, 3, 1, 1, 0]]|chars=140|selmer_bound=1|point passes local tests=1
+117|2|y^3 - 9*y - 15|cand=7|local=[[2, 1, 3, 1, 3], [3, 3, 1, 1, 0]]|chars=129|selmer_bound=1|point passes local tests=1
+117|3|y^3 + 3*y - 3|cand=8|local=[[2, 1, 3, 1, 3], [3, 3, 1, 2, 1]]|chars=132|selmer_bound=0
+117|4|y^3 - 9*y - 24|cand=9|local=[[2, 1, 1, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1, 1], [3, 3, 1, 1, 0]]|chars=134|selmer_bound=1|point passes local tests=1
+137|1|y^3 - y^2 + 5*y - 2|cand=9|local=[[2, 1, 1, 1, 1], [2, 1, 2, 1, 2], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=127|selmer_bound=1|point passes local tests=1
+148|1|y^3 + 3*y - 12|cand=10|local=[[2, 1, 1, 1, 1], [2, 1, 1, 1, 1], [2, 1, 1, 1, 1], [3, 3, 1, 2, 1]]|chars=128|selmer_bound=0
+172|1|y^3 - y^2 + y - 9|cand=9|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 2, 1, 1, 0], [3, 1, 1, 1, 0]]|chars=132|selmer_bound=0
+173|1|y^3 - y^2 - 4*y + 7|cand=8|local=[[2, 1, 3, 1, 3], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=133|selmer_bound=1
+181|1|y^3 - y^2 + 2*y - 5|cand=9|local=[[2, 1, 3, 1, 3], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=131|selmer_bound=2|point passes local tests=1
+182|1|y^3 - y^2 + 13*y - 9|cand=9|local=[[2, 2, 1, 1, 2], [2, 1, 1, 1, 1], [3, 2, 1, 1, 0], [3, 1, 1, 1, 0]]|chars=137|selmer_bound=1
+199|1|y^3 - y^2 + 13*y + 3|cand=9|local=[[2, 1, 1, 1, 1], [2, 2, 1, 1, 2], [3, 1, 1, 1, 0], [3, 2, 1, 1, 0]]|chars=135|selmer_bound=2|point passes local tests=1

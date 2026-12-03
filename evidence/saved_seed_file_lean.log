@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Command (from .oma/formal-conjectures, $out holding SeedUnitRows, SavedSeedCompletionData and SavedSeedCompletion oleans): lake env lean -R ../semi-magic-cubes -o $out/SavedSeedFile.olean ../semi-magic-cubes/SavedSeedFile.lean (no extra flags; the file sets maxRecDepth for file_eq)
+seeds-20000.txt sha256 2f34e17e4ff4957a1ab66b9006d343a5d0143ec027a525f814a6731ffa0805d9
+SavedSeedCompletionData.lean sha256 03411a294f81d3769853d8de22673afd0bca26e94ab61af3aaa28e15b5ff0e49
+SavedSeedCompletion.lean sha256 e16509dcc29421611a8e6c973f4e757490717e0c7f2152548d71e9eb667da6ca
+SavedSeedFile.lean sha256 ea92898329a3936799cc058563be4b7d028f32edb72b552f1c3a1e59166ada25
+SavedSeedFile: exit 0, wall 120s (file_eq kernel check about 75 s; an identical test run peaked at 3.6 GB RSS)
+file_eq: kernel definitional check seedFile = String.ofList (encodeRows rows), where seedFile := include_str "seeds-20000.txt" (160395 bytes); proof term Eq.refl, no decide, no native_decide, no sorry. Compiler output follows (no warnings):
+'OMA.SemiMagicCubes.SavedSeedFile.file_eq' does not depend on any axioms
+'OMA.SemiMagicCubes.SavedSeedFile.file_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SavedSeedFile.file_two_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SavedSeedFile.file_not_pairwise_coprime_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

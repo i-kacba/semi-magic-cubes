@@ -1,0 +1,127 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+397f2620820e8601d5c4b3bad12f9a92ed8b921cf29ed800d3f2deda86a967ff  src/WholeSquareBalancedPrimitive.lean
+3910a93165f5a5acc92d0f613d16c3415aa3ab8c42611b7343b3537c617bf792  src/WholeSquareBalancedApprox.lean
+2b8b52421077fef7b5fae8cbf52c46567e9cbc342b9b563c0db774e76f9b5251  src/WholeSquareBalancedReduced.lean
+751faa6d14253e73fa8d25973f06ee91fe49867c36bc4a7d092a1ef61980c7da  src/WholeSquareBalancedSubspace.lean
+9e3c6ad369233f139102489bcdeb05b95c914eabe28808a162a29e7da4f6ce85  src/WholeSquareBalancedGrid.lean
+32483203cce4ea69872d976a0d42aa40134206691d0e0ddd041b74c8184c5589  src/WholeSquareBalancedRay.lean
+6c5cf04ee02d2d91aa62037573540ac3109b17da51c7bff1ec00c8e648431e27  src/WholeSquareBalancedTrace.lean
+Checking WholeSquareBalancedPrimitive
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.common_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.primitive_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.width_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.scale_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.primitive_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.primitive_runge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareBalancedApprox
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareBalancedApprox.reduced_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedApprox.identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedApprox.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareBalancedReduced
+'OMA.SemiMagicCubes.WholeSquareBalancedReduced.divisor_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedReduced.reduced_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareBalancedSubspace
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareBalancedSubspace.bounded_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedSubspace.direction_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedSubspace.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareBalancedGrid
+'OMA.SemiMagicCubes.WholeSquareBalancedGrid.finite_smaller_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedGrid.finite_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareBalancedRay
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.ray_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.thue_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.comparable_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareBalancedTrace
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.diagonal_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.square_class_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.no_double_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.no_vieta_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.cayley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.trace_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.triple_thue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.fourth_mordell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.common_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.primitive_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.width_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.scale_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.primitive_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedPrimitive.primitive_runge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedApprox.identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedApprox.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedApprox.reduced_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedReduced.divisor_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedReduced.reduced_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedSubspace.direction_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedSubspace.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedSubspace.bounded_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedGrid.finite_smaller_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedGrid.finite_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.thue_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.comparable_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedRay.ray_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.cayley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.trace_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.triple_thue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.fourth_mordell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.no_vieta_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.diagonal_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.square_class_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBalancedTrace.no_double_tie' depends on axioms: [propext, Classical.choice, Quot.sound]

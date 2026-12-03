@@ -1,0 +1,68 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+23388a3a2c5ab5556789805cb52f581444139746764aa8c419881b8ba2025af3  src/WholeSquareParallelPhaseRank.lean
+Checking WholeSquareParallelPhaseRank
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.cubefree_primitive_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.squarefree_primitive_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.binary_support_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.primitive_binary_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.opposite_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.primitive_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.word_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.gap_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.cut_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.parallel_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.grid_parallel_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.grid_transposed_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.double_phase_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.exceptional_double_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.opposite_sixth_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.opposite_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.opposite_forces_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.endpoint_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.interior_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.squarefree_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.squarefree_rank_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.interior_readout' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParallelPhaseRank.interior_full_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

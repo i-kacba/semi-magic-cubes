@@ -1,0 +1,4 @@
+{'rational cell cubics checked': 2000, 'negative D': 125, 'cube-residue controls modulo 9': 265, 'cube-residue controls modulo 7': 332, 'cube-residue controls modulo 13': 355, 'positive D': 275} complete scalene transversals: 800
+repeated grid, all classes zero: 3 2 D = -98415
+repeated grid, all classes zero: 36 19 D = 1951982367166955520
+split local control at 7: zero unit row, two defective rows, v_7(D)=8

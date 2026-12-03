@@ -1,0 +1,30 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareCoupledDigitJet
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.five_jet_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.power_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.confluent_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.jet_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareCoupledDigit
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.five_coupled_second_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.five_second_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.minor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.five_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.common_residue_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledDigit.valuation_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+844bda870502a55097564101ca4d789ea2f71830c4759bc46ce00756214edd91  src/WholeSquareCoupledDigitJet.lean
+bc908ab9486faafc8ba122494d8749c44cc607e830eaef4d3cd65673fe43fcd8  src/WholeSquareCoupledDigit.lean
+fb82b5a14aee6061a1838de9a2fb7f5a7531c655661d78840f2152e9c322dab0  build/WholeSquareCoupledDigitJet.olean
+d1e0f841f782470e8b6395e0a7b9955843399dae3fd4f20758a77afaa336b554  build/WholeSquareCoupledDigit.olean
+ae9dc2af6934fa48d92244e277ee8c77643a5ed71368169ad9c602e96a413b8f  src/WholeSquareCoupledDigit.md
+40a73dc9dc0c21ab188ebe20933136b7244c825eb885ac7ac20400144893bc44  src/WholeSquareMixedVandermonde.lean
+c9c841a67cd40ab65a660abdf811628f6fbe65baeacfd217970ac18a228c1ecc  src/WholeSquareInertDetExact.lean

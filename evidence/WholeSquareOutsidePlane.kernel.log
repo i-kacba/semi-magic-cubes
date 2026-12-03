@@ -1,0 +1,43 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+8f9da3e254c9abc80771be68ef0f99fec82385624a2ca625eeb09ecd786c21f0  src/WholeSquareOutsidePlane.lean
+512c3242fb0120813a233798efc8c6063337fe04b58d7b6541e143b067fee1f0  src/WholeSquareSixMarkPartition.lean
+6e766eeee6d4ec2aec7e4c16e06774f0e2c5ec36a635b66b78ab7b96a019b8ff  src/WholeSquareTieEllipticPair.lean
+a7ba157e15c28a109c6308986e4bb8aa5b43c2dcccc673b1861899aded82b49a  src/WholeSquareCofactorContentSplit.lean
+c24be72cb26baf136fb582cc5e5ccd282150fa64b829a43218a518384f22cd3f  src/WholeSquareTranslationModuli.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  src/ResearchClaims.lean
+Checking WholeSquareOutsidePlane
+'OMA.SemiMagicCubes.WholeSquareOutsidePlane.mem_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOutsidePlane.finite_iff_remaining_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSixMarkPartition
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.one_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WholeSquareSixMarkPartition.0.OMA.SemiMagicCubes.WholeSquareSixMarkPartition.mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.unique_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.physical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.distinct_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.physical_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.physical_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.mobius_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.compatible_mobius_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixMarkPartition.physical_unique_mobius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+e8a8381e27773eb636bcf340dc8382e7bd64d957ba4b9699dee47033cf2db31a  build/WholeSquareOutsidePlane.olean
+3540f2027adddd10987c94db84e88c0ab1e55b423fd435a4959c791f158f9321  build/WholeSquareSixMarkPartition.olean

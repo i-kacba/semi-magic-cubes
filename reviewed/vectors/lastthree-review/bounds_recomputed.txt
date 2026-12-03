@@ -1,0 +1,15 @@
+recomputed size bounds: floor(log10 Z) from hhat(cell) <= 2 log Z + 0.61
+  68 zero axis  report constant                b=0.390000  Z > 10^438   (with log 10 < 2.303: 10^438)
+  68 zero axis  PARI value of second minimum   b=0.394588  Z > 10^444   (with log 10 < 2.303: 10^443)
+  181           report constant                b=2.180000  Z > 10^2453   (with log 10 < 2.303: 10^2453)
+  181           PARI value of second minimum   b=2.190655  Z > 10^2465   (with log 10 < 2.303: 10^2465)
+  199           report constant                b=4.310000  Z > 10^4851   (with log 10 < 2.303: 10^4850)
+  199           PARI value of second minimum   b=4.320158  Z > 10^4863   (with log 10 < 2.303: 10^4862)
+  68 nonzero coset, report constants: hhat(2B)=1.5876, lower bound 1910.04, Z > 10^414
+  68 nonzero coset, PARI values: hhat(2B)=1.5784, lower bound 1933.48, Z > 10^419
+single signed lines: floor(log10 H) from hhat(mark) <= log H + 0.74
+  68 zero coset L=0.22  H > 10^494
+  181           L=0.93  H > 10^2093
+  199           L=2.8  H > 10^6302
+  68 nonzero coset, any other line: H > 10^458
+constants: log(2^6 3^6 (8/7)^3)/18 = 0.6195083885134388  log(729)/18 = 0.3662040962227032  log(4)/6+0.37 = 0.6010490601866484  log(9)/6+0.37 = 0.7362040962227032

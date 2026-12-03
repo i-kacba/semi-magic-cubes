@@ -1,0 +1,21 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+040be6eb0f4ba909374a480347b73db0cfc6cd6a3cba8ec362bc18058cd6cad0  src/WholeSquareCoupledRectangleUniformity.lean
+Checking WholeSquareCoupledRectangleUniformity
+'OMA.SemiMagicCubes.WholeSquareCoupledRectangleUniformity.sextic_simple_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledRectangleUniformity.sextic_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledRectangleUniformity.transfer_to_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledRectangleUniformity.codegree_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledRectangleUniformity.difference_pair_inj' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCoupledRectangleUniformity.matching_codegree_zero' depends on axioms: [propext,
+ Quot.sound]

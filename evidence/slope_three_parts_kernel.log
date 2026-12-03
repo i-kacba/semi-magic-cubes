@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Pinned lake env, PREPEND the following lookup directories in order:
+
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeThreeParts.olean ../semi-magic-cubes/SlopeThreeParts.lean
+a574d791e711bdf77cdf329e33e3c5debd7afb0bc61cff26db9ee31d9312691b  SlopeThreeParts.lean
+ef2d4fc123070cfe7fa7db66ec0a8b74638241709bc51fcb17d5eefe482a06ad  /tmp/semi-magic-local-nine.mr24KJrr/SlopeThreeParts.olean
+7ca7da4edc7b3a588e62f444ba6ff3c8dddb12f45a0d69a02bc90a668ac2146e  /tmp/semi-magic-local-nine.mr24KJrr/SlopeExcessScale.olean
+849b9eee85e36a6e28184753b4ffa4e3cdb1ad89a4ecd778ccb86608829439d1  SlopeExcessScale.lean
+'OMA.SemiMagicCubes.SlopeThreeParts.part_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeThreeParts.pair_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeThreeParts.ratio_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeThreeParts.row_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SlopeThreeParts.0.OMA.SemiMagicCubes.SlopeThreeParts.diff_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeThreeParts.oriented_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeThreeParts.unequal_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

@@ -1,0 +1,10 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/ExclusiveDiagonalReductionRow.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 85df0eb6ace03b277343ce4af28feff848a5b54aa56c416504fb39613a68d6a0; imports: ExclusiveDiagonalReduction.lean sha256 311b0ec4845bc69c7e228a3e0ec5e9ef0a57e3356cceac3229d7e5fdfec415fb; ExclusiveDiagonalTorsionRow.lean sha256 3a9e18b8725944c12d8fd9c0e5865573dd554b0cfdb894ba15a5b24f8dcb01cc; ExclusiveDiagonalWeakTwoRow.lean sha256 4edbe7de9efe6a7863872da3a2f00f16d0cf99bc8dff4347f6fbd5d7c2c4c7b9; ExclusiveDiagonalTranslation.lean sha256 34c9ccf504794c4ca67f00d4db29f19834c838ecbf7fe7c75745b8dbedaf4c60; import closures built from this folder into an independent scratch olean directory; run under a 3G cgroup cap without swap)
+'OMA.SemiMagicCubes.ExclusiveDiagonalReductionRow.row_not_781_of_weak2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReductionRow.row_not_781_of_finiteIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0
+# seconds=3
+# cgroup_memory_peak_MB=829

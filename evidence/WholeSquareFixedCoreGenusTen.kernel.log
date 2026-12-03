@@ -1,0 +1,28 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+453e8602168d8156d9b66d7905b747b36ee134f8083a2fdf13fcb742d84b34fd  src/WholeSquareFixedCoreGenusTen.lean
+f18e99eeb8625a469cc56aab6a5dd17a77f851c29f874c4566338ae1973ac2ad  build/WholeSquareFixedCoreGenusTen.olean
+5c57eae3f32716b7086b710a09ea3c8ac7a6e1d4a03f361026201446ab15aefb  src/WholeSquareFixedCoreFibre.lean
+49a3b6824e87bf8b5de7252a6c9ce65c56065873f822e78f2ab4ead992c50f26  build/WholeSquareFixedCoreFibre.olean
+'OMA.SemiMagicCubes.WholeSquareFixedCoreGenusTen.recover_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreGenusTen.lift_at_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreGenusTen.column_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreGenusTen.mixed_quotients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreGenusTen.projected_inertia' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreGenusTen.kernel_description' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreGenusTen.genera_from_ramification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

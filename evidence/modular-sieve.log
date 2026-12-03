@@ -1,0 +1,8 @@
+source
+pair=0,1 coefficients=28577 modular_survivors=3 exact_affine_points=2
+pair=0,2 coefficients=1681 modular_survivors=3 exact_affine_points=2
+pair=1,2 coefficients=1681 modular_survivors=3 exact_affine_points=2
+3P
+pair=0,1 coefficients=1681 modular_survivors=3 exact_affine_points=2
+pair=0,2 coefficients=1681 modular_survivors=3 exact_affine_points=2
+pair=1,2 coefficients=1681 modular_survivors=3 exact_affine_points=2

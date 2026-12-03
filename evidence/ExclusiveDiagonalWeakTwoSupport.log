@@ -1,0 +1,15 @@
+== ExclusiveDiagonalWeakTwoSupportRow
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalWeakTwoSupportRow.lean 24f555c5cdaf57f21158b8630a04e581ac0e3c574a6641d9999d1e8f70638730
+sha256 ExclusiveDiagonalWeakTwoTranslation.lean 58de78f577d376b273a1e46dbd291336193c9f3d293e74450be49d981161eeec
+sha256 ExclusiveDiagonalSieveRow.lean e1cf8cdd9057147527a37c3ca3119426466052a1bf290da0c9d9fe1e1c6b21da
+sha256 RowDifferenceLabelHeight.lean 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf
+-- (eds/chain: parent's RowDifferenceLabelHeight chain; eds/final: ExclusiveDiagonalSieve/Row; other dirs: see the Exactness/Translation/WeakTwo logs)
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoSupportRow.row_not_781_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 1885 MB
+
+real	0m8.115s
+user	0m5.238s
+sys	0m4.091s

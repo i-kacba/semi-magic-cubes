@@ -1,0 +1,14 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+cbb8ec74273d27532845f58120b9cf332e3575643da200ad1f3be0a02c30b72c  src/WholeSquareTwoPhaseUnit.lean
+Checking WholeSquareTwoPhaseUnit
+'OMA.SemiMagicCubes.WholeSquareTwoPhaseUnit.det_unit_of_repeated_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoPhaseUnit.rectangleFree_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoPhaseUnit.det_unit_of_two_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoPhaseUnit.branch_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

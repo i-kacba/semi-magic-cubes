@@ -1,0 +1,63 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+4c02b8e58ea3bf007ed67496c06e69415be464e4701fdbcd6555bae5c74534c1  src/WholeSquareOrdinaryResultantBudget.lean
+Checking WholeSquareOrdinaryResultantBudget
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.resultant_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.centered_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.primitive_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.linear_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.resultant_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.cross_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.common_content_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.resultant_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.pencil_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.squared_cover_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.least_carrier_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.least_carrier_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.least_carrier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.least_carrier_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.supplement_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.cutoff_of_least_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.common_determinant_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.fully_balanced_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.cutoff_of_joint_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryResultantBudget.unit_resultant_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

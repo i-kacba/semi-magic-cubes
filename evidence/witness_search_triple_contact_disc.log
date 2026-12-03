@@ -1,0 +1,73 @@
+{
+ "deg_y_R": 6,
+ "denominator_of_N": "matrix(0,2)",
+ "disc_degree_m": 255,
+ "disc_factor_degrees": [
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   30
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   12,
+   1
+  ],
+  [
+   21,
+   2
+  ],
+  [
+   36,
+   2
+  ]
+ ],
+ "rational_roots": [
+  [
+   "1",
+   15
+  ],
+  [
+   "0",
+   30
+  ]
+ ],
+ "fibres": [
+  {
+   "m": "1",
+   "factor_degrees_and_multiplicities": [
+    [
+     1,
+     6
+    ]
+   ],
+   "is_norm": true
+  },
+  {
+   "m": "0",
+   "R": "degenerate"
+  }
+ ]
+}

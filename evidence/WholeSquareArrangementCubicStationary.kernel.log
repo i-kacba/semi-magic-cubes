@@ -1,0 +1,24 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+07cb3641af1d9f38dbc367ab76cc8925ab089b5702665d7f9185a13ce727bf36  src/WholeSquareArrangementCubicStationary.lean
+36c521cc2a41b3365acd8cbf46ddbd4bc5cdc77be32cc356fcf941f1d3d71ae9  src/WholeSquareArrangementCubicStationaryData.lean
+b38ffa9cc29dc951b69c515eeb42ec03ba6e4d8a0b73be0ef0d94b4d9d231b98  src/WholeSquareArrangementRationalCurves.lean
+Checking WholeSquareArrangementCubicStationaryData
+Checking WholeSquareArrangementCubicStationary
+'OMA.SemiMagicCubes.WholeSquareArrangementCubicStationary.pack_positions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementCubicStationary.bad_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementCubicStationary.allowed_of_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementCubicStationary.no_stationary_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementCubicStationary.stationary_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

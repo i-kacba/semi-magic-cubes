@@ -1,0 +1,8 @@
+D=-233349566335403570674885634751, checked 6 transversals, 6 disjoint inverses, 9 adjacent full fibres
+D=Mod(-106875777024, x^2 + x + 1), checked 6 transversals, 6 disjoint inverses, 9 adjacent full fibres
+matching Vecsmall([1, 2, 3]) square-free sextic indices [1, 2, 3]
+matching Vecsmall([1, 3, 2]) square-free sextic indices [1]
+matching Vecsmall([2, 1, 3]) square-free sextic indices [1, 2, 3]
+matching Vecsmall([2, 3, 1]) square-free sextic indices [1]
+matching Vecsmall([3, 1, 2]) square-free sextic indices [2]
+matching Vecsmall([3, 2, 1]) square-free sextic indices [2]

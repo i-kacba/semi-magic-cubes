@@ -1,0 +1,25 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+'OMA.SemiMagicCubes.OffJ.selected_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.residue_chart_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.field_of_generic_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.principal_open_of_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.exists_flat_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.exists_flat_chart_with_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.Jet.cube_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.Jet.line_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.Jet.fermat_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.Jet.log_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.line_jacobian_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.chartGuard_reduces_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.finite_forms_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.tangentPivot_specializes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.certified_chart_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.parameterPolynomial_rat_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+8e76a76de47395bb0d6097d197c0e319ca634b5f3a190521fe67db3b178c7a13  WholeSquareOffJGeneric.lean
+c6421d2733a878f920d39ff302542612f2a20db1edd10e377084bb7dd6922e8c  WholeSquareOffJChartLift.lean
+f8a1cda73852a40229669c507103133794084bc1f7c4bd973d341ee8c95f8b2e  WholeSquareOffJMinorForms.lean
+581e56a6a7dca7e6ee90389f538a0aa26f295e23621a9800939992e9d92887de  WholeSquareOffJJetLinearization.lean
+e89ba003841c56527d6cbf9338decae6facc1a47bf345422818fd27b7d7972db  WholeSquareOffJTransfer.lean
+4e6b5876bef598d99ac308fadf9e047a8ef9118c0155b6f301d5fdcbb8eb8964  WholeSquareOffJTangentTransfer.lean

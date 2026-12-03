@@ -1,0 +1,2 @@
+{"families": 308, "coeff": 2, "pairs": 146032, "degenerate_pairs_skipped": 2224, "min_branch": 9, "min_genus": 7, "at": ["p=(-1t+-1)/1,q=(2t+-2)/1", [-1, 0], [1, -1]], "min_branch_with_positive_sample": 15, "positive_at": ["p=(-1t+1)/2,q=(3t+3)/2", [1, 1], [-1, 1]], "branch_hist_low": [[9, 624], [12, 666], [15, 124], [18, 2377], [21, 111], [24, 244], [26, 1], [27, 1374], [29, 14], [30, 1266]], "probe_threshold_B": 30}
+seconds=726

@@ -1,0 +1,18 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+7c195d269ccc36d4a148d284fc602000bac0e4c455a5c19f0ae44184ab7769e8  src/WholeSquareScoreFramePositive.lean
+Checking WholeSquareScoreFramePositive
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareScoreFramePositive.no_finite_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFramePositive.positive_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreFramePositive.grid_real_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

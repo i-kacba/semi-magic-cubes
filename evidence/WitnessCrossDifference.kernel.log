@@ -1,0 +1,91 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+bbbd7b0e107caffcd0cd876cedcff5cc93d946669664e33a7efbce2fd2329f5b  src/WitnessCrossDifference.lean
+3615d2f2e7fbe9210ad82738f255c04597fb3c862f1c03a28058fb4f5a45827b  src/WitnessCrossDifferenceScope.lean
+1c6e502f5c1eb6e9ef68924834441e50276dca118cc7cf6769319828816aaf93  src/WitnessCrossDifferenceCertified.lean
+ee3183c18a1b04264c03449b51f9c8f270bce2bc388aeaed1c6b0b612da1ded6  src/WitnessCrossDifference.py
+d828d2637b293580791e60f74da4759149dc7cf7930d17584d3c0a2764c24e85  src/WitnessCrossDifferenceEmit.py
+b803c175565c358dc21ef9dc82e9e29fb34fbcd26f448fb3126cc65c59173006  src/WitnessCrossDifferenceFresh0.lean
+bdaad038597cc175df56add96c2901b593fc6639e001e7ff72ec06b10e0f1faa  src/WitnessCrossDifferenceFresh1.lean
+5613800ab1d29f0a5b804a6a0434d8c068b4bb5d2d86046affa6c5f01698a529  src/WitnessCrossDifferenceFresh2.lean
+e21f5b3cc3bb4d417a599e8cc52502c740d9c87d068d5465e7e64adab6a4a119  src/WitnessCrossDifferenceFresh3.lean
+326d4399daf0f294356d052875d71b224995c6f5a7386708f18aecb95a0ecc2e  src/WitnessCrossDifferenceP1930.lean
+a2af3760b6c073df8b46db5f956ea7e7649a6b50df954e0dae0449c5077ae96b  src/WitnessCrossDifferenceP1931.lean
+70e0424bf824db38518c635f4996c42441fe71c3d57d203720fef14e9cb14935  src/WitnessCrossDifferenceP1932.lean
+795c10e800e79704922950e737d3c5d483880bcc2e1131454b2abe9a07cdce3d  src/WitnessCrossDifferenceP1933.lean
+fbd890028bfce81e8aa118fc7a7c3810f4a85bc2ce5abd3e11681e833dc67945  src/WitnessCrossDifferenceR120.lean
+48abb6a36a472d5175744987d640aa37846e8c4eeaf276a803fc43528f4f108d  src/WitnessCrossDifferenceR121.lean
+26546507dad63b384221572a86bb5ca284fb88382d76e061f331b3de3d6bc2f4  src/WitnessCrossDifferenceR122.lean
+504318c3f1c1fa0b46329e02480ad30510b2f9ce7315e3ccc38bf68611e248ff  src/WitnessCrossDifferenceR123.lean
+Checking WitnessCrossDifference
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessCrossDifference.mem_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.on_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.forced_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.lifted_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.mem_lifts_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:03Z WitnessCrossDifferenceFresh0
+Checking WitnessCrossDifferenceScope
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessCrossDifference.exactly_two_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.first_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.second_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.classify_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossDifferenceFresh0
+'OMA.WitnessCrossDifference.fresh0_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:12Z WitnessCrossDifferenceFresh1
+Checking WitnessCrossDifferenceFresh1
+'OMA.WitnessCrossDifference.fresh1_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:17Z WitnessCrossDifferenceFresh2
+Checking WitnessCrossDifferenceFresh2
+'OMA.WitnessCrossDifference.fresh2_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:22Z WitnessCrossDifferenceFresh3
+Checking WitnessCrossDifferenceFresh3
+'OMA.WitnessCrossDifference.fresh3_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:26Z WitnessCrossDifferenceP1930
+Checking WitnessCrossDifferenceP1930
+'OMA.WitnessCrossDifference.p1930_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:31Z WitnessCrossDifferenceP1931
+Checking WitnessCrossDifferenceP1931
+'OMA.WitnessCrossDifference.p1931_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:36Z WitnessCrossDifferenceP1932
+Checking WitnessCrossDifferenceP1932
+'OMA.WitnessCrossDifference.p1932_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:41Z WitnessCrossDifferenceP1933
+Checking WitnessCrossDifferenceP1933
+'OMA.WitnessCrossDifference.p1933_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:46Z WitnessCrossDifferenceR120
+Checking WitnessCrossDifferenceR120
+'OMA.WitnessCrossDifference.r120_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:51Z WitnessCrossDifferenceR121
+Checking WitnessCrossDifferenceR121
+'OMA.WitnessCrossDifference.r121_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:22:56Z WitnessCrossDifferenceR122
+Checking WitnessCrossDifferenceR122
+'OMA.WitnessCrossDifference.r122_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:23:01Z WitnessCrossDifferenceR123
+Checking WitnessCrossDifferenceR123
+'OMA.WitnessCrossDifference.r123_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossDifferenceCertified
+'OMA.WitnessCrossDifference.checked_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.unique_open_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.old_recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDifference.no_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

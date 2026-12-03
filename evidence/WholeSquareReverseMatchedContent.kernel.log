@@ -1,0 +1,9 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+6777b9711718dbc0fd819e092f9fe9f8dbbf151ac594f1c07201886400d7e277  src/WholeSquareReverseMatchedContent.lean
+'OMA.SemiMagicCubes.WholeSquareReverseMatchedContent.growing_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseMatchedContent.matched_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

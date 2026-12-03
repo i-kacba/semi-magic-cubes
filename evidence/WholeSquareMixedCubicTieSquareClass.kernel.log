@@ -1,0 +1,44 @@
+Exit status 0
+Parent lease True age seconds 186
+fafe9d4883927b898042af883a521bfb90ac1a23f45ee8ef68b8f5f9bdf8c2d6  src/WholeSquareMixedCubicTieSquareClass.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareMixedCubicTieSquareClass
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.axis_abs_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.physical_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.paired_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.physical_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.ratio_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.projective_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.content_square' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.square_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.square_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.unequal_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.equal_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.paired_weights' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.joint_flex_examples' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTieSquareClass.ordinary_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

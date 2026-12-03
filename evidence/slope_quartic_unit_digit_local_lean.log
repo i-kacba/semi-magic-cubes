@@ -1,0 +1,29 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/SlopeQuarticUnitDigitLocal.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 cf9960b2bcfb3b413195f167b615b9b0979d2bc44ecdc18dffb07de4dacb72ab; imports: SlopeQuarticUnitDigit.lean sha256 1c698826a27f0a2662d0379bb15b7c6504f8dc40c777019abd083054cd23ac2e (its own imports as in slope_quartic_unit_digit_lean.log); Mathlib.NumberTheory.Padics.Hensel and .RingHoms; import closure built from this folder into an independent scratch olean directory; run under a 3 GiB cgroup cap without swap)
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.roots_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.disk_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.rows_of_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.affine_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.infinity_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.affine_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.infinity_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.infinity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.data_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.row_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.affine_row_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.infinity_row_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigitLocal.other_primes_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0
+# seconds=8
+# cgroup_memory_peak_MB=1136

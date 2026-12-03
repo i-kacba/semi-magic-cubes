@@ -1,0 +1,117 @@
+H1  v=XY/(ZW): v^3 = x(x+p)(x+q)^2: genus 2, 18 places, dim Sel = 4, rank J(Q) <= 2
+    place              3: local image dim 4/4 via torsion+points+quadratic divisors (163 tries)
+    place              2: local image dim 2/2 via torsion+points (23 tries)
+    place      7:(-2, 1): local image dim 2/2 via torsion
+    place     7:(-3, -1): local image dim 2/2 via torsion
+    place     13:(-3, 1): local image dim 2/2 via torsion
+    place    13:(-4, -1): local image dim 2/2 via torsion
+    place     19:(-3, 2): local image dim 2/2 via torsion
+    place    19:(-5, -2): local image dim 2/2 via torsion
+    place     31:(-5, 1): local image dim 2/2 via torsion+points (5 tries)
+    place    31:(-6, -1): local image dim 2/2 via torsion+points (42 tries)
+    place     37:(-4, 3): local image dim 2/2 via torsion
+    place    37:(-7, -3): local image dim 2/2 via torsion
+    place     61:(-5, 4): local image dim 2/2 via torsion
+    place    61:(-9, -4): local image dim 2/2 via torsion
+    place    151:(-9, 5): local image dim 2/2 via torsion+points (51 tries)
+    place  151:(-14, -5): local image dim 2/2 via torsion+points (63 tries)
+    place  631:(-15, 14): local image dim 2/2 via torsion
+    place 631:(-29, -14): local image dim 2/2 via torsion
+H2  v=XZ/(YW): v^3 = x(x+p)^2(x+q): genus 2, 18 places, dim Sel = 5, rank J(Q) <= 3
+    place              3: local image dim 4/4 via torsion+points+quadratic divisors (299 tries)
+    place              2: local image dim 2/2 via torsion+points (37 tries)
+    place      7:(-2, 1): local image dim 2/2 via torsion
+    place     7:(-3, -1): local image dim 2/2 via torsion
+    place     13:(-3, 1): local image dim 2/2 via torsion
+    place    13:(-4, -1): local image dim 2/2 via torsion
+    place     19:(-3, 2): local image dim 2/2 via torsion
+    place    19:(-5, -2): local image dim 2/2 via torsion
+    place     31:(-5, 1): local image dim 2/2 via torsion+points (8 tries)
+    place    31:(-6, -1): local image dim 2/2 via torsion+points (18 tries)
+    place     37:(-4, 3): local image dim 2/2 via torsion
+    place    37:(-7, -3): local image dim 2/2 via torsion
+    place     61:(-5, 4): local image dim 2/2 via torsion
+    place    61:(-9, -4): local image dim 2/2 via torsion
+    place    151:(-9, 5): local image dim 2/2 via torsion+points (247 tries)
+    place  151:(-14, -5): local image dim 2/2 via torsion+points (82 tries)
+    place  631:(-15, 14): local image dim 2/2 via torsion
+    place 631:(-29, -14): local image dim 2/2 via torsion
+H3  v=XW/(YZ): v^3 = x(x+p)^2(x+q)^2: genus 2, 18 places, dim Sel = 6, rank J(Q) <= 4
+    place              3: local image dim 4/4 via torsion+points+quadratic divisors (376 tries)
+    place              2: local image dim 2/2 via torsion+points (34 tries)
+    place      7:(-2, 1): local image dim 2/2 via torsion
+    place     7:(-3, -1): local image dim 2/2 via torsion
+    place     13:(-3, 1): local image dim 2/2 via torsion
+    place    13:(-4, -1): local image dim 2/2 via torsion
+    place     19:(-3, 2): local image dim 2/2 via torsion
+    place    19:(-5, -2): local image dim 2/2 via torsion
+    place     31:(-5, 1): local image dim 2/2 via torsion+points (17 tries)
+    place    31:(-6, -1): local image dim 2/2 via torsion+points (39 tries)
+    place     37:(-4, 3): local image dim 2/2 via torsion
+    place    37:(-7, -3): local image dim 2/2 via torsion
+    place     61:(-5, 4): local image dim 2/2 via torsion
+    place    61:(-9, -4): local image dim 2/2 via torsion
+    place    151:(-9, 5): local image dim 2/2 via torsion+points (35 tries)
+    place  151:(-14, -5): local image dim 2/2 via torsion+points (8 tries)
+    place  631:(-15, 14): local image dim 2/2 via torsion
+    place 631:(-29, -14): local image dim 2/2 via torsion
+E_XY  x^3+y^3=p:   v^3 = x(x+p): genus 1, 9 places, dim Sel = 5, rank J(Q) <= 4
+    place              3: local image dim 2/2 via torsion+points (228 tries)
+    place      7:(-2, 1): local image dim 1/1 via torsion
+    place     7:(-3, -1): local image dim 1/1 via torsion
+    place     19:(-3, 2): local image dim 1/1 via torsion
+    place    19:(-5, -2): local image dim 1/1 via torsion
+    place     31:(-5, 1): local image dim 1/1 via torsion
+    place    31:(-6, -1): local image dim 1/1 via torsion
+    place     37:(-4, 3): local image dim 1/1 via torsion
+    place    37:(-7, -3): local image dim 1/1 via torsion
+E_XZ  x^3+y^3=q:   v^3 = x(x+q): genus 1, 10 places, dim Sel = 3, rank J(Q) <= 2
+    place              3: local image dim 2/2 via torsion+points (278 tries)
+    place              2: local image dim 1/1 via torsion+points (60 tries)
+    place      7:(-2, 1): local image dim 1/1 via torsion
+    place     7:(-3, -1): local image dim 1/1 via torsion
+    place     13:(-3, 1): local image dim 1/1 via torsion
+    place    13:(-4, -1): local image dim 1/1 via torsion
+    place     19:(-3, 2): local image dim 1/1 via torsion
+    place    19:(-5, -2): local image dim 1/1 via torsion
+    place  631:(-15, 14): local image dim 1/1 via torsion
+    place 631:(-29, -14): local image dim 1/1 via torsion
+E_YZ  x^3+y^3=q-p: v^3 = (x+p)(x+q): genus 1, 18 places, dim Sel = 4, rank J(Q) <= 3
+    place              3: local image dim 2/2 via torsion+points (1 tries)
+    place              2: local image dim 1/1 via torsion+points (14 tries)
+    place      7:(-2, 1): local image dim 1/1 via torsion
+    place     7:(-3, -1): local image dim 1/1 via torsion
+    place     13:(-3, 1): local image dim 1/1 via torsion
+    place    13:(-4, -1): local image dim 1/1 via torsion
+    place     19:(-3, 2): local image dim 1/1 via torsion
+    place    19:(-5, -2): local image dim 1/1 via torsion
+    place     31:(-5, 1): local image dim 1/1 via torsion+points (77 tries)
+    place    31:(-6, -1): local image dim 1/1 via torsion+points (137 tries)
+    place     37:(-4, 3): local image dim 1/1 via torsion
+    place    37:(-7, -3): local image dim 1/1 via torsion
+    place     61:(-5, 4): local image dim 1/1 via torsion
+    place    61:(-9, -4): local image dim 1/1 via torsion
+    place    151:(-9, 5): local image dim 1/1 via torsion
+    place  151:(-14, -5): local image dim 1/1 via torsion
+    place  631:(-15, 14): local image dim 1/1 via torsion
+    place 631:(-29, -14): local image dim 1/1 via torsion
+E_XYZ pZ^3-qY^3+(q-p)X^3=0: genus 1, 18 places, dim Sel = 6, rank J(Q) <= 5
+    place              3: local image dim 2/2 via torsion+points (1 tries)
+    place              2: local image dim 1/1 via torsion+points (21 tries)
+    place      7:(-2, 1): local image dim 1/1 via torsion
+    place     7:(-3, -1): local image dim 1/1 via torsion
+    place     13:(-3, 1): local image dim 1/1 via torsion
+    place    13:(-4, -1): local image dim 1/1 via torsion
+    place     19:(-3, 2): local image dim 1/1 via torsion+points (1 tries)
+    place    19:(-5, -2): local image dim 1/1 via torsion+points (1 tries)
+    place     31:(-5, 1): local image dim 1/1 via torsion
+    place    31:(-6, -1): local image dim 1/1 via torsion
+    place     37:(-4, 3): local image dim 1/1 via torsion
+    place    37:(-7, -3): local image dim 1/1 via torsion
+    place     61:(-5, 4): local image dim 1/1 via torsion
+    place    61:(-9, -4): local image dim 1/1 via torsion
+    place    151:(-9, 5): local image dim 1/1 via torsion
+    place  151:(-14, -5): local image dim 1/1 via torsion
+    place  631:(-15, 14): local image dim 1/1 via torsion
+    place 631:(-29, -14): local image dim 1/1 via torsion
+rank J(C10)(Q) <= 23  (genus 10)

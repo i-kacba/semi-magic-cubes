@@ -1,0 +1,30 @@
+{"beat": 1796208317, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+6debab0cf55aac95b4f6ae2e113fb5f538c65a23a7ab221c82a9d121c23902c1  src/WholeSquareAxialDenominatorHeight.lean
+Checking WholeSquareAxialDenominatorHeight
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.pair_height_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.gamma_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.gamma_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.jointDen_eq_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.mark_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.physical_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.total_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDenominatorHeight.sum_arch_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

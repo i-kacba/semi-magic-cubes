@@ -1,0 +1,17 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+56a5172901eaecb4e8166ddb110589df30e42eb4a2ffc8925ab692c99785aa50  src/WholeSquareCornerScale.lean
+Checking WholeSquareCornerScale
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareCornerScale.equal_diagonal_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerScale.recover_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerScale.corner_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerScale.two_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

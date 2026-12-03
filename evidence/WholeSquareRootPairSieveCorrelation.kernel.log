@@ -1,0 +1,27 @@
+b9f767501c93dd3bb740901158cdd24504343eaa01c741ce78a7318df89ced0b  src/WholeSquareRootPairSieveCorrelation.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRootPairSieveCorrelation
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.far_product_dvd_step_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.step_lcm_square_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.step_lcm_cap_implies_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.step_redundancy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.norm_step_gap_correlation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.determinant_norm_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+b9f767501c93dd3bb740901158cdd24504343eaa01c741ce78a7318df89ced0b  src/WholeSquareRootPairSieveCorrelation.lean
+ec2882218b9091d7a7e33357757fa1e5e01abcc834381e737e6f9df899b6e195  build/WholeSquareRootPairSieveCorrelation.olean

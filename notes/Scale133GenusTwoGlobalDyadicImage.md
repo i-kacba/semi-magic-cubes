@@ -1,0 +1,32 @@
+# Scale 133. The simple dyadic component and the two marked points
+
+Let F = ℚ(τ) with τ³ = 152551, k = 257908/1147 and f(X) = X³ + (3X−k)². Write G = E(F) for E given by Y² = f(X), and L = F(θ) for f(θ) = 0. Fix the previously constructed embedding j₂ of L into ℚ₂ with t = j₂(θ) odd. All declaration names below share the prefix `OMA.SemiMagicCubes.Scale133Global`. [Field](../lean/Scale133GenusTwoGlobalField.lean) · [Cubic algebra](../lean/Scale133GenusTwoGlobalCubic.lean) · [Dyadic embedding](../lean/Scale133GenusTwoGlobalDyadicPlace.lean)
+
+## Local obstruction at 2
+
+`Dyadic.simple_square` proves that for every x,y in ℚ₂ with y² = f(x), x−t is a square in ℚ₂. Theorem `Dyadic.image_eq` gives the exact image of the nonzero affine simple component in ℚ₂×/ℚ₂×² as {1}. It includes the value at (0,k). Theorem `Dyadic.delta_square` applies to every global point, including the identity. The projection forgets the complementary quadratic component of the local descent algebra. [Simple-component image](../lean/Scale133GenusTwoGlobalDyadicSquare.lean)
+
+The proof lifts t ≡ 7 mod 8 and k ≡ 540 mod 1024. The exhaustive statements `Dyadic.square_mask`, `Dyadic.residue_mask` and `Dyadic.integral_residues` imply x ≡ 0, 3 or 7 mod 8 for every integral point. With d = x−t, factor y² = d(d² + (3t+9)d + f′(t)). In the first case d ≡ 1 mod 8. In both other cases the second factor is 1 mod 8. For nonintegral x the reciprocal chart v = 1/d, Y = y/d² gives Y² = v(1 + (3t+9)v + f′(t)v²), and its second factor is 1 mod 8. Hensel lifting gives the required squares in both charts. [Finite census](../lean/Scale133GenusTwoGlobalDyadicCensus.lean) · [Integral charts and lifting](../lean/Scale133GenusTwoGlobalDyadicResidues.lean) · [Factorization and nonintegral chart](../lean/Scale133GenusTwoGlobalDyadicSquare.lean)
+
+## Ordinary units and square norms
+
+For an element u of square relative norm, `Dyadic.normalized_form` writes j(u) = a² − 2cb² at every embedding j into ℚ₂, with c an odd unit congruent to 3 mod 8. If j(u) is integral then a and b are integral by `Dyadic.integral_coordinates`. Consequently a dyadic unit representative has residue 1 or 3. The global norm-square elements which are units at j₂ realize **both** residues, as proved by `Dyadic.norm_square_unit_residue_image`. [Norm form and integral coordinates](../lean/Scale133GenusTwoGlobalDyadicNorm.lean) · [Exact two-residue image](../lean/Scale133GenusTwoGlobalDyadicStrict.lean)
+
+For the eight classes represented by units of the full ring of integers, `Dyadic.ordinary_alternatives` confines their local square classes to 1 and [3]. Theorem `Dyadic.ordinary_survivor_count` gives exactly four or eight survivors. Theorem `Dyadic.ordinary_four_iff` identifies the outstanding question precisely. Four survive if and only if an ordinary unit of square relative norm reduces to 3 mod 8 at j₂. Which alternative holds is open. The unique real place contributes no further restriction to these units. In fact `RealPlace.norm_square_positive` proves positivity of **every** element of square relative norm at **every** real embedding of L. The earlier theorem `UnitImage.ordinary_three` also applies to all eight at 151. [Ordinary-unit criterion](../lean/Scale133GenusTwoGlobalDyadicOrdinary.lean) · [Real sign](../lean/Scale133GenusTwoGlobalRealSign.lean) · [Signatures](../lean/Scale133GenusTwoGlobalSignature.lean) · [151-adic criterion](../lean/Scale133GenusTwoGlobalOrdinary151.lean)
+
+There is an explicit strictness example among global elements of square relative norm. Put s = 192171343/1315609 and u = s(12−θ). Its relative norm is (16s²)². Theorems `Dyadic.example_even`, `Dyadic.example_passes151` and `Dyadic.example_residue` prove that u passes dyadic parity and all three 151-adic tests, while j₂(u) ≡ 3 mod 8. Theorem `Dyadic.example_quadrics` rules out a solution to the two affine descent quadrics for u. This example certifies strictness on the square-norm field classes. Membership of its class in the ordinary subgroup or the S-supported candidates is unproved here. [Explicit class and quadric exclusion](../lean/Scale133GenusTwoGlobalDyadicStrict.lean)
+
+## Marked points and the four-class target
+
+A and B are the images on E of the existing first-quotient sextic points with parameters 660/103 and 20470/1857, respectively. Their lifted abscissae are kτu/(u+τ)². Theorems `Marked.marked_values` and `Marked.on_curve` verify the identification and the elliptic equation. The proof uses two embeddings into ℚ₁₃₁ lifting τ ≡ 127, with θ ≡ 51 and 92. The residues below are the Kummer values multiplied by the square of the cleared denominator. [Marked coordinates](../lean/Scale133GenusTwoGlobalMarkedPoints.lean) · [Hensel lifts](../lean/Scale133GenusTwoGlobalPlaces131.lean) · [Residues and square tests](../lean/Scale133GenusTwoGlobalMarkedLower.lean)
+
+| θ mod 131 | A | B |
+|---|---:|---:|
+| 51 | 44 | 127 |
+| 92 | 130 | 15 |
+
+The entries 127 and 130 are nonsquares, and 44·127 ≡ 86 is a nonsquare. Thus A, B and A+B have nontrivial Kummer classes. Theorem `Marked.quotient_injection` embeds the four marked sums in G/2G. Theorem `Marked.quotient_lower` gives 4 ≤ #G/2G unconditionally. Dividing an integral relation by two recursively gives `Marked.independent`. Theorems `Marked.linear_independent` and `Marked.rank_at_least_two` prove integral linear independence and 2 ≤ Module.rank ℤ G without a finite-generation or specialization assumption. The natural-number finrank version `Marked.rank_lower` takes the explicit instance `[Module.Finite ℤ G]`. [Lower bound modulo two](../lean/Scale133GenusTwoGlobalMarkedLower.lean) · [Integral independence](../lean/Scale133GenusTwoGlobalMarkedSpan.lean)
+
+The outstanding global implication is `Marked.upper_iff_marked_quadrics`. The quotient embeds in Fin 4 if and only if every globally soluble square class equals the Kummer class of one of 0, A, B and A+B. Theorem `Dyadic.soluble_pass` supplies the necessary simple-component test for those globally soluble classes. Coverage by the four marks and the numerical class-group contribution remain open. [Exact coverage target](../lean/Scale133GenusTwoGlobalMarkedSpan.lean) · [Global quadrics](../lean/Scale133GenusTwoGlobalQuadrics.lean) · [Necessary dyadic test](../lean/Scale133GenusTwoGlobalDyadicOrdinary.lean)
+
+[Lean 4.33.1 kernel transcript, declaration axioms and SHA-256 hashes](../evidence/Scale133GenusTwoGlobalDyadicImage_kernel.log)

@@ -1,0 +1,12 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+f1a6d46238deaa8b275564a68fdd9aaf641aaee9aa812f61fa7772993199be40  src/WholeSquareLineContentMinor.lean
+Checking WholeSquareLineContentMinor
+'OMA.SemiMagicCubes.WholeSquareLineContentMinor.row_divides_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineContentMinor.far_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineContentMinor.slopes_ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineContentMinor.far_height' depends on axioms: [propext, Classical.choice, Quot.sound]

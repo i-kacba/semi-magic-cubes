@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+86c99b027493d5836bea5a3be2154c7a60b891c39b5eb125cc46694238d3aa9e  src/WholeSquareSingleLineSupport.lean
+Checking WholeSquareSingleLineSupport
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.four_split_of_all_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.three_split_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.height_of_one_of_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

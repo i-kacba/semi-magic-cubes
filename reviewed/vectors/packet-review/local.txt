@@ -1,0 +1,36 @@
+k=26568 p=7 good=1 e=1 s=0 v(xb)=0 v(ya+yb)=3 (3e+3s=3) v(ratio^3-1)=3 v(ratio-1)=0
+   zeta=1 mod p^3: v(xb-zeta*xa)=0 depth(Pb+[zeta]Pa)=0
+   zeta=324 mod p^3: v(xb-zeta*xa)=0 depth(Pb+[zeta]Pa)=0
+   zeta=18 mod p^3: v(xb-zeta*xa)=3 depth(Pb+[zeta]Pa)=3
+k=3459321513 p=7 good=1 e=1 s=1 v(xb)=1 v(ya+yb)=6 (3e+3s=6) v(ratio^3-1)=3 v(ratio-1)=0
+   zeta=1 mod p^3: v(xb-zeta*xa)=1 depth(Pb+[zeta]Pa)=1
+   zeta=324 mod p^3: v(xb-zeta*xa)=1 depth(Pb+[zeta]Pa)=1
+   zeta=18 mod p^3: v(xb-zeta*xa)=4 depth(Pb+[zeta]Pa)=4
+k=24 p=3 good=0 e=1 s=0 v(xb)=0 v(ya+yb)=3 (3e+3s=3) v(ratio^3-1)=3 v(ratio-1)=2
+k=962743628024 p=5 good=1 e=1 s=0 v(xb)=0 v(ya+yb)=3 (3e+3s=3) v(ratio^3-1)=4 v(ratio-1)=4
+   zeta=1 mod p^3: v(xb-zeta*xa)=4 depth(Pb+[zeta]Pa)=3
+k=91808 p=2 good=0 e=1 s=0 v(xb)=0 v(ya+yb)=3 (3e+3s=3) v(ratio^3-1)=4 v(ratio-1)=4
+  k=48 p=2 r=2 v_p(B_r)=1
+  k=48 p=3 r=3 v_p(B_r)=1
+  k=48 p=5 r=6 v_p(B_r)=2
+  k=48 p=7 r=2 v_p(B_r)=1
+  k=48 p=11 r=12 v_p(B_r)=1
+  k=48 p=13 r=21 v_p(B_r)=1
+ failures: 0
+  k=-1792 p=2 r=12 v_p(B_r)=1
+  k=-1792 p=3 r=6 v_p(B_r)=1
+  k=-1792 p=7 r=7 v_p(B_r)=1
+  k=-1792 p=5 r=6 v_p(B_r)=2
+ failures: 0
+  k=80 p=2 r=6 v_p(B_r)=1
+  k=80 p=3 r=6 v_p(B_r)=1
+  k=80 p=5 r=5 v_p(B_r)=1
+  k=80 p=7 r=13 v_p(B_r)=1
+ failures: 0
+  k=784 p=2 r=2 v_p(B_r)=1
+  k=784 p=3 r=6 v_p(B_r)=2
+  k=784 p=7 r=21 v_p(B_r)=1
+  k=784 p=5 r=6 v_p(B_r)=1
+ failures: 0
+d=3 p=11: ord=12 4G=[0, 2] 6G=[6, 0]
+ 11 | B_n for n<=12: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]

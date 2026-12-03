@@ -1,0 +1,69 @@
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTieFactoredForms
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.diagonal_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.off_diagonal_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.reversed_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.reversed_coefficient' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.raw_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.diagonal_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.off_diagonal_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTieFactoredFormsArithmetic
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.gap_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.cubes_of_opposite_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.common_numerator_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.numerator_content_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.numerator_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.join_contents_noncube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.not_of_coprime_of_cube_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTieFactoredFormsEdges
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.edge_ratios_gt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.edge_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.edge_tie_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.edge_off_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.edge_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.edge_branch_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.not_both_ties_from_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.finite_edge_fiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.equal_edges_iff_gap_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFactoredForms.equal_edges_force_common_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+93539d1a9c7395ab6c432882205f046818b66413c769eaa787a40ad7d4e73714  src/WholeSquareTieFactoredForms.lean
+feb43ac5b3726c9ff572d61b80f6e9cdec9d5990525b957f46c0083c0ed781f0  src/WholeSquareTieFactoredFormsArithmetic.lean
+675119cfca8a42a37fba3dd92bc3d721520578958782ba0088f26bae055ece3c  src/WholeSquareTieFactoredFormsEdges.lean

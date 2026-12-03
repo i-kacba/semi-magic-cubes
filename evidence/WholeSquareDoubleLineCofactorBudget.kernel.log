@@ -1,0 +1,96 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Exit statuses: 0, 0, 0, 0
+
+Commands
+
+SHA-256 of sources and dependencies (remote and local source hashes match)
+4c026b3695381879c4c6e16dd71959487eddfba965d75609d31fde9ff5b8554a  src/WholeSquareDoubleLineCofactorBudget.lean
+3430033067eb263674ce656a0f63e3fae28af4bc61b8937b3737609cfb3cb2b7  src/WholeSquareDoubleLineCofactorAspect.lean
+253265dd9685336df9644ac5a2c66a7100d7fcdfa6192001949e446a12e75ded  src/WholeSquareDoubleLineBudgetControl.lean
+db9486b457f3f8494df2f0938b5b5919c429003dcc22fa09f706d677cef5e03b  src/WholeSquareJointCofactorStepControl.lean
+ab34ef0a91dfb5a85e0c4ffc129a9739ed314da73247c446df3786157c4500dd  src/WholeSquareInertDoubleLineProduct.lean
+0f612f53b84f16108e6c7fe2817aefdb7736cad7a1d020dc5df94a6796f818d0  src/WholeSquareInertDoubleLineSharp.lean
+d4c90e26df3c6576d389af3e8b95a4d88b8c1007866aac45ba6009da030a598a  src/WholeSquareInertDoubleLine.lean
+753a897deb9e8eef9416da28a05fec70d7806312ca5cf55bea49ad929bf5cddb  src/WholeSquareInertDoubleLineCoverage.lean
+f2845418840146876d91239a3538cc24c3b4e096eac2e2943abcc92da68de11a  src/WholeSquareTwoAgreementResidual.lean
+e81e5c57f1166b5b9463e627259412c7b4f263176836fd1cded20d37cbd424f3  src/WholeSquareTwoAgreements.lean
+13981081b24b70c3a009e51454ff65d2f7580c36c658950c3dd3dcadaff8d2ba  src/WholeSquareBiaxialDescent.lean
+810d4741dd48a65bd4d0524a7bd831063e730fc92957012b5dc58506bf57bb4b  src/WholeSquareBiaxialDescentCubic.lean
+ccc2d11763d03561bb001a923e089497b9316b03850f23edfb645c7c227e98e5  src/WholeSquareInertFourArmsResidual.lean
+4164c942764a58307432331593ca318411af4548c933c4f683f7cfb9bbde7ba2  src/WholeSquareRectangleContentResidual.lean
+0e7f4bb9c9503b1513cea239ade7f95997ca197be46b5a1fb20f7fbb3fc10d52  src/WholeSquareSplitPhaseLocal.lean
+6d446d44ecd1b7785a14658653f5910fa55bfbeed14bfdf4428f68eed706d143  src/WholeSquareAspectSteps.lean
+eb0e20fbdf2728143cc7788e6fd61e3eaec67efb7a7b60dd71cb89b25c3fea2b  src/WholeSquareCubicCofactor.lean
+bfec02876c6c35b5807699e8a64ecd5ca09282a516ead60289793a283745a4b0  src/WholeSquareOuterSpanFloor.lean
+
+Kernel output
+Checking WholeSquareDoubleLineCofactorBudget
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_dvd_beyond_rectangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_inert_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_double_column_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_double_row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_double_column_step_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_double_row_step_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.inert_part_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_joint_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorBudget.cofactor_joint_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareDoubleLineCofactorAspect
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorAspect.after_inert_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorAspect.after_inert_no_inert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorAspect.aspect_lower_after_inert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineCofactorAspect.height_lower_after_inert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareDoubleLineBudgetControl
+'OMA.SemiMagicCubes.WholeSquareDoubleLineBudgetControl.local_allocation_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineBudgetControl.no_local_payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareDoubleLineBudgetControl.transverse_allocation_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDoubleLineBudgetControl.no_transverse_payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareJointCofactorStepControl
+'OMA.SemiMagicCubes.WholeSquareJointCofactorStepControl.split_step_denominator_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

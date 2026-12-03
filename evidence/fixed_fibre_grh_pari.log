@@ -1,0 +1,35 @@
+
+Field readouts from polredabs(f), nfdisc(f), polgalois(f)
+H2  x^6 - 16845780*x^3 + 76177844352064
+    polredabs unchanged
+    nfdisc -2027253871963291998459064771345810253949936
+    polgalois [36, -1, 9, "F_18(6):2 = [1/2.S(3)^2]2"]
+H3  x^6 - 17761086*x^3 + 73538188344481
+    polredabs unchanged
+    nfdisc 168434063459704281965918764963551251599872
+    polgalois [36, -1, 9, "F_18(6):2 = [1/2.S(3)^2]2"]
+    factor(nfdisc) [2, 9; 3, 6; 7, 2; 13, 3; 19, 4; 31, 3; 37, 3; 61, 2; 151, 2; 631, 3]
+    Minkowski bound for (r1,r2)=(2,2) 1.0267393208699048e+19
+E+ H2  x^3 + 9*x^2 + 193431/8203*x + 4157283529/269156836
+    polisirreducible 1, polgalois [6, -1, 2, "S3"], poldisc 8301214748806243677/72445402365530896
+E+ H3  x^3 + 9*x^2 + 1574976/64477*x + 68904150016/4157283529
+    polisirreducible 1, polgalois [6, -1, 2, "S3"], poldisc -2240553110655829671936/17283006340494693841
+
+First H3 class/unit attempt: sizemax 536870912, 85 s process CPU alarm, 100 s wall alarm.
+bnfinit(f,1) raised a PARI stack overflow at 536870912 bytes. No group and no certificate.
+
+Second H3 class/unit attempt: sized stack up to 2147483648 bytes, 75 s soft and 80 s hard process CPU limits, 90 s wall alarm.
+provisional cyclic orders [12, 6, 6, 6, 2] initialization seconds 15.940891874954104
+Exit 232 while in full bnfcertify. No certified class or unit data.
+
+    import resource, signal, time
+    from cypari2 import Pari
+    resource.setrlimit(resource.RLIMIT_CPU, (75, 80))
+    signal.alarm(90)
+    pari = Pari(sizemax=2147483648)
+    pari.setrand(1)
+    f = pari('x^6-17761086*x^3+73538188344481')
+    t = time.monotonic()
+    B = pari.bnfinit(f,1)
+    print('provisional cyclic orders', B.bnf_get_cyc(), 'initialization seconds', time.monotonic()-t)
+    print('unconditional bnfcertify:', pari.bnfcertify(B), 'total seconds', time.monotonic()-t)

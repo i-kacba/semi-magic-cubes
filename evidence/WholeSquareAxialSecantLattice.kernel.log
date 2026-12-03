@@ -1,0 +1,57 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6d6d0e44ba652b7302de50514ac0df9c428e652932dd1ee76389602b59f12b3e  src/WholeSquareAxialSecantLattice.lean
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  src/CubeProgressions.lean
+Checking WholeSquareAxialSecantLattice
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.reduced_area_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.short_pair_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.short_collinear_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.cramer_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.primitive_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.small_twists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.torsion_abscissae_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.slope_between_tangents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.mordell_ordinate_increases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.positive_not_collinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.reflected_secant_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.signed_relation_iff_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.saturated_rank_two_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.short_rank_two_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.perpendicular_gap_exceeds_end_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.perpendicular_gap_exceeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantLattice.opposite_outer_secants_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ exit: 0

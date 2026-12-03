@@ -1,0 +1,96 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b0ff01fd0389679e4d626a77fcacc08edb43fe890f440624569ca88a78c6b15e  src/WholeSquareSelmerCross.lean
+15b22df8210cedcfe67fdc1cd19bd9bf414e1a5940cbb43821f166c3e09d8ae6  src/WholeSquareSelmerDepth.lean
+1fd8871b8ef00d98b40edfded644d7fa4186e907995cb7ab5ff0b3946e98ec7e  src/WholeSquareSelmerElliptic.lean
+596f226fc6bf7ce5c09e8803b73341f51569157f80d330e30ed7711bf6b56bf5  src/WholeSquareSelmerGlue.lean
+c80e50cf5b17f515f6b39d4893a84f6dacff8060e2a1595f00cd2efa1ed97a64  src/WholeSquareSelmerInterlace.lean
+ebf31cdb5aa338987530892d352d5782ed19ae91e039e6630e24a9aac32cafe2  src/WholeSquareSelmerNorms.lean
+228376132459d47a266b1705025748479606f3179e96a6c08b19498d0d939685  src/WholeSquareSelmerOrbit.lean
+92883085610e368a782cb3148ac90d7969454a9d4bfa0222dcdda3b2aa8ccb31  src/WholeSquareSelmerTheta.lean
+Checking WholeSquareSelmerGlue
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.cm_reflect_three' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.division_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.cocycle_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.marked_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.level_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.canonical_cocycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.next_level' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.source_characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.branch_orbit' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.cubic_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.second_isogeny_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerGlue.reflect_division' depends on axioms: [propext]
+Checking WholeSquareSelmerOrbit
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.same_anchor' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.canonical_base' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.same_mod_three' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.base_division' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.saturation_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.phases_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.six_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerOrbit.separate_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSelmerNorms
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.witness_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.witness_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.norm_as_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.hesse_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.hesse_at' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.double_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.norm_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.hesse_polynomial' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.phase_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerNorms.six_private_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSelmerCross
+'OMA.SemiMagicCubes.WholeSquareSelmerCross.all_pair_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerCross.transposed_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerCross.middle_ordinate' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerCross.shared_middle_square' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerCross.square_and_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSelmerTheta
+'OMA.SemiMagicCubes.WholeSquareSelmerTheta.theta_cuts' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerTheta.equal_cut' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSelmerTheta.cyclic_half' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerTheta.rational_two_torsion' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerTheta.theta_half' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSelmerTheta.modulo_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSelmerDepth
+'OMA.SemiMagicCubes.WholeSquareSelmerDepth.coordinate_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerDepth.deep_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerDepth.neutral_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSelmerInterlace
+'OMA.SemiMagicCubes.WholeSquareSelmerInterlace.chamber_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerInterlace.negative_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSelmerElliptic
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.boundary_squares' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.inverse_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.chamber_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.negative_chamber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.transform_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.even_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.complementary_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.even_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.coset_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.ordered_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerElliptic.involution_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,20 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+6891622509584d09559211d765d2f907ab95fa7f90090935576b583a7033da55  src/WholeSquareSplitCofactorPhase.lean
+Checking WholeSquareSplitCofactorPhase
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorPhase.selected_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorPhase.packet_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorPhase.exact_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorPhase.packet_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorPhase.marker_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

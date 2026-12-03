@@ -1,0 +1,49 @@
+3574a709ebb796a8aaa0c4c8abb5fd8325925ec1638bc98872c238fad704cdc0  src/WholeSquareInterpolationCongruence.lean
+a14a6a7f23888a53acee2fe17ee17bee416e30aa722e3d7a8115013e7c69507c  src/WholeSquareInterpolationCongruenceControl.lean
+877eb5fa2b9d80b0721143ce908b774ead23e1efbf5a33760f8899e20ef42ef6  src/WholeSquareInterpolationCenterContent.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareInterpolationCongruence
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.gcdQuot_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.outer_cubic_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.reduced_cross_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.approximation_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareInterpolationCongruenceControl
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.rounded_center_primitive' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.rounded_side_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.side_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareInterpolationCenterContent
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.bilateral_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.reduced_k_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.primitive_content_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.exact_approximation_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.affine_content_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.affine_content_iff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_cancellation_dvd' depends on axioms: [propext, Quot.sound]

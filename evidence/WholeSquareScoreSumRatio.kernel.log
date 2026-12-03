@@ -1,0 +1,41 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+806fbb5c8c8fc82aa5f6c32f108fe81c772f9c23a44bb70040d7050cdaec420e  src/WholeSquareScoreSumRatio.lean
+Checking WholeSquareScoreSumRatio
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.first_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.finite_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.second_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.second_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.finite_completions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.grid_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.grid_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.raw_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.grid_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.finite_from_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.finite_iff_denominator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.rectangle_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSumRatio.finite_from_rectangle_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

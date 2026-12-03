@@ -1,0 +1,21 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+eda4594f3f0cde13fbe3aa56b8f8b1b9d218596f67053bd9bd7f160d23193689  src/WholeSquareXiaoHesseWeights.lean
+Checking WholeSquareXiaoHesseWeights
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.product_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.weights_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.row_product_dvd_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.col_product_dvd_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.cell_charge_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.nonattacking_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.row_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.col_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.common_cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.row_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.unused_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.isolated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.excess_span_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.scale_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseWeights.large_excess_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

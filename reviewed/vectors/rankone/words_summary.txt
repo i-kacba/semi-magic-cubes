@@ -1,0 +1,12 @@
+search box |n_i| <= 80; admissible words up to symmetry: 537
+  unbounded-g words (all equal, same sign): 80  e.g. [(-80, -80, -80), (-79, -79, -79), (-78, -78, -78)] ...  (all of the form (n,n,n))
+  other admissible words: 457, max index 34
+  words with max index > 18: 40, largest gmax among them 0.135404 at (-1, -1, 19)
+  words with max index > 17: 44, largest gmax among them 0.143142 at (-1, -1, 18)
+  distinct absolute indices: 184 (max index 17), repeated absolute index: 273 (max index 34)
+  words with gmax > 0.15: 153; max index 17
+  words with gmax > 0.2: 98; max index 13
+  words with gmax > 0.3: 51; max index 8
+  words with gmax > 0.5: 20; max index 5
+  words with gmax > 1.0: 6; max index 3
+wrote words.txt

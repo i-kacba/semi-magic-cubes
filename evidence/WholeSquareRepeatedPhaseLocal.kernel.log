@@ -1,0 +1,13 @@
+252368843ff4f2894b15ab1d57477affb327f1c82b120e9e4ee8fd8534bcbc63  src/WholeSquareRepeatedPhaseLocal.lean
+0e7f4bb9c9503b1513cea239ade7f95997ca197be46b5a1fb20f7fbb3fc10d52  src/WholeSquareSplitPhaseLocal.lean
+d7e02c8cdfb6288d9d53b406483b6523b4f2b91c1febe7b4a6f27563cf1d07b8  build/WholeSquareSplitPhaseLocal.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRepeatedPhaseLocal
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.repeated_local_model31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+649e0c957793c7f6aefa3367d5edc0afa7c3e918a07d0806964382952dceefb3  build/WholeSquareRepeatedPhaseLocal.olean

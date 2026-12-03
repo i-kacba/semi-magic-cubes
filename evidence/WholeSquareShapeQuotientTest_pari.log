@@ -1,0 +1,21 @@
+PARI version [2, 17, 4]
+q=2 d=7
+minus torsion=[3, [3], [[0, 28]]] rootno=1
+ellrank=[0, 0, 0, []]
+plus torsion=[3, [3], [[0, 32]]] rootno=1
+ellrank=[0, 0, 0, []]
+q=118/9 d=1642303/729
+minus torsion=[3, [3], [[0, 6569212/729]]] rootno=1
+ellrank=[0, 0, 0, []]
+plus torsion=[3, [3], [[0, 6572128/729]]] rootno=1
+ellrank=[0, 0, 0, []]
+q=1265/366 d=1975256729/49027896
+minus torsion=[3, [3], [[0, 1975256729/12256974]]] rootno=-1
+ellrank=[1, 1, 0, []]
+plus torsion=[3, [3], [[0, 2024284625/12256974]]] rootno=-1
+ellrank=[1, 1, 0, []]
+q=389010439/171951012 d=53784506591713607254400791/5084101455215695718833728
+minus torsion=[3, [3], [[0, 53784506591713607254400791/1271025363803923929708432]]] rootno=-1
+error("the PARI stack overflows !\n  current stack size: 128000000 (122.070 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")
+plus torsion=[3, [3], [[0, 58868608046929302973234519/1271025363803923929708432]]] rootno=-1
+error("the PARI stack overflows !\n  current stack size: 128000000 (122.070 Mbytes)\n  [hint] set 'parisizemax' to a nonzero value in your GPRC\n")

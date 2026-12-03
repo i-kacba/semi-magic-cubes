@@ -1,0 +1,157 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+1cf1e928005a029ce6a0236f5e4a12931504294d35ae2ae9977cf5b38c825cfb  src/WholeSquareDirectionSurface.lean
+74c396885414d217323218bc87b5abbda5bba8c435bb19e44b77a7645836b447  src/WholeSquareDirectionCharacters.lean
+86bd857bd77b701d9b9e0950a3a4f373ab30e381d3c152ac9f23a732234243c2  src/WholeSquareDirectionFibration.lean
+5a47fd94b6e2d471733ed778e619a3cfe0be2d2394d06e91296262d0a1c4f863  src/WholeSquareDirectionSections.lean
+faf21178ea7d6a526e5f56d6191e106caeb37b052fbb635f823e944abb953a00  src/WholeSquareDirectionAxial.lean
+7d2937f5a33c62c47987418ef4558444ab3a8759ee1bfc99e110cae9761c09ae  src/WholeSquareDirectionLines.lean
+Checking WholeSquareDirectionSurface
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.col_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.characteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.common_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.product_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.physical_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.recover_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.class_on_surface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.reference_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSurface.fibre_genera' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareDirectionCharacters
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.degree_two_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.line_pair_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.degree_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.character_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.permutation_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.infinity_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.one_row_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionCharacters.crossing_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareDirectionFibration
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.signed_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.reference_isogeny' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.product_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.synchronized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.opposite_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.from_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.hesse_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.nonsingular_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.triple_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.ramified_multisection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionFibration.spectral_invariants' does not depend on any axioms
+Checking WholeSquareDirectionSections
+'OMA.SemiMagicCubes.WholeSquareDirectionSections.multiplication_dominates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSections.hesse_singular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSections.real_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSections.diagonal_alternatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSections.positive_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionSections.persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareDirectionAxial
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.fibre_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.axial_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.split_character_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.matching_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.row_indices' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.col_indices' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.row_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.col_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.split_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.axial_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionAxial.star_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareDirectionLines
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.chamber_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.chamber_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.chamber_root_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.example_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.example_eligible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.hilbert_degrees' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.geometric_inertia' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.finite_plane_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.finite_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.chord_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.chord_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.no_positive_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.doubles_not_collinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.conic_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.no_finite_triple' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.one_finite_triple' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.high_genus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDirectionLines.branch_digits' depends on axioms: [propext, Quot.sound]

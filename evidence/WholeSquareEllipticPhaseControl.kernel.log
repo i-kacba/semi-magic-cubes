@@ -1,0 +1,43 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+219907de46aeee75e841f4b9b73a2813bed438e491067561bdb8fe076856e7e6  src/WholeSquareEllipticPhaseControl.lean
+e992fda4b041c210974a999ba4ab56465eadeb7cd5944a67ed226ea5573e1d0e  src/WholeSquareFullEllipticProduct.lean
+8a383ab25f831464f1c7745e16b9bf23fa6f2f9d4f639a578c4735553494fba9  src/WholeSquareSixReadEllipse.lean
+Checking WholeSquareEllipticPhaseControl
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.three_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.physical_pair_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.corner_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.recover_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.recover_starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.degree_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.determinant_floor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.six_trace_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.eight_trace_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.ellipse_squarefree_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.ellipse_leading_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.ellipse_field_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticPhaseControl.ellipse_genus_floor' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+7aedb7590ec50d49eab11ce144a651b3f8b98695c0c4a46a1c94219bf736e75b  src/WholeSquareTieTorusCover.lean
+Checking WholeSquareTieTorusCover
+'OMA.SemiMagicCubes.WholeSquareTieTorus.reciprocal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.global_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.pair_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.private_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorus.finite_locus' depends on axioms: [propext, Classical.choice, Quot.sound]

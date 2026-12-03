@@ -1,0 +1,12 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+'OMA.WitnessRationalSupport.no_trade_on_peels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.no_grid_on_peels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.rankTwo_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.rankTwo_peels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.boyer_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.boyer_peels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.fermat_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.fermat_peels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.rankTwo_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRationalSupport.boyer_control' depends on axioms: [propext, Classical.choice, Quot.sound]

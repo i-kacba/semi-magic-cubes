@@ -1,0 +1,38 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+61f1961412aaf1a312e424fe59b78b12bb95859ae32f35c06513c0def6420cdd  src/SlopeQuarticReverseModuli.lean
+05b6a99a0be2bb62d9a094e111b2906ac109c6316901c083595ae427abe3617e  src/SlopeQuarticReverseModuliMenu.lean
+Checking SlopeQuarticReverseModuli
+'OMA.SemiMagicCubes.SlopeQuarticReverse.pencil_center' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.mixed_center' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.pencil_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.branch_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.pencil_reflect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.pencil_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.inverse_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.pair_resultant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.mixed_reflect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.mixed_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.mixed_at_boundary' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.mixed_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.compatible_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.center_norm_root' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.norm_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.norm_cubic_data' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.genus_from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.cross_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.cross_branch_products' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.diag_level' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.level_zero_chart' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.reflected_widthGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticReverseModuliMenu
+'OMA.SemiMagicCubes.SlopeQuarticReverse.compatible_slope_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.normalized_menu_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.primitive_menu_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

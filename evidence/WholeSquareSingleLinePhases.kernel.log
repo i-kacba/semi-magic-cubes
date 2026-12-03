@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+21fcb1b7ddba42e027a9bfe78a3b579402b5366787392422ac78a2cc07bfb866  src/WholeSquareSingleLinePhases.lean
+Checking WholeSquareSingleLinePhases
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.phase_row_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.height_of_line_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.phase_missing_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

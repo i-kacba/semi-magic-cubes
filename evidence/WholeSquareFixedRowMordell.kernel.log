@@ -1,0 +1,26 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+c984bfe6f78807dca944e4bbf8020ecf146f850669d69c522054347b424dc912  src/WholeSquareFixedRowMordell.lean
+Checking WholeSquareFixedRowMordell
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.table_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.fibre_width_of_grid_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.grid_square_of_fibre_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.grid_square_of_sextic_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.last_numerator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.nonharmonic_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.ico_cusp_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedRowMordell.cuboctahedron_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

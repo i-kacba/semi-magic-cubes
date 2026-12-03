@@ -1,0 +1,18 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+69bce0684938bdb070e1eb913d2538bff9d0a6d66db5ba520e1b27ed77e5527a  src/ThueSiegelGate.lean
+576cc853da276567b08ec444a559ffdb6ec990cf31a0aa25bbfcbb61afd4ca49  build/ThueSiegelGate.olean
+Checking ThueSiegelGate
+'OMA.SemiMagicCubes.ThueSiegelGate.column_relation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ThueSiegelGate.column_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.gap_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.gate_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.height_gate_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.siegel_gate_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.reduced_value' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.reduced_gate_needs_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.reduced_gate_needs_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ThueSiegelGate.single_column_gate_open' depends on axioms: [propext, Classical.choice, Quot.sound]

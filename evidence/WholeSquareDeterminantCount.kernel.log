@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a32400e9c38b20417e42d5fe91f3337b289afa3cad45f4396e305af65e0673b5  src/WholeSquareDeterminantCount.lean
+Checking WholeSquareDeterminantCount
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.anchor_in_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.far_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.rectangle_count_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.rectangleBox_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.rectangle_box_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.signed_pairs_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.plane_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantCount.uniform_auxiliary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

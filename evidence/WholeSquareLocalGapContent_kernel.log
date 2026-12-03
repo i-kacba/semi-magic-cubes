@@ -1,0 +1,29 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareLocalGapContent
+'OMA.SemiMagicCubes.WholeSquareLocalGapContent.Corners.charge_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLocalGapContent.Corners.full_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLocalGapContent.grid_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLocalGapContent.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLocalGapContent.partition_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLocalGapContent.four_local_charges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+b275653768efff6b2819ddd70311273d6d005a5b7a99d577f1605d2f4ff53aca  src/WholeSquareLocalGapContent.lean
+66d6ffc72271e147d7ffb4e5cba58111f839093f2743c97f651d16b2dae4d43d  build/WholeSquareLocalGapContent.olean
+465ac1a8ece44d89e285d4960b5af3c14f7f80a075d8f14bc9d825360f8c5446  src/WholeSquareLocalGapContent.md
+8aa8652635585cda3aad0378a97259ae52302e051455974ce31db9b18a78c230  src/PrimitiveGapContent.lean
+f516a88740cd7f619ead16953dced9f9596bb3f99e5a164469981756b45be206  src/MixedGapObstruction.lean
+3abf399a0097bd0083d9198a4d4453bc6ff21f4d2e5fe80698f979441d4f8e99  src/RationalGapDenominator.lean
+442267ca2fce4812fb92685e04bda70145810688b96d9caa46c6b3d539a1ce1f  src/SpreadHeight.lean

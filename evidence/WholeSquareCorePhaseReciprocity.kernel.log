@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+22fb34504f3e6772b09175ddfc4eb9c5ca97ea147ddae41e8946c707ac82ac2f  src/WholeSquareCorePhaseReciprocity.lean
+6165be3cb8fc26a2be2a138b2ef059fcf1fe7394479b0b24cbae79208724d8de  src/WholeSquareCorePhaseIntegrality.lean
+Checking WholeSquareCorePhaseReciprocity
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.row_gap_numerator' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.col_gap_numerator' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.separated_poles' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.pole_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.seed_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.seed_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.fixed_core_primitive_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.row_shift_preserves_core' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.phase_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.card_phase_choices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorePhaseReciprocity.cubic_pairing_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+85fe6cd0528f17cbd1c512baca8f928c4ac510fd4ecca71e919d85b21c9e77ff  build/WholeSquareCorePhaseReciprocity.olean

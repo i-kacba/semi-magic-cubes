@@ -1,0 +1,36 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+235236047105a456140c41f3518360815ac9e3f3644c192ae59baba243db5d92  src/WholeSquareQuarticNumerator.lean
+339869f16c3243a97957f70be099532e9dcfe2c6eaa4bb179983b597d42f262c  src/WholeSquareQuarticNumeratorCenters.lean
+Checking WholeSquareQuarticNumeratorCenters
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.height_of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.finite_of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.numerator_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.missed_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.center_value_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.two_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.three_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.real_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.numerator_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.numerator_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.split_numerator_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.split_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumerator.split_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

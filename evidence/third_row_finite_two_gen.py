@@ -1,0 +1,291 @@
+"""Generate ThirdRowFiniteTwoCert.lean, the kernel tables for ThirdRowFiniteTwo.lean.
+
+Run from this directory: python3 -B third_row_finite_two_gen.py
+It writes ThirdRowFiniteTwoCert.lean (definitions and tables), ThirdRowFiniteTwoSearch<k>.lean
+(the search) and ThirdRowFiniteTwoChecked.lean (assembly). Every literal list is checked in the
+kernel against its defining filter, so this script is untrusted. It only chooses the lists and
+how the search is split. Each theorem runs at most about CAP candidate gaps and each search
+module at most about MODCAP, because the kernel cache and the process memory grow with them.
+"""
+import math
+
+W = 254616
+CAP = 8000
+MODCAP = 80000
+
+
+def is_prime(n):
+    return n >= 2 and all(n % m for m in range(2, math.isqrt(n) + 1))
+
+
+def cN(i):
+    return 3 if i % 3 == 0 else 1
+
+
+split = [n for n in range(W // 7 + 1) if n % 3 == 1 and is_prime(n)]
+small = [p for p in split if p * p <= W]
+inert = [i for i in range(346)
+         if i > 0 and all(not (r % 3 == 1 and i % r == 0 and is_prime(r)) for r in range(i + 1))]
+trial = [d for d in range(2, math.isqrt(W // 7) + 1) if is_prime(d)]
+div3 = sorted(d for d in range(1, 3 * 152551 + 1) if 3 * 152551 % d == 0)
+div1 = [d for d in div3 if d % 3]
+masks = {m: sum(1 << r for r in {t * t % m for t in range(m)}) for m in (64, 63, 65, 11)}
+
+
+def cost(p, q):
+    """Candidate gaps, first-gap triples and (P,Q) pairs that checkSeg runs for this p and q."""
+    steps = triples = pairs = 0
+    for e in range(1, 7):
+        P = p ** e
+        if q <= p or q > W // P:
+            continue
+        for f in range(1, 6):
+            Q = q ** f
+            if P * Q > W:
+                continue
+            pairs += 1
+            for i in inert:
+                if i > W // (P * Q):
+                    break
+                triples += 1
+                K, w = i ** 3 // cN(i), i * P * Q
+                for X in (1, P ** 3, Q ** 3, P ** 3 * Q ** 3):
+                    for s in (div3 if cN(i) == 3 else div1):
+                        if K * X * s >= 54 * w:
+                            break
+                        steps += 1
+    return steps + triples + 10 * pairs
+
+
+# Segments of the split primes: bounded work for p = 7 and value ranges of width <= 2000.
+bounds, acc = [0], 0
+for q in split:
+    c = cost(7, q)
+    if acc > 0 and (acc + c > CAP or q - bounds[-1] > 2000):
+        bounds.append(q)
+        acc = 0
+    acc += c
+bounds.append(W // 7 + 1)
+segs = [[q for q in split if lo <= q < hi] for lo, hi in zip(bounds, bounds[1:])]
+nseg = len(segs)
+
+# Group consecutive segments for each small p into theorems of bounded work.
+groups = {}
+for p in small:
+    costs = [sum(cost(p, q) for q in seg) for seg in segs]
+    gs, start, acc = [], 0, 0
+    for j, c in enumerate(costs):
+        if acc > 0 and acc + c > CAP:
+            gs.append((start, j, acc))
+            start, acc = j, 0
+        acc += c
+    gs.append((start, nseg, acc))
+    groups[p] = gs
+
+# Assign the group theorems to search modules of bounded work.
+modules, acc = [[]], 0
+for p in small:
+    for a, b, c in groups[p]:
+        if acc > 0 and acc + c > MODCAP:
+            modules.append([])
+            acc = 0
+        modules[-1].append((p, a, b))
+        acc += c
+
+
+def lit(xs):
+    return "[" + ",".join(map(str, xs)) + "]"
+
+
+def seglist(a, b):
+    return "[" + ", ".join(f"seg{j}" for j in range(a, b)) + "]"
+
+
+opts = "set_option maxHeartbeats 0 in\nset_option maxRecDepth 65536 in\n"
+seg_defs = "\n".join(f"def seg{j} : List ℕ := {lit(s)}" for j, s in enumerate(segs))
+seg_eqs = "\n\n".join(
+    f"theorem seg{j}_eq : seg{j} = (List.range' {lo} {hi - lo}).filter splitTest := by\n"
+    f"  decide +kernel" for j, (lo, hi) in enumerate(zip(bounds, bounds[1:])))
+cases = " ∨ ".join(
+    f"q < {bounds[1]}" if j == 0 else f"({lo} ≤ q ∧ q < {hi})"
+    for j, (lo, hi) in enumerate(zip(bounds, bounds[1:])))
+mem_cases = "\n".join(
+    f"  · exact ⟨seg{j}, by simp [segs], by\n"
+    f"      rw [seg{j}_eq, List.mem_filter, List.mem_range'_1]\n"
+    f"      exact ⟨⟨by omega, by omega⟩, t⟩⟩" for j in range(nseg))
+
+assembly = []
+for p in small:
+    gs = groups[p]
+    if len(gs) == 1:
+        assembly.append(f"theorem checkP_{p} : checkP {p} = true := chunk_{p}_0")
+        continue
+    split_eq = " ++ ".join(seglist(a, b) for a, b, _ in gs)
+    parts = ", ".join(f"chunk_{p}_{a}" for a, _, _ in gs)
+    assembly.append(f"theorem checkP_{p} : checkP {p} = true := by\n"
+                    f"  have e : segs = {split_eq} := rfl\n"
+                    f"  rw [checkP, e]\n"
+                    f"  simp only [List.all_append, {parts}, Bool.and_self]")
+assembly = "\n\n".join(assembly)
+
+src = f'''import OneGapDenominator
+import ThirdColumnCompletion
+
+/-! Kernel tables for third rows of the two known rows at scale 133 whose root
+denominator `w ≤ {W}` has exactly two split primes. The search and its coverage
+argument are in `ThirdRowFiniteTwo.lean`. Generated by `third_row_finite_two_gen.py`. -/
+
+namespace OMA.SemiMagicCubes.ThirdRowFiniteTwo
+
+open OneGapDenominator
+
+/-- `f x` for every `x ≤ b` of the list, stopping at the first element above `b`. -/
+def allUpTo (b : ℕ) (f : ℕ → Bool) : List ℕ → Bool
+  | [] => true
+  | x :: xs => if b < x then true else f x && allUpTo b f xs
+
+/-- The list is strictly increasing. -/
+def incr : List ℕ → Bool
+  | x :: y :: rest => decide (x < y) && incr (y :: rest)
+  | _ => true
+
+/-- Trial division up to the square root. -/
+def primeB (n : ℕ) : Bool :=
+  decide (2 ≤ n) && (List.range (Nat.sqrt n + 1)).all fun m => decide (m < 2) || decide (n % m ≠ 0)
+
+/-- `I > 0` has no prime divisor congruent to 1 modulo 3. -/
+def goodI (I : ℕ) : Bool :=
+  decide (0 < I) && (List.range (I + 1)).all fun r =>
+    !(decide (r % 3 = 1) && decide (I % r = 0) && primeB r)
+
+/-- Trial divisors. Every prime passes `splitTest` whatever this list holds, as long as its
+entries are at least 2; these primes up to √({W // 7}) make the test exact below {W // 7 + 1}. -/
+def trialDivs : List ℕ := {lit(trial)}
+
+def splitTest (n : ℕ) : Bool :=
+  decide (n % 3 = 1) && decide (2 ≤ n) && trialDivs.all fun d => decide (n % d ≠ 0) || decide (n = d)
+
+theorem trialDivs_ge : ∀ d ∈ trialDivs, 2 ≤ d := by decide
+
+/-- Split primes `p` with `p² ≤ {W}`. -/
+def smallList : List ℕ := {lit(small)}
+
+theorem smallList_eq : smallList = (List.range 505).filter splitTest := by decide +kernel
+
+/-- Segments of the split primes below {W // 7 + 1}. -/
+{seg_defs}
+
+def segs : List (List ℕ) := {seglist(0, nseg)}
+
+{seg_eqs}
+
+theorem segs_incr : segs.all incr = true := by decide +kernel
+
+/-- Positive integers below 346 without split prime divisors. -/
+def inertList : List ℕ := {lit(inert)}
+
+theorem inertList_eq : inertList = (List.range 346).filter goodI := by decide +kernel
+
+/-- Divisors of 152551 = 7·19·31·37 and of 3·152551. -/
+def div1 : List ℕ := {lit(div1)}
+def div3 : List ℕ := {lit(div3)}
+def divs (c : ℕ) : List ℕ := if c = 3 then div3 else div1
+
+theorem lists_incr : incr inertList = true ∧ incr div1 = true ∧ incr div3 = true := by
+  decide +kernel
+
+/-- Bit `Y mod m` of `mask`. -/
+def sqOK (m mask Y : ℕ) : Bool := (mask >>> (Y % m)) % 2 == 1
+
+/-- Quadratic residue test modulo 64, 63, 65 and 11. -/
+def maybeSq (Y : ℕ) : Bool :=
+  sqOK 64 {masks[64]} Y && sqOK 63 {masks[63]} Y && sqOK 65 {masks[65]} Y && sqOK 11 {masks[11]} Y
+
+theorem sq_tables : (∀ r : Fin 64, sqOK 64 {masks[64]} (r.val * r.val) = true) ∧
+    (∀ r : Fin 63, sqOK 63 {masks[63]} (r.val * r.val) = true) ∧
+    (∀ r : Fin 65, sqOK 65 {masks[65]} (r.val * r.val) = true) ∧
+    (∀ r : Fin 11, sqOK 11 {masks[11]} (r.val * r.val) = true) := by decide +kernel
+
+/-- With `s = 2a + h`, either `gcd(a,w) ≠ 1` or `a³ + 8727992 w³` is not a cube. -/
+def lastCell (w h s : ℕ) : Bool :=
+  if h < s ∧ (s - h) % 2 = 0 then
+    Nat.gcd ((s - h) / 2) w != 1 || ThirdColumn.notCube (((s - h) / 2)^3 + 8727992*w^3)
+  else true
+
+/-- First gap `h` at root denominator `w`: `h ∣ 152551w³` and
+`4·(152551w³/h) − h² = 3(2a+h)²` recover `a`, then the last cell is tested. -/
+def visit (w h : ℕ) : Bool :=
+  if 152551*w^3 % h = 0 then
+    if (4*(152551*w^3/h) - h^2) % 3 = 0 ∧ maybeSq ((4*(152551*w^3/h) - h^2)/3) = true then
+      if Nat.sqrt ((4*(152551*w^3/h) - h^2)/3) * Nat.sqrt ((4*(152551*w^3/h) - h^2)/3)
+          = (4*(152551*w^3/h) - h^2)/3 then
+        lastCell w h (Nat.sqrt ((4*(152551*w^3/h) - h^2)/3))
+      else true
+    else true
+  else true
+
+/-- All first gaps `K·X·s < 54w` with `K = I³/cN(I)`, `X ∈ {{1,P³,Q³,P³Q³}}`, `s ∣ cN(I)·152551`. -/
+def checkTriple (I P Q : ℕ) : Bool :=
+  [1, P^3, Q^3, P^3*Q^3].all fun X =>
+    allUpTo ((54*(I*P*Q)-1)/(I^3/cN I*X)) (fun s => visit (I*P*Q) (I^3/cN I*(X*s))) (divs (cN I))
+
+def checkPQ (P Q : ℕ) : Bool := allUpTo ({W}/(P*Q)) (fun I => checkTriple I P Q) inertList
+
+def checkQ (P q : ℕ) : Bool :=
+  (List.range 5).all fun f => if P*q^(f+1) ≤ {W} then checkPQ P (q^(f+1)) else true
+
+def checkSeg (p : ℕ) (seg : List ℕ) : Bool :=
+  (List.range 6).all fun e =>
+    allUpTo ({W}/p^(e+1)) (fun q => decide (q ≤ p) || checkQ (p^(e+1)) q) seg
+
+def checkP (p : ℕ) : Bool := segs.all (checkSeg p)
+
+/-- Every split prime below {W // 7 + 1} lies in a segment. -/
+theorem mem_segs {{q : ℕ}} (t : splitTest q = true) (lt : q < {W // 7 + 1}) : ∃ seg ∈ segs, q ∈ seg := by
+  rcases (by omega : {cases}) with {" | ".join("h" for _ in segs)}
+{mem_cases}
+
+#print axioms mem_segs
+
+end OMA.SemiMagicCubes.ThirdRowFiniteTwo
+'''
+
+with open("ThirdRowFiniteTwoCert.lean", "w") as out:
+    out.write(src)
+
+ns = "namespace OMA.SemiMagicCubes.ThirdRowFiniteTwo"
+for k, mod in enumerate(modules, 1):
+    body = "\n\n".join(
+        f"{opts}theorem chunk_{p}_{a} : {seglist(a, b)}.all (checkSeg {p}) = true := by\n  decide +kernel"
+        for p, a, b in mod)
+    with open(f"ThirdRowFiniteTwoSearch{k}.lean", "w") as out:
+        out.write(f"import ThirdRowFiniteTwoCert\n\n/-! Search part {k} of {len(modules)} for "
+                  f"`ThirdRowFiniteTwo.lean`. Generated by `third_row_finite_two_gen.py`. -/\n\n"
+                  f"{ns}\n\n{body}\n\nend OMA.SemiMagicCubes.ThirdRowFiniteTwo\n")
+
+imports = "\n".join(f"import ThirdRowFiniteTwoSearch{k}" for k in range(1, len(modules) + 1))
+rc = " | ".join("rfl" for _ in small)
+cases_checked = "\n".join(f"  · exact checkP_{p}" for p in small)
+with open("ThirdRowFiniteTwoChecked.lean", "w") as out:
+    out.write(f"""{imports}
+
+/-! Assembly of the search for `ThirdRowFiniteTwo.lean`. Generated by `third_row_finite_two_gen.py`. -/
+
+{ns}
+
+{assembly}
+
+theorem checked : ∀ p ∈ smallList, checkP p = true := by
+  intro p hp
+  simp only [smallList, List.mem_cons, List.not_mem_nil, or_false] at hp
+  rcases hp with {rc}
+{cases_checked}
+
+#print axioms checked
+
+end OMA.SemiMagicCubes.ThirdRowFiniteTwo
+""")
+ntheorems = sum(len(g) for g in groups.values())
+print(f"{len(split)} split primes, {len(small)} small, {len(inert)} inert, {nseg} segments, "
+      f"{ntheorems} search theorems in {len(modules)} modules")
+print("module sizes", [len(m) for m in modules])

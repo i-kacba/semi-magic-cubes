@@ -1,0 +1,15 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f575df6484701f69faae1e8293f8f260f9320d7b51531117ad85ebe44b727475  src/WholeSquarePolarGapCover.lean
+Checking WholeSquarePolarGapCover
+'OMA.SemiMagicCubes.WholeSquarePolarGapCover.finite_table_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarGapCover.terminal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarGapCover.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarGapCover.transverse_scale_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarGapCover.transverse_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

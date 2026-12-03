@@ -1,0 +1,69 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+0ebb66e81392304a42dd77aafbd71a5e004d1c1994fe3297b12ccceb05aaf4fe  src/WholeSquareSixShiftBands.lean
+Checking WholeSquareSixShiftBands
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.six_band_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.eight_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.eight_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.arm_shift_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.arm_branch_ordinary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.grow_two_supports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.arm_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.arm_resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.private_specializations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.distinct_incidence' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.distinct_bands' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.eight_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.shift_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.translate_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.double_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.real_translate_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.dual_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.height_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.small_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.translated_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.next_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.map_multiple' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.map_word' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.choose_index' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.finite_readings' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.finite_products' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.finite_integral' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.exact_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.signed_unique' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.cancel_peak' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.reciprocal_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.reciprocal_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.remove_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.remove_translate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.isolating_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.twice_add_one_le_power' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.log_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.count_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.no_large_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.rational_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.no_grid_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.five_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftBands.unequal_support' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+dcc010d46c4ca70d45aa56ab42e8976e0a6c9ced80512be0b131b137891ef389  src/WholeSquareFourBranchEllipse.lean
+Checking WholeSquareFourBranchEllipse
+'OMA.SemiMagicCubes.WholeSquareFourBranchEllipse.simple_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchEllipse.unit_contacts' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareFourBranchEllipse.score_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchEllipse.other_pivots' depends on axioms: [propext]

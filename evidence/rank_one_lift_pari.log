@@ -1,0 +1,14 @@
+E: Y^2 = X^3 - 432K^2 rank bounds 5 5
+D2 : E divides J at all good primes < 200; Prym (dim 4) charpoly irreducible at [5, 23, 43, 59, 67, 71, 79, 83]
+D3 : E divides J at all good primes < 200; Prym (dim 4) charpoly irreducible at [11, 23, 29, 41, 47, 59, 67, 73]
+D5 : E divides J at all good primes < 200; Prym (dim 4) charpoly irreducible at [5, 11, 23, 29, 43, 67, 71, 73]
+D13: Prym (dim 3) traces of Frob and Frob^2 vanish at l = 4,7 mod 9: [43, 67, 79, 97, 103, 139, 157, 193]
+     at l = 1 mod 9 the Prym charpoly defines Q(zeta_9): [73, 109, 127, 163, 181, 199, 271, 307, 379, 397]
+D2 rational points with naive height <= 1000000 : ['2']
+D3 rational points with naive height <= 1000000 : ['1']
+D5 rational points with naive height <= 1000000 : ['2/7']
+D13 rational points with naive height <= 1000000 : ['1/42']
+E_D: n=10 log H(U(nP))/n^2 = 1.341240  (1.5*hhat(P) = 1.341414)
+E_D: n=20 log H(U(nP))/n^2 = 1.341273  (1.5*hhat(P) = 1.341414)
+E_D: n=40 log H(U(nP))/n^2 = 1.341336  (1.5*hhat(P) = 1.341414)
+asymptotic estimate at the first possible |n| = 65519: log H(U) about 5.758e+09

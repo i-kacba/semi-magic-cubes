@@ -1,0 +1,3 @@
+grids 400
+reduction (prime category, p||S, common nonidentity component) [(('2', False, False), 246), (('2', False, True), 18), (('3', False, False), 158), (('3', False, True), 7), (('tame', False, False), 142), (('tame', False, True), 46), (('tame', True, False), 59), (('tame', True, True), 788)]
+class-group estimates (real, valuation rank, lower bound) [((False, 1, 3), 55), ((False, 2, 2), 63), ((False, 3, 1), 7), ((True, 1, 2), 64), ((True, 2, 1), 122), ((True, 3, 0), 85), ((True, 4, 0), 4)]

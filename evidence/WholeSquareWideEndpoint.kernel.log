@@ -1,0 +1,30 @@
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareWideEndpoint
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.endpoint_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.endpoint_crosscheck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.contrast_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.long_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.wide_long_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.height_of_long_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.wide_long_contrasts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.interior_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.interior_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.realGrid_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.profile_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.recover_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideEndpoint.interior_all_cards' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+b356c923c4e6be49cb753b180d56dbe9878f59a9c134813d7a170305a2145c4d  src/WholeSquareWideEndpoint.lean

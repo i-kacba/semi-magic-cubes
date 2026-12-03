@@ -1,0 +1,100 @@
+--- jobs/WholeSquareAxialLatticeReduction.r6.log ---
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+c3eaac4bd9dad39b08bd6812c549577fa9e3b84809a8fbf70f076f1258e52fe5  src/WholeSquareAxialLatticeReduction.lean
+Checking WholeSquareAxialLatticeReduction
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeReduction.height_sublevel_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeReduction.saturation_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeReduction.saturation_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeReduction.reduced_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeReduction.saturation_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+--- jobs/WholeSquareAxialHermite.r2.log ---
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+33af26271d0894cbf30b1017ece1d11da56812fbcda926ccc08729192b0f26d3  src/WholeSquareAxialHermite.lean
+Checking WholeSquareAxialHermite
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zu, zv, zero_pow (by decide : (2 : ℕ) ≠ 0), mul_zero, sub_zero, zero_add] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.SemiMagicCubes.WholeSquareAxialHermite.reduced_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialHermite.hadamard_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- jobs/WholeSquareAxialLatticeFloor.r4.log ---
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3020d7983f943d0ab5faa1f526fc46d1c2f532df07a96050a14026fbb54a4f86  src/WholeSquareAxialLatticeFloor.lean
+Checking WholeSquareAxialLatticeFloor
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeFloor.H_double_fifteen_fourths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeFloor.canonical_improved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeFloor.strengthened_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeFloor.improved_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeFloor.improved_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+--- jobs/WholeSquareAxialLatticeIndex.r14.log ---
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+4fe2f67364f5d0a5585a87fe02672065568c70922f3e534481e1a120e94f499c  src/WholeSquareAxialLatticeIndex.lean
+Checking WholeSquareAxialLatticeIndex
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.index_two_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.index_three_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.independent_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_rank_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_rank_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_rank_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_rank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.two_strips_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.grid_rank_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLatticeIndex.primitive_all_strips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

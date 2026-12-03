@@ -1,0 +1,10 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0ea35156a7af06b24807a051b3eec0924260b8d67337f49a1c1fdbb024229ebf  src/TwistRootResidues.lean
+b8db3f70d41a70f2f0bec75a3db6e270d805cd5b638ba926da7ed114dbcbf64f  build/TwistRootResidues.olean
+Checking TwistRootResidues
+'OMA.SemiMagicCubes.TwistRootResidues.units_at_gap_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistRootResidues.equalPairs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistRootResidues.row_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistRootResidues.recover_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistRootResidues.first_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

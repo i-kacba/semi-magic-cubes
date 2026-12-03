@@ -1,0 +1,24 @@
+a4cc4ebe6a5699ee99d8e35b7c22329898ebbcf7c13056832c750726ccd68b86  src/WholeSquareSupportResultant.lean
+9421cb750c9f6b9e00ae9aeca693d97656f069f240535b443141ed9722eae606  src/WholeSquareSupportResultantLocal.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareSupportResultant
+'OMA.SemiMagicCubes.WholeSquareSupportResultant.resultant_formula' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSupportResultant.reduced_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSupportResultant.product_resultants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSupportResultant.support_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSupportResultantLocal
+'OMA.SemiMagicCubes.WholeSquareSupportResultant.values_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSupportResultant.values_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSupportResultant.deep_sum_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

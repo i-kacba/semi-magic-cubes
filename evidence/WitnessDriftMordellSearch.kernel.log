@@ -1,0 +1,28 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+fa8232f29345283b8403c131489e8c9b0e63a6d9aee3a1c9a75d9cedfb275bb8  WitnessDriftMordellSearch.lean
+986146a4a951051488991acaa884e523866c07135ec6bcdc5bfca499ea7dfaf0  WitnessDriftMordellBridge.lean
+efbd17eecb56ab8bee99967b7f834a0cde35fd55ca6fc8a37220302dde2cc1a3  WitnessDriftMordellControl.lean
+0a39192b6305269a71a20b7ef7e172516361ae28343fec2c1dc3cae3192f6438  WitnessDriftMordellSearch.py
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDriftMordellSearch
+'OMA.WitnessDriftMordellSearch.labels_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDriftMordellSearch.valid_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDriftMordellSearch.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDriftMordellSearch.no_distinct_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDriftMordellBridge
+'OMA.WitnessDriftMordellSearch.signed_eq' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDriftMordellSearch.word_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDriftMordellSearch.completion_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDriftMordellSearch.no_new_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDriftMordellControl
+'OMA.WitnessDriftMordellSearch.control_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDriftMordellSearch.control_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+8a01c5615acdcad91fde76ac13a1e772e1a2291d2e9442317b41b7aa27867e3a  WitnessSynchronizedBandShift.scan.jsonl
+a16dcb5fa0bfa7e497439d2a5efce7908fe31cd471821d4e1f6040eefaa9ae5a  WitnessDriftMordellSearch.scan.jsonl
+

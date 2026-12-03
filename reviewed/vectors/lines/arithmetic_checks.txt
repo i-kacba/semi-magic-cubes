@@ -1,0 +1,9 @@
+L(E,1) divided by real period: 1/3
+twist 2 rank bounds: [0, 0]
+twist 4 rank bounds: [0, 0]
+(1,9,10), coincident line and cell fields: x^3 - 3*x - 10 x^3 - 3*x - 10 [-5/333*x^2 + 5/333*x + 31/111]
+absolute doubled height: 1.695367726118963008528660418867915205376
+naive height limit term 1: 2.026378152468309617460685685122194499155
+naive height limit term 2: 1.764605051066050266148176281583063830712
+naive height limit term 3: 1.713109781890792038228390446923281916950
+naive height limit term 4: 1.700349393567896268163860611598289470817

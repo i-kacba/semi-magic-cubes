@@ -1,0 +1,80 @@
+Pinned Lean 4.33.1 (819816b2e0a3), one sequential job, nice 19, memory capped at 6G
+(systemd-run --user --scope -p MemoryMax=6G).
+Dependencies: the oleans in /tmp/rsc/out.
+- The 21-module closure was built from empty in this session on 2026-12-01 at 03:00-03:04 CET;
+  that build is recorded in ratio_split_census_lean.log.
+- RatioSplitCensus, RatioTwoSplit and RatioRationalParameter were compiled after it, as
+  recorded in their own logs.
+- All sources are byte-identical to the hashes below.
+RatioRationalParameterTwentyFour compiles with no errors or warnings. 14 results are printed,
+and each uses only propext, Classical.choice and Quot.sound.
+Dependency order: ResearchClaims RectangleQuotient RatioThreeExclusion RatioThreeTripling RectangleQuotientRankDual RectangleQuotientRankFactorization RatioThreeDescent SuppliedFirstCurve RectangleQuotientRank RectangleQuotientRankDescent ShapeTranslate SuppliedShapeExclusion RectangleQuotientRankScale RectangleQuotientRankTermination RectangleGapRatio RatioDescentFamily SuppliedShapeTriples CubeProgressions TripleUniversal RectangleProperSubsets RatioSplitFamily RatioSplitCensus RatioTwoSplit RatioRationalParameter RatioRationalParameterTwentyFour
+
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  ResearchClaims.lean
+86bf6557aa4bbb62adb19d8fbd04d8f6e46fcabc1582573a0f9680629dd6f165  RectangleQuotient.lean
+ff1bfe46ad9fd27bf4e162f142a3bd7416b4486f344da1f61bc49d6b6de28760  RatioThreeExclusion.lean
+fc28f1d2f342c28ba64ad548fc5daeabf9d6ecef3779fe1a1ad6850057b07cc1  RatioThreeTripling.lean
+af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff  RectangleQuotientRankDual.lean
+f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445  RectangleQuotientRankFactorization.lean
+a9d5857451b9245834c95edcb60b2cb60775bf351e2a0ca1a99866a4212fc4f0  RatioThreeDescent.lean
+79e2314a0aba439ef7ec62d83c10cf839837ba4af51747560aab78af6a74538a  SuppliedFirstCurve.lean
+1ddfc114b45823f679bc0c0f02aabf3d485b9845db4805e2662fbba522ccf090  RectangleQuotientRank.lean
+5cd834789f3ef20c8041c961cf6ecadee7df950de9491011f4a15e13e4decdf3  RectangleQuotientRankDescent.lean
+eea734e2e143ee348fb8bfd6efcf3b8c1eadf373b72743041229d88841c4da09  ShapeTranslate.lean
+9f93d14666ee966ea9865eb3b185609dd6b7ec63b81810a75826e28fe46a7db5  SuppliedShapeExclusion.lean
+773bf53c98cf98520201d57ec14f7513eff0730944bfa98a8ba10ca0cd5e0edb  RectangleQuotientRankScale.lean
+a437fd869d41c2a7a95467eb9cd3582a0ff40837bcbea5830353ea0d565f14ee  RectangleQuotientRankTermination.lean
+f2c7da917ede2ed6d2c133c4349f4d50b82021bcdcebad98a43f627e8767470d  RectangleGapRatio.lean
+118f8920203331f251679384ff6e928e10c3d39f2205a3952c260fc0e1b14c31  RatioDescentFamily.lean
+e88867138d05dfb7f937ddf7b512b94e28d8c8dcd74b6ae069f08a1d3f49c85f  SuppliedShapeTriples.lean
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  CubeProgressions.lean
+e8f86911839fb434a02c9a0a4be757bbcf328dbab9c28fc8c1b5be4400bbb6b5  TripleUniversal.lean
+686be37912d291ce534be25aa2413b301d85907e1208c44f46f406a76da7befe  RectangleProperSubsets.lean
+000cfe45c297c37c2f1aab1203159b7328ace8fe98a7b25ad7dc3c42481d1da2  RatioSplitFamily.lean
+875119aac620591c5425c8fce16900d98f471b4e2511aacfa554c78829e9636b  RatioSplitCensus.lean
+335b56187fd6fb18e34ad6fd7da161eccaab196362dae9e183245d2dbcd1f6c8  RatioTwoSplit.lean
+c433f7f5f37266d0625f8b17b7252dbae1e91eb3f4aa0222b1b53c30ad5fc0eb  RatioRationalParameter.lean
+97b9c184f5d1ee5f671138fbc3ae3e55d0950a58da7c0f2037950f768a3eb286  RatioRationalParameterTwentyFour.lean
+
+== RatioRationalParameterTwentyFour
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.alpha_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.three_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.nine_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.local_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.dualDescent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.phi_of_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.trip_mod9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.trip_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.descent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.hesseOnlyPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.x_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.not_positivePoint_1_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.grid_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioRationalParameterTwentyFour.minimal_0_1_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+rc=0 elapsed=15s

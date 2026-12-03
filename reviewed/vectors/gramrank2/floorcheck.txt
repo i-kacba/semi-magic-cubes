@@ -1,0 +1,9 @@
+type 1  p=1009  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1013  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1019  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1021  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1031  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1033  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1039  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1049  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1
+type 1  p=1051  v_p(D)/6=1  depths: Pa 0 Pb 0 Pc 1 | Pa+Pb 3 | Pa+Pb-Pc 1 | Pa+Pb-2Pc 1

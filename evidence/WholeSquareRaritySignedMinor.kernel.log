@@ -1,0 +1,28 @@
+2771b5193aeeef6cf0ff680e8b99065fffefb7c56f6d3c0898344b23fc2128c5  src/WholeSquareRaritySignedMinor.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareRaritySignedMinor
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.cube_gap_gt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.beyond_visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.visible_gap_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.opposite_step_gcd_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.equal_step_defect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.opposite_product_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.unique_visible_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.euler_mod_five_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySignedMinor.euler_natural_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

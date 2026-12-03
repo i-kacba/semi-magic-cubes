@@ -1,0 +1,36 @@
+H1: 2-division cubic of E_+ has no root mod 5; its root field is not K
+H1: 40 degree-one primes; image of phi(P_A) nonzero: True; phi(P_A), phi(P_B) independent mod 2: True
+H2: 2-division cubic of E_+ has no root mod 29; its root field is not K
+H2: 40 degree-one primes; image of phi(P_A) nonzero: True; phi(P_A), phi(P_B) independent mod 2: True
+H3: 2-division cubic of E_+ has no root mod 5; its root field is not K
+H3: 40 degree-one primes; image of phi(P_A) nonzero: True; phi(P_A), phi(P_B) independent mod 2: True
+G_A: conjugates collinear on y = (-589862450019/166984092577) x + (50710081586500084/191530754185819); Tr(G_A) = O  [exact]
+G_B: conjugates collinear on y = (-5069268691146579/985478843514943) x + (435801649865410632244/1130344233511639621); Tr(G_B) = O  [exact]
+T = (0, s) has order 3, Tr(T) = 3T = O.
+=> E+(K1) (x) Q = trace-zero part; phi(H1) lies in it; Chabauty via E+ gives N = infinity.
+11 available local rows in character coordinates 3 images A,B [[0, 0], [0, 1], [0, 1]] surviving joint classes 48
+53 available local rows in character coordinates 12 images A,B [[1, 0], [2, 1], [3, 3]] surviving joint classes 20
+59 available local rows in character coordinates 13 images A,B [[1, 1], [2, 1], [1, 1]] surviving joint classes 15
+103 available local rows in character coordinates 19 images A,B [[0, 5], [0, 54], [0, 0]] surviving joint classes 9
+619 available local rows in character coordinates 49 images A,B [[0, 0], [3, 0], [3, 0]] surviving joint classes 8
+643 available local rows in character coordinates 271 images A,B [[34, 40], [54, 0], [0, 5]] surviving joint classes 5
+859 available local rows in character coordinates 157 images A,B [[51, 51], [45, 34], [0, 0]] surviving joint classes 3
+survivors: [(0, 0, 0), (1, 1, 1), (2, 2, 2)]
+single H1 classes: [0, 1, 2]
+103 3072
+197 2688
+401 2240
+409 1600
+439 640
+571 16
+1213 6
+1321 4
+1741 3
+surviving classes 3 / 4096 counts in parity order 00,01,10,11: [1, 1, 1, 0]
+classes: [(0, 0), (0, 1), (1, 0)]
+full projective row vs inverse elliptic map 439 [((0, 0), 2), ((0, 1), 2), ((1, 0), 1)]
+full projective row vs inverse elliptic map 571 [((0, 0), 4), ((0, 1), 1), ((1, 0), 1)]
+full projective row vs inverse elliptic map 1321 [((0, 0), 1), ((0, 1), 1), ((1, 0), 1)]
+full projective row vs inverse elliptic map 1741 [((0, 0), 4), ((0, 1), 1), ((1, 0), 1)]
+full projective row vs inverse elliptic map 23593 [((0, 0), 1), ((0, 1), 1), ((1, 0), 1)]
+full projective row vs inverse elliptic map 49297 [((0, 0), 1), ((0, 1), 1), ((1, 0), 1)]

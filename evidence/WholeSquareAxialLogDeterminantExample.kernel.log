@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+c0e622db39f6b83fbcc9b578f1ee781ff7d06f60f3c39ee6440898674bbea734  src/WholeSquareAxialLogDeterminantExample.lean
+Checking WholeSquareAxialLogDeterminantExample
+'OMA.SemiMagicCubes.WholeSquareAxialLogDeterminantExample.exists_transverse_half_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ Example compiled. That run later exited 1 in the curve module.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2c02fd032ca33f56ecfa8041685e03a255b6abf091271563c16b8340b5f440ed  src/WholeSquareAxialLogDeterminantExampleCurve.lean
+Checking WholeSquareAxialLogDeterminantExampleCurve
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OMA.SemiMagicCubes.WholeSquareAxialLogDeterminantExampleCurve.exists_transverse_cube_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLogDeterminantExampleCurve.derivative_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLogDeterminantExampleCurve.period_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialLogDeterminantExampleCurve.real_mark_relation_of_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ exit: 0

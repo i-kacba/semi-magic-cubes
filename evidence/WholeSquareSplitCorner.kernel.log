@@ -1,0 +1,11 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+49176ff631b7b22534e864d1683713d55b34a1162bb5715fcc053d9b4c2e6f4b  src/WholeSquareSplitCorner.lean
+Checking WholeSquareSplitCorner
+'OMA.SemiMagicCubes.WholeSquareSplitCorner.corner_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCorner.branch_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCorner.weight_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCorner.weight_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCorner.nonconstant_at_thirty_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

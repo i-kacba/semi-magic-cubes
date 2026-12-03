@@ -1,0 +1,21 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+8ad262968d2d7cf8cdc77d4c4ed9bed48a00229efbc4ddcee7a5c3cd1dccd5b1  WitnessForcedHoleColumns.lean
+4a6dad43b8073757ffd03c9a7f98f8a26a78362f9c294e701c6bb68e00ad6124  WitnessForcedHoleColumns.py
+267d0f5b6b1079f378dc70840b3b9ac51c11b41da497163dc4a7641f96bb9e20  WitnessForcedHoleColumns.anchors.json
+
+37ce7c1ded94365bc9bac242071296c7c125972dac8ef55445d4f10494e38e0f  WitnessForcedHoleColumns.scan.jsonl
+
+Lean kernel and #print axioms
+'OMA.WitnessForcedHoleColumns.projected_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessForcedHoleColumns.distinct_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessForcedHoleColumns.in_trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessForcedHoleColumns.full_witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessForcedHoleColumns.anchor_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessForcedHoleColumns.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessForcedHoleColumns.all_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessForcedHoleColumns.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+

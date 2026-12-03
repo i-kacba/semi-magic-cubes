@@ -1,0 +1,61 @@
+Exit: 0. The local source SHA-256 matches the checked remote source.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+5ef8db31a62e5125a0e1841cc43055648f65e27b8be9a172471b3c3f1c34a927  src/WholeSquarePivotPairClasses.lean
+Checking WholeSquarePivotPairClasses
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.sample_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.private_samples' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.fibre_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.grid_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.collision' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.affine_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.recover_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.same_line_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.slope_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.affine_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.matched_slope_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.small_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.affine_coordinates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.two_matches_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.class_cross_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.rect_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.same_line_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.coupled_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.recover_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.shared_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.coupled_intercepts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.shared_shape_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.shared_shape_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.same_line_determinant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotPairClasses.leading_determinants' depends on axioms: [propext]

@@ -1,0 +1,32 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+7974d18b72d4a0f34ffeed07e1d4b3f8fd7aa51b2234c0228d54736c117ffd53  src/WholeSquareHeronOffsetDescent.lean
+8c322e09b24ac60ad8ad7b01d783569c4e2a11cd97746d2494da4f7820495175  build/WholeSquareHeronOffsetDescent.olean
+Checking WholeSquareHeronOffsetDescent
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.rank_one_offset_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.rank_two_offset_anomalies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.rank_two_offset_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.rank_three_residual_curves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.offset_rank_strata' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.curve_anchor_index' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.full_span_projection' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.scalar_stabilizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.same_radical_character' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.inversion_fixed' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.third_scalar_fixed' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetDescent.sixth_scalar_fixed_zero' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+p=1 q=3 O'=(4, 1, -5) tested=5 any_cube=False
+p=2 q=7 O'=(3, 1, -4) tested=5 any_cube=False
+p=4 q=23 O'=(9, 5, -14) tested=5 any_cube=False
+p=1147 q=65624 O'=(22257, 21110, -43367) tested=6 any_cube=False

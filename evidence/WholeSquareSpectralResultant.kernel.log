@@ -1,0 +1,49 @@
+Exit status: 0
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+140771f31e9fc4536795f7151886e2a6921e6b351b56d8d45f27e19dbcf2b3e4  src/WholeSquareSpectralResultant.lean
+Checking WholeSquareSpectralResultant
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.resultant_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.cross' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.eliminate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.content_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.exact_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.normalized' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.one_axis_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.resultant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.ratio_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.recover_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.span_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.height_from_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.physical_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.cube_mod_of_collision' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.unit_of_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.physical_cube_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.physical_cube_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.pivot_power_of_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResultant.mixed_power_of_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

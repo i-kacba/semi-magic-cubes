@@ -1,0 +1,18 @@
+== ExclusiveDiagonalPhi
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalPhi.lean d605f4886cf481e1b1498eae845a2e4ff97916e6f3886507bc14063ecc4579d7
+sha256 ExclusiveDiagonalKummer.lean aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85
+sha256 ExclusiveDiagonalTorsion.lean b476226645d1456bdf5d837cf07903cf8043954deefd9aa11cef092e0e379922
+sha256 ExclusiveDiagonalMW.lean 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57
+sha256 RectangleQuotientRankDual.lean af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff
+sha256 RectangleQuotientRankFactorization.lean f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445
+exit 0; peak anonymous memory (RssAnon+VmSwap) 1089 MB
+exit 0; peak anonymous memory (RssAnon+VmSwap) 558 MB
+'OMA.SemiMagicCubes.ExclusiveDiagonalPhi.lift_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalPhi.cube_part56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalPhi.phi_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 518 MB
+
+real	0m9.118s
+user	0m10.476s
+sys	0m3.051s

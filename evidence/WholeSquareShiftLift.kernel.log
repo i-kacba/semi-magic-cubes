@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+73654388c19876c1be4c1f0b67c783615edac6964cb91fdd4d71af8767922e44  src/WholeSquareShiftLift.lean
+Checking WholeSquareShiftLift
+'OMA.SemiMagicCubes.WholeSquareShiftLift.on_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftLift.lift_iff_two_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftLift.positive_start_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftLift.shift_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftLift.seed_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftLift.seed_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftLift.solution_of_third_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

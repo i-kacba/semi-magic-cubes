@@ -1,0 +1,22 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+485e90be59ffedf5d787b92d98e40e444efc3a0c795594ef6512ce9dc2c44d21  src/WholeSquareShapeQuotients.lean
+f67e70a2c23cb79a10e3fecad0f7cce7dc01d2868998d992bce463c8ed4a55ca  src/WholeSquareRectangleQuotients.lean
+Checking WholeSquareRectangleQuotients
+'OMA.SemiMagicCubes.WholeSquareRectangleQuotients.of_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleQuotients.all_rectangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShapeQuotients.parameter_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShapeQuotients.boundary_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShapeQuotients.common_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShapeQuotients.required_by_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0

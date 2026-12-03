@@ -1,0 +1,40 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+fec91a7c32b7a959e8623b9357b007e04e8ea4529b8093ad0c5fba0920bdb44c  WitnessDiagonalGapMWLast.lean
+dba81706f15c54f87a9c9e43dd22da4c27303f9685564cf9e03a53bad7bdbf2a  WitnessMovingEdgeTwists.lean
+acb18401ad170dbe152b51092ddb723961c6b8893da5213777ab94bd0790f1a4  WitnessMovingEdgeReduction.lean
+94a3469f75289807aa7d371379034173b7f8befdd3b780fc314c66a76be29d90  WitnessDiagonalGapMWLast.py
+e9119e697a0d66e54f3aae949b2565c274b7af9c27a35ebca4ff52d38d4135ab  WitnessMovingEdgeTwists.py
+1c19da4ea8f663f72574e6086059fd99e60d899150eb00692ac1aad6fbc62991  WitnessDiagonalGapMWLast.scan.jsonl
+5168b3450050390bbac563d7a63f12b35f28eb7b59ab0d40252cb0806d53d9d6  WitnessMovingEdgeTwists.scan.jsonl
+
+Lean kernel and #print axioms
+'OMA.WitnessDiagonalGapMWLast.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLast.valid_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLast.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLast.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWLast.no_marked_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.words_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.labels_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.decode_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.ratio_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.ratio_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.control_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.control_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeTwists.control_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.vertical_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.infinity_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.secant_other_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.derivative_of_coincident_reduction' depends on axioms: [propext]
+'OMA.WitnessMovingEdgeReduction.tangent_slope_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.identity_and_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.gap_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.gapReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingEdgeReduction.reduce_gap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+

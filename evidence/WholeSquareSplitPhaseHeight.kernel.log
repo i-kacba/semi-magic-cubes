@@ -1,0 +1,20 @@
+322f593f577e05ba47cbf33757eb9d367da552764224e43abcc8a12e266925a8  src/WholeSquareSplitPhaseHeight.lean
+a629eca014009c2b3d804ce3ad045ae18a04ca518ada101e83fb7d2d8ea6cd42  src/WholeSquareSplitPhase.lean
+1957a3cf6c31f982cf55206632a4aab5970662718ec0e8a526d7db912b0034f4  build/WholeSquareSplitPhase.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSplitPhaseHeight
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.no_trivial_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.no_trivial_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.no_trivial_min_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.three_distinct_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6aa4e26198e4c3da308989719f1c99cc21fbde71d9a2bcac13a42a71e1f87d08  build/WholeSquareSplitPhaseHeight.olean

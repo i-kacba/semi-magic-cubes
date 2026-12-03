@@ -1,0 +1,16 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+5b8fe1e150cb98cb3732e5e806a472ab21eef54c0b68352ed70f3e010f7a20a0  src/WholeSquareCrossRawRatios.lean
+423b30e585633c043dcd3e4be92a29bccaedf3c816eaea3f2440df88924ebaae  build/WholeSquareCrossRawRatios.olean
+247afde3f271bcca5f720ec2b100c287b5c3a4761279588c18269639d430b705  src/WholeSquareRelativeContentIncidence.lean
+4c3ab96c1526e4e0d3a6894c7af6e29c04a018f8733ef01ecc96ef2a3151d650  build/WholeSquareRelativeContentIncidence.olean
+'OMA.SemiMagicCubes.WholeSquareCrossRawRatios.endpoint_lcm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossRawRatios.line_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossRawRatios.weighted_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossRawRatios.corner_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossRawRatios.reduced_cube' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossRawRatios.four_value_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossRawRatios.height_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

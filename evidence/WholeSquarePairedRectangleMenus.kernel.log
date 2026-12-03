@@ -1,0 +1,31 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+35992cda9c568ed8cb5b2ed8a764f0e7155b8a66c39e96b57f6132fe366d3e63  src/WholeSquarePairedRectangleMenus.lean
+Checking WholeSquarePairedRectangleMenus
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.finite_edge_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.finite_supported_power_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.four_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.rectangle_in_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.finite_four_power_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.placements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.finite_paired_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairedRectangleMenus.finite_paired_power_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

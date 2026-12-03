@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ee3adb91b122153026ef723ae87d900ad0fa37d867cad1158596f0a744640896  src/WholeSquareDualHesse.lean
+Checking WholeSquareDualHesse
+'OMA.SemiMagicCubes.WholeSquareDualHesse.fermat_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.pencil_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.torus_bases' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.base_jacobian' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.vandermonde_scale' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.pencil_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.mordell_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.fermat_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.fermat_weierstrass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.branch_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.hesse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.hesse_gt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.genus_hesse_fibre' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.excluded_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.nontorsion_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.grid_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.grid_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.class_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.recover_odd_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDualHesse.finite_from_paired_shapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

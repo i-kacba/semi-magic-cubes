@@ -1,0 +1,25 @@
+$ lean --version
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+$ git -C ../fc rev-parse HEAD
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git -C ../fc/.lake/packages/mathlib rev-parse HEAD
+0df444a360eaa60ab8c11dca51a86af692955474
+$ shasum -a 256 src/WholeSquareMovingUnits.lean
+e5813f7942ee9e441bf817de4f3ff063ee8d352259c3bdd5c086b53a2f4dbce4  src/WholeSquareMovingUnits.lean
+Checking WholeSquareMovingUnits
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.opposite_tuples_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.no_ordered_power_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.no_cyclic_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.shiftRow_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.shiftRow_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.lowRankValues_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.rawRoot_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMovingUnits.private_prime_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

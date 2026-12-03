@@ -1,0 +1,153 @@
+# file sha256: ExclusiveDiagonal1406Descent.lean a7f010dc4b44e723dc770fb0b398e04a86ed13d6e20edd6ff0b53a66c6b7a654; ExclusiveDiagonal1406DescentLocal.lean df68b7fb5f794fcb8cd650c41a80d32a34e30884f1d37d86942384fd78efa95c; ExclusiveDiagonal1406RowDual.lean f4bd9a13da6ff0643433c68456e9a2dc5388394e43dba89938feb07aec885211
+Checking ExclusiveDiagonal1406Descent
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.delta_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.cube_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.line_kap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.kap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.kap_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.kummer_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.kap_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Descent.kap_P1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal1406DescentLocal
+  res (y - 5624) * 3 = res (y - 5624) * (11 + 11)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.res_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.res_add_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.res_add_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.local19' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.kap2_eq_kap19' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.kernel_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.rational_side' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.rational_descent' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.lift_H' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.rationalSide' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Traceback (most recent call last):
+    build(module)
+    ~~~~~^^^^^^^^
+    subprocess.run(["lean","-j","1","-s","65536","-R",str(base),"-o",str(output),str(source)],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   cwd=fc,env=env,check=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+       21.17 real         8.82 user         6.09 sys
+          5969543168  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              875138  page reclaims
+               78865  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               16638  voluntary context switches
+               74485  involuntary context switches
+           436201145  instructions retired
+           203020902  cycles elapsed
+            11993592  peak memory footprint
+Checking ExclusiveDiagonal1406DescentLocal
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.res_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.res_add_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.res_add_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.local19' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.kap2_eq_kap19' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.kernel_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.rational_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.rational_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.lift_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DescentLocal.rationalSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+        7.98 real         4.71 user         2.96 sys
+          5960384512  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              512942  page reclaims
+                1740  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2602  voluntary context switches
+                9223  involuntary context switches
+           331671948  instructions retired
+           142887547  cycles elapsed
+            10551776  peak memory footprint
+Checking ExclusiveDiagonal1406RowDual
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406RowDual.weak3_of_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406RowDual.row_not_37_1_38_of_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+       13.90 real         2.58 user         4.07 sys
+          6152110080  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              435887  page reclaims
+               92049  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               21751  voluntary context switches
+               77449  involuntary context switches
+           428989505  instructions retired
+           170763963  cycles elapsed
+            10879456  peak memory footprint

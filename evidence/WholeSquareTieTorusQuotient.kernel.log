@@ -1,0 +1,38 @@
+Exit status 0
+Parent lease True age seconds 206
+93984b68e458490d680c823e71896e40a389ca0c355ee3323e8c43861df038cd  src/WholeSquareTieTorusQuotient.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieTorusQuotient
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.mixed_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.quotient_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.cayley_model' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.affine_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.profile_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.profile_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.profile_noncollision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.profile_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.odd_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.odd_chamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.no_rational_two_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusQuotient.node_and_volume_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

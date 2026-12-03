@@ -1,0 +1,28 @@
+== CubeRectangle
+'OMA.SemiMagicCubes.six_dvd_mixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.mixed_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.mixed_square_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.product_nine_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.primitive_pair_residue_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RationalGapDenominator
+'OMA.SemiMagicCubes.RationalGapDenominator.root_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.rect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.rational_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RationalGapDenominator.rational_split_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== OneGapDenominator
+'OMA.SemiMagicCubes.OneGapDenominator.inert_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OneGapDenominator.mem_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OneGapDenominator.search_1147627' depends on axioms: [propext]
+'OMA.SemiMagicCubes.OneGapDenominator.h1147627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OneGapDenominator.h4118877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OneGapDenominator.h235655784' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OneGapDenominator.h231536907' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OneGapDenominator.h240597' depends on axioms: [propext, Classical.choice, Quot.sound]
+== done

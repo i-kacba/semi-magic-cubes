@@ -1,0 +1,4 @@
+lines up to height 40: zero-class marks 101; divisible by 2: 0; by 3: 3; by 6: 0
+[[-18, -17, 1], "d", 1188, "v", 3, "mark", [-68/9, -3680/27], "divisible by", 3]
+[[-17, -12, 7], "d", 231525, "v", 2, "mark", [-119, 1421], "divisible by", 3]
+[[-3, -2, 1], "d", 432, "v", 1, "mark", [-8, -80], "divisible by", 3]

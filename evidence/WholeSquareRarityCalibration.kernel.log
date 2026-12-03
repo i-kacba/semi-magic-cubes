@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+1b47403fff29932a4777857e32ac9c938bc3aa45a2a8e2052259fe19cd2fd0e6  WholeSquareRarityCalibration.lean
+847ff6d21b3404dfe264a926b5281c6dbf6ffc87a3a681dcbdb4091cf9797a01  WholeSquareRarityCalibrationSupport.lean
+658fa0d49be5d4b383e183e02987a080ccb23b0ccff1d438276b3bc0ed060c50  WholeSquareRarityCalibrationCertificates.lean
+31409df8aadb2e94464b627488ddf4572f13a721d6af795ccb4d9b36ea814da0  WholeSquareRarityCalibration.certificates.py
+767f284f7df28fe0185b68121f80271d60010ad70339426d130622b83424a9d0  WholeSquareRarityCalibration.py
+b8431c9e0acd35d17c4365655effedac52401057f1a55be29ec3cc4cd93b9180  WholeSquareRarityCalibration.json
+e408dd6d95ad466e17125079ff6e9639fde216e0e28da3c674add5b836055942  WholeSquareRarityCalibration.archive.json
+71248ab9d2d00282275bfa09e8a19d32a6a82eec8a65fda1450d2e68dea52a28  ../../src/WitnessFixedSum.lean
+0e9cfaf6e69ced45ab724d51e9a20a0210858319257d31eea34a50e3314c736c  ../../build/WitnessFixedSum.olean
+'OMA.WholeSquareRarityCalibration.core_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.core_no_duplicates' depends on axioms: [propext]
+'OMA.WholeSquareRarityCalibration.cube_in_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.pair_scope' depends on axioms: [propext, Quot.sound]
+'OMA.WholeSquareRarityCalibration.pair_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.cumulative_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.band_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.certified_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.sparse_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.certificates_checked' depends on axioms: [propext]
+'OMA.WholeSquareRarityCalibration.roster_exact' depends on axioms: [propext]
+'OMA.WholeSquareRarityCalibration.certificate_roster' does not depend on any axioms
+'OMA.WholeSquareRarityCalibration.tally_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.totals100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.totals250' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.totals500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityCalibration.totals700' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 43.81
+user 39.69
+sys 3.85

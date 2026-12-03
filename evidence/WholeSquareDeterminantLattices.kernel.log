@@ -1,0 +1,52 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+18ecc7cbb348053004ed31d526b46c3c1a8884327a4d418f2a9d2bbcfa489ad1  src/WholeSquareDeterminantLattices.lean
+Checking WholeSquareDeterminantLattices
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.normal_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.normal_cofactors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.strip_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.smith_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.smith_gap_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.smith_only_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.curvature_normal' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.curvature_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.cofactor_gap_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.gap_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.smith_remaining_needed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.residual_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.residual_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.residual_area_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.residual_area_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.diagonal_kernel_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantLattices.smith_weight_identity' depends on axioms: [propext, Quot.sound]

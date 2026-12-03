@@ -1,0 +1,64 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release), checked oleans and kernel axiom reports
+sequential: LEAN_PATH=<fresh>:<lake env> nice lean -j 1 -R ../semi-magic-cubes -o <fresh>/M.olean ../semi-magic-cubes/M.lean (from .oma/formal-conjectures), 2026-12-01T02:58Z
+4ab1177f9570a6385d2a7f447fa19fbed58115dfd312f0e159f864e0c95ad561  ConicGridRigidity.lean
+5eea0e2e4c2ff1a02f09a23c92cb9c52eb79fdc5427df30158ecb330635e3e91  ConicSectionLines.lean
+b48fdec9d0c7f140683804902c491b748b267af65aedbd8a763ccd9252fddca7  ConicSectionPlane.lean
+cf16ffd5d6664675229ce165e414214741360afe8d9817b837231f7e0959dd32  ConicSectionGlobal.lean
+c7ae65627da442bcf5bc57a72ed17ebf57f0cb8ab31da52593e2d8e03229c7ea  ConicSectionNormal.lean
+62b2dd72bc2350df32a166eb57adb6bea7c4d69bc78d5911a0c4a57ecc3f1860  ConicSingular.lean
+94c994dfb98b9ecfb5a1319555f5ba0cf5344cbd6a43bbb29356b7140c5067be  ConicProjective.lean
+== ConicGridRigidity
+'OMA.SemiMagicCubes.ConicGridRigidity.cubic_factor_across' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.cubic_factor_within' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.norm_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.cubic_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.collinear_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.matched_of_planeSection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.latin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.triangle_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.no_conic_of_planeSections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 (20s), olean written
+== ConicSectionLines
+'OMA.SemiMagicCubes.ConicSection.lineOn_iff_onSurface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.threeLines_of_onSurface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.line_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.no_rankTwo_line_through_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 (9s), olean written
+== ConicSectionPlane
+'OMA.SemiMagicCubes.ConicSection.plane_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.exists_cubeF_ne_of_rank3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.residual_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.dual_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.planeSection_of_rank3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.not_rank2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.intersection_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (21s), olean written
+== ConicSectionGlobal
+'OMA.SemiMagicCubes.ConicSection.no_real_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (6s), olean written
+== ConicSectionNormal
+'OMA.SemiMagicCubes.ConicSection.Qq_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.no_real_conic_of_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (10s), olean written
+== ConicSingular
+'OMA.SemiMagicCubes.ConicSection.moment_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.four_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.line_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.cramer_ab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.exists_isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.moments_of_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.singular_point_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.tangent_line_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.singular_quadric' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (10s), olean written
+== ConicProjective
+'OMA.SemiMagicCubes.ConicSection.no_plane_quadric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.conjugate_pair_real_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 (4s), olean written

@@ -1,0 +1,42 @@
+1babaed28a24b2cbf40f7fa8b9a2d66294f989de2d5c4377a8fbeec9a0748075  src/WholeSquarePolarNumerators.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquarePolarNumerators
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.coprime_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.exact_reduced_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.line_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.uniform_min_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.finite_iff_uniform_min_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.content_dvd_gaps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.sextic_discriminant_divisor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.crossed_content_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.normalized_discriminant_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.determinant_of_injective_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.matched_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.split_phase_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumerators.one_axis_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+99c719cb4292783c79092169c0f91c70304b35c3ad2263ce493c66e8bd7c3e73  src/WholeSquarePolarNumerators.lean
+99328c9bc7962836d373715d19a188403176588c19b7393b101bc4ed8c775b29  build/WholeSquarePolarNumerators.olean

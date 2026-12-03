@@ -1,0 +1,19 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTranslateSubresultant
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.derivative_remainder' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.midpoint_error' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.matched_square_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.all_matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.matched_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.grid_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.cube_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.offDiagonal_gcd' depends on axioms: [propext, Quot.sound]
+29f2e5687fd51ec3457c56eed36e65025e37f556285c845425287791f65ff58b  src/WholeSquareTranslateSubresultant.lean

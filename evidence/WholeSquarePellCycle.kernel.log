@@ -1,0 +1,32 @@
+Local source SHA-256 d1ba9e73a4e21d73e49dc2ce86f18fa183affd84bbfc07785f2c517128ec2c84
+1796219699
+{"beat": 1796219667, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+d1ba9e73a4e21d73e49dc2ce86f18fa183affd84bbfc07785f2c517128ec2c84  src/WholeSquarePellCycle.lean
+56d0d25719adc8728c76528b409113233965a3c30cc1ef06cf9907e378c578b2  src/WholeSquareSimultaneousPell.lean
+59c274201fe518646a2223d8b77ca09ac9ad2d7bf457f7cf5fa833b80db849e2  src/WholeSquareRarityCuspDoubleRow.lean
+Checking WholeSquarePellCycle
+'OMA.SemiMagicCubes.WholeSquarePellCycle.step_and_spread_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.norm_iff_same_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.adjacent_variance' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.triangle_product' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.norm_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.conjugate_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.ratio_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.ratio_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.ratio_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.physical_norm_floors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.steps_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.primitive_steps_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.character_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellCycle.triangle_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+d1ba9e73a4e21d73e49dc2ce86f18fa183affd84bbfc07785f2c517128ec2c84  src/WholeSquarePellCycle.lean
+Exact local source matched before and after the forced build

@@ -1,0 +1,49 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+54693c346a6a6ababc6c2cb3783b92b98655bb5f9ddf7269023b8332204a5072  WholeSquareHeronSexticMenu.lean
+0649cb8f29dbdb9690295e9ffc2d055f1264adb9c9cc7a79eef858903ce71032  ../../src/WholeSquareUnitaryScaleLocal.lean
+1c0d39d748a95fc6e5d20cf50f7b00cfa39be20bf171e7fc0ac45b5b9e29825e  ../../build/WholeSquareUnitaryScaleLocal.olean
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.common_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.row_product_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.column_product_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.cross_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.reciprocal_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.circulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.permutation_expansion' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.permutation_depth' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.symmetric_leading' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.at_sum_zero' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.open_products_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.zero_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.zero_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.cross_unit_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.digit_crt' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.tame_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.support_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.wild_digits_bound' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.extract_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.finite_menu_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.reciprocal_depth_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.mordell_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.full_rectangle_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.unscaled_odd_digits' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.unscaled_third_digit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.unscaled_fourth_digit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSexticMenu.common_rectangle' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,39 @@
+$ under slot: lean -j 1 -s 65536 -R <scratch>/src -o <scratch>/build/WholeSquareTieEllipticPairDyadic.olean <scratch>/src/WholeSquareTieEllipticPairDyadic.lean
+$ imports: existing pinned olean files, including the seven-period certificate; no rebuild of the tables
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2a97c07994572b09e3dd35862531ad3f69e15082b276da97f85b08d409081438  src/WholeSquareTieEllipticPairDyadic.lean
+988ac0f94bdc078617c41f562bea7e79f45d9b006b770a20077b6785b790d94b  src/WholeSquareTieEllipticPairDirection.lean
+776a2647f96a74348a9511512a8b0e994df363f3646513dfe038256a4c29ccd1  src/WholeSquareTieEllipticPairEffectiveReview.lean
+e34205b858e7ea46121081837608772707d7cd424258e1c2afc46f7fdc60c72f  src/WholeSquarePlaneFiniteSieve.lean
+83e91f88a9dcfb1eb49d34d016146725b00eb0936ecf7adc843665f7fc8d7e0b  src/WholeSquareTieIndexCertificate.lean
+167c02e35cf8e1c254afecc267cd1cb87d2fd58296df4b54c2a46050084c8933  build/WholeSquareTieEllipticPairDirection.olean
+912521994734be91dfcd88595822879412a1b3790fd9387bea8fb4132c37aa20  build/WholeSquarePlaneFiniteSieve.olean
+7325b551996c6e9276724addc73a8734ca5f8eebf9aeb173e583dd5723c82f93  build/WholeSquareTieIndexCertificate.olean
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.doubling_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.two_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.two_power_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.dyadic_translate_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.roundedScalar_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.projected_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.surface_index_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieEllipticPairDyadic.no_plane_of_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ result: exit 0; nonempty .olean; identical verified source hashes in local checkout

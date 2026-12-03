@@ -1,0 +1,12 @@
+34b216aa97069528159bff60f0d2cdc972aaf7895841a4c7b469191b4752467d  src/WholeSquareRootPairSieveNormHeight.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRootPairSieveNormHeight
+'OMA.SemiMagicCubes.WholeSquareRootPairSieve.norm_quotient_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+34b216aa97069528159bff60f0d2cdc972aaf7895841a4c7b469191b4752467d  src/WholeSquareRootPairSieveNormHeight.lean
+cf0f43b044a6cc52fe933322a8e4a2d77db0ade1982fd3806db39020c0ed4751  build/WholeSquareRootPairSieveNormHeight.olean

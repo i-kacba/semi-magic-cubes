@@ -1,0 +1,9 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCubicSlopeDet
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.cube_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.minor_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.expansion' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.score_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.score_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+d10345fad51be69dd4e73883080090320b2d883631f06f6445e480502ed88595  src/WholeSquareCubicSlopeDet.lean

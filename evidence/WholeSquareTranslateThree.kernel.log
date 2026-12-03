@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTranslateThree
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.grid_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.certificate_eq' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.matched_divides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.cycle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.evaluated_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.evaluate_translate' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.pair_any_column' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.minor_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.determinant_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.grid_additive' depends on axioms: [propext]
+bcb8e7b50577ef0098499d23e4b67d96cf357413f995e6a33166c1a9bedd7573  src/WholeSquareTranslateThree.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTranslateThreeContent
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.cube_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateSubresultant.offDiagonal_gcd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.minor_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.three_resultant_overlap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.grid_resultant_overlap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.crossed_cubes' depends on axioms: [propext, Quot.sound]
+ca82250179b1bfd3c114f5214992489e3503e8e2011c1cc0996805f1c5fbf2f8  src/WholeSquareTranslateThreeContent.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTranslateThreeLocalGate
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.distinct_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.depth31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.no_integer_lift31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.existing_seed_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslateThree.at_each_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+3fa1e069efe913156df6bc25d181bde85d050008b81405f35416f1b83d1a3898  src/WholeSquareTranslateThreeLocalGate.lean

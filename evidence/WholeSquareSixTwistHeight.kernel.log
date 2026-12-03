@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+c5e7b56c5f25297f3ef87f5407f595495d3f111b5762265043efbf999c29751d  src/WholeSquareSixTwistHeight.lean
+Checking WholeSquareSixTwistHeight
+'OMA.SemiMagicCubes.WholeSquareSixTwistHeight.normalized_tenth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixTwistHeight.gap_le_twist_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixTwistHeight.twist_thirteenth_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

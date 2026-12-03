@@ -1,0 +1,25 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCornerComplementKummer
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.grid_splits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.grid_common_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.product_splits' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.scale_on_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.cube_single_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.q_class_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.one_sub_q_class_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerComplementKummer.diagonal_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+12c1e70d4665d53a8b2354388e4553b4b7b95d29c48087754129d052b24006c3  src/WholeSquareCornerComplementKummer.lean

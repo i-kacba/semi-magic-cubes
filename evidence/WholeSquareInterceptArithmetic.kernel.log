@@ -1,0 +1,43 @@
+Exit status 0
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6963773f1d456682c00a6f950751b29b233eb9519c20af62920dee60cb36a01f  src/WholeSquareInterceptArithmetic.lean
+Checking WholeSquareInterceptArithmetic
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.intercept_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.reverse_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.site_cover' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.rectangle_site' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.denominator_contains_site' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.distinct_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.local_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.retained_at_every_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.three_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.column_product_cube' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.pair_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.primitive_norm_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.pair_contents_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.product_power_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.norm_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptArithmetic.missing_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

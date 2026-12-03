@@ -1,0 +1,72 @@
+# Rational omitted-row curves give threefolds of general type
+
+Let a moving omitted projective row sweep a curve `Γ⊂P²` with rational normalization. Suppose the corresponding prime divisor of the root fourfold meets the positive distinct chamber and its marked row has nonconstant axial shape of degree `m`. On every smooth projective model of that divisor,
+$$
+ \operatorname{vol}(K)\ \ge\ \frac{81}{4}m .
+$$
+The estimate holds across the simultaneous degenerations of both retained rows. Together with the positive-genus case, it settles all graphs that are constant on the geometric generic two-row product. The remaining nonsplit multisections require a separate estimate. A degree-three cover of the same two-strip target has nonzero divisorial ramification, variation one and geometric genus-ten product fibres, yet has Kodaira dimension exactly two. [Earlier reduction to graphs and multisections](WholeSquarePhysicalDivisors.md#constant-shapes-and-the-outstanding-cases)
+
+## The marked row and its three gaps
+
+Work over an algebraically closed field of characteristic zero. On the normalization `B=P¹` of `Γ`, write the omitted row as `[A_0:A_1:A_2]` using sections of `O_B(n)` without common zeros. Its two gaps from column zero are
+$$
+ d=A_1^3-A_0^3=Gd',\qquad e=A_2^3-A_0^3=Ge'.
+$$
+The common part `G` is the minimum order at each point, so `d',e'` generate the line bundle `M=O_B(m)`. The shape `λ=e'/d'` has degree `m`, and `deg G=3n-m`. The point where one of `d',e',e'-d'` vanishes has just one of these three vanishing, with order the ramification index of `λ` above its corresponding mark in `{0,1,∞}`. Let `N` count points `q` where `g_q=ord_q(G)` is nonzero modulo three. These orders and the shape contacts account for all residue orders in the three original gaps. Using a different pivot root changes them by multiples of three. [Shape and quotient coordinates](WholeSquareOneAxisTwists.md#the-common-twist-and-its-projection)
+
+If `m=2`, the identity `deg G=3n-2` implies `N≥1`. If `m=1`, every ratio of two marked roots moves. Indeed, after a column permutation a constant noncollision ratio `A_1/A_0` would express the shape as a fractional linear change of `(A_2/A_0)^3`, giving degree divisible by three. Now adjoin a cube root of `d/A_0³` to `k(B)`. The associated curve maps nonconstantly to the Fermat elliptic curve `Y³-X³=1`, using `A_1/A_0` and the gap root. A cube radicand would give such a map from `P¹` itself. For the connected cubic cover, Riemann–Hurwitz gives `2g-2=-6+2r`, where `r` is the number of noncubical orders. The elliptic map gives `g≥1`, hence `r≥3`. All branch points lie in the `N` common-part places and the one zero of `d'`. Thus `N≥2`. For `m≥3` the base term already pays for the canonical degree of `P¹`. In all cases
+$$
+ m-2+\frac{2N}{3}\ \ge\ \frac m3 .
+$$
+[Riemann–Hurwitz](https://stacks.math.columbia.edu/tag/0C1B) · [Lean for both degree thresholds](../lean/WholeSquareRationalRowDivisors.lean)
+
+## A compactification and a boundary below the branch divisor
+
+Use the compactification `S` of the total space of `M` by its infinity section, and `V=S×_B S` for the two retained starts. Denote the two infinity sections pulled to `V` by `H_1,H_2`, and a base fibre by `F`. In each start variable `T_i`, the finite zero sections are `T_i=0,-d',-e'`, each of class `H_i+mF`. The infinity section has normal bundle `M^{-1}` on its ruled surface. Relative projective-bundle adjunction gives
+$$
+ K_V\sim -2H_1-2H_2-(2+2m)F.
+$$
+In local frames the six radicands are `GT_i,G(T_i+d'),G(T_i+e')` for `i=1,2`. The original retained-row gaps are recovered by cubing and taking their differences. The resulting extension is the function field of the omitted-row divisor. In fact the six radicands have private simple zeros at the six generic finite horizontal sections, so the extension has degree `3^6` and its generic fibre is the geometrically integral product of two genus-ten curves. Changing the local frame of the marked row multiplies the root functions by a common scalar and the radicands by a cube. At a fixed base point the valuation analysis can therefore use a local frame in which at least one of the marked roots is a unit. [Projective bundle formula, Hartshorne II.7](https://doi.org/10.1007/978-1-4757-3849-0) · [Tame ramification](https://stacks.math.columbia.edu/tag/0EXT)
+
+On `V` take the effective rational divisor `Δ'` with weight `1/2` on each finite zero section, `2/3` on each infinity section and `2/3` on the `N` noncubical common-part fibres. Its class gives
+$$
+ K_V+Δ'\ \sim_{\mathbf Q}\ \tfrac16(H_1+H_2)
+                  +\left(m-2+\tfrac{2N}{3}\right)F.                 \tag{1}
+$$
+The half-weights on the finite sections make each pair of colliding sections cost at most one local coordinate order, even at an arbitrarily high tangency. This permits using the same vertical contribution for both retained rows. [Coefficient checks](../lean/WholeSquareRationalRowDivisors.lean)
+
+## Extension across every divisorial valuation
+
+For a divisorial valuation `v` over the smooth base `V`, let `A_V(v)` denote its log discrepancy. Write `r_v∈{1,3}` for the ramification index in the root extension. The index is one precisely when all six radicand orders are divisible by three. Tame pullback of a local top differential contributes `r_v-1` at a valuation upstairs. Consequently the coefficient of `K_{\widetilde D}-f^*(K_V+Δ')` there is
+$$
+ r_v\bigl(A_V(v)-v(Δ')\bigr)-1,                                    \tag{2}
+$$
+where `f: D̃→V` is a smooth graph resolution. This formula applies to divisors above the intersection of several bad sections. A subset of regular coordinates at the centre bounds `A_V(v)` below by the sum of their orders, by log canonicity of the corresponding reduced simple-normal-crossings boundary. [Tame Kummer indices](https://stacks.math.columbia.edu/tag/0EXT) · [Log discrepancies and resolution, Kollár–Kovács](https://doi.org/10.1017/CBO9781139547895)
+
+**Centres over a point of the base.** Let `u` be a local parameter at that point. On each finite start line at most two zero sections pass through the centre. The colliding pairs lie over `λ=0,1,∞` and are respectively `(0,-e')`, `(-d',-e')` and `(0,-d')`. When two pass through the centre, their local equations differ by a function of `u` with the exact contact order among `d',e',e'-d'` given above. Use the equation of larger valuation order as the regular start coordinate. The mean of their two orders is at most that order. A singleton finite section also costs at most its coordinate order. The choices in the two rulings, together with `u` and any infinity coordinates, are part of a regular system of local parameters. Thus `A_V(v)-v(Δ')` is at least `v(u)` if there is no vertical weight, and at least `v(u)/3` otherwise. Each infinity coordinate also leaves a surplus of one third of its order. In the first case (2) is nonnegative. In the second it is nonnegative for `r_v=3`. If `r_v=1` and at least one start is finite, one of that row's three factors `T_i,T_i+d',T_i+e'` is a unit at the centre. Its radicand order is `g_q v(u)`. Hence `3∣v(u)` and the bound `v(u)/3≥1` suffices. If both starts are at infinity, the base parameter and two infinity coordinates all have positive order, and their combined surplus is at least one. This handles simultaneously special fibres of both rulings and all higher exceptional places above them. [Half-weights, unramified index and double infinity](../lean/WholeSquareRationalRowDivisors.lean)
+
+**Centres dominating the base.** In each ruling at most one horizontal boundary passes through the centre. These two coordinates, when present, are independent. If the index is three, a boundary coordinate leaves a surplus of at least a third of its positive order. If the index is one, its order is divisible by three because it is the order of its private radicand, or the negative order of each of the three radicands at infinity. That coordinate alone leaves surplus at least one. At centres outside the horizontal boundary the smooth-base log discrepancy is at least one. This proves nonnegativity in (2) for every valuation.
+
+Put `L_i=H_i+mF`. Each `L_i` comes from the base-point-free class of the finite sections on the ruled surface. It is nef and has square `m` on that surface. On the fibre square `L_1³=L_2³=0` and `L_1²L_2=L_1L_2²=m`, since the other ruling has degree one on the fibre. The base bound gives `K_V+Δ'∼_Q (L_1+L_2)/6 + cF` with `c≥0`. By (2), the canonical class on the smooth graph dominates the pullback of the nef divisor `(L_1+L_2)/6` up to effective rational linear equivalence. Its top self-intersection upstairs is `3⁶·6m/6³=81m/4`. Monotonicity of volume proves the assertion. [Nef volumes and intersections, Lazarsfeld §2.2.C](https://doi.org/10.1007/978-3-642-18808-4) · [Numerical floor](../lean/WholeSquareRationalRowDivisors.lean)
+
+## A degree-three cover where transfer fails
+
+Let `W` be the projective two-row root threefold. Form `W_d` by adjoining the cube root of one nonzero normalized gap `d` to its function field. The gap has a private simple order at a generic component of its collision divisor in the nonzero-root open, so the extension has degree three and divisorial ramification. Normalize by this gap root. The first pairs in the two rows then give `P,Q∈E`, where `E:Y³-X³=1`. If `z,z'` are their last roots, the remaining equality is
+$$
+ z'^3-z^3=\delta,\qquad \delta=X(Q)^3-X(P)^3 .
+$$
+This is a smooth plane cubic over generic `(P,Q)∈E²`. A pluricanonical map is constant on its general elliptic fibre, so `κ(W_d)≤2`. Over the shape line, the same threefold has geometrically integral fibre `C_λ²` and variation one. The intrinsic four degree-three elliptic quotients of each genus-ten curve recover the four branch marks. Isomorphism of two products gives an isomorphism of one factor by restriction to a ruling and Riemann–Hurwitz, so the finite cross-ratio ambiguity still governs variation. [Gap normalization](../lean/WholeSquareRationalRowDivisors.lean) · [Shape moduli and four quotients](WholeSquarePhysicalDivisors.md#the-generic-degree-one-test)
+
+The upper bound is attained. Put `t=z'/z`. The function field becomes the cyclic cubic over `E²×P¹_t` given by `z³=δ/(t³-1)`. The three horizontal sections `t³=1` have simple branch. In the base `E²`, two simple branches of `δ` are the graphs of the identity and of `σ(X,Y)=(ζX,Y)` for a primitive cube root `ζ`. Choose a fixed point of `σ` as the elliptic origin. The two graph directions are transverse and their sum is ample because the map `(P,Q)↦(Q-P,Q-σP)` is an isogeny. Use weight `2/3` on the three horizontal sections and `1/3` on these two vertical graphs. This is a simple-normal-crossings subboundary. At an exceptional valuation its centre has codimension at least two in the smooth base, so at least two independent local coordinates have positive order. At most one carries the weight `2/3`, and every other weight is at most `1/3`. Thus the surplus over the boundary is at least one. At a prime downstairs, each positive-weight component has ramification index three, so (2) proves extension there as well. The horizontal class cancels `K_{P¹_t}`, leaving the pullback of an ample rational divisor on `E²`. Its sections give `κ(W_d)≥2`. [Fermat coordinate identities](../lean/WholeSquareRationalRowDivisors.lean) · [Ramification criterion above](#extension-across-every-divisorial-valuation)
+
+One can see the failure of descending bigness even after a base change coming from a physical marked row. Fix `a>0` and the positive `b` with `b³-a³=1`. Take the row line `[a:b:c]` with `c` varying. Its shape map is `λ=c³-a³`, of degree three with `G` constant, so the marked fibre square above it has volume at least `243/4`. It is a cyclic degree-three base change of `W_d` along the shape line, since the geometric generic fibre of `W_d→P¹_λ` is integral. Positive distinct retained rows exist by taking their starts successively beyond the preceding row's span. Descending to `W_d` gives volume zero. This is a counterexample to transfer from variation, branch, or bigness after cyclic base change. The cover `W_d` serves as a two-strip comparison, and the argument has no realization of it as a physical prime divisor of the nine-root fourfold.
+
+## The missing inequality for a nonsplit multisection
+
+For a remaining divisor `D` with dominant deletion projection, resolve its moving shape map as `h:D̃→P¹`. On its geometric generic fibre the deletion map generically finitely dominates the fixed-shape two-row quotient `C_λ²/Δμ₃`, which is of general type. Thus the rank of `h_*O(kK_{D̃/P¹})` grows quadratically. It is a vector bundle because it is torsion-free on the smooth base curve. Write `a_{k,i}` for its splitting degrees on `P¹`. The projection formula gives the exact remaining inequality
+$$
+ \limsup_{k\to\infty} k^{-3}\sum_i\max(0,a_{k,i}-2k+1)>0.          \tag{3}
+$$
+A sufficient estimate is a positive proportion of the quadratic rank above `(2+ε)k` for infinitely many `k` with some `ε>0`. The example `W_d` has the prescribed quadratic generic rank but the sum has at most quadratic growth. For a generically finite comparison map `τ` from a resolved cyclic base change, `K_{D'}-R_τ=τ^*K_{D̃}`. A trace argument needs cubic growth after subtracting `R_τ` from the base-changed canonical class. The example shows that losing all cubic growth at this step is possible. The marked-row proof supplies the budget in (1) by using the common part of **actual marked row gaps on the base curve**. A nonsplit multisection lacks that marked row data on the shape line. Establishing (3) for all such divisors, or proving their physical rational nondensity directly, remains the dimension-three requirement. [Two-row general type](three_point_twist.md#1-the-twist-family-and-its-quotients) · [Splitting on the projective line, Grothendieck](https://doi.org/10.2307/2372388)
+
+Lean verifies the cubic branch count and support budget, both degree thresholds, the log class and volume arithmetic, the contact and tame valuation inequalities, the constant-pair shape formula, and the one-gap reconstruction. The compactification, discrepancy comparison, Riemann–Hurwitz input, nef intersection theory, `κ=2` control and slope splitting argument are written geometric steps. [Lean](../lean/WholeSquareRationalRowDivisors.lean) · [Pinned axiom audit](../evidence/WholeSquareRationalRowDivisors.kernel.log)

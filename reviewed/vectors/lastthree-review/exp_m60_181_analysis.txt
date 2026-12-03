@@ -1,0 +1,1 @@
+d=181: survivors mod 60: 1216; boundary mod 60: 1200; boundary mod 12: 1200; boundary mod 12 but not mod 60: 0; boundary mod 12 with zero-class mark not in 5E: 0

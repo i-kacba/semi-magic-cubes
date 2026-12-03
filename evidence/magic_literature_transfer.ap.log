@@ -1,0 +1,8 @@
+252 AP conditions in 6 symmetry types
+  middle (0, 0), ends (0, 1),(0, 2): r=(0, 0, 0) s=(2, -1, -1)  (18 conditions)
+  middle (0, 0), ends (0, 1),(1, 0): r=(1, -1, 0) s=(1, -1, 0)  (36 conditions)
+  middle (0, 0), ends (0, 1),(1, 1): r=(1, -1, 0) s=(2, -2, 0)  (72 conditions)
+  middle (0, 0), ends (0, 1),(1, 2): r=(1, -1, 0) s=(2, -1, -1)  (72 conditions)
+  middle (0, 0), ends (1, 1),(1, 2): r=(2, -2, 0) s=(2, -1, -1)  (36 conditions)
+  middle (0, 0), ends (1, 1),(2, 2): r=(2, -1, -1) s=(2, -1, -1)  (18 conditions)
+defect identity and tangent point verified; m/n with N in {1,2} mod cubes: [(2, 1)]

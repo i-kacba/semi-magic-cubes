@@ -1,0 +1,16 @@
+primitive eight-cube grids: 227
+  row-arm : conditions   203, pass   107  rate 0.5271  (1/3 = 0.3333)
+  col-arm : conditions   271, pass   135  rate 0.4982  (1/3 = 0.3333)
+  block   : conditions   384, pass   217  rate 0.5651  (1/3 = 0.3333)
+  primes <= 100: conditions   450, pass rate 0.7067
+  primes >  100: conditions   408, pass rate 0.3456
+number of conditions per grid: {0: 7, 1: 10, 2: 27, 3: 53, 4: 57, 5: 44, 6: 19, 7: 7, 8: 3}
+grids passing all conditions: 34   expected under independence at rate 1/3: 16.21
+  survivor with 6 conditions: P [0, 828803822301, 3197183847949] Q [-321559913051, -3053673784512, -8333325130824]  ninth value 11530508978773
+  survivor with 6 conditions: P [0, 1088946084961, 6155983101457] Q [-198257271191, -557848263168, -52801659332666567]  ninth value 52801659332666567
+  survivor with 5 conditions: P [0, 42031091375, 4740788091375] Q [-843908625, -150568768000, -271191806756352]  ninth value 271233837847727
+  survivor with 5 conditions: P [0, 714743158087, 5764699232623] Q [-12072028184, -1172572628625, -1494447319737]  ninth value 7259146552360
+  survivor with 5 conditions: P [0, 2903660279191, 5614190112375] Q [-32218144568, -1959225089697, -13592029739625]  ninth value 19206219852000
+  survivor with 4 conditions: P [0, 249704000, 765717875] Q [-343000, -343000000, -2548895896]  ninth value 2798599896
+  survivor with 4 conditions: P [0, 37842335587, 7534348659712] Q [-4410944000, -204544692288, -237368787552413]  ninth value 237368787552413
+  survivor with 4 conditions: P [0, 61116117643, 431661026251] Q [-420189749, -109283911541, -1044010931109749]  ninth value 1044010931109749

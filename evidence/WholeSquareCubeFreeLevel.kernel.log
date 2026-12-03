@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+124f87958d7830245a7bd1b56d7df553e1735914c82070a7d7237c3abef603af  src/WholeSquareCubeFreeLevel.lean
+Checking WholeSquareCubeFreeLevel
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.chart_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.chart_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.coefficient_supports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.level_factor' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.ordered_pair_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.fibre_le_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.quadratic_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.scale_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.seed_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.deform_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.collision_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubeFreeLevel.root_cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

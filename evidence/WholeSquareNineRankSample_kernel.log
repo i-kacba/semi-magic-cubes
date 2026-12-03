@@ -1,0 +1,38 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareNineRankSample
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.quotient_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.tests_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.negative_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.no_lift_of_zero_abscissas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.no_grid_of_zero_abscissas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.plus_ten_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.minus_four_thirds_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.fifteen_halves_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNineRankSample.marked_face_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.finite_grids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f67e70a2c23cb79a10e3fecad0f7cce7dc01d2868998d992bce463c8ed4a55ca  src/WholeSquareRectangleQuotients.lean
+9f4871cd1a85c5dd8a8b7965d18a4965eaf3dc0eb179f414b47361a97cd4ea58  build/WholeSquareRectangleQuotients.olean
+ba42aec849ec0c8dd99422ec0f1804d6545895e2bcc3190a006d57d0298b015e  src/WholeSquareProductShapeLocalGrid.lean
+310e63817a741a366b1ffc0e2e18923f4a96196d5ef8da900654aab5ae78f7d6  build/WholeSquareProductShapeLocalGrid.olean
+68162941564194b85141d984c353a5aa5733b4d5308f391d1e95da778e82e017  src/WholeSquareNineRankSample.lean
+deb6e25753200e31ffda89ee9f508fa6323587ed76e8581e0e451991fb8ab923  build/WholeSquareNineRankSample.olean
+e98e997e0a1672268c4ece8df1e50d97939f2853b61d2397aedc9fdc3eee659c  src/WholeSquareNineRankSample_pari.py
+928cdf1b5685c6b4777a655d794249838847859a29f11be0c8a74bb5dcbc1780  src/WholeSquareNineRankSample_pari.log

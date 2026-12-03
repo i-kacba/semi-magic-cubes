@@ -1,0 +1,2 @@
+real cubic: nine irreducible cell cubics and six irreducible line cubics; D = -233349566335403570674885634751
+Eisenstein: nine irreducible cell cubics and six irreducible line cubics; D = -106875777024

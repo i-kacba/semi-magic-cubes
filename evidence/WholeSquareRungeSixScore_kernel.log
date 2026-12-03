@@ -1,0 +1,61 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b16a2708846231f900fb9bad2c584331283b36ffa58083e1ed84d4ea38eddf8f  src/WholeSquareRungeSixScore.lean
+bed14853b4b61bf71e1ea4cb893059b6228d382674d8f15eb7493883e1ef0410  src/WholeSquareRungeSixScoreCenter.lean
+2d9620acd0ba1f34bd51c82f33e8c1776222c5a7324de4cd49c5271948029d34  src/WholeSquareRungeSixScoreClosure.lean
+Checking WholeSquareRungeSixScore
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.fraction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.lift_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.primitive_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.triangle_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.same_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.score_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.supported_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.axis_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.four_score_gluing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRungeSixScoreCenter
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.cube_window_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.minor_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.raw_credit_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.score_eq_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.residual_neg' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.projective_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.exterior_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.transverse_products' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.product_resolvent' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.rational_product_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.rational_difference_iff_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRungeSixScoreClosure
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.square_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.rescale_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.rescaled_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.ordered_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.forcing_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.four_score_gluing_with_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.middle_content' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRunge.SixScore.six_score_gluing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

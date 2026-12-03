@@ -1,0 +1,24 @@
+Lean 4.33.1 (819816b2e0a3), checked oleans and axiom reports for each listed module.
+From .oma/formal-conjectures with the indexed dependencies on LEAN_PATH, for each module:
+  lake env lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+3ae3d2c5767cac315e3d31dffa2cbc1303c4fef5ce08026a5969513ee1e1719b  ExclusiveDiagonalSignatureRow.lean
+92e27fa02557cf550d63c15742df5041ce17291c9f003663e416fb7d32af9076  RowDifferenceLabelHeightNorm.lean
+6fc3f04479f04fac322735cbcb6641f571dfce8802032c91ef3262f8bfd02606  ThirdRowOnePart97.lean
+40f16d4832126b3dcea5130d0410d757131bf3288261c2d07f1a9d8ac386673c  FourthLabelCubic.lean
+9072ceca31dedddae9e142e851b566822c81e0a15b311d02863fee4de7984f23  FourthLabelHeight.lean
+2d89c20afe31fab6813685f3e25f39a8f9918f10b18fcabe6e33078271655970  FourthLabelRatio.lean
+f2d812a123a295b3d8e0a27e74c857e097c761067f3b3e8d3ef016f9fcba2a6f  FourthLabelClasses.lean
+'OMA.SemiMagicCubes.FourthLabelCubic.product_unit_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelCubic.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelCubic.table' depends on axioms: [propext]
+'OMA.SemiMagicCubes.FourthLabelCubic.table_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelCubic.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelCubic.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelCubic.third_base_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelRatio.root_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelRatio.table' depends on axioms: [propext]
+'OMA.SemiMagicCubes.FourthLabelRatio.table_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelRatio.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelRatio.mem_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourthLabelRatio.small_classes' depends on axioms: [propext]
+'OMA.SemiMagicCubes.FourthLabelRatio.incompatible_127' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,39 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fc499cdf5839a02ca183a73b072c318046ad630b5c75ac1734041c8f01596ba4  src/WholeSquareBandTripleClasses.lean
+Checking WholeSquareBandTripleClasses
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.combination_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.sum_translate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.center_iff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.height_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.rank_drop_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.positive_secant_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.no_three_positive_on_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.private_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.tripling_degree_excluded' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.control_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.independent_mod_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.energy_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandTripleClasses.no_uniform_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

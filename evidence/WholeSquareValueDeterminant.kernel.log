@@ -1,0 +1,53 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+56b1518f5085bb52b60d401f554fb10b34665e25035b93782005633d9277f34f  src/WholeSquareValueDeterminant.lean
+7bc64aeebd53ca1665d1802410f71ce60e7023a3b182530dc9ee81a23204760e  src/AdditiveGrid.lean
+Checking WholeSquareValueDeterminant
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.line_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.determinant_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.shift_equation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.norm_coordinates' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.norm_one_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.span_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.nonzero_integral_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.centered_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.det_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.rank_one_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.rational_cube_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.fermat_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.no_nonzero_rational_zero_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.zero_sum_excludes_distinct_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.progression_free_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.boyer_nonzero_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.near_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.zero_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.separated_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareValueDeterminant.near_axis_gcds' depends on axioms: [propext, Quot.sound]

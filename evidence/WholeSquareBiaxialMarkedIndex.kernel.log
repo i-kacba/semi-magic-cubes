@@ -1,0 +1,102 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6aacda35dded4e4f239ce0effa7edeb7b17ce65ba148f50ba1c544c00d49b946  src/WholeSquareBiaxialCharacterFiber.lean
+18eb7a224e12b97be7f862c34793024133a336161d34d950aaaec8056e9e2ac4  src/WholeSquareBiaxialMarkedIndex.lean
+0c73d261d39e33fb1e6d9daa2219e52779b8e52cf80546d5a7092e209af167ef  src/WholeSquareBiaxialMarkedHeights.lean
+4f50f7472212f8646cfa220ff3e971daa0fc4bae471cf1c8e88e4dea2b8a0211  src/WholeSquareBiaxialGeometricSaturation.lean
+Checking WholeSquareBiaxialCharacterFiber
+'OMA.SemiMagicCubes.WholeSquareBiaxialCharacterFiber.character_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialCharacterFiber.character_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialCharacterFiber.missing_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialCharacterFiber.cross_norm' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareBiaxialCharacterFiber.simultaneous_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialCharacterFiber.matched_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialCharacterFiber.norm_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareBiaxialMarkedIndex
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.dot_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.all_dots_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.sum_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.synchronizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.residual_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.residual_onto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.presentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.all_minors_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedIndex.arbitrary_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareBiaxialMarkedHeights
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.common_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.parameter_of_logs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.cofactor_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.pushed_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.gram_cofactor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.mixed_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.regulator_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialMarkedHeights.divisible_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareBiaxialGeometricSaturation
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.rotations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.six_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.division_mod_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.combine_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.contraction_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.nine_not_multiple' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.isolated_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.isolated_saturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialGeometricSaturation.new_division' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

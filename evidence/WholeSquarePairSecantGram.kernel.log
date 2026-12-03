@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f8926e02a77ef963efcd3e9f293f42f8d2c4dae2ed9fcc40801a278ee1622d84  src/WholeSquarePairSecantGram.lean
+50a3f3de255865e853a6dabc79c47bb1d6d23959b3963b6924d2785798899960  src/WholeSquarePairMixedBezout.lean
+e17ace4794f1a24fa33b6390019b26842ed6b0fc00114a1827372511b5d1e27e  src/WholeSquareLineDifference.lean
+Checking WholeSquarePairSecantGram
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.cube_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.gap_split' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.numerator_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.reduced_numerators' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.full_cancellation_plus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.full_cancellation_minus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.opposite_sign_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.step_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.diagonal_value' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.two_secants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.secant_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.packet_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.reverse_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.root_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.center_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.quotient_nonflex' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.mixed_poles_distinct' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.four_ramification_obstruction' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.spectral_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairSecantGram.five_units' depends on axioms: [propext, Quot.sound]

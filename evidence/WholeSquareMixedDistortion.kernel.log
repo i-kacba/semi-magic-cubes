@@ -1,0 +1,23 @@
+c94f8e1a3d616d415d8651053997d5d6c67e8d8edb87466b243f2f80361b3278  src/WholeSquareMixedDistortion.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e02108684ebd745fd7d96c0142c314b77334e98a4456df11fa2ce6ce8f5dd352  src/RootDeterminantUpper.lean
+b52301f973cbf4ba7bb8a0ea329622eeeb8e9c42f30e40fc56f04aa9b1286630  build/RootDeterminantUpper.olean
+Checking WholeSquareMixedDistortion
+'OMA.SemiMagicCubes.WholeSquareMixedDistortion.mixed_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedDistortion.mixed_ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedDistortion.mixed_ratio_bound_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedDistortion.both_of_pos_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedDistortion.min_of_pos_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+65cdaa9327f09423e96350177297703fa934dd29fb351f31010400401024e736  build/WholeSquareMixedDistortion.olean

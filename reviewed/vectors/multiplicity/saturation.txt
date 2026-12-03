@@ -1,0 +1,3 @@
+Real cubic control (+ omega for CM phases): D=-233349566335403570674885634751; 378 distinct affine values on each model
+Eisenstein control: D=-106875777024; 306 distinct affine values on each model
+Cubic descent: rank 4; first-four-column determinant -4; rows [[2, 1, 2, 2, 1, 2, 0, 2, 0], [2, 2, 2, 2, 2, 2, 2, 2, 2], [2, 1, 0, 1, 0, 2, 0, 2, 1], [2, 1, 0, 2, 1, 0, 2, 1, 0]]

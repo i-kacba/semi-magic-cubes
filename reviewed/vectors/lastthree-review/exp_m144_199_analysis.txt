@@ -1,0 +1,5 @@
+survivors 7046; boundary 6912; non-boundary 134
+non-boundary with zero-class mark = O mod 144: 28; with zero-class mark != O mod 144: 106
+zero-class marks of the non-boundary survivors (i,j) mod 144: [(0, 0), (72, 72)]
+sums of the other two marks (i,j) mod 144: [(0, 0), (72, 72)]
+parity (i,j) mod 2 of R for the non-boundary survivors: [(0, 0), (0, 1), (1, 0), (1, 1)]

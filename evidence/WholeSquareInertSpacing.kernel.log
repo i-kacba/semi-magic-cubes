@@ -1,0 +1,30 @@
+915a106f56656f10c11e279703e2153a445b66b1aa3604f3736d6d5b6ebd7433  src/WholeSquareInertSpacing.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+8aa8652635585cda3aad0378a97259ae52302e051455974ce31db9b18a78c230  src/PrimitiveGapContent.lean
+7afdffce5c12ebdcd8dd4220ccbe89fef4e6f579208f52c40d1abdbd8c7cfbf4  build/PrimitiveGapContent.olean
+1be2c502a3dea160a70f9e191ce1017b6b0e9703ec2ceb9f66aac1aee092a160  src/WholeSquarePrimitiveFiniteness.lean
+a0b5dd4f038e793f58b574defda8174391937982f161007352bf452073b9aaa3  build/WholeSquarePrimitiveFiniteness.olean
+Checking WholeSquareInertSpacing
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.root_dvd_of_cube_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.roots_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.inert_square_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.square_lt_cube_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.axial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.axial_bound_q5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.height_of_quartic_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSpacing.height_of_quartic_gap_4_pow_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+47a499598098ce1bb7758a1dde33484c799069d2a260b9014920190990c09f0b  build/WholeSquareInertSpacing.olean

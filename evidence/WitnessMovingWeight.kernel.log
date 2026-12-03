@@ -1,0 +1,49 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+2d20fbdab8984060505a3151f14865f6db1ff04d68c9628d831a164a86a8a156  WitnessMovingWeight.lean
+47c70435caa8ce2cdf8531e5a2f4e5d48b6130e2343e38e143411fc0a6b0202d  WitnessMovingWeightData.lean
+feef5c6c21b569caa2d6219e8d49229ace03b6095e33edc3026d7aae1102f36c  WitnessMovingWeightCertified.lean
+5d7cec888b95a2305f6f18f83c981ddd9bf6ab3450783143a64d548a6739a0f5  WitnessMovingWeightRange.lean
+5abda62d9ae7fb320c03e1bd5a7ab5a3bc437dab2734d07c4abd952ba5cb0ec7  WitnessMovingWeight.py
+9698332266cd7a4067e95dfd97a434858ef07b83befd23147665651c106bc6e1  WitnessMovingWeight.scan.jsonl
+6130a57b98c0e7530b79a5220e02ca94ed7f17b493f996adf6183255d533f48c  WitnessRelaxedSteps.py
+7e79102730709d695c378452c876f8595d2fa3316e0e7c73d4b240c765bb1a06  WitnessRelaxedSteps.scan.jsonl
+0cf15e1292f14917bd28cb855045d572a56a175006e6d983677d3cdf2c254ae4  WitnessRelaxedStepsCertified.lean
+0c724903f76d7ac9916744fc6a39ef0a5eefac348353f5bdb3d8f7d15de14b7a  WitnessFixedStepTriples.py
+31c279adfac9ec7f14847f31d845b370f6436c6859fb720cbd9d465132297d68  WitnessIndependentAxes.lean
+8799f941f31baa3935bfa5958db076c0b9866a9ad24f5f77895bbccea1f5d0bc  WitnessTwistedCubic.lean
+
+Lean kernel and #print axioms
+Checking WitnessMovingWeight
+'OMA.WitnessMovingWeight.chart_conic' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessMovingWeight.chart_gaps' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessMovingWeight.clear_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.residual_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.homogeneous_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.homogeneous_cube_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMovingWeightData
+Checking WitnessMovingWeightCertified
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessMovingWeight.factor_identity' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessMovingWeight.model_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.anchor_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.weight_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.old_weight_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMovingWeightRange
+'OMA.WitnessMovingWeight.pass_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.admissible_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessMovingWeight.all_checked' depends on axioms: [propext]
+'OMA.WitnessMovingWeight.parameter_count' depends on axioms: [propext]
+'OMA.WitnessMovingWeight.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.rational_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.no_completion_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.sample_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingWeight.sample_local' depends on axioms: [propext]
+'OMA.WitnessMovingWeight.sample_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

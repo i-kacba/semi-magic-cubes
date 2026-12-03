@@ -1,0 +1,21 @@
+Exit status: 0
+Pinned Lean: 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+SHA-256 of checked sources (local and remote match)
+ffafa91e40af4faeaf16bd0f11a3d97bfbf1cc654d14d72bbff6ccc31420bd8a  src/WholeSquareOuterSlopeReview.lean
+81d6ca4294f92726b9de5f5cee4c6a58791b64e930a98cc87f82b36e33ead8f6  src/WholeSquareOuterSlopeFibers.lean
+
+Checking WholeSquareOuterSlopeReview
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeReview.middle_product_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeReview.endpoint_weight_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeReview.transpose_cubics' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeReview.boundary_quadratic_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeReview.height_after_boundary_factors' depends on axioms: [propext]

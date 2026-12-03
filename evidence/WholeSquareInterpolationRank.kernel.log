@@ -1,0 +1,35 @@
+f63b50076ec466a734c7ddf1e1834b55fdec5d32bd52625ca157a2a550ab144d  src/WholeSquareInterpolationConvex.lean
+073896a9e074665b3815e3d49821f9a821d91a4fdafa3849691b344de5d7e8d5  src/WholeSquareInterpolationRank.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareInterpolationConvex
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_first_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_second_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareInterpolationRank
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_strict_convex_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_strict_interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.row_weight_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.independent_of_strict_interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.interpolation_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.interpolation_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

@@ -1,0 +1,16 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+d52be5a75661f92897215e402072b1b876acf022976a64e568f282e6e96fbb20  src/WholeSquareScoreSingleDenominator.lean
+Checking WholeSquareScoreSingleDenominator
+'OMA.SemiMagicCubes.WholeSquareScoreSingleDenominator.finite_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSingleDenominator.bounded_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSingleDenominator.finite_iff_uniform_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSingleDenominator.finite_iff_uniform_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

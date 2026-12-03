@@ -1,0 +1,67 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+41abff41f6034aec79818b87a6d3d9c7ef7a16734b23343ceeb41df584ae3d40  WitnessReverseHole.lean
+732f4d71122bc116d48586787c6cb9f294753149bc83de591c8bb9c7e9a0093c  WitnessReverseHoleCatalogue.lean
+5db7c8126098bd12eca3e79cde402691871a4c33ed7405d7189424a5a2a283f8  WitnessReverseHoleCertified.lean
+ee9c25784c3dfc6e13223ed7d7b787317f7ddd5033c363be3575c6f542db1689  WitnessReverseHoleChecks.lean
+78755595d91c1336503495c8439a335d747c7cbb6ddf69dfef7808ccf94d6954  WitnessReverseHoleChecks0.lean
+6a0b19023f3101f295e0fc318d77b17aa13c3954661d8cac0d4d7e43bcfe93b6  WitnessReverseHoleChecks1.lean
+581a7cc0a9fb256f03813652cf5dee6432f898bbbb257e13ed14ba5148334b9f  WitnessReverseHoleControl.lean
+53937999a307d26f97aa123ce8e33a1fef06637997c9e431739a924d2863fdb0  WitnessReverseHole.py
+173fddbb2c2c8c34a672d5db41e696414669d9b60c713dee5a5626c486488ec0  WitnessReverseHole.scan.jsonl
+fd0ac08466a579e0a2d958a7d0d7d4f83e68917ba8d12c4323abeb35e3a28c27  WitnessMixedDoubles.lean
+93acb18748eb56cb466bebd9122df6ca754b0863ef13a280b8bb5b5585747bea  WitnessMixedDoubles.py
+eae94054939b17256d41349699d25706705af7d437a93e33f8c61352eb71b2a1  WitnessMixedDoubles.scan.jsonl
+d917b669bb65a00b158b9c18b60cb3d45138b30b122c9e904ad08cbf9e992aab  WitnessCubeClassJoin.lean
+9aa0b0aeea617af664a465d1d949a7cbc94838c4b1f819b56abc07ce5ac2d30b  WitnessCubeClassJoinCertified.lean
+8735e7a05d67aa7c78c57c05e576ba2d8c59edbe6d523c6e9050bcbee0cd1d33  WitnessCubeClassJoinScope.lean
+669e9bfa1bf64bd5ae3120e278fa144af7edb72d556e61546d13c536ca2fff9c  WitnessCubeClassJoin.groups.jsonl
+e861a81c138f60dcf8505bf98bd3bb4cf2ace6e55a99e99529b119907acf4248  WitnessCubeClassJoin.py
+5b7aacef3561960e6be81a62fe004833a0ef7a2074a9f900e0e0b855f1f547e8  WitnessCubeClassJoinEmit.py
+46155dd332267e0ebee639e52ca9b1ac5ce80370ab845a94fedffbccde0bd279  WitnessAnchoredOrbit.py
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+
+Lean kernel and #print axioms
+Checking WitnessReverseHoleCatalogue
+'OMA.WitnessReverseHole.integral_gap_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.group_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.scale_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.represents_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.all_catalogue_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.all_catalogue_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessReverseHole
+'OMA.WitnessReverseHole.strips_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.pair_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.candidate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.simultaneous_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.forced_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessReverseHoleChecks
+Checking WitnessReverseHoleChecks0
+'OMA.WitnessReverseHole.checked0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessReverseHoleChecks1
+'OMA.WitnessReverseHole.checked5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.checked9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessReverseHoleCertified
+'OMA.WitnessReverseHole.all_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.strip_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.no_catalogue_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.no_third_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessReverseHoleControl
+'OMA.WitnessReverseHole.Control.from_R47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.Control.reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.Control.exact_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.Control.both_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.Control.both_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessReverseHole.Control.both_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]

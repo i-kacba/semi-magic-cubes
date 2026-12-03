@@ -1,0 +1,74 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+258aa3422d64931c59bc88910cdb00609717f1c28cb0445719b0587e4d8134d0  src/WholeSquareFibreHeightControl.lean
+Checking WholeSquareFibreHeightControl
+'OMA.SemiMagicCubes.WholeSquareFibreHeightControl.coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreHeightControl.quadratic_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareFibreHeightControl.ninth_certificate' depends on axioms: [propext]
+
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+099a793b4a40c4db619395e56d98e8a6bdf05c7f279663c56e26c9cf54a36db4  src/WholeSquareFibreHeight.lean
+Checking WholeSquareFibreHeight
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareFibreHeight.reduced_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreHeight.projective_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreHeight.pivot_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreHeight.complement_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreHeight.complement_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreHeight.axial_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreHeight.height_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ef87fa573cc666d8354aa17d745d934a241e53109908b8db7ac5078fc84fc3ae  src/WholeSquareFibreJointBudget.lean
+Checking WholeSquareFibreJointBudget
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.fourth_marker_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.overlap_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.joint_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.joint_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.overlap_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.refined_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.grid_subcritical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.cofactor_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.denominator_matchings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.cancellation_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.grid_cancellation_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreJointBudget.branch_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,10 @@
+index exclusions {127: 2593, 73: 2689, 157: 3767, 271: 7237, 199: 7699, 241: 8761, 307: 10957, 211: 11393, 349: 16993}
+prime 73 modulus 389017 coefficients [13042, 190156, 116002, 36694, 46199] cube multiplier 31 primitive True
+prime 127 modulus 2048383 coefficients [1330725, 1843215, 384727, 2042998, 1570696] cube multiplier 43 primitive True
+prime 157 modulus 3869893 coefficients [1837635, 813265, 3469946, 290039, 1921646] cube multiplier 102 primitive True
+prime 199 modulus 7880599 coefficients [4714785, 6862982, 891636, 5657070, 3098695] cube multiplier 59 primitive True
+prime 211 modulus 9393931 coefficients [1718700, 4400577, 8364182, 1633664, 6834957] cube multiplier 132 primitive True
+prime 241 modulus 13997521 coefficients [8837549, 4135463, 9939190, 11123870, 11100109] cube multiplier 229 primitive True
+prime 271 modulus 19902511 coefficients [9721907, 13949317, 913144, 19442652, 11653289] cube multiplier 75 primitive True
+prime 307 modulus 28934443 coefficients [334310, 23179038, 15623067, 3309445, 20528041] cube multiplier 83 primitive True
+prime 349 modulus 42508549 coefficients [37620870, 20700733, 39015402, 25334578, 40596438] cube multiplier 325 primitive True

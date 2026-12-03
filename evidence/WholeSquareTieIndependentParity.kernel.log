@@ -1,0 +1,53 @@
+Exit status 0
+Audited declarations: 18
+Parent lease True age seconds 326
+8ab7e2397a7d7456d5499bd3c58e95f70ba78ee844e605725778eb09faf900cb  src/WholeSquareTieIndependentParity.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieIndependentParity
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.projection_degree_options' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.cm_fixed_order_three' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.first_flex_mobius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.flex_conjugate_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.flex_conjugate_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.no_real_flex_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.inverse_flex_excludes_chamber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.parity_radical_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.shifted_score_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.shifted_scores_at_parity_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.harmonic_differential_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.harmonic_coset_torsion' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.exact_degree_cap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.parity_branch_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.gauss_quotient_degree' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.cofactor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.finite_from_parity_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndependentParity.parity_menu_iff_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

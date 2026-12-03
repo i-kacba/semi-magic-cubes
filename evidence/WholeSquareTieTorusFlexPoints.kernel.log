@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTieTorusFlexPoints
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.order_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.translated_xRep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.complex_translated_tie_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.flexIdeal_maximal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.ordinate_ideal_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.flexIdeal_power_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.ordinate_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.coordinate_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.flex_ideals_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.local_ordinate_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.local_ordinate_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.cayley_affine_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.cayley_no_basepoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.infinity_chart_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTorusFlexPoints.infinity_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8461e05d7ee8d96fe307d89e231af8bff10348510163b4d3aac6642331ef2000  src/WholeSquareTieTorusFlexPoints.lean

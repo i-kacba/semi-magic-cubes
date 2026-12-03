@@ -1,0 +1,58 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+96091f7966b67d8158a6d90235d68c7df68316570c61f6e817d99797bcecca56  src/WholeSquareAxialSecantActual.lean
+bb96b3d7aa32667aaa83c7248e52a740ff748120cef54e564a8d7fc4e05bb382  src/WholeSquareAxialSecantCount.lean
+3b889dd160a2a1b5a02fff35766ad19b07ca4ef85bdba8302d3ecfeefe572540  src/WholeSquareAxialSecantActualGrid.lean
+Checking WholeSquareAxialSecantActual
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActual.marked_chord_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActual.flip_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActual.sum_iff_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActual.ordered_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActual.signed_relation_iff_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActual.saturated_rank_two_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActual.short_rank_two_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ Actual module compiled. That run later exited 1 in the grid adapter.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+96091f7966b67d8158a6d90235d68c7df68316570c61f6e817d99797bcecca56  src/WholeSquareAxialSecantActual.lean
+fb57631b69b7efd84917d7bfb0c69cdc62987a24064e7c26738b0ee91d220bec  src/WholeSquareAxialSecantCount.lean
+3b889dd160a2a1b5a02fff35766ad19b07ca4ef85bdba8302d3ecfeefe572540  src/WholeSquareAxialSecantActualGrid.lean
+Checking WholeSquareAxialSecantCount
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.residual_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.signed_on_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.row_exclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.one_per_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareAxialSecantActualGrid
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActualGrid.axisSigned_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantActualGrid.at_most_two_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ exit: 0

@@ -1,0 +1,116 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+The pinned wrapper runs lean -j 1 -s 65536 -R $B/src -o $B/build/MODULE.olean $B/src/MODULE.lean.
+2a6ca07b66c4f7df7787b8c482ce77b5a500ae357ac8a32398fec39289942da8  src/WholeSquareProductShape.lean
+95e137b1c5a1480be9ecf947044d235353b72b0652e79deff2db4eb7e66ed59c  build/WholeSquareProductShape.olean
+Checking WholeSquareProductShape
+'OMA.SemiMagicCubes.WholeSquareProductShape.axis_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.axis_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.axis_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.axis_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.axis_rescaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+704e246dbc16c5070fb829774ce300a09ea49bdaa0c950cdccdd645d39f24b77  src/WholeSquareProductShapeGrid.lean
+20ba2c3209df5330dc5cb5f3ec1caaef9cfd7bef69645fca194ff61bf74c40cb  build/WholeSquareProductShapeGrid.olean
+Checking WholeSquareProductShapeGrid
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareProductShape.grid_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WholeSquareProductShapeGrid.0.OMA.SemiMagicCubes.WholeSquareProductShape.value_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeGrid.0.OMA.SemiMagicCubes.WholeSquareProductShape.cell_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeGrid.0.OMA.SemiMagicCubes.WholeSquareProductShape.axes_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.grid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.official_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.no_official_iff_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+39f1e6d5859f07e8a5625ef81c1fe6e6c3f0eee63fcfb01731421ced081f42f6  src/WholeSquareProductShape97.lean
+417506fdabaa225f2eaab80cb4d7a087f91de5d6ba57a45a1a4bd4d295bad003  build/WholeSquareProductShape97.olean
+Checking WholeSquareProductShape97
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.interior_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShape97.0.OMA.SemiMagicCubes.WholeSquareProductShape.Example97.pair_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShape97.0.OMA.SemiMagicCubes.WholeSquareProductShape.Example97.pass_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShape97.0.OMA.SemiMagicCubes.WholeSquareProductShape.Example97.allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShape97.0.OMA.SemiMagicCubes.WholeSquareProductShape.Example97.projective_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.endpoint_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.projective_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShape97.0.OMA.SemiMagicCubes.WholeSquareProductShape.Example97.no_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShape97.0.OMA.SemiMagicCubes.WholeSquareProductShape.Example97.int_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShape97.0.OMA.SemiMagicCubes.WholeSquareProductShape.Example97.pair_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.no_lift_of_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.no_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.interior_without_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ce164d4e921850052812489f43ba4af8770ea0ff36b893caea0f1b8fe43dee29  src/WholeSquareProductShapeObstruction.lean
+ab4136507da22a0e980374099a5234ee8ed4710903a582469703e21454c5763c  build/WholeSquareProductShapeObstruction.olean
+Checking WholeSquareProductShapeObstruction
+'OMA.SemiMagicCubes.WholeSquareProductShape.same_shape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.positive_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.no_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Example97.interior_insufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  src/CubeProgressions.lean
+e882af99f04e3aa2fe5c4821edcb348aa0d9533d770f6badf9b556e6c9d84584  src/WitnessSearch.lean
+5723a30739586d541f577f4d1a9b7dc547a27d37eb78daa237490dc8074f77da  src/SortedRootGrid.lean
+7bc64aeebd53ca1665d1802410f71ce60e7023a3b182530dc9ee81a23204760e  src/AdditiveGrid.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  src/ResearchClaims.lean
+3df3a7b0407e0a0793ceb66c06278c5ee84ed9e35cbe6729aea43dcf857c282b  src/WholeSquareProductShape.md

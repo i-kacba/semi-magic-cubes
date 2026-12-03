@@ -1,0 +1,69 @@
+Formal Conjectures pin 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+c45ec97fe78f45b02e151b3c831d6c0aeb315b818956e132e85b81524671b5b2  src/WholeSquarePredictionFrames.lean
+Checking WholeSquarePredictionFrames
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.frame_coeff' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.frame_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.frame_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.frame_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.content_sq_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.denominator_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.full_denominator_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.determinant_insert' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.one_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.cubed_minor_loses_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionFrames.weighted_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+5ff3f61c6f4078faa43ee2492f7834c8d19fe41261e29d21653fe1bd996718b2  src/WholeSquarePredictionWeights.lean
+Checking WholeSquarePredictionWeights
+'OMA.SemiMagicCubes.WholeSquarePredictionWeights.weight_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionWeights.weighted_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionWeights.weighted_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionWeights.weighted_outer_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+604722bf1eaeb32b90e333f157f714d0d7da79101230a5636c561f735e995a2b  src/WholeSquarePredictionMoving.lean
+Checking WholeSquarePredictionMoving
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_minor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_denominator_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_cube_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_not_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_real_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePredictionMoving.nodes_prior_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,54 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+bbdc0b0da43cf5dc186617aa86eac3cc70ad869b78b8ec0d4d52d73f57200d35  src/WholeSquareArrangementRankOne.lean
+Checking WholeSquareArrangementRankOne
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.three_branch_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.phase_cube' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.imaginary_sixth_power' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.ternary_twist_squareclass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.fixed_ratios_along_paths' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.fixed_on_fermat_row_and_column' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.no_bichromatic_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.monochrome_or_zero_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.three_scales_are_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.three_dimensional_wronskian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.three_sections_local_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.three_root_contact_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.split_weierstrass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.split_double_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.nonsplit_binary_cubic_boundary' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.nonsplit_binary_cubic_no_rat_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.nonsplit_binary_cubic_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.repeated_family_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRankOne.reflected_factor_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

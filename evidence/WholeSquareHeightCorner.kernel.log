@@ -1,0 +1,18 @@
+174762b8cadc2fc67ebb9d38260a8bfce5bb730e810ce0f67302f8f355938e3e  src/WholeSquareHeightLayers.lean
+878104dc76e3cf9cb33f1a05e3d06e7000e62d79d35966df5c2cfcd3bfadfa38  src/WholeSquareHeightCorner.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeightCorner
+'OMA.SemiMagicCubes.WholeSquareHeightCorner.corner_rectangles_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeightCorner.layer_le_divisor_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSumsetAmplification.gap_step_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.AxialSearch.rectangle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.axial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

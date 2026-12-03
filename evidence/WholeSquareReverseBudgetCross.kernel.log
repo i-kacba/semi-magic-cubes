@@ -1,0 +1,49 @@
+8db31a0d0b824398454d41c60547098c17742df8fbada78e2995781508324c26  src/WholeSquareReverseBudgetCross.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareReverseBudgetCross
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.axis_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.matched_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.line_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.grid_budget_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.grid_budget_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.interpolate' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.common_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.joint_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.six_edges_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.joint_prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.root_unit_shared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.joint_height_prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.endpoint_resonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseBudgetCross.exterior_eight_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8db31a0d0b824398454d41c60547098c17742df8fbada78e2995781508324c26  src/WholeSquareReverseBudgetCross.lean
+3f9bf2d4d4d91393c85ae8d4dff34f87e0e741c09e46f4ae06ba82a1c31547ab  build/WholeSquareReverseBudgetCross.olean

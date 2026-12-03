@@ -1,0 +1,128 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+164a36a7e562258b8af427697d546a50249a21727fe80018141920b877719f47  src/WholeSquareCommonTwistCM.lean
+bc3a8100682c3c45378be29d2fab10ad035486b8d80d117c2d06bd1e68f59d0f  src/WholeSquareCommonTwistIncidence.lean
+1ba93ddfead660f40c6bd348e8b434fe4556d63424c84dc7cc4a8ccf836a9ba2  src/WholeSquareCommonTwistLang.lean
+dc5ac304c76d3b48d91c633d862b6e72acc215bbe6eb1852912d3052511e71ae  src/WholeSquareCommonTwistProjection.lean
+b871f21e2ad0bbf53d1f0484f5ff2cfdaba65d687d23c4427a2422ae34e50f40  src/WholeSquareCommonTwistRankTwo.lean
+6caeac1585e32502da2a99929a1b1bf87159f5235838eeb29faebdf53f618fc3  src/WholeSquareCommonTwistArc.lean
+Checking WholeSquareCommonTwistCM
+'OMA.SemiMagicCubes.WholeSquareCommonTwistCM.mem_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistCM.count_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistCM.count_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistCM.count_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistCM.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistCM.signed_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistCM.four_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareCommonTwistIncidence
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.positive_anharmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.label_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.edge_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.balance_of_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.rectangle_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.rectangle_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.sorted_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.edges_force_moving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistIncidence.zero_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCommonTwistLang
+'OMA.SemiMagicCubes.WholeSquareCommonTwistLang.finite_marked_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistLang.project_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistLang.no_physical_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistLang.finite_from_lang' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCommonTwistProjection
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.column_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.transpose_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.axis_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.witness_differential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.all_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.character_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.mixed_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistProjection.mixed_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCommonTwistRankTwo
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.tangent_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.leading_deck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.middle_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.finite_split_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.index_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.graph_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.graph_proportional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.split_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.order_pair_identifies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.shared_flex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.joint_branch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.kummer_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.two_row_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistRankTwo.no_constant_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCommonTwistArc
+'OMA.SemiMagicCubes.WholeSquareCommonTwistArc.parameter_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistArc.two_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistArc.distinct_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistArc.square_class_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonTwistArc.q2_marks' depends on axioms: [propext, Classical.choice, Quot.sound]

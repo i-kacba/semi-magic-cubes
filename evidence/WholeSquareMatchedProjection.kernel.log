@@ -1,0 +1,49 @@
+9320c261ccb2e76272066ade3e51b6d9a248b40ac58e96b9ec7dcbce3062fbd2  src/WholeSquareMatchedProjection.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareMatchedProjection
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.grid_matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.coordinate_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.cycle_coordinates' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.reindex' depends on axioms: [Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.sort_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.signed_mixed_moment' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.area_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.projection_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.no_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.area_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.determinant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.divisor_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.height_of_projected_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.pair_sum_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.pair_sum_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.escape_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedProjection.arbitrarily_many_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9320c261ccb2e76272066ade3e51b6d9a248b40ac58e96b9ec7dcbce3062fbd2  src/WholeSquareMatchedProjection.lean
+dac4309b79fb9591a247c39db517f29cd337e2fcf22f99e5b30e118fb7403c0f  build/WholeSquareMatchedProjection.olean

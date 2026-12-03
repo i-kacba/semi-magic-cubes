@@ -1,0 +1,59 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+d08fb71498fc545d4b8a8d8d6af2c2d9dcf3e500ef879498708bce0ac9124b97  WitnessParabolicResidual.lean
+32fafaa856a2650e3660c8ffbd611b2d5f3233741f62491999bd6c40602e8b43  WitnessParabolicResidual13.lean
+2f3bd5d457db4fa4b74960d7af66c806a88cea438ca42216f3e6852336209a0d  WitnessParabolicResidual14.lean
+5361cf0eb4e81acf7615c6803a7b44e82bed95a73be1ea970167299c4ed4a0e2  WitnessParabolicResidual.py
+4e1f5076220598fc2ae6ab5ebbb5040410553b0cb13416dc131de4b06e4772bf  WitnessParabolicResidual.13.scan.jsonl
+9a7bf247e6cc238c934fea728af61300e377b9d9a5a55572853e1df2a5d577f8  WitnessParabolicResidual.14.scan.jsonl
+1b1034ae55368037ac5c4be963c53637697da1957b78642b38fba06831fdbaa8  WitnessCoupledStepRatios.lean
+1cc85f38d87da7a64b537f3d485f8feb5a94159963164727b45e4c35854b51b1  WitnessCoupledStepRatios13.lean
+52ae7745d9d2603aa46e047963a8c18df86a92e3646643d6cb471a6a4ed19f09  WitnessCoupledStepRatios14.lean
+5e22eebfe748298d38e0552d929b3145698da94600b856d7df6021720f6712d8  WitnessCoupledStepRatios.py
+ee99f5875d8ac873d5e66788fd776c87fa9ae62dd8d96ef56a85a37df31e493e  WitnessCoupledStepRatios.kernel.log
+b5d1d9b8f5300daefe5d4aa18bb33257f3bd5fe05a0be60ee43b7f704f743608  WitnessTwoShiftBand.lean
+b3a0efb9a5a156abab35f337e419e8bca7966a373e4954a432a83cb4b79ccbe3  complete.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+
+Lean kernel and #print axioms
+Checking WitnessParabolicResidual
+'OMA.WitnessParabolicResidual.leading_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.unique_interpolant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.intersection_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.intersection_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.operations_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessParabolicResidual.generated_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.new_intersection_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.generated_ratio_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.same_scale_same_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessParabolicResidual13
+'OMA.WitnessParabolicResidual.Seed13.row_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.row_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.row_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.col_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.col_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.col_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.row_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.col_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.row_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.col_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed13.scale_transfer_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessParabolicResidual14
+'OMA.WitnessParabolicResidual.Seed14.row_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.row_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.row_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.col_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.col_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.col_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.row_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.col_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.row_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.col_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessParabolicResidual.Seed14.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

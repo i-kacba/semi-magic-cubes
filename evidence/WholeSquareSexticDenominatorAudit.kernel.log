@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+22aab7a709c44fb49656f069649490a8c8ab6b2f6e221d214ab2589e836b6e43  src/WholeSquareSexticDenominatorAudit.lean
+Checking WholeSquareSexticDenominatorAudit
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.branch_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.integral_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.chord_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.translated_coordinates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.direction_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.direction_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.two_conjugates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.dyadic_den_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.two_place_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominatorAudit.two_place_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

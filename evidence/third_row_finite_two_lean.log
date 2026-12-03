@@ -1,0 +1,56 @@
+# Each module: lean -j 1 -R ../semi-magic-cubes -o $out/<module>.olean ../semi-magic-cubes/<module>.lean
+# Imports from the parent builds (ThirdColumnCompletion, OneGapDenominator, ThirdRowDenominator closure).
+# ELAPSED is wall time on a loaded shared machine; PEAK_ANON_KB is RssAnon+VmSwap of the lean process.
+== ThirdRowFiniteTwoCert
+'OMA.SemiMagicCubes.ThirdRowFiniteTwo.mem_segs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED 534s EXIT 0
+PEAK_ANON_KB 2350180
+== ThirdRowFiniteTwoSearch1
+ELAPSED 92s EXIT 0
+PEAK_ANON_KB 1446632
+== ThirdRowFiniteTwoSearch2
+ELAPSED 81s EXIT 0
+PEAK_ANON_KB 1494680
+== ThirdRowFiniteTwoSearch3
+ELAPSED 96s EXIT 0
+PEAK_ANON_KB 1561764
+== ThirdRowFiniteTwoSearch4
+ELAPSED 175s EXIT 0
+PEAK_ANON_KB 1737564
+== ThirdRowFiniteTwoSearch5
+ELAPSED 510s EXIT 0
+PEAK_ANON_KB 1684132
+== ThirdRowFiniteTwoSearch6
+ELAPSED 268s EXIT 0
+PEAK_ANON_KB 1709488
+== ThirdRowFiniteTwoSearch7
+ELAPSED 106s EXIT 0
+PEAK_ANON_KB 1849880
+== ThirdRowFiniteTwoSearch8
+ELAPSED 100s EXIT 0
+PEAK_ANON_KB 1643512
+== ThirdRowFiniteTwoSearch9
+ELAPSED 138s EXIT 0
+PEAK_ANON_KB 1756360
+== ThirdRowFiniteTwoSearch10
+ELAPSED 131s EXIT 0
+PEAK_ANON_KB 1773788
+== ThirdRowFiniteTwoSearch11
+ELAPSED 266s EXIT 0
+PEAK_ANON_KB 2080728
+== ThirdRowFiniteTwoSearch12
+ELAPSED 20s EXIT 0
+PEAK_ANON_KB 720140
+== ThirdRowFiniteTwoChecked
+'OMA.SemiMagicCubes.ThirdRowFiniteTwo.checked' depends on axioms: [propext]
+ELAPSED 18s EXIT 0
+PEAK_ANON_KB 435800
+== ThirdRowFiniteTwo
+'OMA.SemiMagicCubes.ThirdRowFiniteTwo.visit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowFiniteTwo.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowFiniteTwo.no_two_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowFiniteTwo.not_compatible_two_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ELAPSED 401s EXIT 0
+PEAK_ANON_KB 496616

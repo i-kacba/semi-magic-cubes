@@ -1,0 +1,78 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+
+Source SHA-256
+0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf  RowDifferenceLabelHeight.lean
+93d1ddc9dc5fdd3d59d091b92bbb88177dba159165a9ebc5ba6b6269874eac07  RowDifferenceLabelHeightBound.lean
+92e27fa02557cf550d63c15742df5041ce17291c9f003663e416fb7d32af9076  RowDifferenceLabelHeightNorm.lean
+905bc8a0dd9c45847f58a8165dafc23617a789f6a40090c878df6a7e3e7892c4  RowDifferenceLabelHeightSum.lean
+
+Replay in Bash from .oma/semi-magic-cubes with the local dependency oleans:
+set -eu
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+for module in RowDifferenceLabelHeight RowDifferenceLabelHeightBound RowDifferenceLabelHeightNorm RowDifferenceLabelHeightSum; do
+  lean -j 1 -R ../semi-magic-cubes -o "/tmp/oma-supported-shapes.Jr4ljYyk/$module.olean" "../semi-magic-cubes/$module.lean"
+done
+LEAN
+
+Output from the four sequential kernel checks:
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.label_eq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.step_eq_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.twist_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.diagonal_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.absolute_of_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.residual_den_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.residual_arch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.common_cube' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.primitive_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.slope_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.difference_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.fourth_cube_dvd_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.twist_eq_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.fourth_cube_dvd_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.gcd_E_norm_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.fourth_base_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.sum_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.sum_label_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.Differences.all_label_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

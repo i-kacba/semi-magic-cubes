@@ -1,0 +1,119 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+33d4677dc22e142981f1e9194261ed3a57cc0350c669a24a5ef4be730a73322e  src/WholeSquareScalarMixedTower.lean
+337ae04f890b2c4363c53932306e0b2e9ba91972c39c120d9a9acd8b6280c555  src/WholeSquareScalarBoundaryArc.lean
+88021c34dcc700860c2c36061c8ab3d979045a35ae089fb92da42c2e36223d77  src/WholeSquareScalarPoleTrace.lean
+Checking WholeSquareScalarMixedTower
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.absolute_interpolation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.single_line_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.unequal_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.equal_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.four_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.affine_margins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.affine_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.one_more_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.residual_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.absolute_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.defect_margins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.unramified_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.power_reduction' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.margins_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.matching_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.residual_branch' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.interpolation_table' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarMixedTower.linear_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareScalarBoundaryArc
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.concrete_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.seven_unit_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.finite_one_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.crossing_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.crossing_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.blowup_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.abs_mark_order' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.height_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.finite_marked_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.parity_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.even_nonzero_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.reduced_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.surviving_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.axial_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.fixed_physical_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.rational_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarBoundaryArc.good_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareScalarPoleTrace
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.tie_line_kernel' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.absolute_active_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.two_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.mixed_edge_span' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.color_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.node_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.toric_graph' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.pole_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.normalized_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScalarPoleTrace.affine_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+58a15d0579a4cb5f354fb5c3cc6e0dc71c83a82c8ce4593c0263ae8cb8951433  src/WitnessFermatCycle.lean
+371b5bfbf85832da36763b45cb63dec56409e5ca94ddcc8cab2baac54b171185  src/WitnessFermatCycleInert.lean
+182a969e7c342c791348bafe2c31c91c456c78a26de790cea1e7fab71f776816  src/WitnessFermatCycleIntegral.lean
+5f152ba84f3d74be3b2cc84d3c55d9027dd3ed593898d60273c59da017ac9b35  src/WitnessFermatCycleScale.lean
+'OMA.WitnessFermatCycle.orbit_no_new_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.anchored_inert_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.four_same_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:5:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`

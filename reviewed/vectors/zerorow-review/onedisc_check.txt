@@ -1,0 +1,1 @@
+lambda(off-transversal pair products) == disc for all six transversals: 1; (own-cell products agree for 0 of 6, as expected not the right triple)

@@ -1,0 +1,395 @@
+d,rank,E_image_dim,F_image_dim,status,requires_3_divides_v,requires_7_divides_v
+-200,1,0,1,E image zero,,
+-199,2,1,1,survives,1,1
+-198,0,,,rank zero,,
+-197,1,0,1,E image zero,,
+-196,1,0,1,E image zero,,
+-195,0,,,rank zero,,
+-194,0,,,rank zero,,
+-193,0,,,rank zero,,
+-191,0,,,rank zero,,
+-190,0,,,rank zero,,
+-189,1,0,1,E image zero,,
+-188,2,1,1,survives,0,0
+-187,1,0,1,E image zero,,
+-186,0,,,rank zero,,
+-185,0,,,rank zero,,
+-184,0,,,rank zero,,
+-183,1,0,1,E image zero,,
+-182,2,1,1,survives,1,0
+-181,0,,,rank zero,,
+-180,1,1,0,survives,1,1
+-179,1,0,1,E image zero,,
+-178,1,0,1,E image zero,,
+-177,0,,,rank zero,,
+-176,1,0,1,E image zero,,
+-175,1,0,1,E image zero,,
+-174,1,0,1,E image zero,,
+-173,0,,,rank zero,,
+-172,1,0,1,E image zero,,
+-171,0,,,rank zero,,
+-170,1,0,1,E image zero,,
+-169,1,0,1,E image zero,,
+-168,0,,,rank zero,,
+-167,0,,,rank zero,,
+-166,0,,,rank zero,,
+-165,1,0,1,E image zero,,
+-164,0,,,rank zero,,
+-163,0,,,rank zero,,
+-162,0,,,rank zero,,
+-161,1,0,1,E image zero,,
+-160,1,0,1,E image zero,,
+-159,0,,,rank zero,,
+-158,0,,,rank zero,,
+-157,2,1,1,survives,1,1
+-156,2,1,1,survives,1,0
+-155,0,,,rank zero,,
+-154,0,,,rank zero,,
+-153,1,1,0,survives,1,0
+-152,1,0,1,E image zero,,
+-151,1,0,1,E image zero,,
+-150,1,1,0,survives,1,1
+-149,0,,,rank zero,,
+-148,0,,,rank zero,,
+-147,1,1,1,cyclic line field,,
+-146,0,,,rank zero,,
+-145,0,,,rank zero,,
+-144,0,,,rank zero,,
+-143,1,0,1,E image zero,,
+-142,1,0,1,E image zero,,
+-141,0,,,rank zero,,
+-140,1,0,1,E image zero,,
+-139,2,1,1,survives,1,0
+-138,1,0,1,E image zero,,
+-137,0,,,rank zero,,
+-136,0,,,rank zero,,
+-135,1,0,1,E image zero,,
+-134,1,0,1,E image zero,,
+-133,1,0,1,E image zero,,
+-132,0,,,rank zero,,
+-131,0,,,rank zero,,
+-130,0,,,rank zero,,
+-129,1,0,1,E image zero,,
+-127,0,,,rank zero,,
+-126,1,1,0,survives,1,0
+-125,1,0,1,E image zero,,
+-124,0,,,rank zero,,
+-123,0,,,rank zero,,
+-122,0,,,rank zero,,
+-121,1,0,1,E image zero,,
+-120,1,0,1,E image zero,,
+-119,0,,,rank zero,,
+-118,2,1,1,survives,1,0
+-117,0,,,rank zero,,
+-116,1,0,1,E image zero,,
+-115,1,0,1,E image zero,,
+-114,0,,,rank zero,,
+-113,0,,,rank zero,,
+-112,1,1,0,survives,1,0
+-111,1,0,1,E image zero,,
+-110,0,,,rank zero,,
+-109,2,1,1,survives,1,1
+-108,0,,,rank zero,,
+-107,3,1,2,survives,0,0
+-106,1,0,1,E image zero,,
+-105,0,,,rank zero,,
+-104,2,1,1,survives,1,0
+-103,0,,,rank zero,,
+-102,1,0,1,E image zero,,
+-101,0,,,rank zero,,
+-100,1,1,0,survives,1,0
+-99,1,1,0,survives,1,1
+-98,1,0,1,E image zero,,
+-97,1,0,1,E image zero,,
+-96,0,,,rank zero,,
+-95,0,,,rank zero,,
+-94,0,,,rank zero,,
+-93,1,0,1,E image zero,,
+-92,1,1,0,survives,1,1
+-91,0,,,rank zero,,
+-90,0,,,rank zero,,
+-89,1,0,1,E image zero,,
+-88,1,0,1,E image zero,,
+-87,2,1,1,survives,1,1
+-86,0,,,rank zero,,
+-85,0,,,rank zero,,
+-84,1,0,1,E image zero,,
+-83,2,1,1,survives,1,0
+-82,0,,,rank zero,,
+-81,1,0,1,E image zero,,
+-80,1,0,1,E image zero,,
+-79,1,0,1,E image zero,,
+-78,0,,,rank zero,,
+-77,0,,,rank zero,,
+-76,1,0,1,E image zero,,
+-75,0,,,rank zero,,
+-74,0,,,rank zero,,
+-73,0,,,rank zero,,
+-72,1,1,0,survives,1,0
+-71,1,0,1,E image zero,,
+-70,1,0,1,E image zero,,
+-69,0,,,rank zero,,
+-68,0,,,rank zero,,
+-67,0,,,rank zero,,
+-66,1,0,1,E image zero,,
+-65,0,,,rank zero,,
+-63,0,,,rank zero,,
+-62,1,0,1,E image zero,,
+-61,1,0,1,E image zero,,
+-60,1,1,0,survives,1,1
+-59,2,1,1,survives,1,1
+-58,0,,,rank zero,,
+-57,1,0,1,E image zero,,
+-56,0,,,rank zero,,
+-55,0,,,rank zero,,
+-54,0,,,rank zero,,
+-53,1,0,1,E image zero,,
+-52,1,0,1,E image zero,,
+-51,0,,,rank zero,,
+-50,1,0,1,E image zero,,
+-49,0,,,rank zero,,
+-48,0,,,rank zero,,
+-47,0,,,rank zero,,
+-46,0,,,rank zero,,
+-45,1,1,0,survives,1,1
+-44,2,0,2,E image zero,,
+-43,1,0,1,E image zero,,
+-42,0,,,rank zero,,
+-41,0,,,rank zero,,
+-40,0,,,rank zero,,
+-39,1,0,1,E image zero,,
+-38,2,1,1,survives,1,1
+-37,0,,,rank zero,,
+-36,0,,,rank zero,,
+-35,1,0,1,E image zero,,
+-34,1,0,1,E image zero,,
+-33,0,,,rank zero,,
+-32,0,,,rank zero,,
+-31,2,1,1,survives,1,1
+-30,1,0,1,E image zero,,
+-29,2,1,1,survives,1,1
+-28,1,1,0,survives,1,0
+-27,0,,,rank zero,,
+-26,1,0,1,E image zero,,
+-25,0,,,rank zero,,
+-24,0,,,rank zero,,
+-23,2,1,1,survives,1,0
+-22,0,,,rank zero,,
+-21,1,0,1,E image zero,,
+-20,0,,,rank zero,,
+-19,0,,,rank zero,,
+-18,1,1,0,survives,1,1
+-17,1,0,1,E image zero,,
+-16,1,0,1,E image zero,,
+-15,0,,,rank zero,,
+-14,0,,,rank zero,,
+-13,0,,,rank zero,,
+-12,0,,,rank zero,,
+-11,0,,,rank zero,,
+-10,0,,,rank zero,,
+-9,0,,,rank zero,,
+-8,1,0,1,E image zero,,
+-7,1,0,1,E image zero,,
+-6,0,,,rank zero,,
+-5,0,,,rank zero,,
+-4,0,,,rank zero,,
+-3,1,1,1,phase obstruction,,
+-2,0,,,rank zero,,
+-1,0,,,rank zero,,
+1,0,,,rank zero,,
+2,0,,,rank zero,,
+3,1,1,0,survives,1,1
+4,0,,,rank zero,,
+5,1,1,0,survives,1,0
+6,0,,,rank zero,,
+7,1,1,0,survives,1,0
+8,1,1,0,survives,1,0
+9,0,,,rank zero,,
+10,0,,,rank zero,,
+11,0,,,rank zero,,
+12,1,1,0,survives,1,0
+13,1,1,0,survives,1,1
+14,1,1,0,survives,1,0
+15,0,,,rank zero,,
+16,0,,,rank zero,,
+17,1,1,0,survives,1,1
+18,1,1,0,survives,1,1
+19,0,,,rank zero,,
+20,1,0,1,E image zero,,
+21,1,1,0,survives,1,0
+22,1,1,0,survives,1,0
+23,1,1,0,survives,1,1
+24,0,,,rank zero,,
+25,0,,,rank zero,,
+26,1,1,0,survives,1,0
+27,0,,,rank zero,,
+28,0,,,rank zero,,
+29,2,1,1,survives,1,0
+30,1,1,0,survives,1,1
+31,1,1,0,survives,1,1
+32,1,1,0,survives,1,1
+33,2,1,1,survives,1,0
+34,1,1,0,survives,1,1
+35,1,1,0,survives,1,0
+36,1,2,0,square line field,,
+37,0,,,rank zero,,
+38,0,,,rank zero,,
+39,1,1,0,survives,1,1
+40,1,1,0,survives,1,0
+41,1,1,0,survives,1,1
+42,0,,,rank zero,,
+43,1,1,0,survives,1,0
+44,1,1,0,survives,1,1
+45,1,1,0,survives,1,1
+46,0,,,rank zero,,
+47,0,,,rank zero,,
+48,1,1,0,survives,1,1
+49,1,1,1,survives,1,0
+50,0,,,rank zero,,
+51,0,,,rank zero,,
+52,0,,,rank zero,,
+53,1,1,0,survives,1,1
+54,0,,,rank zero,,
+55,0,,,rank zero,,
+56,0,,,rank zero,,
+57,1,1,0,survives,1,0
+58,1,1,0,survives,1,1
+59,1,1,0,survives,1,1
+60,2,1,1,survives,1,1
+61,1,1,0,survives,1,0
+62,1,1,0,survives,1,1
+63,0,,,rank zero,,
+65,0,,,rank zero,,
+66,1,1,0,survives,1,1
+67,1,1,0,survives,1,1
+68,2,2,0,survives,0,0
+69,0,,,rank zero,,
+70,1,1,0,survives,1,0
+71,1,1,0,survives,1,0
+72,1,1,0,survives,1,1
+73,0,,,rank zero,,
+74,2,1,1,survives,1,1
+75,0,,,rank zero,,
+76,1,1,0,survives,1,1
+77,1,1,0,survives,1,0
+78,0,,,rank zero,,
+79,1,0,1,E image zero,,
+80,0,,,rank zero,,
+81,1,1,1,square line field,,
+82,2,1,1,survives,0,0
+83,2,1,1,survives,1,1
+84,0,,,rank zero,,
+85,1,1,0,survives,1,0
+86,1,1,0,survives,1,1
+87,0,,,rank zero,,
+88,1,1,0,survives,1,1
+89,1,1,0,survives,1,0
+90,0,,,rank zero,,
+91,0,,,rank zero,,
+92,0,,,rank zero,,
+93,1,1,0,survives,1,1
+94,1,1,0,survives,1,1
+95,1,1,0,survives,1,1
+96,2,1,1,survives,1,0
+97,1,1,0,survives,1,1
+98,1,1,0,survives,1,0
+99,1,1,0,survives,1,0
+100,0,,,rank zero,,
+101,0,,,rank zero,,
+102,1,1,0,survives,1,1
+103,1,1,0,survives,1,0
+104,1,1,0,survives,1,1
+105,2,1,1,survives,1,0
+106,1,1,0,survives,1,0
+107,1,1,0,survives,1,1
+108,0,,,rank zero,,
+109,2,1,1,survives,0,1
+110,0,,,rank zero,,
+111,1,1,0,survives,1,1
+112,1,1,0,survives,1,0
+113,1,1,0,survives,1,0
+114,0,,,rank zero,,
+115,1,1,0,survives,1,1
+116,0,,,rank zero,,
+117,2,2,0,survives,1,0
+118,0,,,rank zero,,
+119,0,,,rank zero,,
+120,1,1,0,survives,1,0
+121,0,,,rank zero,,
+122,1,1,0,survives,1,1
+123,0,,,rank zero,,
+124,1,1,0,survives,1,0
+125,1,1,0,survives,1,1
+126,1,1,0,survives,1,0
+127,0,,,rank zero,,
+129,1,1,0,survives,1,1
+130,1,1,0,survives,1,1
+131,1,1,0,survives,1,0
+132,1,1,0,survives,1,1
+133,1,1,0,survives,1,0
+134,1,1,0,survives,1,0
+135,0,,,rank zero,,
+136,0,,,rank zero,,
+137,2,1,1,survives,1,1
+138,1,1,0,survives,1,0
+139,1,1,0,survives,1,1
+140,1,1,0,survives,1,0
+141,0,,,rank zero,,
+142,1,0,1,E image zero,,
+143,1,1,0,survives,1,1
+144,1,2,0,square line field,,
+145,0,,,rank zero,,
+146,0,,,rank zero,,
+147,1,1,0,survives,1,0
+148,2,1,1,survives,1,0
+149,1,1,0,survives,1,1
+150,1,1,0,survives,1,1
+151,1,1,0,survives,1,1
+152,1,1,0,survives,1,0
+153,1,1,0,survives,1,1
+154,0,,,rank zero,,
+155,0,,,rank zero,,
+156,1,1,0,survives,1,1
+157,1,1,0,survives,1,1
+158,1,1,0,survives,1,1
+159,0,,,rank zero,,
+160,1,1,0,survives,1,1
+161,1,1,0,survives,1,0
+162,0,,,rank zero,,
+163,0,,,rank zero,,
+164,1,1,0,survives,1,1
+165,1,1,0,survives,1,1
+166,1,1,0,survives,1,0
+167,1,1,0,survives,1,1
+168,0,,,rank zero,,
+169,1,1,1,survives,1,0
+170,1,1,0,survives,1,1
+171,0,,,rank zero,,
+172,2,1,1,survives,0,1
+173,2,1,1,survives,1,0
+174,1,1,0,survives,1,1
+175,0,,,rank zero,,
+176,1,1,0,survives,1,0
+177,0,,,rank zero,,
+178,1,1,0,survives,1,1
+179,1,1,0,survives,1,1
+180,0,,,rank zero,,
+181,2,1,1,survives,0,1
+182,2,1,1,survives,1,0
+183,1,1,0,survives,1,0
+184,1,1,0,survives,1,1
+185,1,1,0,survives,1,1
+186,0,,,rank zero,,
+187,1,1,0,survives,1,0
+188,1,1,0,survives,1,1
+189,1,1,0,survives,1,0
+190,0,,,rank zero,,
+191,0,,,rank zero,,
+193,1,1,0,survives,1,1
+194,1,1,0,survives,1,0
+195,0,,,rank zero,,
+196,0,,,rank zero,,
+197,1,1,0,survives,1,0
+198,0,,,rank zero,,
+199,2,1,1,survives,0,1
+200,1,0,1,E image zero,,

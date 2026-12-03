@@ -1,0 +1,24 @@
+Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Source SHA-256
+4caeb24ad990e527fff905de8a34726f5c0c434901f154be53ca8b3b1d8d1bf0  ThirdRowOneSplitBounds.lean
+89bdfb88cd77b62f431cf642e6bfc723928e40db41b3a4894cb2783a00f57c09  ThirdRowOneSplit.lean
+
+Replay from .oma/formal-conjectures in Bash with local dependency oleans:
+set -eu
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+lean --version
+for module in ThirdRowOneSplitBounds ThirdRowOneSplit; do
+  lean -j 1 -R ../semi-magic-cubes -o "/tmp/oma-supported-shapes.Jr4ljYyk/$module.olean" "../semi-magic-cubes/$module.lean"
+done
+LEAN
+Original checker output from the two individual local checks:
+'OMA.SemiMagicCubes.ThirdRowOneSplit.inert_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.compatible_iff_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.first_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.mixed_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.second_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowOneSplit.two_split_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

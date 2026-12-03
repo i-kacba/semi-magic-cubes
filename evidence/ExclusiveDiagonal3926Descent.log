@@ -1,0 +1,73 @@
+# ExclusiveDiagonal3926Descent* kernel builds (2026-12-01)
+# One niced job at a time (nice -n 19), run from .oma/formal-conjectures with the pinned toolchain
+# event-tooling/lean-4.33.1-linux/bin. Before each job: no STOP at .oma/semi-magic-cubes/STOP, .oma/STOP,
+# repo STOP, and the parent's lease-beat.json ok (shared parent lease; no own claim or heartbeat).
+# Imported oleans: mw/final (ExclusiveDiagonalMW, Torsion, Kummer), phi/deps (RectangleQuotientRank*),
+# phi/final (ExclusiveDiagonalPhi), each built in its own log; out/ = this scratch's olean dir.
+# olean sha256 mw/final/ExclusiveDiagonalMW.olean 0306c9dffa9222d0dabf61275e2efcfc3b454f87491af8167305046cf56ed791
+# olean sha256 phi/final/ExclusiveDiagonalPhi.olean 8bf914582b640bb040481bc8545e72d142c671a3619ddc6277b9c183db572ebb
+# Dependency sources now (each matches the hash in its build log):
+# sha256 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57  ExclusiveDiagonalMW.lean
+# sha256 b476226645d1456bdf5d837cf07903cf8043954deefd9aa11cef092e0e379922  ExclusiveDiagonalTorsion.lean
+# sha256 aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85  ExclusiveDiagonalKummer.lean
+# sha256 d605f4886cf481e1b1498eae845a2e4ff97916e6f3886507bc14063ecc4579d7  ExclusiveDiagonalPhi.lean
+# sha256 af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff  RectangleQuotientRankDual.lean
+# sha256 f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445  RectangleQuotientRankFactorization.lean
+
+== ExclusiveDiagonal3926Descent
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 59b8712c3f6c55802fe1fd040ba2b931d754fc02d44d92f693afa6faecfad3f2  ExclusiveDiagonal3926Descent.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.E_nonsing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.eqn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.delta_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.rat_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.cube_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.line_kap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.kap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.kap_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.kummer_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.kap_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.kap_P1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Descent.kap_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 10.089s; user 10.980s; sys 3.723s
+exit 0
+
+== ExclusiveDiagonal3926DescentLocal
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 451ce98b714c286e0b12274adb6e455a25d2924816739c810efcae0f34066012  ExclusiveDiagonal3926DescentLocal.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.res_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.res_add_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.res_add_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.local13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.kap2_eq_kap13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.kernel_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.rational_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentLocal.rational_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+real 5.713s; user 7.210s; sys 2.296s
+exit 0
+
+== ExclusiveDiagonal3926DescentCover
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 c76bae51e1ed26fb7e384e04e2247398d8384922f77de538fb96e852ca371823  ExclusiveDiagonal3926DescentCover.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926DescentCover.lift_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 5.581s; user 3.206s; sys 2.300s
+exit 0

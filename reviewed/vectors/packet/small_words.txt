@@ -1,0 +1,2 @@
+indices [1, 2, 3] t=2 positive_abscissae=0
+N=18 words=3264 nontorsion rational roots=1 positive triples=0

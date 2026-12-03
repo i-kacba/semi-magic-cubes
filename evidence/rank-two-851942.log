@@ -1,0 +1,28 @@
+index prime exclusions {2: 11, 3: 17, 5: 59, 7: 67, 11: 197, 13: 139, 17: 509, 19: 113, 29: 521, 31: 97}
+5 moduli 2 3 survivors 9
+109 moduli 6 6 survivors 54
+11 moduli 12 12 survivors 108
+29 moduli 60 60 survivors 1440
+211 moduli 60 60 survivors 222
+17 moduli 180 180 survivors 1116
+307 moduli 180 180 survivors 418
+41 moduli 1260 1260 survivors 11452
+127 moduli 1260 1260 survivors 2018
+181 moduli 1260 1260 survivors 1224
+421 moduli 1260 1260 survivors 124
+271 moduli 1260 1260 survivors 56
+71 moduli 1260 1260 survivors 27
+67 moduli 1260 1260 survivors 18
+103 moduli 1260 1260 survivors 18
+223 moduli 1260 1260 survivors 12
+59 moduli 1260 1260 survivors 9
+163 moduli 1260 1260 survivors 3
+83 moduli 1260 1260 survivors 3
+89 moduli 1260 1260 survivors 2
+541 moduli 1260 1260 survivors 2
+571 moduli 1260 1260 survivors 1
+179 moduli 1260 1260 survivors 1
+251 moduli 1260 1260 survivors 1
+419 moduli 1260 1260 survivors 1
+final residue classes [(1, 0, 0)]
+final survivors 1

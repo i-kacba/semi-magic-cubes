@@ -1,0 +1,47 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+4af17f5712f0a61a9706c0712ca13b19d417f4e9c50a2e2b4c36a2eb1d338028  src/WholeSquareSecondRectangleCofactor.lean
+Checking WholeSquareSecondRectangleCofactor
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.shared_root_gcd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.pairWidth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.crossing_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.aligned_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.aligned_monic_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.rechart_no_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.row_aligned_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.row_aligned_third_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.reduced_gap_le_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.certificate_hits_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.finite_second_sublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.finite_iff_uniform_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.second_matching_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecondRectangleCofactor.local_second_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

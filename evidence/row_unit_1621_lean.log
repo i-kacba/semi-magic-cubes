@@ -1,0 +1,10 @@
+== RowUnit1621 (lake env lean ../semi-magic-cubes/RowUnit1621.lean, Lean 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release))
+'OMA.SemiMagicCubes.RowUnit1621.cands_complete' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RowUnit1621.nbrs_eq' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RowUnit1621.triples_eq' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RowUnit1621.rows_eq' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RowUnit1621.rows_misfit' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RowUnit1621.residue_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowUnit1621.normalized_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowUnit1621.no_allowed_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+== exit 0 after 67s

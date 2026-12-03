@@ -1,0 +1,101 @@
+# Common identity denominators of the parity marks
+
+For a nonzero parity twist \(K\), write \(K=K_0 q^3\) with \(K_0\) the signed cube-free integer representative. Compare denominators on
+\[
+E_{K_0}:Y^2=X^3+K_0^2,\qquad
+f(P)=\frac{1+Y(P)/K_0}{2},\qquad X(P)^3=4K_0^2 f(P)(f(P)-1).
+\]
+Write \(B(Q)>0\) for the reduced square-root denominator of the abscissa of an affine rational point \(Q\). For a prime \(\ell>3\), the displayed model is integral and minimal, because its discriminant has valuation \(4v_\ell(K_0)\in\{0,4,8\}\). The original marks are transported by dividing the abscissa and ordinate by \(q^2,q^3\); this preserves \(f\). The functions \(f(P+(0,K_0))=(f(P)-1)/f(P)\) and \(f(-P)=1-f(P)\) generate the six permutations of \(0,1,\infty\). Changing the order of the three reference scores changes a mark by this sign and flex-translation action. Indeed the formula below is the unique fractional-linear function taking the ordered reference values to \(\infty,0,1\), and its ordinate fixes the rational abscissa through the cube equation. This leaves \(B([3]P)\) and \(B([6]P)\) unchanged. [Parity marks](../lean/WholeSquareParityMordell.lean) · [Flex translation](WholeSquareTieDemjanenko.md#descent-on-the-full-profile)
+
+## A second mark on either tie
+
+Normalize the repeated root score to one. In the aligned tie chart let \(A,B,C\) be the three distinct opposite cubed scores and use
+\[
+ A=(1-L)/(1-TL),\qquad B=(1-T^2L)/(1-TL),\qquad C=1-TL .
+\]
+The remaining singleton cubed score is \(ABC=A+B+C-2\). Put \(z=(T-1)/(1-TL)\). Then
+\[
+ A=1+Lz,\quad B=1-TLz,\quad C=1-TL .
+\]
+For \(S\) in the tied parity the mark is \(f(S)=(C-A)(B-S)/((S-A)(B-C))\). In particular the repeated ordinate \(f=f(1)\) and the singleton ordinate \(g=f(ABC)\) satisfy
+\[
+ f(z-1)=T+z,\qquad
+ g T^2(z^2-1)=z^2-T^2,\qquad
+ g T^2(T+2f-1)=f(2T+(1-T)f).
+\]
+All denominators in the first two relations are nonzero on the physical chart, since the scores of opposite parity are disjoint and the three reference scores are distinct. These formulas are invariant under the common cube scaling used for the normalized nine-root lift. [Tie profile and four remaining axial cubes](WholeSquareTieFibreTrace.md#the-physical-cover-and-its-character-quotients)
+
+Use the harmonic inclusion for the repeated point as input. The harmonic parameter in that proof is \(\lambda=(B-A)/(2-A-AB)\). Substituting \(C=(2-A-B)/(1-AB)\) into the mark formula gives \(f=1-\lambda\), which permutes the same three residues. For each \(\ell>3\) with \(v_\ell(4T(T-1))\not\equiv0\bmod3\), its reduction \(f_0\) is one of \(-1,1/2,2\). Therefore \(f,f-1\) are units. The curve equation gives \(3v_\ell(X)=2v_\ell(K_0)\), forcing \(v_\ell(K_0)=0\), so the parity curve has good reduction. More precisely \(4f_0(f_0-1)\) is a nonzero cube, either \(8\) or \(-1\). If its cube root is \(u\), then \(\overline{K_0}=(\overline{K_0}u/\bar X)^3\). Hensel gives \(K\in\mathbb Q_\ell^{\times 3}\). The axial twist \(4T(T-1)\) has bad minimal reduction at these primes, with valuation \(4\) or \(8\) of its minimal discriminant. The bad reduction on the axial model persists under every extension of ramification index prime to three, since its twist valuation remains nonzero modulo three. Thus these primes separate the two local models. [Harmonic inclusion](../lean/WholeSquareParityTieHarmonic.lean#L108)
+
+Write \(T=a/b\) in lowest terms. Its twist valuation is nonzero modulo three only where \(\ell\) divides \(ab(a-b)\). The last identity above becomes
+\[
+ g a^2(a+(2f-1)b)=f b^2((2-f)a+fb).
+\]
+In the three branches \(a=0,\ b=0,\ a=b\) modulo \(\ell\), the reduction of \(g\) on the ordinate line is respectively \(\infty,0,1\). In the first branch the right side is a unit and the coefficient of \(g\) is divisible by \(\ell\). In the second the coefficient is a unit and the right side is divisible by \(\ell\). In the third both sides, before multiplication by \(g\), reduce to the same unit \(2f_0 b^3\). The points over these three limiting ordinates are \(O,(0,-K_0),(0,K_0)\). Hence the singleton mark \(P_s\) is killed by three after reduction, and the repeated mark \(P_r\) is killed by six with \([3]\overline{P_r}\ne O\). This last assertion is the nonzero order-two component of the harmonic point. It also follows by translating to \(f_0=1/2\), where \(Y=0\) and \(X\ne0\).
+
+Both marked points have infinite order on a physical grid by the parity torsion classification, so the multiples in the following denominators are affine. On both ties,
+\[
+ \operatorname{supp}_3(4T(T-1))\setminus\{2,3\}
+ \ \subseteq\ \operatorname{supp}\gcd(B([6]P_r),B([3]P_s)).
+\]
+The two marks are distinct. The assertion needs no Mordell–Weil independence. If there is a relation modulo rational torsion between them and the displayed support is nonempty, its coefficient on \(P_r\) is even. At such a prime multiply the relation by three and reduce, using the rational torsion classification on the noncubic parity twist. Fixed prime support for this gcd, or an absolute bound on its radical, now gives the known finite \(4T(T-1)\) class menu and finiteness of primitive tied grids. [Rational torsion](WholeSquareParityMordell.md#rank-consequence-and-scope) · [Fixed axial twist finiteness](WholeSquareTieDemjanenko.md#descent-on-the-full-profile)
+
+The common depth can grow even with all nine local cube roots and an exact tie. In the aligned chart take \(T=1+h\), \(X=h\), \(Z=2h\), \(L=2h^2\), as in the paired-axis construction. Here \(X,Z\) are chart parameters, distinct from elliptic abscissae. For sufficiently small positive \(h\) the reconstructed real cube values are positive and distinct. At any prescribed finite set of primes \(\ell>3\), choose the positive rational \(h\) with positive prescribed valuations \(n_\ell\not\equiv0\bmod3\). A large denominator coprime to this set keeps \(h\) small. All nine values are principal units and cubes in the local fields. Since \(C=1-TL\equiv1\), the repeated ordinate satisfies \(v_\ell(f+1)=n_\ell\) by \(f+1=-h(1+2/C)/(1-z)\). The singleton satisfies \(v_\ell(g-1)=3n_\ell\) from \(g-1=(1-T^2)z^2/(T^2(z^2-1))\). At the harmonic point \(f+1\) is a local parameter, because its abscissa is a unit and \(3\) is invertible. Multiplication by six is étale there. At the flex translate \(g-1\) vanishes to order three, by the cube equation. Consequently the two denominator depths are both exactly \(n_\ell\). This is a simultaneous local control. The rationality of the nine real cube roots is a further condition. [Aligned cube values and positivity](WholeSquareMixedCubicStars.md#the-exact-axis-condition-and-the-remaining-cube-equations)
+
+## Native and potentially good denominators off the ties
+
+At a nonneutral prime set \(k=v_\ell(K_0)\in\{1,2\}\). Each mark approaches exactly one of \(0,1,\infty\) in the ordinate line. Both \(f,f-1\) cannot be units by the cube equation. Define \(d>0\) to be its depth at that branch, namely \(v_\ell(f)\), \(v_\ell(f-1)\), or \(-v_\ell(f)\), respectively. A rational flex translation, when needed, sends that branch to \(\infty\) and leaves \(d\) and \([6]P\) unchanged. In the pole chart the equation gives
+\[
+ 3v_\ell(X)=2(k-d),\qquad d\equiv k\bmod 3 .
+\]
+Thus \(d\ge k\). If \(d>k\), the translated point is in the formal group with parameter depth \((d-k)/3\). Multiplication by six preserves this depth for \(\ell>3\). If \(d=k\), the translated abscissa and ordinate are units. Its reduction on the cuspidal cubic \(Y^2=X^3\) is a nonidentity smooth point. The smooth reduction group is additive and multiplication by six preserves nonidentity. This proves the exact native formula
+\[
+ v_\ell B([6]P)=(d-k)/3.
+\]
+At a bad prime, the required extra depth for an identity denominator is three. The Kodaira component group or the reduction after a ramified extension gives a different condition. [Minimal models and the reduction filtration, Silverman VII](https://doi.org/10.1007/978-0-387-09494-6)
+
+At a prime \(\ell\nmid 6M\Delta\), with \(M\) the common product of the three root scores, the cube-score equation \((S-A)(S-B)(S-C)=\pm\Delta S\) forces all cross-parity differences to be units. In either parity put the closest pair at \(B,C\) and set \(n=v_\ell(B-C)\), \(m=v_\ell(B-A)=v_\ell(C-A)\). The equality of the latter two depths follows from ultrametricity whenever \(n\) is strictly largest. Then every opposite mark has a pole of depth \(d=n-m>0\), since \(v_\ell(f)=v_\ell(C-A)-v_\ell(B-C)\) and \(v_\ell(f-1)=v_\ell(B-A)-v_\ell(B-C)\). The raw twist valuation is \(n+2m\), with cube digit \(k=d\bmod3\). The formula above gives the same depth \(\lfloor d/3\rfloor\) for all three native denominators on that parity. When \(k=0\) and \(d>0\), the same pole argument applies in the good model. Equal reference gap depths give no forced pole. At simultaneous nonneutral collisions away from \(6M\Delta\), the common support across the two parities thus requires a depth spread of at least three on each.
+
+The extra depth can vanish *simultaneously for all six marks*, at arbitrarily large common nonneutral primes even with \(\ell\nmid 6M\Delta\). Take an inert prime \(\ell>13\), and use the nine cube values
+\[
+ s+\{15,35,105\}+\{0,21,105\},\qquad s=\ell .
+\]
+They are positive and distinct, and the difference content \(\gcd(20,70,21,84)=1\) gives primitive values. At \(s=0\) all nine positive entries have prime divisors at most seven. They remain units at \(\ell\), so have local cube roots. The vertical and horizontal gap products have factors \((20,70,90)\) and \((21,84,105)\). They are units at \(\ell\). At \(s=0\), the two lists of cubed scores are \((176400,529200,529200)\) and \((264600,264600,705600)\). Dividing them by \(88200\) gives \((2,6,6)\) and \((3,3,8)\). All non-tied and cross-parity differences are units. The even tied difference becomes \(210s\), and the odd tied difference becomes \(5460s\), with signs as in `collision_slopes`. Both have valuation one at \(s=\ell\). The twists have digits \(k=1\), and all six marks have depth \(d=1\). Every native \([6]\)-denominator is prime to \(\ell\). Even a union of their supports misses this common twist prime. This uses all nine cubes over \(\mathbb Q_\ell\), so a universal covering on rational grids would require a global input.
+
+There is automatic coverage on the fixed potentially good model \(E_1:Y^2=X^3+1\) over the moving splitting field. With \(\theta^3=K_0\), scale by \(\theta^2,K_0\) as above. If the ramification index at \(\ell\) is \(e\), the same pole chart has abscissa valuation \(-2ed/3\), so the square-root denominator of \([6]P\) has depth \(ed/3\). This includes \(d=k\). On normalized heights the contribution for each mark is at least \((k/3)\log\ell\). The cubic splitting field already ramifies at every such prime. For \(\mathbb Q(\theta)\) the tame contribution to the normalized logarithmic discriminant is \((2/3)\log\ell\). In the collision case the split denominator is accounted for by the moving ramification alone. This is coverage on each bad parity separately, and across the two when both digits are nonzero.
+
+## Common reduction of differences at the two collisions
+
+The obstruction above concerns the individual marks. At common nonneutral primes away from \(6M\Delta\), there is a positive result using differences on the two native curves over the fixed field \(\mathbb Q(\zeta_3)\). In each parity allow the nine differences \(P_i-[\zeta_3^j]P_{i'}\), with \(i<i'\) and \(j=0,1,2\), where \([\zeta_3]\) acts by scaling the abscissa. Multiplication by six on these differences is unaffected, up to sign, by the reference permutation used to put the closest pair at \(B,C\), since the accompanying flex translations are fixed by \([\zeta_3]\).
+
+In the notation \(d=n-m\), when \(d>k\) all three marks are in the formal group in the pole chart. Any of the differences is then in the formal group. When \(d=k\), their smooth reduction is on the cuspidal cubic. Use its additive parameter \(-X/Y\). Write \(p=B-A,\ q=C-A,\ t=S-A\), and let \(b\) be the rational cube-scale factor that divides the raw ordinate by \(b^3\). Then \(v_\ell(b)=m\), and the parameter of the rescaled mark is
+\[
+ -\frac{b\,u}{2pq-(p+q)t},\qquad u^3=S .
+\]
+Indeed the raw coordinates are \(X=4pqJ\,u/t\), \(Y=4pqJ(2pq/t-p-q)\). Now \(2pq-(p+q)t=p(C-S)+q(B-S)\). After division by \(\ell^m\) its residue is a nonzero constant times \(\bar B-\bar S\), because \(p/\ell^m,q/\ell^m\) have the same unit reduction, and \(B,C\) have the same reduction. Thus the smooth reduction parameter is a nonzero constant times \(\bar u/(\bar B-\bar S)\).
+
+In particular, two colliding opposite cubed scores give the same smooth parameter up to a cube-root phase. The quadratic field \(\mathbb Q(\zeta_3)\) is unramified at \(\ell>3\), and the phase can be chosen from its three cube roots of unity at each prime above \(\ell\). More exactly, the cross equation gives
+\[
+ J\left(\frac{\bar u}{\bar B-\bar S}\right)^3=\frac{\bar S-\bar A}{\bar B-\bar S}
+\]
+over the residue field, with \(J\) reduced. When \(m=0\) this fractional-linear map separates unequal opposite cubed scores, so phase cancellation occurs precisely for a colliding pair. When \(m>0\) the right side is constant, and phases can align every pair. At a common nonneutral prime there is a colliding pair in each opposite parity. Consequently there is at least one difference in each list whose multiple by six lies in the formal group.
+
+The chosen differences have infinite order. For the zero phase exponent, two marks in the same pole chart cannot differ by a nonzero rational flex, which would take a pole to a zero or to ordinate one. Equal marks would imply equal physical cubed scores. This uses the rational torsion classification on the noncubic twist. For a nontrivial phase, torsion of the difference would imply torsion of its Galois conjugate. Subtracting these relations would make a nonzero CM isogeny of the rational second mark torsion, which is impossible. Thus this gives a genuine joint denominator inclusion for the common nonneutral support away from \(6M\Delta\), using products over finite lists of differences in a fixed number field. It supplies neither the one-sided nonneutral support nor the primes dividing \(M\Delta\).
+
+At primes dividing \(\Delta\), the same finite phase list can fail even as a local reduction statement. Take \(1+\{0,m,m+2\}+\{0,4,9\}\) with \(m=\ell>1019\) an inert prime. The positive distinct values are units and have all nine local cube roots. Here \(v_\ell(\Delta)=1\) and the two parity lists reduce to the same three distinct cubed scores \(60,150,70\). Each mark approaches the unique matching reference score. The three cross differences to these matches have valuation one, either by their explicit factors \(4m(m+12),5m(m+3),-9m(m+7)\), or by the characteristic equation with the two other differences units. Thus \(d=k=1\) for each mark. Translate each mark by a flex to put its matched reference score \(A\) at the pole. In the additive parameter above \(t\) then reduces to zero, so the cubes of the three smooth parameters are proportional to
+\[
+  \frac{A}{((B-A)(C-A))^3},\qquad \{A,B,C\}=\{60,150,70\}.
+\]
+The three values are distinct modulo every prime \(\ell>1019\). The three cross-multiplied numerators, after cancelling the nonzero factors \((B-A)^3\), have absolute values \(30570000,81750000,51180000\), with largest prime factors \(1019,109,853\) respectively. No phase aligns a pair on either parity. For this local family the prime is absent even from every denominator of the phased pairwise differences multiplied by six. This is a separate obstruction at axial primes with all cells units.
+
+The same family defeats any prescribed finite list of nonzero Eisenstein-integer combinations of the three marks on either parity, each followed by multiplication by six. Up to one common unit, the three smooth parameters are reductions of \(\sqrt[3]{A}/((B-A)(C-A))\). The three radicals have distinct characters over \(\mathbb Q(\zeta_3)\), since their rational cube classes are distinct and remain so over the quadratic field. They are linearly independent over that field by character orthogonality in the splitting field. Any fixed nonzero combination gives a nonzero algebraic number, even after allowing separate root-of-unity factors on the three coordinates. Outside the finitely many primes of its numerator and denominator, its reduction is nonzero at every prime in that field. Taking the union for the finite list yields arbitrarily large inert primes missing every listed combination. This argument concerns combinations on the native curves individually and retains the global rational-lift gap.
+
+## What gcd results yield here
+
+Silverman's Theorem 3 and Proposition 9 give small relative gcd bounds conditional on Vojta for the blow-up of a fixed \(E^2\) or fixed abelian variety. Even for a fixed twist the bound is relative to point height and has an exceptional locus. It gives no fixed prime set on the tied pairs. Descending to split models introduces moving number fields; a bounded-degree Vojta formulation has a discriminant term of the same size as the forced split contributions. The cited fixed-field statements have no such uniform specialization. [Silverman, Theorem 3, Conjecture 5 and Proposition 9](https://arxiv.org/abs/math/0407415)
+
+The unconditional number-field Theorem 1.1 of Barańczuk–Naskręcki–Verzobio fixes a point and a rank-one isogeny image on a power of an elliptic curve, and describes its common-index intersection sequence away from a fixed finite set. The marked pair here varies and the tie gives a parity condition on relations, with no rank-one assertion. In the phased-pair criterion distinct cubic classes remain nonisogenous over the Eisenstein field, so the two native factors do not even form an isotypic product there. The ordinary strong divisibility formula for multiples of one point likewise gives the term at the gcd of their indices, which need not be bounded as the generator varies. [Number-field theorem](https://arxiv.org/abs/2309.09699) · [Ordinary strong divisibility](https://arxiv.org/abs/2312.08997) · [Twist isogeny test](WholeSquareDualHesse.md#coupling-two-parities)
+
+The unconditional Barroero–Capuano–Turchet theorem bounds divisors of a fixed group-scheme section over a curve, and Gao's Theorem 1.1 gives a geometric gcd inequality on an abelian variety over \(\mathbb C(C)\). Their divisors on the base curve give no arithmetic bound on reductions of rational specializations of the nine cells. The missing uniform arithmetic bound is precisely the common denominator support on the tied locus, and the uncovered support on the open locus. The differences cover the common nonneutral part away from \(6M\Delta\) using a fixed field but still with moving twists and marked points. In particular, fixed rational prime support of the phased common denominator ideals and fixed support for the uncovered primes together give finite menus for both nonzero twist classes. The uncovered primes are the one-sided nonneutral primes and the nonneutral primes dividing \(6M\Delta\). The separate frame argument gives strict-chamber finiteness, including equal classes. Combine this with the tied gcd criterion for a sufficient all-grid condition. A finite menu for the fourth smallest mixed cube class is an alternative on the open locus. [Barroero–Capuano–Turchet, Theorem 1.3](https://arxiv.org/abs/2205.05562) · [Gao, Theorem 1.1](https://arxiv.org/abs/2610.20379) · [Open-locus sufficiency](WholeSquareTieTorus.md#consequence-for-all-grids) · [Two parity menus](WholeSquareParityFrameFiniteness.md)
+
+Lean checks the mark and companion identities, all three residue branches, the residue cube of the good twist, the valuation balances including the unit cross differences, and the exact collision residues and slopes. It also checks the three identities for the smooth cuspidal parameter and its cube. The preceding harmonic inclusion is an input. Reduction, formal-group depths, the local lift construction and the applications of arithmetic theorems use the written arguments. [Lean](../lean/WholeSquareParityDenominatorSupport.lean) · [Pinned audit](../evidence/WholeSquareParityDenominatorSupport.kernel.log)

@@ -1,0 +1,27 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+RectangleRamificationTree.lean sha256 b4dd4a2bc4377b829b654191c3cd9deb3d5f23aeddf191454fa0f8aa3e35f40e
+'OMA.SemiMagicCubes.RectangleRamificationTree.twist_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.cube_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.fraction_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.six_mark_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.root_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.mask_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.shape_table' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.counts' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RectangleRamificationTree.local_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.local_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.joint_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.locally_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.joint_counts' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RectangleRamificationTree.scaled_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.local_root_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.layout_shapes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.joint_weights' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RectangleRamificationTree.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleRamificationTree.forced_faces' depends on axioms: [propext]
+'OMA.SemiMagicCubes.RectangleRamificationTree.five_nonunit_face' depends on axioms: [propext]

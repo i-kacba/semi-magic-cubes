@@ -1,0 +1,54 @@
+Successful module checks on the pinned checkout
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+3d888b61fa4c794a68e4a79fed4f3d6932eee7b199c4dec17a2407aa60c328bb  src/SlopeQuarticReverseArithmetic.lean
+0f94b8a44e5b857a2495e2f04558a6807893c32f48d44845bd2fe29bdcacc3cf  src/SlopeQuarticReverseArithmeticLocal.lean
+282ef68de028c797a6c649d22412657b44dcd7bc851028ed7caac1fb07687167  src/SlopeQuarticReverseArithmeticMenu.lean
+Checking SlopeQuarticReverseArithmetic
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.mark_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.num_reflect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.num_invert' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.disc_reflect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.disc_invert' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.norm_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.num_at_distinct_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.weighted_num_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.num_div_same_direction' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.mark_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.mark_reflect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.mark_invert' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.determinant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SlopeQuarticReverseArithmeticLocal
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.valuation_of_distinct_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.rational_order_of_distinct_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.gridValue_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.split_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.split_all_pair_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking SlopeQuarticReverseArithmeticMenu
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.finite_of_den_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Nonsplit module check from a separate slot invocation (exit 0)
+1f9e55e3ded542299e49953b6b28ec54ce3785c76dc21d2d07615180c428fff6  src/SlopeQuarticReverseArithmeticNonsplit.lean
+Checking SlopeQuarticReverseArithmeticNonsplit
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.nonsplit_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseArithmetic.nonsplit_grid_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

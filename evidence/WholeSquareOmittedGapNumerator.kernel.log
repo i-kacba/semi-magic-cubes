@@ -1,0 +1,32 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+
+3defb2b77536180dbd88156beda0a6a5c5453739a9dd4a9ca7010c0cbed840ca  src/WholeSquareOmittedGapNumerator.lean
+Checking WholeSquareOmittedGapNumerator
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNumerator.remainder_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNumerator.same_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNumerator.omit_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNumerator.gap_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNumerator.exact_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ce49837c6e5f8348bdc6ba06a65c7623f183eefc4f1530fbdb058b7aa110e867  src/WholeSquareOmittedGapAxis.lean
+Checking WholeSquareOmittedGapAxis
+'OMA.SemiMagicCubes.WholeSquareOmittedGapAxis.remainder_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapAxis.parts_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapAxis.overlaps_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapAxis.axis_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapAxis.best_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+6d9bf88eebc686240a4c58a57192bdfb9e6b68b79947c6bc7557b0bf6421ced5  src/WholeSquareOmittedGapNorm.lean
+Checking WholeSquareOmittedGapNorm
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNorm.across_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNorm.norm_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNorm.norm_column_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNorm.norm_column_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapNorm.transpose_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+1746fe2e67254a81555985a146cf1e1b0b501f03b4b16e19f4778334ef86e727  src/WholeSquareOmittedGapLocal.lean
+Checking WholeSquareOmittedGapLocal
+'OMA.SemiMagicCubes.WholeSquareOmittedGapLocal.full_weight_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOmittedGapLocal.omitted_depth' depends on axioms: [propext, Quot.sound]

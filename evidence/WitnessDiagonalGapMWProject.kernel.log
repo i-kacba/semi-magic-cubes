@@ -1,0 +1,39 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+c637ff53f0b8da316d9e24a04523c958c596061fe558c4c367ad60c0443c0c96  WitnessDiagonalGapMWProject.lean
+985da43e99ef4d83b3b0e5251b0cd11070f7f096cc9f81dc949727fbc1e907d2  WitnessDiagonalGapMWProjectNew.lean
+1f187c9785ba06ceac12f1a2138327e6d1e0b5fe0f55d59e46585684ef0a8f57  WitnessDiagonalGapMWProjectControls.lean
+12a68f2f8ef3d08aba4768b21db7dc787e928455164747a5df1557e58f3962b5  WitnessDiagonalGapMWProject.py
+4ce565027f4b419059ac4327e63572e23c67f47a1e8284eb88d04742e9c144f9  WitnessDiagonalGapMWProject.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDiagonalGapMWProjectAudit
+'OMA.WitnessDiagonalGapMWProject.closing_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.WitnessDiagonalGapMWProject.closure_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.closure_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.closure_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.marked_subgroup_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.diamond_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.new_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.new_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.square_classes' depends on axioms: [propext]
+'OMA.WitnessDiagonalGapMWProject.new_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.new_no_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.new_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.new_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.projection_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.project_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.projection_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.projection_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.projection_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.h9_projected_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.h9_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.h9_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.h9_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWProject.regular_chord_map' depends on axioms: [propext, Classical.choice, Quot.sound]

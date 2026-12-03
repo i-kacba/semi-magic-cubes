@@ -1,0 +1,49 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+13079621cc61d3eb832612a3c9f17298c4cc21e20d16e637c6d455951d520b3a  src/WholeSquareHesseCuspQuartic.lean
+66d85c1af52f0077095a21b4e90714063291e3523429daac23066af2eebd7220  src/WholeSquareHesseCusp.lean
+4754288bea04617a7b6885616c38921b14608e453c8729bebef2f7f36a0e020b  src/WholeSquareHesseCuspHeight.lean
+2881778d99be62f014e8fd72b79384bfa8a2d352cc2935fca4467d4b18f93734  src/WholeSquareHesseCuspGrid.lean
+506a22af8cac7b4ccedce673612cd46d78a5a6e7d25b4a71a3377439c61c5fd4  src/WholeSquareHesseCuspFiniteness.lean
+a905f1f9b1da98184a1d061da30ee1e1fd061a43a2b51e42f79bffaf5eb93369  src/WholeSquareHesseCuspMarked.lean
+fd1f4d2b95ead8a477d01e90cf06d9e164a2263ee46d0a338df3f265980d2096  src/WholeSquareHesseCuspChords.lean
+Checking WholeSquareHesseCuspChords
+'OMA.SemiMagicCubes.WholeSquareHesseCuspChords.finite_triangles' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspChords.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspChords.chord_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspQuartic.quartic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.approximations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.smaller_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.quartic_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.uniform_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.improved_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.scale_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.grid_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.grid_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.top_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.finite_smaller_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCusp.finite_subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspMarked.effective_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspMarked.reverse_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspMarked.grid_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspMarked.effective_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspChords.finite_triangles' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspChords.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseCuspChords.chord_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

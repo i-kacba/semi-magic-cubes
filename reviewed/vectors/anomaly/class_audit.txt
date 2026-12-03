@@ -1,0 +1,14 @@
+groups returned Counter({(False, True, True): 43, (True, True, True): 39, (True, True, False): 24, (False, True, False): 11, (False, False, False): 9, (True, False, False): 2, (False, False, True): 1})
+D all 53 2x2 {(False, True): 3, (True, False): 33, (True, True): 12, (False, False): 5} rank hist [((0, 0), 5), ((0, 1), 3), ((1, 0), 16), ((1, 1), 1), ((2, 0), 12), ((2, 1), 5), ((2, 2), 1), ((3, 0), 5), ((3, 1), 4), ((4, 1), 1)] presence p 2.2721360437572002e-07 rank pr 43 3 4.6219383875722997e-10
+D small 28 2x2 {(False, True): 2, (True, False): 17, (True, True): 7, (False, False): 2} rank hist [((0, 0), 2), ((0, 1), 2), ((1, 0), 9), ((1, 1), 1), ((2, 0), 4), ((2, 1), 3), ((3, 0), 4), ((3, 1), 2), ((4, 1), 1)] presence p 0.000728607177734375 rank pr 23 2 1.9431114196777344e-05
+D real 42 2x2 {(False, True): 3, (True, False): 30, (True, True): 4, (False, False): 5} rank hist [((0, 0), 5), ((0, 1), 3), ((1, 0), 16), ((1, 1), 1), ((2, 0), 10), ((2, 1), 2), ((3, 0), 4), ((3, 1), 1)] presence p 1.4011748135089874e-06 rank pr 33 3 2.2721360437572002e-07
+D imaginary 11 2x2 {(True, False): 3, (True, True): 8} rank hist [((2, 0), 2), ((2, 1), 3), ((2, 2), 1), ((3, 0), 1), ((3, 1), 3), ((4, 1), 1)] presence p 0.25 rank pr 10 0 0.001953125
+-3D all 38 2x2 {(False, True): 1, (True, False): 24, (True, True): 13} rank hist [((0, 1), 1), ((1, 0), 5), ((1, 1), 4), ((2, 0), 10), ((2, 1), 5), ((3, 0), 8), ((3, 1), 3), ((4, 0), 1), ((4, 1), 1)] presence p 1.5497207641601562e-06 rank pr 33 1 4.0745362639427185e-09
+-3D small 28 2x2 {(False, True): 1, (True, False): 15, (True, True): 12} rank hist [((0, 1), 1), ((1, 0), 3), ((1, 1), 4), ((2, 0), 6), ((2, 1), 5), ((3, 0), 5), ((3, 1), 2), ((4, 0), 1), ((4, 1), 1)] presence p 0.000518798828125 rank pr 23 1 2.9802322387695312e-06
+-3D real 9 2x2 {(True, False): 6, (True, True): 3} rank hist [((1, 0), 1), ((2, 0), 3), ((2, 1), 1), ((3, 0), 2), ((3, 1), 2)] presence p 0.03125 rank pr 9 0 0.00390625
+-3D imaginary 29 2x2 {(False, True): 1, (True, False): 18, (True, True): 10} rank hist [((0, 1), 1), ((1, 0), 4), ((1, 1), 4), ((2, 0), 7), ((2, 1), 4), ((3, 0), 6), ((3, 1), 1), ((4, 0), 1), ((4, 1), 1)] presence p 7.62939453125e-05 rank pr 24 1 1.5497207641601562e-06
+ideal root stats E rows 63 totals [315, 146, 123] grids with some nonprincipal 43 span histogram Counter({0: 20, 2: 19, 1: 18, 3: 6})
+ideal root stats F rows 39 totals [78, 48, 47] grids with some nonprincipal 29 span histogram Counter({2: 18, 1: 11, 0: 10})
+root numbers (grid, control) Counter({(1, 1): 112, (-1, -1): 71, (-1, 1): 25, (1, -1): 19}) paired p 0.4513808323961257
+rank attempts Counter({'not_requested': 424, 'timeout': 30})
+total matched root sign classes 227

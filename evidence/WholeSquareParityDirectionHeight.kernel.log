@@ -1,0 +1,52 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6af63333b3d2a19b27bdf8909ff94bf5571ff5e1cfa4bd878164d2608eabcf20  src/WholeSquareParityDirectionHeight.lean
+Checking WholeSquareParityDirectionHeight
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.parity_resultants' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.physical_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.one_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.resultant_credit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.direction_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.zero_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.determinant_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.even_clean_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.zero_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.directional_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.thue_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.cube_ratio_numerical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.odd_pinching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.finite_direction_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.smaller_even_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.zero_scale_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityDirectionHeight.fixed_offset_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,43 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+e3d67ac4306637c68ef37fed4b10326a8b7e7286508604c402c0fa909d152b1e  WitnessDiagonalGapMWSieve.lean
+e48c95b008f7ec19eaf5e959bd0e59d6a5278705ff4c34e8305ffd9fc534ba4b  WitnessDiagonalGapMWSieveCertified.lean
+ea1a4f938d74034c688472e12d9f49761dc8e81397bface7169a02f43819daf2  WitnessDiagonalGapMWSecond.lean
+b6f90335632370d7ca0d99ec1ed570df0e20324336188510b140b720117aa42e  WitnessDiagonalGapMWSieve.py
+9446561bb8e65217e83a66f15dde009e7a070e0b7ae8f3ce135b0dd41513a32a  WitnessDiagonalGapMWSieve.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDiagonalGapMWSieve
+'OMA.WitnessDiagonalGapMWSieve.weighted' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.atInfinity' depends on axioms: [propext]
+'OMA.WitnessDiagonalGapMWSieve.map_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.ninth_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.scaled_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.good_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.reduction_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.orbit_mod' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.classes_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.sieve_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalGapMWSieveCertified
+'OMA.WitnessDiagonalGapMWSieve.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.valid_plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.empty_plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.checked_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.no_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.no_signed_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalGapMWSecond
+'OMA.WitnessDiagonalGapMWSieve.rank_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.rank_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.rank_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.rank_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.rank_no_signed_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.rank_trials_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.rank_box_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.physical_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.control_local_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.control_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWSieve.control_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

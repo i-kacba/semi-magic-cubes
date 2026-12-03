@@ -1,0 +1,33 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+db6d41be2f0d1c8798ecf689537290c1191acc4b9898ac08cb1ee749d1de84a9  src/WholeSquareVandermondeDirection.lean
+Checking WholeSquareVandermondeDirection
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.affine_vand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.affine_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.slice_equation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.slice_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.common_third' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.swap_sign' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.at_most_one_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.tie_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.common_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.ramified_genera' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.to_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeDirection.finite_from_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

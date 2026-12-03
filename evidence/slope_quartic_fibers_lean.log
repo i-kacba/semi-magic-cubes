@@ -1,0 +1,26 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+From .oma/formal-conjectures under lake env with the indexed dependencies on LEAN_PATH:
+nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticFibers.olean ../semi-magic-cubes/SlopeQuarticFibers.lean
+c47c823d9a43fc35c4222107f83f598884f753a73fde8684d024e1de74a51571  RowSlopePositive.lean
+defa6c66613570bec503efafbb6a19fca27b014d900b0798440502cd6311e360  ThreeRationalTranslates.lean
+3c97ae7eefbaffc3edd8f901add11bb0f3a58f80287521668715e416d77521ed  SlopeQuarticFibers.lean
+e4abe67c3b7d87cd3de7b1e65d3fddf5be6018e6a39075043428872ec1b430a7  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticFibers.olean
+'OMA.SemiMagicCubes.SlopeQuarticFibers.two_in_one_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.firstGap_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.classPolynomial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.onBranch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.official_iff_polynomial_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.no_official_iff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.opposite_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.two_slopes_same_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.firstGap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.ordinate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.row_iff_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.official_iff_three_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticFibers.official_iff_quartic_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

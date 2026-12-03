@@ -1,0 +1,23 @@
+../semi-magic-cubes/ExclusiveDiagonal3926Translation.lean:200:48: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Affine.addX, curve_a₁, curve_a₂, add_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../semi-magic-cubes/ExclusiveDiagonal3926Translation.lean:200:58: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Affine.addX, curve_a₁, curve_a₂, mul_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Translation.H_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Translation.K_R' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Translation.transl_P2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Translation.transl_mP2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0 seconds=37

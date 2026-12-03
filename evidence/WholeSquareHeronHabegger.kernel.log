@@ -1,0 +1,34 @@
+Local source SHA-256 c931e8b24c678ace594ef227b6abcaca898c19413105345a7992e655c906ee92
+1796224148
+{"beat": 1796223871, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+c931e8b24c678ace594ef227b6abcaca898c19413105345a7992e655c906ee92  src/WholeSquareHeronHabegger.lean
+9702c5921e770a2740fef80811b8945095147ee8611cbb80504c39265fe1a628  src/WholeSquareHeronPacketIncidence.lean
+Checking WholeSquareHeronHabegger
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.cayley_trace' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.cayley_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.rectangle_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.rectangle_branch_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.rank_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.generic_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.frozen_cross_anomalous' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.exact_threshold' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.rank_two_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.rank_three_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.packet_open_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.relative_point_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronHabegger.cross_torsion_anomaly' depends on axioms: [propext, Quot.sound]
+c931e8b24c678ace594ef227b6abcaca898c19413105345a7992e655c906ee92  src/WholeSquareHeronHabegger.lean
+Exact local source matched before and after the forced build

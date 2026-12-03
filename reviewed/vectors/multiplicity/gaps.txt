@@ -1,0 +1,14 @@
+one gap
+  (heavy, light, points, degree, defect) (3, 0, 1, -1, 1) characters: 3
+  q upper bound: 3
+two gaps on one axis
+  (heavy, light, points, degree, defect) (3, 0, 1, -1, 1) characters: 6
+  q upper bound: 6
+three gaps on one axis
+  (heavy, light, points, degree, defect) (3, 0, 1, -1, 1) characters: 10
+  (heavy, light, points, degree, defect) (6, 0, 4, 1, 1) characters: 3
+  q upper bound: 13
+all gaps
+  (heavy, light, points, degree, defect) (3, 0, 1, -1, 1) characters: 20
+  (heavy, light, points, degree, defect) (6, 0, 4, 1, 1) characters: 15
+  q upper bound: 35

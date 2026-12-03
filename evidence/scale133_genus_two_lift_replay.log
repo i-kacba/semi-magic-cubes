@@ -1,0 +1,19 @@
+103 3072
+197 2688
+401 2240
+409 1600
+439 640
+571 16
+1213 6
+1321 4
+1741 3
+surviving classes 3 / 4096 counts in parity order 00,01,10,11: [1, 1, 1, 0]
+classes: [(0, 0), (0, 1), (1, 0)]
+full projective row, modulus 128 survivors 3
+full projective row, modulus 256 survivors 3
+full projective row, modulus 512 survivors 3
+full projective row, modulus 1024 survivors 3
+full projective row, modulus 2048 survivors 3
+full projective row, modulus 4096 survivors 3
+full projective row, modulus 8192 survivors 3
+full projective row, modulus 16384 survivors 12

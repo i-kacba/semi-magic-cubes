@@ -1,0 +1,33 @@
+Exit status: 0
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+23153d0ab4fc67241a6bd0a1604e9076897948bbdad745c7198288b23ce2b7fe  src/WholeSquareSpectralResidual.lean
+Checking WholeSquareSpectralResidual
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.scaled_forms' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.row01' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.row02' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.row12' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.swap_axes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.single_row_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.double_row_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.same_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.triple_credit_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.account' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.coverage_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.cofactor_account' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.block_dvd_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.block_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralResidual.credit_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

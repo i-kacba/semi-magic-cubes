@@ -1,0 +1,25 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d6a2220411371903a3cc3a98b2521dd52a1ce1eb525bd96aed1610ff3e28a0d9  src/WholeSquareHeronFourPositions.lean
+14fe36a05061bd7648e77b41d90c65f97cf7598e3ac5d3b38fcf8e463289b9c2  build/WholeSquareHeronFourPositions.olean
+Checking WholeSquareHeronFourPositions
+'OMA.SemiMagicCubes.WholeSquareHeronFourPositions.table_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFourPositions.costs_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFourPositions.mask_census' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFourPositions.four_position_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFourPositions.cycle_free_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFourPositions.exists_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFourPositions.large_ordinate_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

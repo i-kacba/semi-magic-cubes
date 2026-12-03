@@ -1,0 +1,62 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+937a1140e451d05dea0a2dd351766e2d5f70ca07f49a21e88f94c9f138f5b822  src/WholeSquareRectangleContent.lean
+473a5aa6efb17a8e1a46a48b4cf1eee93611aa9218d56b287f5ed497e398e1fd  src/WholeSquareRectangleContentBudget.lean
+51dcfe6dd6cd453772c8e1427e3e385dd83a7d83c45fa74d4074d398d3650b23  src/WholeSquareRectangleContentControl.lean
+4164c942764a58307432331593ca318411af4548c933c4f683f7cfb9bbde7ba2  src/WholeSquareRectangleContentResidual.lean
+Checking WholeSquareRectangleContent
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.Block.transpose' does not depend on any axioms
+'_private.WholeSquareRectangleContent.0.OMA.SemiMagicCubes.WholeSquareRectangleContent.depth_budget' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.local_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareRectangleContentBudget
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.mem_blockPrimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.block_no_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.budget_steps_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.budget_delta_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.coprime_incidence_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.combined_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.rootSteps_lt_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.combined_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.combined_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.rectanglePart_dvd_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.conditional_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.conditional_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRectangleContentControl
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.control_additive' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.control_block' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.control_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRectangleContentResidual
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.residual_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.residual_rectanglePart_dvd_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.residual_rectangle_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleContent.residual_rectangle_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

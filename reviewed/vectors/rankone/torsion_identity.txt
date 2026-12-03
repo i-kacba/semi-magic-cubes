@@ -1,0 +1,7 @@
+  ***   Warning: new stack size = 200000000 (190.735 Mbytes).
+Y(P+T) - (Y-3)/(Y+1) reduces to 0: 1
+sum y_i y_j + 9 m^2 reduces to 0: 1
+x(P+T) - e(x+2e)/(x-e) reduces to 0: 1
+y(P+T) + 3e^2 y/(x-e)^2 reduces to 0: 1
+k = -432: torsion [3], analytic rank 0, ellrank bounds [0, 0]
+k = 1: torsion [6], analytic rank 0, ellrank bounds [0, 0]

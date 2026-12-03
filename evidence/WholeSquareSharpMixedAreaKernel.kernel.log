@@ -1,0 +1,14 @@
+3809e60c7d6f1fd468ed406fa2ec0f0e27deb0d1db27a7b26fd1c8982554bffd  src/WholeSquareSharpMixedAreaKernel.lean
+e02108684ebd745fd7d96c0142c314b77334e98a4456df11fa2ce6ce8f5dd352  src/RootDeterminantUpper.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSharpMixedAreaKernel
+'OMA.SemiMagicCubes.WholeSquareSharpMixedArea.rectangle_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpMixedArea.rect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpMixedArea.weighted_kernel_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d84dfb31f1c9bbe4df4b9a3d29be2b8db36f100d61b380534606ff45728a2dd0  build/WholeSquareSharpMixedAreaKernel.olean

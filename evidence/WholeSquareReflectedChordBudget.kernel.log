@@ -1,0 +1,35 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+5d58a59ee85639686821fc556265223696c3515447f902791be9ecf317d91f0b  src/WholeSquareReflectedChordBudget.lean
+Checking WholeSquareReflectedChordBudget
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.chord_affine' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.chord_cofactor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.cycle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.common_dvd_affine' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.common_mixed_iff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.shape_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.residual_above_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.base_dominant_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.chord_scale' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.phase_formula' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.phase_identity_iff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.late_phase_formula' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.two_rows_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.strip_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.crossing_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReflectedChordBudget.private_band_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

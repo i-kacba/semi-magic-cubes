@@ -1,0 +1,29 @@
+cdffba1baee86d10dae6391d202de5c759d72931f6810357b8b3c7a937274c5f  WholeSquareHeronRankThreeOffset.lean
+1796233929
+{"beat": 1796233544, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+cdffba1baee86d10dae6391d202de5c759d72931f6810357b8b3c7a937274c5f  src/WholeSquareHeronRankThreeOffset.lean
+Checking WholeSquareHeronRankThreeOffset
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.lift_dimension_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.lift_span_exact' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.first_offset_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.moving_curve_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.full_span_obstruction' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.surface_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.complementary_kernels_conflict' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeOffset.finite_from_reading_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cdffba1baee86d10dae6391d202de5c759d72931f6810357b8b3c7a937274c5f  src/WholeSquareHeronRankThreeOffset.lean
+Exact local source matched before and after the forced build

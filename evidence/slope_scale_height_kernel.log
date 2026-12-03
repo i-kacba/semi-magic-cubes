@@ -1,0 +1,74 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Pinned lake env, PREPEND the following lookup directories in order:
+Command for each M: nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/M.olean ../semi-magic-cubes/M.lean
+Source, compiled module and direct local import hashes
+
+SlopeIntegralParts  exit 0
+296773920e240cf31b80faff03c5fb3eb8938ecf730939a7c1395833b762c499  SlopeIntegralParts.lean
+12806e50f1dd1549a75f068ae8f08a8edc44cf01e995acbe4ee74289cf9d8852  /tmp/semi-magic-local-nine.mr24KJrr/SlopeIntegralParts.olean
+92e27fa02557cf550d63c15742df5041ce17291c9f003663e416fb7d32af9076  RowDifferenceLabelHeightNorm.lean
+dcebfa72ead887ddd8423782d41969cc264653e82e50e8c6032344993e3b2c7d  /tmp/oma-supported-shapes.Jr4ljYyk/RowDifferenceLabelHeightNorm.olean
+ecf83c06da3e8635b20da3cf9e0bc208a4304cdd61daa668361d03e3bbac7dac  RowSlopeSquare.lean
+142256f2f55cd563ff80bbb47d9ae5844e57bbad34b8e54c69fb9f3ac355568f  /tmp/semi-magic-local-nine.mr24KJrr/RowSlopeSquare.olean
+72be97fa7ff0ad1e46392ab512b62c0db3a9a2dff305c2b3e1861e15d20d94e0  OneGapSiegel.lean
+43f4431d42240e6a47a065570b11474a01d88cce8d782eda22bea7a80e587901  /tmp/oma-supported-shapes.Jr4ljYyk/OneGapSiegel.olean
+'OMA.SemiMagicCubes.SlopeIntegralParts.clear_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeIntegralParts.reduced_of_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeIntegralParts.reduced_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeIntegralParts.steps_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeIntegralParts.parts_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SlopeExcessScale  exit 0
+849b9eee85e36a6e28184753b4ffa4e3cdb1ad89a4ecd778ccb86608829439d1  SlopeExcessScale.lean
+7ca7da4edc7b3a588e62f444ba6ff3c8dddb12f45a0d69a02bc90a668ac2146e  /tmp/semi-magic-local-nine.mr24KJrr/SlopeExcessScale.olean
+bebd094be9acddddc6dcf615c4f9677f0913ffb323c1f5cb9f27cb05a75be677  SlopeNonsplitDenominators.lean
+e158c635c399372de1e95618a83993aa38c618c0ca37896f28130f0424bf0b6c  /tmp/semi-magic-local-nine.mr24KJrr/SlopeNonsplitDenominators.olean
+'OMA.SemiMagicCubes.SlopeExcessScale.den_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeExcessScale.denominator_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SlopeExcessScale.0.OMA.SemiMagicCubes.SlopeExcessScale.norm_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeExcessScale.gap_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeExcessScale.excess_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeExcessScale.row_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeExcessScale.pair_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SlopeScale133Height  exit 0
+4b04095d8717f883e6de115a180826c87ef8dbceae9f7f1544fe66e3aa2331f1  SlopeScale133Height.lean
+0870b273763d3e8e01a9b87fcff2c28837ccf2dceb369487b7fedc1ea96ef72b  /tmp/semi-magic-local-nine.mr24KJrr/SlopeScale133Height.olean
+296773920e240cf31b80faff03c5fb3eb8938ecf730939a7c1395833b762c499  SlopeIntegralParts.lean
+12806e50f1dd1549a75f068ae8f08a8edc44cf01e995acbe4ee74289cf9d8852  /tmp/semi-magic-local-nine.mr24KJrr/SlopeIntegralParts.olean
+ed5658b9ca689dd5e3aeb6260b68e107fa51dd7c3dbe1f3fc55f9a3ff519fc06  ThirdRowProductHeight.lean
+9e8e4b2c5d101b972b83bf4a311c0303580561b4afe4f94dbc52538a59069a8e  /tmp/semi-magic-local-nine.mr24KJrr/ThirdRowProductHeight.olean
+'OMA.SemiMagicCubes.SlopeScale133Height.third_den_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SlopeScale133Height.0.OMA.SemiMagicCubes.SlopeScale133Height.known_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeScale133Height.third_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScale133Height.volume_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScale133Height.third_den_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScale133Height.small_den_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScale133Height.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SlopeScaleRecognition  exit 0
+2d55ad55d65df801eec84c97ccdf218005038aa4a6ff0426245b55ad0aff6f69  SlopeScaleRecognition.lean
+fd1c61407eff4157518018fb6bd049db32bb57593073ef0c271d128e4db671d4  /tmp/semi-magic-local-nine.mr24KJrr/SlopeScaleRecognition.olean
+4b04095d8717f883e6de115a180826c87ef8dbceae9f7f1544fe66e3aa2331f1  SlopeScale133Height.lean
+0870b273763d3e8e01a9b87fcff2c28837ccf2dceb369487b7fedc1ea96ef72b  /tmp/semi-magic-local-nine.mr24KJrr/SlopeScale133Height.olean
+1b4af4b42a32eb58b1743b8c9acc1665c14b0fbbee498dd8eaff5b0638480ffa  SlopeGapGrid133.lean
+bdf611722c8e43bfe20dafa675a1b109b8ad2a1ef8887e5505b2495e99dc53bd  /tmp/semi-magic-local-nine.mr24KJrr/SlopeGapGrid133.olean
+849b9eee85e36a6e28184753b4ffa4e3cdb1ad89a4ecd778ccb86608829439d1  SlopeExcessScale.lean
+7ca7da4edc7b3a588e62f444ba6ff3c8dddb12f45a0d69a02bc90a668ac2146e  /tmp/semi-magic-local-nine.mr24KJrr/SlopeExcessScale.olean
+'OMA.SemiMagicCubes.SlopeScaleRecognition.third_excess_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleRecognition.scale_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleRecognition.scale_row_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleRecognition.common_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleRecognition.grid_recognizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleRecognition.recognized_small_den_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+

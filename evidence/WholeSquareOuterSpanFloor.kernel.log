@@ -1,0 +1,20 @@
+
+bfec02876c6c35b5807699e8a64ecd5ca09282a516ead60289793a283745a4b0  src/WholeSquareOuterSpanFloor.lean
+562be7f49e99f6e32ddde8f879931882bcdf49d6ab871ccc60ddc4cd52f8d8ce  src/WholeSquareMixedResidualHeight.lean
+78a5cb4eb6ef6209fdcb5fe5321a53595cdcc7e3b067ba66e1d20489cb86f0bb  src/WholeSquareMixedDivisors.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareOuterSpanFloor
+'OMA.SemiMagicCubes.WholeSquareOuterSpanFloor.minSpan_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSpanFloor.minSpan_le_maxSpan' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareOuterSpanFloor.span_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSpanFloor.gap_product_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSpanFloor.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSpanFloor.height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSpanFloor.height_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+bf31c387ace029adbe0f8db36b25044aec64e7f5fbfe784193f5db74eb907619  build/WholeSquareOuterSpanFloor.olean

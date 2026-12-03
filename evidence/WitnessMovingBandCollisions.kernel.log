@@ -1,0 +1,22 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+15e7e194c53d946f9a90dfb893261194f5236a05c46550b257089c404add7b40  WitnessMovingBandCollisions.lean
+e78014955d765fcfa5ba49966e14fcd26c6686ef5923ca58135b22ba8b36b80d  WitnessMovingBandCollisions.py
+
+0905f21a56f0c5c731c08dab9734dc8ec0a8d62a547e0f056957d0eb0ca38678  WitnessMovingBandCollisions.scan.jsonl
+
+Lean kernel and #print axioms
+'OMA.WitnessMovingBandCollisions.point_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.bands_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.catalogue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.compatible_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.valid_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.ordered_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.distinct_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingBandCollisions.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+

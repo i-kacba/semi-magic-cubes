@@ -1,0 +1,21 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+05a31bee2a58e17e8bc8df4975ec0c917da88e087c30bbeb10b06b5d12debfd1  src/WholeSquareLineSectionControl.lean
+Checking WholeSquareLineSectionControl
+'OMA.SemiMagicCubes.WholeSquareLineSectionControl.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineSectionControl.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineSectionControl.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineSectionControl.no_line_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineSectionControl.fresh_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineSectionControl.fresh_section_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineSectionControl.upper_left_noncube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

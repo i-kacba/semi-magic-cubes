@@ -1,0 +1,30 @@
+8faad4339b27be6bae7a0ae7bfaf646818111f93c3164075979d45daee793c83  src/WholeSquareHeronCyclicHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeronCyclicHeight
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.minimal_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.minimal_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.minimal_duplication' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.archimedean_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.archimedean_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.denominator_residue' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.logarithm_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.generator_height_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.absolute_class_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.epsilon_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicHeight.one_tenth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,81 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+09add08150a43e49abf0eeef8abc8b1841a0af8d42bee22c1d42db1f598792c2  WitnessCommonProduct.lean
+50f925e4440ac5de2d972341e2f9b5932df5c62ce5f49e995b1137f608825d3a  WitnessCommonProductOrbit.lean
+92d1517ae0f9111fc388993976a98abc46f7d79b5498502f59bd9e4461e719ef  WitnessCommonProductFibre.lean
+4f17f4fe35e9890e6a53138f15f535ce3333ed6b1180e6ec251e68b6711ef164  WitnessCommonProductSeven.lean
+7d2bab8318006da8e4581dea8955f2260b1145a5224cc9a1d25bd892f01a72f2  WitnessCommonProductCertified.lean
+4c334942a93bfb58af83bcae090b2b26f317c0d637fbc64acb664f42bda9b568  WitnessCommonProductControl.lean
+cf774f1c0f989b16e1d0c4b803824a9d366f1011d1010a1a7ca85d0001327e9b  WitnessCommonProduct.py
+ccbc5386d28d905ef88a9e5a90f07233168c81de0b681f2d4f9b1e3ee096fda8  WitnessCommonProduct.scan.jsonl
+6da593f3836fc3daa5fefdd506f805f634bfe0cb8ee3dbffc261b091f04eefca  WholeSquareCornerComplementProduct.lean
+885cb02097effa48aa18b976eab38d5890110efdbedce4f215d0e8fa1c1d6d6b  WholeSquareRectangleTorus.lean
+387c60acb4030b985bd6be03acac1464c6f8deb83e18be2124d18d900c3401fc  WitnessMovedArmControl.lean
+d5d359aa28dd8c98f2fc503d98ccf506ed0ddad858a6568e4b32c741488e4572  WitnessMovedArm.scan.jsonl
+7dd6e3ff8d29beb890369f203f620dbef9180caba558d320740eefde51a9ad5b  WitnessMovedArm.py
+66de92accc5ad3d41ffe616b78540414b6a55e3e77e0c985227c788eb3c3a36f  WitnessDoubleArm.scan.jsonl
+
+Lean kernel and #print axioms
+Checking WitnessCommonProduct
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ordinate, Prod.snd, div_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ordinate, Prod.fst, div_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [branch, ordinate, Prod.snd, div_pow, Prod.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [branch, ordinate, Prod.fst, div_pow, Prod.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessCommonProduct.sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.physical_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.elliptic_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.trace_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.quotient_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonProductOrbit
+'OMA.WitnessCommonProduct.word_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.orbit_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.ratios_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.known_from_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonProductFibre
+'OMA.WitnessCommonProduct.physical_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.probe_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.shape_in_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.failure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonProductCertified
+'OMA.WitnessCommonProduct.check97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.checkLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.checkPerimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.checkMoved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.probes_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.no_physical_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonProductControl
+'OMA.WitnessCommonProduct.Control.four_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.Control.exact_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.Control.only_one_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonProductSeven
+'OMA.WitnessCommonProduct.seven_of_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.finite_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonProduct.bounded_den_finite_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

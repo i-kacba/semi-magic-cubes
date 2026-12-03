@@ -1,0 +1,35 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+5763012545972eb1985d17057dea44bd8e24c5bd0dd7c02a226f4bd3204ed083  src/WholeSquareAxisPairing.lean
+9698e239b6df5fa6741364c6caac57259d52bf1d5244eabafaa2f6a8e34b8a87  src/WholeSquareAxisPairingLocal.lean
+f25b2af230e2753ab7226432d69c33104db13b967a5ba7c3e7864dc0a062ff37  src/WholeSquareAxisPairingGrid.lean
+Checking WholeSquareAxisPairing
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.paired_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.paired_zero_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.content_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.distinct_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.four_pairs' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.three_pairs_or_band' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.pair_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.block_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.family_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairing.shape_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareAxisPairingLocal
+'OMA.SemiMagicCubes.WholeSquareAxisPairingLocal.inert_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareAxisPairingGrid
+'OMA.SemiMagicCubes.WholeSquareAxisPairingGrid.digit_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairingGrid.primitive_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairingGrid.menu_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairingGrid.physical_nonzero_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxisPairingGrid.finite_concentrated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

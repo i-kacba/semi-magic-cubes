@@ -1,0 +1,18 @@
+{"stage": "input", "prime_limit": 2500, "places": 169, "work_limit": 150000}
+{"stage": "full", "p": 73, "orders": [9, 9], "support": 21, "period": [9, 9], "survivors": 21}
+{"stage": "projection", "p": 19, "orders": [9, 9], "support": 54, "period": [9, 9], "survivors": 12}
+{"stage": "projection", "p": 271, "orders": [27, 9], "support": 117, "period": [9, 9], "survivors": 5}
+{"stage": "full", "p": 739, "orders": [3, 63], "support": 45, "period": [9, 63], "survivors": 5}
+{"stage": "full", "p": 811, "orders": [21, 21], "support": 126, "period": [63, 63], "survivors": 5}
+{"stage": "projection", "p": 67, "orders": [7, 21], "support": 42, "period": [63, 63], "survivors": 3}
+{"stage": "projection", "p": 79, "orders": [42, 6], "support": 90, "period": [63, 63], "survivors": 2}
+{"stage": "projection", "p": 277, "orders": [42, 14], "support": 168, "period": [63, 63], "survivors": 0}
+{"stage": "final", "period": [63, 63], "survivors": 0, "classes": []}
+{"stage": "exact", "p": 73, "orders": [9, 9], "factors": [9, 9], "period": [9, 9], "survivors": 21}
+{"stage": "exact", "p": 19, "orders": [9, 9], "factors": [1, 1], "period": [9, 9], "survivors": 12}
+{"stage": "exact", "p": 271, "orders": [27, 9], "factors": [3, 1], "period": [27, 9], "survivors": 15}
+{"stage": "exact", "p": 739, "orders": [3, 63], "factors": [1, 7], "period": [27, 63], "survivors": 15}
+{"stage": "exact", "p": 811, "orders": [21, 21], "factors": [7, 1], "period": [189, 63], "survivors": 15}
+{"stage": "exact", "p": 67, "orders": [7, 21], "factors": [1, 1], "period": [189, 63], "survivors": 9}
+{"stage": "exact", "p": 79, "orders": [42, 6], "factors": [2, 2], "period": [378, 126], "survivors": 24}
+{"stage": "exact", "p": 277, "orders": [42, 14], "factors": [1, 1], "period": [378, 126], "survivors": 0}

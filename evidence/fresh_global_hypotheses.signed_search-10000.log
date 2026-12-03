@@ -1,0 +1,29 @@
+pass 1/24: 20823336 reps, kept gaps so far 72674
+pass 2/24: 8332500 reps, kept gaps so far 79933
+pass 3/24: 4170834 reps, kept gaps so far 81209
+pass 4/24: 8332500 reps, kept gaps so far 94749
+pass 5/24: 4170000 reps, kept gaps so far 95812
+pass 6/24: 8332500 reps, kept gaps so far 100156
+pass 7/24: 4169166 reps, kept gaps so far 102358
+pass 8/24: 8337500 reps, kept gaps so far 109377
+pass 9/24: 20836665 reps, kept gaps so far 146529
+pass 10/24: 8330832 reps, kept gaps so far 160382
+pass 11/24: 4167499 reps, kept gaps so far 161035
+pass 12/24: 8330832 reps, kept gaps so far 165264
+pass 13/24: 4166666 reps, kept gaps so far 166954
+pass 14/24: 8335832 reps, kept gaps so far 173711
+pass 15/24: 4165833 reps, kept gaps so far 175032
+pass 16/24: 8335832 reps, kept gaps so far 188501
+pass 17/24: 20829999 reps, kept gaps so far 221334
+pass 18/24: 8329168 reps, kept gaps so far 225704
+pass 19/24: 4164167 reps, kept gaps so far 228005
+pass 20/24: 8334168 reps, kept gaps so far 234975
+pass 21/24: 4163334 reps, kept gaps so far 235435
+pass 22/24: 8334168 reps, kept gaps so far 248884
+pass 23/24: 4162501 reps, kept gaps so far 249522
+pass 24/24: 8334168 reps, kept gaps so far 253861
+B=10000 kept_gaps=253861 (mixed-sign 184916) kept_reps=1052432 gap_pairs_with_2_starts=478409 with_3_starts=0 grids=0
+
+real	0m47.728s
+user	0m45.349s
+sys	0m2.171s

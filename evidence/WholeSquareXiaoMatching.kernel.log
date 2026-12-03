@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+28d987401a22fa4771cf45a38e65f9de1d50ac1778d43db4939e0d4a2426c4cf  src/WholeSquareXiaoMatching.lean
+Checking WholeSquareXiaoMatching
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.star_shift' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.star_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.no_single_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.star_upper' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.star_axial_lower' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.row_gcd_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.matched_orders' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.equal_depth_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.norm_common_dvd_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.physical_row_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.cross_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.cross_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.scaling_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.same_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.finite_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.pure_scaling_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.removal_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.removal_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoMatching.finite_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

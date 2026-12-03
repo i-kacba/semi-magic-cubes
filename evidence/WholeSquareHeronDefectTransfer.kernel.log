@@ -1,0 +1,26 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a7de30e9c3d4b93c9058e5fae6b4376afe31b03d68fd0c4623bdc6930eb50d5b  src/WholeSquareHeronDefectTransfer.lean
+e8eca364b247b61790d11c4911f2e2770658d5cc7e5c73329f2830782210d369  build/WholeSquareHeronDefectTransfer.olean
+Checking WholeSquareHeronDefectTransfer
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.cleared_line_cardano' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.line_root_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.line_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.finite_iff_uniform_defect_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.projectiveRoots_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.finite_iff_projective_defect_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.finite_iff_global_projective_defect_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDefectTransfer.projective_defect_menu_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

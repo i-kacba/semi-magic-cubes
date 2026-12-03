@@ -1,0 +1,9 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+b739d44fe1392930815dfc4b3cea3e64a5deda0bb34aec049b8f9dd56410bfab  src/WholeSquareCollisionBudget.lean
+Checking WholeSquareCollisionBudget
+'OMA.SemiMagicCubes.WholeSquareCollisionBudget.local_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCollisionBudget.product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCollisionBudget.nine_spacings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCollisionBudget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCollisionBudget.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

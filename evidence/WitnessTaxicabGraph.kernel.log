@@ -1,0 +1,109 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+7bc64aeebd53ca1665d1802410f71ce60e7023a3b182530dc9ee81a23204760e  AdditiveGrid.lean
+8503716fbf31d3846d7206f54eacab4d680328a1f3858eee994f052a5075f55b  WitnessFermatCycle.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+289e62f0fe3980c0219cfeac6caab67be0570b9990d0d7cde33aedd05d483560  WitnessTaxicabGraph.lean
+ed057651d4344b00db332f7f37c64afe66b7e0b43f9cce59d43fc338e23cbbbc  WitnessTaxicabGraphBlock210.lean
+806fb38dc16f1fc0a9833e0d0f7ac70a52d7db79bec584c99d1e1f900aba3f89  WitnessTaxicabGraphBlock211.lean
+f2e54f98476c16d85a102baa4ce5521d84f7404c493accaf15259bf8989d6b1b  WitnessTaxicabGraphBlock212.lean
+9b24640508dc36fb4dd4e52a882527757c61a972a2e83c3eb3bb6fbe54ab48cc  WitnessTaxicabGraphBlock310.lean
+a2fc40776828759343f62cfff7135eec9e1898cbbd493b0dbd5d6a275aed9d01  WitnessTaxicabGraphBlock311.lean
+66b77bd36d85b442109e82b72d8d9687206943f68c8098a4cb5d43a6930fb8cb  WitnessTaxicabGraphBlock312.lean
+adb10eef7a1f0a828e49eed0106f8391f6f16b4ceb2a3a0314dbd6b9b1d5e6a3  WitnessTaxicabGraphBlock320.lean
+067a999edc6f191f81b5ba162f85d3a73e3a61fae04d410b8f80b362500bbafc  WitnessTaxicabGraphBlock321.lean
+20487a2863896c2750835fef730d22e8657c7146ede6c48410453817fe65bc5b  WitnessTaxicabGraphBlock322.lean
+4a0b999ab2dde89c575d2d18d6f06a5db967e8777a7dd3c47111fb68b5d48288  WitnessTaxicabGraphBlock410.lean
+6edd5f37197ea0f674311c248cc105fd9fe4269e8daf95b8e3c876dd7587c43e  WitnessTaxicabGraphBlock411.lean
+e8db2695db90ebcf737e743a31e2d1e358a77336896958e0b3fa349ee10ba5ea  WitnessTaxicabGraphBlock412.lean
+99e6202721cd66246c33bc960e2a5ef8c10dfe43e992c890315eb8ef5b31d2b3  WitnessTaxicabGraphBlock430.lean
+c8a2cb484e259c9989fd891bce0496f77d273d020c80128befb1d5a827e030b2  WitnessTaxicabGraphBlock431.lean
+ff6451e6951c569006f30110ff3412ca2eeb161ee7a28031b65cfce922dd82a1  WitnessTaxicabGraphBlock432.lean
+91f9f57597ebfbe5c77ac7f5b0d6f6e7adab9b949fb75237944406d269b40ecc  WitnessTaxicabGraphCertified.lean
+ab0ebb2b5849b9b7d37e0cf12f7a79cbe2050138c3beca73a34ad62ca9ae4f5f  WitnessTaxicabGraphTable.lean
+8c35f6ff2eecc08ae8b0a686c64bac404799a9ccd2bfc30f45d364f7c83f10fd  WitnessTaxicabGraphTable0.lean
+0fddbf02e61202052131cf863393d5fd7f9663798972db942e55849d41bba120  WitnessTaxicabGraphTable1.lean
+6658d1b97d6bb3b90235b5b6d77743ec936a6d9973952539ce4b179c063c95d2  WitnessTaxicabGraphTable2.lean
+c0b4ee9aa4e1665a53902f335fcde612722a643fb9000495d184c3eb71d75d54  WitnessTaxicabGraphTable3.lean
+052857ac1b7150f7482311fa106c6be5e0d497d06872ca94c2ddf698040a9c52  WitnessTaxicabGraphTable4.lean
+4e4ca11682e3c3bd2aa87989b29da96d9f896db28c0cdf9658a31b3a59ba6376  WitnessTaxicabGraphTable5.lean
+84965abb6d7e48885192bf26211450c5c79d05d9b7a31b0ad090e0bdbac3eecb  WitnessTaxicabGraphTable6.lean
+06bcfcea24707968465a35bd9e2213b770bf6da6e92f4ff389a840bde5e65a41  WitnessTaxicabGraphTable7.lean
+98e6f457f0c1a5f54b8bca25eb3c6f2ed0e3b69e91ea9aef330ea4e229e69f68  WitnessTaxicabGraph.py
+8beceaf04330742c94f7ed25d8971c657748d9f6f7638bd5ed18a764ed6bf441  WitnessTaxicabGraphEmit.py
+536fd3f5225aceab10f3c3e880707833bed4c99dbf701496a55dca5c802084c7  WitnessTaxicabGraph.data.json
+ffa22c1708ed7fc755b51aed09cc5fb7591c8fe3caf2b043df1b1d92f7024bb4  WitnessTaxicabGraph.search.jsonl
+32535f516e7e3d5366ee5ac4fe7f57fada851a9a5763e4878f8beb45b6f9074e  WitnessTaxicabGraph.modules
+
+Lean kernel and #print axioms
+Checking WitnessTaxicabGraphCertified
+'OMA.WitnessTaxicabGraph.pBlocks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.parameterList_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessTaxicabGraph.enumeration_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.generated_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.accepted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.joined_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.no_two_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.no_four_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock211
+'OMA.WitnessTaxicabGraph.check211' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock212
+'OMA.WitnessTaxicabGraph.check212' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable
+'OMA.WitnessTaxicabGraph.table_shape' depends on axioms: [propext]
+'OMA.WitnessTaxicabGraph.table_size' does not depend on any axioms
+'OMA.WitnessTaxicabGraph.table_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock210
+'OMA.WitnessTaxicabGraph.check210' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock310
+'OMA.WitnessTaxicabGraph.check310' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock311
+'OMA.WitnessTaxicabGraph.check311' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock312
+'OMA.WitnessTaxicabGraph.check312' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraph
+'OMA.WitnessTaxicabGraph.templates_zero' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessTaxicabGraph.normalized_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.ratioKey_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.numerators_complete' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessTaxicabGraph.mem_block' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessTaxicabGraph.entry_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTaxicabGraph.single_neighbor' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessTaxicabGraph.covered_by_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable0
+'OMA.WitnessTaxicabGraph.part0_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock410
+'OMA.WitnessTaxicabGraph.check410' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock411
+'OMA.WitnessTaxicabGraph.check411' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock412
+'OMA.WitnessTaxicabGraph.check412' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock320
+'OMA.WitnessTaxicabGraph.check320' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock321
+'OMA.WitnessTaxicabGraph.check321' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock322
+'OMA.WitnessTaxicabGraph.check322' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable1
+'OMA.WitnessTaxicabGraph.part1_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable2
+'OMA.WitnessTaxicabGraph.part2_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable3
+'OMA.WitnessTaxicabGraph.part3_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable4
+'OMA.WitnessTaxicabGraph.part4_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable5
+'OMA.WitnessTaxicabGraph.part5_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable6
+'OMA.WitnessTaxicabGraph.part6_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphTable7
+'OMA.WitnessTaxicabGraph.part7_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock430
+'OMA.WitnessTaxicabGraph.check430' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock431
+'OMA.WitnessTaxicabGraph.check431' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTaxicabGraphBlock432
+'OMA.WitnessTaxicabGraph.check432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,42 @@
+d,direction,field_polynomial,rank_lower,rank_upper_3,rank_upper_2,status,decisive_primes
+-199,1,y^3 - 21*y - 24,1,1,1,relative index,103 139
+-188,1,y^3 - y^2 - 5*y + 3,1,1,1,relative index,7
+-182,1,y^3 - 27*y - 2,0,1,1,open,
+-157,1,y^3 - 39*y - 56,0,1,1,open,
+-156,1,y^3 - 12*y - 10,0,2,0,rank zero,
+-139,1,y^3 - 15*y - 19,1,1,1,relative index,7
+-118,1,y^3 - 21*y - 30,1,1,1,relative index,61 31
+-109,1,y^3 - 15*y - 8,0,1,1,open,
+-107,1,y^3 - y^2 - 4*y + 1,1,1,1,open,
+-104,1,y^3 - 9*y - 2,1,1,1,relative index,7
+-87,1,y^3 - 12*y - 13,0,2,0,rank zero,
+-83,1,y^3 - 9*y - 5,1,1,1,relative index,19 73
+-59,1,y^3 - 9*y - 7,1,1,1,relative index,37 67 73
+-38,1,y^3 - 18*y - 16,1,1,1,relative index,13
+-31,1,y^3 - 6*y - 1,1,1,1,maximal exponent,19 211 2179 2341
+-29,1,y^3 - 15*y - 6,1,1,1,relative index,31 7
+-23,1,y^3 - 6*y - 3,1,1,1,open,
+29,1,y^3 - y^2 + 2*y + 1,1,1,1,relative index,7
+33,1,y^3 + 6*y - 1,1,1,1,open,
+60,1,y^3 - 3*y - 8,1,1,1,relative index,163 463
+68,1,y^3 + 6*y - 6,0,2,0,rank zero,
+68,2,y^3 - y^2 + y - 3,1,1,1,open,
+68,3,y^3 + 3*y - 8,0,0,0,rank zero,
+68,4,y^3 - 6*y - 10,1,2,2,open,
+74,1,y^3 - y^2 + 9*y + 3,1,1,1,relative index,19 43
+82,1,y^3 - y^2 - 12,0,0,0,rank zero,
+83,1,y^3 - y^2 - 6,1,1,1,relative index,7
+96,1,y^3 - 3*y - 10,1,1,1,open,
+105,1,y^3 - 12*y - 19,1,1,1,relative index,13 97
+109,1,y^3 - y^2 - 2*y - 3,0,0,0,rank zero,
+117,1,y^3 + 9*y - 3,1,1,1,relative index,31 61 109
+117,2,y^3 - 9*y - 15,1,1,1,relative index,61 43
+117,3,y^3 + 3*y - 3,0,0,0,rank zero,
+117,4,y^3 - 9*y - 24,1,1,1,relative index,127 373
+137,1,y^3 - y^2 + 5*y - 2,1,1,1,relative index,37
+148,1,y^3 + 3*y - 12,0,0,0,rank zero,
+172,1,y^3 - y^2 + y - 9,0,0,0,rank zero,
+173,1,y^3 - y^2 - 4*y + 7,0,1,1,open,
+181,1,y^3 - y^2 + 2*y - 5,1,2,2,open,
+182,1,y^3 - y^2 + 13*y - 9,0,1,1,open,
+199,1,y^3 - y^2 + 13*y + 3,1,2,2,open,

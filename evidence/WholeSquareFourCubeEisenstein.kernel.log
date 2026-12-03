@@ -1,0 +1,11 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+85021be2b4e1a911a557b82e0e10cd96ea97241be67baabffc7cac1e5c5c02d8  src/WholeSquareFourCubeEisenstein.lean
+'OMA.SemiMagicCubes.WholeSquareFourCubeEisenstein.extracted_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourCubeEisenstein.descent_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked 2 declarations.

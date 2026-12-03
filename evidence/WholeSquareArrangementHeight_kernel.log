@@ -1,0 +1,36 @@
+Lean: 4.33.1 (slot toolchain)
+Exit status: 0
+Source SHA-256 (matches local): e1507461509c3bc0361fde7f7fc5c34a5aefc8cdee0288f46b1790a6daed3cd0
+
+Checking WholeSquareArrangementHeight
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.proper_block_incidence' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.projection_regroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.count_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.arch_correction_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.arch_correction_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.arch_correction_refined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.arch_one_log_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.finite_place_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.total_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.arrangement_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementHeight.height_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

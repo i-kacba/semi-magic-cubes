@@ -1,0 +1,68 @@
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Exit statuses: 0, 0, 0, 0
+
+SHA-256 of sources and dependencies
+5f2b27d2edd6eb66cf006c2f32ebfc87b53fe01728b152332f288d795b0a2690  src/WholeSquareInertDoubleLineSupport.lean
+d4c90e26df3c6576d389af3e8b95a4d88b8c1007866aac45ba6009da030a598a  src/WholeSquareInertDoubleLine.lean
+753a897deb9e8eef9416da28a05fec70d7806312ca5cf55bea49ad929bf5cddb  src/WholeSquareInertDoubleLineCoverage.lean
+ab34ef0a91dfb5a85e0c4ffc129a9739ed314da73247c446df3786157c4500dd  src/WholeSquareInertDoubleLineProduct.lean
+0f612f53b84f16108e6c7fe2817aefdb7736cad7a1d020dc5df94a6796f818d0  src/WholeSquareInertDoubleLineSharp.lean
+ccc2d11763d03561bb001a923e089497b9316b03850f23edfb645c7c227e98e5  src/WholeSquareInertFourArmsResidual.lean
+4164c942764a58307432331593ca318411af4548c933c4f683f7cfb9bbde7ba2  src/WholeSquareRectangleContentResidual.lean
+
+Checking WholeSquareInertDoubleLineSupport
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.support_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareInertDoubleLine
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.unit_spacings_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.minor_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.residual_valuation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.residual_valuation_bound_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareInertDoubleLineCoverage
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.remaining_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.rectangle_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.beyond_dvd_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.avoids_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.beyond_only_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareInertDoubleLineProduct
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.double_column_prime_power_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.double_line_prime_power_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.inert_remainder_dvd_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.inert_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLine.beyond_inert_not_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareInertDoubleLineSharp
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLineSharp.sharp_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDoubleLineSharp.sharp_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

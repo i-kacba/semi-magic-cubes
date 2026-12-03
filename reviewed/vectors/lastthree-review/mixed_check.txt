@@ -1,0 +1,3 @@
+[373, "N", 129, "order mod diag torsion", 129, "exponent", 129, "regular tuples", 72, "index residues up to sign", [1, 4, 7, 10, 11, 14, 16, 19, 29, 34, 37, 41], "rooted arms (trace cubic)", 0, "rooted arms (cube test)", 0, "disagreements", 0, "double", [], "triple", [0]]
+[463, "N", 21, "order mod diag torsion", 21, "exponent", 21, "regular tuples", 36, "index residues up to sign", [1, 2, 5, 6, 8, 9], "rooted arms (trace cubic)", 648, "rooted arms (cube test)", 648, "disagreements", 0, "double", [], "triple", [0, 7]]
+[373, "depth", 1, "digits z(NG)", [150, 363, 233]~, "digits from slope of (N+1)G,G", [150, 363, 233]~, "trace", 0, "sixth-power test of -V^2/(27*68)", 88]

@@ -1,0 +1,38 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+28474e4c6c1a7666f75d888fd10d5012f8a93198bcd2a247f2817953a3cb2671  src/WholeSquareFixedAxisSupport.lean
+Checking WholeSquareFixedAxisSupport
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.same_simple_support' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.affine_translation_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.no_translation_of_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.affine_from_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.equal_maps_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.real_three_torsion_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.six_torsion_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.distinct_row_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.no_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.no_line_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.coset_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.fixed_two_ratios_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedAxisSupport.finite_primitive_fixed_shapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

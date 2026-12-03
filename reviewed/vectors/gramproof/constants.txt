@@ -1,0 +1,20 @@
+Psi_inf range t>=-1: -0.7407507266724245 0.4054651081081644   t<=-1: (-log2, log 3/2]
+d+0: Xi_inf PROVEN [-0.24692,0.13516] CHECKED (-0.23105,0.09557]
+      Xi total PROVEN [-0.52157,0.36620]  CHECKED (-0.50570,0.32661]
+      dXi_inf PROVEN [-0.51723,0.62899]
+      PROVEN off-diag error (arch term mu(inf) kept): [-1.89049,1.64039]
+d-0: Xi_inf PROVEN [-0.23105,0.13516] CHECKED (-0.23105,0.04360]
+      Xi total PROVEN [-0.50570,0.36620]  CHECKED (-0.50570,0.27465]
+      dXi_inf PROVEN [-0.50136,0.59725]
+      PROVEN off-diag error (arch term mu(inf) kept): [-1.87462,1.60866]
+R_inf CHECKED [-(2/3)log2, log3] = -0.46209812037329684 1.0986122886681098  total R CHECKED +- 1.5607104090414066
+per d (d>0):
+  d=199: diag Xi PROVEN [-0.01587,0.36620] CHECKED (0.00000,0.32661]  off R CHECKED [-1.56071,1.09861]
+  d=181: diag Xi PROVEN [-0.24692,0.36620] CHECKED (-0.23105,0.32661]  off R CHECKED [-1.56071,1.56071]
+  d=68: diag Xi PROVEN [-0.52157,0.36620] CHECKED (-0.50570,0.32661]  off R CHECKED [-1.56071,1.56071]
+floor constant PROVEN d>0: 0.5215699810578356  d<0: 0.5057021323536759  CHECKED: 0.5057021323536759
+Q(omega) floor PROVEN: 0.8086707628893699  (complex Psi >= -1.3274 proved crude; checked -0.7408)
+delta_inf cusp limit log3-log2/3 = 0.8675632284814614
+crude mu_inf: lower -rho- 1.2296264847046454  upper 2rho+ 1.4299966965858337 ; rho_L >= -log5/6 = -0.26823965207235007
+real tropical defect proven <= 0.34657359027997264
+sum of depths: [logH - 0.34657359027997264 , logH + 0.26823965207235007 ]

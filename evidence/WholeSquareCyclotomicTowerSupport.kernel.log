@@ -1,0 +1,30 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f096469388123811295e40ae1821a297af96d46aaf8853fd776bd482f183e4ea  src/WholeSquareCyclotomicTowerSupport.lean
+9c3f77bd596596aa7202f047c16ed6dd0c079710e0239ebdae0a4cf125ab4b68  src/WholeSquareCyclotomicCube.lean
+84446529b9952de367457c77fd7474909ca29bd228eab907fc17b8a1eeb20d97  src/WholeSquareCyclotomicRectangleProduct.lean
+Checking WholeSquareCyclotomicTowerSupport
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.integer_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.tower_step' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.later_form_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.digit_of_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.grid_fresh_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.support_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.finite_grid_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicTowerSupport.no_unbounded_invariant_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

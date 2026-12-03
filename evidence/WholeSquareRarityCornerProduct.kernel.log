@@ -1,0 +1,29 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+bb05bd483a7cfff4a9dce5b6493655d5b9e964c88403d67bf00149e3aa7a5df1  src/WholeSquareRarityCornerProduct.lean
+7dd2349d3c9b9965ebe1172d546bc8afb748a279c98daba84110f7dc7692cffa  src/WholeSquareUnitaryCubes.lean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean
+Checking WholeSquareRarityCornerProduct
+'OMA.SemiMagicCubes.WholeSquareRarityCornerProduct.sum_square_lt_product_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerProduct.root_square_lt_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerProduct.root_fifth_lt_product_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerProduct.abscissa_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerProduct.height_square_lt_min_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerProduct.sum_lt_min_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerProduct.abscissa_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

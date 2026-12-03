@@ -1,0 +1,37 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f49fdfa5cdabfd75c4776138834d8cea49cb468e222416b904a48b725d10c34c  src/WholeSquareMixedCubicStarsMarks.lean
+de7bef7f98a4c67eae3e6c6e9e793ed6a1809c9c5d5dee0271cad639e59e2157  src/WholeSquareMixedCubicStars.lean
+Checking WholeSquareMixedCubicStarsMarks
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.four_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.three_corners_and_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMixedCubicStars
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.directed_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.cancellation_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.axes_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.normalized_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.proportional_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.full_grid_axis_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.no_opposite_cube_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.middle_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.ratio_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.nonreciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.genus_two_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.real_control' depends on axioms: [propext, Classical.choice, Quot.sound]

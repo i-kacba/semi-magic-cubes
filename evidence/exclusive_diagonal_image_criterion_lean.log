@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Lookup directories prepended to lake env LEAN_PATH:
+nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalImageCriterion.olean ../semi-magic-cubes/ExclusiveDiagonalImageCriterion.lean
+exit 0
+53616794b5c2329e91c194f80a0a357667b3804ef7de250e460d4e1b4e183e43  ExclusiveDiagonalImageCriterion.lean
+b5c712aa1ee0066c52e4369539b5ccf87c5cb9a11ae9cc19602d2014eccec0ea  /tmp/semi-magic-local-nine.mr24KJrr/ExclusiveDiagonalImageCriterion.olean
+24f555c5cdaf57f21158b8630a04e581ac0e3c574a6641d9999d1e8f70638730  ExclusiveDiagonalWeakTwoSupportRow.lean
+311b0ec4845bc69c7e228a3e0ec5e9ef0a57e3356cceac3229d7e5fdfec415fb  ExclusiveDiagonalReduction.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.doubles_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.square_iff_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.weak2_iff_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.row_not_781' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

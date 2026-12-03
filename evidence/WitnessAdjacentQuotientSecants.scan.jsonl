@@ -1,0 +1,12 @@
+{"mu": "7/9", "stats": {"labels": 86, "negative": 45, "nonsquare": 41}}
+{"mu": "7/10", "stats": {"labels": 86, "negative": 44, "nonsquare": 42}}
+{"mu": "8/11", "stats": {"labels": 86, "negative": 44, "nonsquare": 42}}
+{"mu": "10/13", "stats": {"labels": 86, "negative": 45, "nonsquare": 41}}
+{"mu": "11/14", "stats": {"labels": 86, "negative": 45, "nonsquare": 41}}
+{"mu": "11/15", "stats": {"labels": 86, "negative": 44, "nonsquare": 42}}
+{"mu": "12/17", "stats": {"labels": 86, "negative": 44, "nonsquare": 42}}
+{"mu": "13/17", "stats": {"labels": 86, "negative": 45, "nonsquare": 41}}
+{"mu": "13/18", "stats": {"labels": 86, "negative": 44, "nonsquare": 42}}
+{"mu": "14/19", "stats": {"labels": 86, "negative": 44, "nonsquare": 42}}
+{"mu": "15/19", "stats": {"labels": 86, "negative": 45, "nonsquare": 41}}
+{"fibres": 11, "slope_ratios": 86, "total": {"labels": 946, "negative": 489, "nonsquare": 457}, "control": {"mu": "7/9", "slope": "1/2", "disc": "1311648625031344894009665173/89454001122846724130064"}}

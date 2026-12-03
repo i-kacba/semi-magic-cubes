@@ -1,0 +1,84 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+1af9f7f0d37440deafbbfee5a4a82363f788a47f3aab54c5e1b3a970bfd5717a  src/WholeSquareTransversalSum.lean
+71dfc7eafccda0da2ec6bc1aaee2b59a4d9165c71f7fc69a30cf8ebd6ba217cf  src/WholeSquareTransversalSumCharacters.lean
+7783b07c5f00c6f0dc86074b3be17abf7399e9aef43e39f697419e14218b7470  src/WholeSquareTransversalSumHeight.lean
+6f3d20e760e053c511c5df2d4a6f0c91cf8f01b1e05744011a005fedf12708b9  src/WholeSquareTransversalSumIncidence.lean
+94e6cee5c2e4f561e56c7b684fb8804d7babc69ae6fbefecbfa484bb4f4aa7d1  src/WholeSquareTransversalSumLocal.lean
+06f1bde7081bd49b98b1f4ea50fa1a7aec5428ffe2ef8e8b4af3e377df375653  src/WholeSquareTransversalSumNorm.lean
+ffd8c08f863a632e1a0070b9a5fa08c34f0e405989727bd6a6fc282d598bebf3  src/WholeSquareTransversalSumPoles.lean
+3a29ac2938fced239695994d9a560325d1c330ec0e498f9293847d586d45836b  src/WholeSquareTransversalSumProduct.lean
+Checking WholeSquareTransversalSum
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.marked_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.triple_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareTransversalSumIncidence
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.sum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.marked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.pair_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareTransversalSumProduct
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Product.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Product.product_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Product.root_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTransversalSumNorm
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Product.norm_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Product.root_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Product.sorted_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTransversalSumHeight
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Height.sum_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Height.determinant_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Height.span_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Height.height_fortieth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Height.thirteenth_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTransversalSumPoles
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.private_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.private_prime_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.local_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.nine_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareTransversalSumLocal
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.escaping_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.missing_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.affine_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.distinct_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.private_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.prescribed_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.fresh_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareTransversalSumCharacters
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.pair_character' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.same_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.phase_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]

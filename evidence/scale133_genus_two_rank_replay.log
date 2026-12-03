@@ -1,0 +1,69 @@
+H1  v=XY/(ZW): v^3 = x(x+p)(x+q)^2: genus 2, 18 places, dim Sel = 4, rank J(Q) <= 2
+    place              3: local image dim 4/4 via torsion+points+quadratic divisors (163 tries)
+    place              2: local image dim 2/2 via torsion+points (23 tries)
+    place      7:(-2, 1): local image dim 2/2 via torsion
+    place     7:(-3, -1): local image dim 2/2 via torsion
+    place     13:(-3, 1): local image dim 2/2 via torsion
+    place    13:(-4, -1): local image dim 2/2 via torsion
+    place     19:(-3, 2): local image dim 2/2 via torsion
+    place    19:(-5, -2): local image dim 2/2 via torsion
+    place     31:(-5, 1): local image dim 2/2 via torsion+points (5 tries)
+    place    31:(-6, -1): local image dim 2/2 via torsion+points (42 tries)
+    place     37:(-4, 3): local image dim 2/2 via torsion
+    place    37:(-7, -3): local image dim 2/2 via torsion
+    place     61:(-5, 4): local image dim 2/2 via torsion
+    place    61:(-9, -4): local image dim 2/2 via torsion
+    place    151:(-9, 5): local image dim 2/2 via torsion+points (51 tries)
+    place  151:(-14, -5): local image dim 2/2 via torsion+points (63 tries)
+    place  631:(-15, 14): local image dim 2/2 via torsion
+    place 631:(-29, -14): local image dim 2/2 via torsion
+H2  v=XZ/(YW): v^3 = x(x+p)^2(x+q): genus 2, 18 places, dim Sel = 5, rank J(Q) <= 3
+    place              3: local image dim 4/4 via torsion+points+quadratic divisors (299 tries)
+    place              2: local image dim 2/2 via torsion+points (37 tries)
+    place      7:(-2, 1): local image dim 2/2 via torsion
+    place     7:(-3, -1): local image dim 2/2 via torsion
+    place     13:(-3, 1): local image dim 2/2 via torsion
+    place    13:(-4, -1): local image dim 2/2 via torsion
+    place     19:(-3, 2): local image dim 2/2 via torsion
+    place    19:(-5, -2): local image dim 2/2 via torsion
+    place     31:(-5, 1): local image dim 2/2 via torsion+points (8 tries)
+    place    31:(-6, -1): local image dim 2/2 via torsion+points (18 tries)
+    place     37:(-4, 3): local image dim 2/2 via torsion
+    place    37:(-7, -3): local image dim 2/2 via torsion
+    place     61:(-5, 4): local image dim 2/2 via torsion
+    place    61:(-9, -4): local image dim 2/2 via torsion
+    place    151:(-9, 5): local image dim 2/2 via torsion+points (247 tries)
+    place  151:(-14, -5): local image dim 2/2 via torsion+points (82 tries)
+    place  631:(-15, 14): local image dim 2/2 via torsion
+    place 631:(-29, -14): local image dim 2/2 via torsion
+H3  v=XW/(YZ): v^3 = x(x+p)^2(x+q)^2: genus 2, 18 places, dim Sel = 6, rank J(Q) <= 4
+    place              3: local image dim 4/4 via torsion+points+quadratic divisors (376 tries)
+    place              2: local image dim 2/2 via torsion+points (34 tries)
+    place      7:(-2, 1): local image dim 2/2 via torsion
+    place     7:(-3, -1): local image dim 2/2 via torsion
+    place     13:(-3, 1): local image dim 2/2 via torsion
+    place    13:(-4, -1): local image dim 2/2 via torsion
+    place     19:(-3, 2): local image dim 2/2 via torsion
+    place    19:(-5, -2): local image dim 2/2 via torsion
+    place     31:(-5, 1): local image dim 2/2 via torsion+points (17 tries)
+    place    31:(-6, -1): local image dim 2/2 via torsion+points (39 tries)
+    place     37:(-4, 3): local image dim 2/2 via torsion
+    place    37:(-7, -3): local image dim 2/2 via torsion
+    place     61:(-5, 4): local image dim 2/2 via torsion
+    place    61:(-9, -4): local image dim 2/2 via torsion
+    place    151:(-9, 5): local image dim 2/2 via torsion+points (35 tries)
+    place  151:(-14, -5): local image dim 2/2 via torsion+points (8 tries)
+    place  631:(-15, 14): local image dim 2/2 via torsion
+    place 631:(-29, -14): local image dim 2/2 via torsion
+H1 E_+: S = [2, 3, 7, 13, 31, 37, 61, 151, 631]
+    l=   2: dim im(alpha) 0 + dim im(alphah) 1 = 1 (certified, 4 tries)
+    l=   3: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 38 tries)
+    l=   7: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 33 tries)
+    l=  13: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 28 tries)
+    l=  31: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l=  37: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 10 tries)
+    l=  61: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 7 tries)
+    l= 151: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 71 tries)
+    l= 631: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 28 tries)
+    dim Sel^alpha = 1, dim Sel^alphah = 0, rank E(Q) <= 0
+H1: irreducible 2-division cubic modulo 5 and nonsquare discriminant/(-3) by integer square root.

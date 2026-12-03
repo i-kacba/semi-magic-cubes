@@ -1,0 +1,33 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Exit status: 0
+
+SHA-256 of checked sources (local and remote match)
+42beee08677feafa008c35c4ed3077fcb8db3c86512538fb36c87d577c1a5b72  src/WholeSquareLineDifferenceHeight.lean
+e73d275ea676e0ff5d5b35d55072fbae8cc72ad3b0e0798ba1514a3afa31dc7f  src/PrimitiveRowCensus.lean
+9d629c59e705d05f473f5a6e7331bb10ec0d9fc143e660a58827cce880fbe8bf  src/WholeSquareTwistCouplingBounds.lean
+
+Kernel output
+Checking WholeSquareLineDifferenceHeight
+'OMA.SemiMagicCubes.WholeSquareLineDifference.row_height_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.shape_le_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.subcritical_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.row_height_le_pair_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.finite_of_bounded_primitive_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.centered_triangle_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.right_angle_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

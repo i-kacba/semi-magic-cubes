@@ -1,0 +1,50 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareProjectiveTransversalGrowth
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalGrowth.adjacent_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalGrowth.ratio_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalGrowth.actual_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalGrowth.minimum_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalGrowth.finite_left_with_opposite_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalGrowth.finite_bounded_identity_one_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareProjectiveTransversalSeparation
+'OMA.SemiMagicCubes.AxialSearch.rectangle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalSeparation.rectangle_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalSeparation.separation_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalSeparation.finite_bounded_identity_one_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareProjectiveTransversalCofactor
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalCofactor.corner_cofactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalCofactor.opposite_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalCofactor.opposite_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalCofactor.section_prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalBudget.exterior_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cbf636a6d609ce8ba7c3691c82092f54111895c0b3e8ac60e2668ca13b807e31  src/WholeSquareProjectiveTransversalGrowth.lean
+aa768d8fcd8313c308c69a1af845216145be4b00fdc1a78e55a3b0e97d6b08a1  src/WholeSquareProjectiveTransversalSeparation.lean
+36ad381a5c526c13d99c6b3d0295960a5e44a5c4d8b45476d95d749ef9299ca1  src/WholeSquareProjectiveTransversalCofactor.lean

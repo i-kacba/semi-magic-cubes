@@ -1,0 +1,33 @@
+{"beat": 1796230181, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+75db664ce27c7b9d59591cc0313d6d41d1fe3627348ef2bd5b3091532564b4ef  src/WholeSquareHeronRankThreeDegree.lean
+Checking WholeSquareHeronRankThreeDegree
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.conic_secant_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.conic_tangent_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.flex_regular_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.split_cubic_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.gauss_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.mixed_contact_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.higher_flex_charge' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.critical_permutation_budget' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.degree_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.mark_degree_cap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegree.plucker_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

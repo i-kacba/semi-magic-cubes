@@ -1,0 +1,27 @@
+== ResidualMultiplierClasses
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ResidualMultiplierClasses.lean c9d673473adb864af6f46d2f32802ed3cecfe22d2b040b6a840c58d1c267c337
+sha256 ResidualRowDenominator.lean dbf251e8447b788bcb80b5770ecbd2239c70272c6c1bb5b7e487023c83561297
+sha256 DifferencePrimeCharacters.lean 7c3bb0f1549013b2a3be79777992ea6fa21911aacf3d5b50e1af3c3fbca50f92
+sha256 FourthLabelRatio.lean 2d89c20afe31fab6813685f3e25f39a8f9918f10b18fcabe6e33078271655970
+sha256 ExclusiveDiagonalSignatureRow.lean 3ae3d2c5767cac315e3d31dffa2cbc1303c4fef5ce08026a5969513ee1e1719b
+sha256 ExclusiveDiagonalSignature.lean 9d6e7f2cb9e1c38045785ffc2bf84252e1a4a5879757038c63f12a713ddf48c1
+sha256 ExclusiveDiagonalSieveRow.lean e1cf8cdd9057147527a37c3ca3119426466052a1bf290da0c9d9fe1e1c6b21da
+sha256 ExclusiveDiagonalSieve.lean 84c486d2c750bb8298d8e2871f5760276491a2c722e3044af5baed0014748b97
+sha256 RowDifferenceLabelHeight.lean 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.actual_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.step_sig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.local_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.divs_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.gcd399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.row_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.multiplier_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ResidualMultiplierClasses.residual_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ResidualMultiplierClasses  exit 0  olean sha256 66107baf8ec037b04d7b5984378289ae91c5587f6f2866df857d04b39cc5a7ef
+-- no sorry, no native_decide: 0 occurrences in the source
+-- domain: every RowLabelDenominators.Row with H = 152551, K = 8727992 (a < b < c, 0 < w, gcd(a, w) = 1, cube equations); rowCheck_spec enumerates all residues a, w, b, c < l, so every chart at l = 7, 19 is covered, including l | w and roots agreeing mod l; certificate covers all 7 x 8 pairs of seven x divisors of 399, with both directions (pass <-> joint).

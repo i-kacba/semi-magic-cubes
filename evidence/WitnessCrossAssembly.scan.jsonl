@@ -1,0 +1,3 @@
+{"old_grids": 117, "new_grids": 48, "grid_overlap": 0, "rectangles": [432, 132, 0], "bands": [183, 60, 0]}
+{"rect_join": {"directed_joins": 120, "old_grid": 48, "repeated": 72}}
+{"cross": {"axis_pairs": 648, "distinct_values": 648, "5_cubes": 648}}

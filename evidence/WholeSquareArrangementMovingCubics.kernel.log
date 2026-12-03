@@ -1,0 +1,38 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d8201ca79bd2ab9cfd13d5df0a0ed8223423ccbb431c551c7ea427fa763588c9  src/WholeSquareArrangementMovingCubics.lean
+b38ffa9cc29dc951b69c515eeb42ec03ba6e4d8a0b73be0ef0d94b4d9d231b98  src/WholeSquareArrangementRationalCurves.lean
+Checking WholeSquareArrangementMovingCubics
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.pure_sum_quadratic_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.pure_first_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.different_gap_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.sum_pairs_triangle_free' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.difference_pairs_disjoint' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.mixed_mask_coverage' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.marked_rank_three_budget' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.unmarked_rank_three_budget' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.contactExample_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.contactExample_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.contactSections_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.contactBasis_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementMovingCubics.contactBasis_from_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

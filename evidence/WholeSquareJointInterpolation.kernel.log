@@ -1,0 +1,86 @@
+Successful module checks. Source SHA-256 (matches local):
+c825dd48fb74b1a45241d261b24fa9d8c3197f1a4fc1fda33683a1a8fd4d8035  src/WholeSquareJointInterpolation.lean
+17bcef29bae541d2f10f75f81221f8470fdb3acbc162fa59bdbcb936bf356d42  src/WholeSquareJointInterpolationWeighted.lean
+3bdd205760af4074d050c783d1cb1ffc34b927259063030c38b5e759358220b1  src/WholeSquareJointInterpolationIntegral.lean
+d4041a410b1b986011ebb2c656fc383b8d4874345a125c1fb5b63b740da86d00  src/WholeSquareJointInterpolationWide.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareJointInterpolation
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.first_column_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.last_column_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.first_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.second_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.curvature_bias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.area_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.far_center_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareJointInterpolationWeighted
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.first_column_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.far_center_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareJointInterpolationIntegral
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.centered_as_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.shift_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.far_center_positive_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.far_center_weighted_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.corner_strips_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.corner_strips_product_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.joint_weighted_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.six_gap_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.joint_six_gap_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.centered_common_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareJointInterpolationWide
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareJointInterpolation.wide_cutoff_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

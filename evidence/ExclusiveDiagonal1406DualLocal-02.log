@@ -1,0 +1,2 @@
+Checking ExclusiveDiagonal1406DualLocal
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualLocal.local2' depends on axioms: [propext, Classical.choice, Quot.sound]

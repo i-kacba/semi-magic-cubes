@@ -1,0 +1,39 @@
+f82e5920e7a88d518f0a5fe56ea13eaec42fa0d352efdfec4e41cef1ba16d1c9  src/WholeSquareDenominatorLineBudget.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareDenominatorLineBudget
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.inert_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.inert_fourth_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.inert_fourth_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.inert_far_line_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.height_of_bounded_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.full_far_inert_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.far_line_full_power_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.full_far_row_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.full_far_parts_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLineBudget.full_far_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f82e5920e7a88d518f0a5fe56ea13eaec42fa0d352efdfec4e41cef1ba16d1c9  src/WholeSquareDenominatorLineBudget.lean
+f16dd1720f12a9a34e2ab8680769d80e6e205ef8434cbc3a7d2eab52e1361b3b  build/WholeSquareDenominatorLineBudget.olean

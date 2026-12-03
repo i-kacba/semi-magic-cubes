@@ -1,0 +1,22 @@
+1b39345e70f30e66dd84bc55ad2e9142056bcf100e182d606dbc4ef80c809665  src/WholeSquarePencilCayleyHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquarePencilCayleyHeight
+'OMA.SemiMagicCubes.WholeSquarePencilCayleyHeight.clear_cayley' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePencilCayleyHeight.residual_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePencilCayleyHeight.common_double_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePencilCayleyHeight.centered_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePencilCayleyHeight.bad_reduction_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePencilCayleyHeight.bad_reduction_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePencilCayleyHeight.cutoff_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

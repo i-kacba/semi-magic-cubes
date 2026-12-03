@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6eb50692a330c524d2ccbc2b20aae4a9e15594f8f8c4de415c79613fc9885559  src/WholeSquareArrangementPencils.lean
+e50b02a501792b49fe35d1ebfccb9a13189cac5339cbf3ad495ae8260801cf2f  src/WholeSquareArrangementLinear.lean
+Checking WholeSquareArrangementPencils
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.matching_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.matching_restriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.matching_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.matching_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.matching_rational_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.matching_fixed_diagonal' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.matching_elliptic_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.move_two_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPencils.packet_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3ad8602e4135aeefe59701d3ea9ce6ec98b56ae45cf67bab233edcfc23f31137  build/WholeSquareArrangementPencils.olean

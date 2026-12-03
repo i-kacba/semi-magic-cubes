@@ -1,0 +1,18 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+2718fe026da9ab1a2767027c395d65bbd15bfe3f3f336dc68bc12ec494db672f  WholeSquareRarityScaleCount.lean
+b5aeb2d8e1e6a552562f158df0d6d9ef3ce8bd04a8b19dd490b6553057a37431  ../../src/WitnessTripleContact.lean
+77ea4ad22043009dd4493d92aeb5fee63d08a8ee77b35bb16bb5ee7c19e4528c  ../../build/WitnessTripleContact.olean
+'OMA.WholeSquareRarityScaleCount.unique_normalization' depends on axioms: [propext, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.completion_content' depends on axioms: [propext, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.balance_scaled_iff' depends on axioms: [propext]
+'OMA.WholeSquareRarityScaleCount.ratio_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.height_scale' depends on axioms: [propext]
+'OMA.WholeSquareRarityScaleCount.completion_height' depends on axioms: [propext, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.height_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.dyadic_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.lower_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.upper_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.euler_sorted_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.euler_quadratics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WholeSquareRarityScaleCount.euler_ratio_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]

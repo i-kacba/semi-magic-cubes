@@ -1,0 +1,24 @@
+Exit status 0
+Audited declarations: 6 (including rebuilt dependency)
+Parent lease True age seconds 3 at queue registration
+b6a2f554e3f6b28172f54c3700d238fe008b39ee40eb4036a0e45d58bf9b43bd  src/WholeSquareAffineMinorUnitGrid.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareAffineMinorExact
+'OMA.SemiMagicCubes.WholeSquareAffineMinorExact.three_root_spacings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorExact.grid_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorExact.cube_spacings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorExact.root_spacings_dvd_gap_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorExact.common_dvd_root_spacings' depends on axioms: [propext, Quot.sound]
+Checking WholeSquareAffineMinorUnitGrid
+'OMA.SemiMagicCubes.WholeSquareAffineMinorUnitGrid.grid_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

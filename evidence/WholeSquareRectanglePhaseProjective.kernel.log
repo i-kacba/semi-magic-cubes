@@ -1,0 +1,141 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+c756f7ff84f65c187ba1bb333db577e49cd38c4eb1e1a6bdb9337d1ed273875e  src/WholeSquareRectanglePhaseProjective.lean
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.center_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.digit_add' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.read_neg' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.read_sub' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.kernel_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.rank_alternatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.root_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.row_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.col_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.root_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.root_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.roots_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.cube_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.rect_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.point_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.read_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.ratio_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.product_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.num_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.collision_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.large_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.full_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.center_read' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.even_cubes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.rotate_minors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.minor_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.center_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.hesse_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.hesse_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.center_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.slice_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.image_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.cube_read_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.center_lift_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.vand_minor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.vand_trace' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.cancel_credit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.weighted_minors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.vand_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.global_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.odd_cubes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.parity_hesse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.odd_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.joint_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.triple_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.joint_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.trace_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.center_lift_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.quotient_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.large_grid_alternatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectanglePhaseProjective.vand_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked 52 declarations.

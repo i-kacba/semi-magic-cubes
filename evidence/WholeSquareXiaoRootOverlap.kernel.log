@@ -1,0 +1,50 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+451fdbf84707d02161b83dfd209fa14f57e2dff00b6193773a9108b31dd7ce85  src/WholeSquareXiaoRootOverlap.lean
+Checking WholeSquareXiaoRootOverlap
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.inert_cube_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.three_cube_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.split_cube_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.edge_phase' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.diagonal_phase' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.inert_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.three_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.rootCharge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.Data.opposite_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.Data.cube_minor_truncated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.Data.prime_excess_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.Data.inert_prime_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.Data.three_prime_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.Data.inert_part_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.Data.inert_and_three_part_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.grid_height_after_inert_extraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.grid_height_after_inert_and_three_extraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoRootOverlap.inert_height_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

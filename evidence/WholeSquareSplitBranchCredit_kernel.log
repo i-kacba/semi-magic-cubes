@@ -1,0 +1,59 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSplitBranchCredit
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.one_axis_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.axial_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.global_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+997b73b5a5eae278863c87eec7cec84a9f5a450321a58a99d8198669ef0aa214  src/WholeSquareSplitBranchCredit.lean
+5019b8a558c4e33ca4942d730fdeac7d93bc09a9afb79747bdd27fc49720e602  build/WholeSquareSplitBranchCredit.olean
+Checking WholeSquareSplitBranchCreditResidual
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.one_axis_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.residual_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.residual_dvd_branchUncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.branchUncovered_dvd_old' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.height_of_branch_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+0d70926526f509ddb702624e0965c90ca7f556f5525bc86f4c07a0fefa460717  src/WholeSquareSplitBranchCreditResidual.lean
+933f198618094af1999383f87f07a6959bcd296b32c06eb6355aee5fce08351c  build/WholeSquareSplitBranchCreditResidual.olean
+Checking WholeSquareSplitBranchCreditControl
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.Control.local_loss_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.Control.value_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.Control.gcd_one' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.Control.gap_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitBranchCredit.Control.one_axis_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6dc66195f02cf9884557c90b4681abb5bf6c6b76c99c80c8ecb339790f09c7b2  src/WholeSquareSplitBranchCreditControl.lean
+e41c1382dfb750fdf13cfdcbbbfcd81fa77cfda1c29149795901c9f18b05f8f3  build/WholeSquareSplitBranchCreditControl.olean
+d85e85ce0f1baa6d138a7ae889182611abdf95119f0fa9c25fb2249eb03d6ac6  src/WholeSquareSplitBranchCredit.md
+46a8680299201703ed6c57e45fdd2bb2cbc6ac108dd24d06abc042cd89c7b01f  src/ThreeGapDeterminant.lean
+861d0173d26ce98260ee25b0e48ea1fca81ec3d4cb100c58bea765a560471a6c  src/WholeSquareMixedVandermondeArithmetic.lean
+562be7f49e99f6e32ddde8f879931882bcdf49d6ab871ccc60ddc4cd52f8d8ce  src/WholeSquareMixedResidualHeight.lean
+6457e3bd7efb0f3c1af717c63468b03aa26f3d52d2b2f462a5bde9abbf3e8665  src/RowPrimePatternControl.lean

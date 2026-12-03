@@ -1,0 +1,51 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+c45ca60d73ffc07bf7c3c24540c7add01c07272b7b11a4751a19a89bd461976f  src/WholeSquarePairContentHeight.lean
+ab5abdda44552d50cd5a8984583e477d05997a5ce4151286ad02dc736d48c4b9  src/WholeSquarePairContentHeightIncidences.lean
+Checking WholeSquarePairContentHeight
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.pair_lt_cube_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.rootSteps_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.height_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.line_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.rootSteps_cube_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.height_sharp_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.line_height_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePairContentHeightIncidences
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.mem_pairPrimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.pair_column_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.incidence_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.pairContent_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.incidenceProduct_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.columnPrimes_subset_pairPrimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.lineProduct_dvd_incidenceProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.incidence_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairContentHeight.incidence_height_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,32 @@
+Formal Conjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+6d538e13207dcf5d4abe0ad8bc68be7f6b36ab95a76752d2084c093e2a239946  src/WholeSquareCenterWidthPolynomial.lean
+Checking WholeSquareCenterWidthProofAudit
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.root_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.relation_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.pair_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.no_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.no_cubic_common_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.no_cubic_in_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.pair_cancel_of_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.product_dvd_of_pair_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.width_value_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterWidthPolynomial.width_carries_packet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

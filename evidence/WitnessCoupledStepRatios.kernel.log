@@ -1,0 +1,47 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+1b1034ae55368037ac5c4be963c53637697da1957b78642b38fba06831fdbaa8  WitnessCoupledStepRatios.lean
+1cc85f38d87da7a64b537f3d485f8feb5a94159963164727b45e4c35854b51b1  WitnessCoupledStepRatios13.lean
+52ae7745d9d2603aa46e047963a8c18df86a92e3646643d6cb471a6a4ed19f09  WitnessCoupledStepRatios14.lean
+5e22eebfe748298d38e0552d929b3145698da94600b856d7df6021720f6712d8  WitnessCoupledStepRatios.py
+5545cb4120c9c7066301694dc9c0ea59ecbe175a37e0b03cbbb99e4dce079664  WitnessCoupledStepRatios.13.scan.jsonl
+6b46ffa886735ff550a2db85cd4faef809dfefba1aacad5947070b4389427f26  WitnessCoupledStepRatios.14.scan.jsonl
+c47c823d9a43fc35c4222107f83f598884f753a73fde8684d024e1de74a51571  RowSlopePositive.lean
+ecf83c06da3e8635b20da3cf9e0bc208a4304cdd61daa668361d03e3bbac7dac  RowSlopeSquare.lean
+754aed29f0e6f41782289317c52600d041befb2219ad53391d365b425abd756c  WitnessCornerSurfaceCertificate.lean
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+abcd37da8fefc33bd8464ac74b469ccfc2117a13456bc691f2416558e2cbe836  WitnessComplementaryGapKeys.13.scan.jsonl
+bbae5cb45aa307b696b460eafd74bfb5762e0ba5a22c74b399c1a6838a60ae05  WitnessComplementaryGapKeys.14.scan.jsonl
+b3a0efb9a5a156abab35f337e419e8bca7966a373e4954a432a83cb4b79ccbe3  complete.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+
+Lean kernel and #print axioms
+Checking WitnessCoupledStepRatios
+'OMA.WitnessCoupledStepRatios.keys_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.lift_of_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.cube_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.roster_from_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.maps_to_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.six_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.values_of_cube_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCoupledStepRatios13
+'OMA.WitnessCoupledStepRatios.Seed13.row_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed13.col_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed13.row_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed13.col_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed13.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed13.control_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed13.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCoupledStepRatios14
+'OMA.WitnessCoupledStepRatios.Seed14.row_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed14.col_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed14.row_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed14.col_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed14.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed14.control_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCoupledStepRatios.Seed14.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

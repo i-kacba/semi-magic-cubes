@@ -1,0 +1,27 @@
+2556e078ffb740975cf14da2b23c11da3870a5666c3840d73a3e5f76eee050ad  src/WholeSquareHeronRankHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeronRankHeight
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.raw_coordinate_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.normalized_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.twist_from_one_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.height_twist_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.rank_one_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.rank_one_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.negative_two_torsion_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankHeight.negative_three_torsion_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

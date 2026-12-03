@@ -1,0 +1,72 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+13981081b24b70c3a009e51454ff65d2f7580c36c658950c3dd3dcadaff8d2ba  src/WholeSquareBiaxialDescent.lean
+810d4741dd48a65bd4d0524a7bd831063e730fc92957012b5dc58506bf57bb4b  src/WholeSquareBiaxialDescentCubic.lean
+1dc0f21e98103818bc808706b659b5c5935286b07ad57166321464248f2d5e17  src/WholeSquareBiaxialDescentMap.lean
+Checking WholeSquareBiaxialDescent
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.prod_axisGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.strip_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.content_square_dvd_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.normalized_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.jointDen_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.recovered_scale_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.twist_denominator_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.marked_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.height_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.finite_of_uniform_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareBiaxialDescentCubic
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.perpendicular_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.exterior_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.exterior_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.perpendicular_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.opposite_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.cubefree_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.six_cubefree_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.cubefree_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareBiaxialDescentMap
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.tangent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.identity_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.reflected_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.doubled_positive_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.doubled_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.rectangle_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.no_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.no_doubled_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialDescent.no_scaled_doubles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+All three modules passed.

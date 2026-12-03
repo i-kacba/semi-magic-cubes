@@ -1,0 +1,58 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+23f38f2999c9841881ff73f00995fc31777b7c575216a736eb4153583f318603  src/WholeSquareRectangleDefectShape.lean
+bcf510efbe9541a32f59aaeabb5fd82faf52a4bf6bba806c5be00805182bf02c  src/WholeSquareRectangleDefectBound.lean
+3277f9c2c1edd0edec2894c022c0319f340acb20d2b9915e4acc5fe5bb959a77  src/WholeSquareRectangleDefectHeight.lean
+259e7c43d33b2d7533fb5975e30b643522cf1b5d99366eb656431f0917f23dc2  src/WholeSquareSixShiftGlobal.lean
+c9ff78d05f80ce98f367ef9e1584df1f5b8a550324e99258d82517a4f20f5fb8  src/WholeSquarePlaneDefectHeight.lean
+Checking WholeSquarePlaneDefectHeight
+'OMA.SemiMagicCubes.WholeSquarePlaneDefectHeight.plane_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneDefectHeight.no_plane_of_large_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectShape.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectShape.Shape.cross_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectBound.equal_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectBound.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectBound.coefficients_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectBound.square_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectBound.at_most_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectHeight.span_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectHeight.grid_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectHeight.reduced_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectHeight.relative_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectHeight.repeat_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectHeight.injective_of_large_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectHeight.height_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixShiftGlobal.repeated_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneDefectHeight.plane_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneDefectHeight.no_plane_of_large_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

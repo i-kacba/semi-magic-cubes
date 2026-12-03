@@ -1,0 +1,33 @@
+9cf4fc6cce459d4e808eece1f101cbe7537d8f12e77c3f1babd45099598257c9  src/WholeSquareChowSpecialization.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareChowSpecialization
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.evaluation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.evaluation_scaled_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.log_specialize_integral_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.linearForm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.integral_log_norm_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.factored_row_specialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.factored_double_specialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.trace_row_euclidean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.beta_tail_harmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareChowSpecialization.corrected_height_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

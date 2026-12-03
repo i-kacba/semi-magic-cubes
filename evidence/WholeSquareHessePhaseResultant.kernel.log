@@ -1,0 +1,61 @@
+9024c9fcd15b05c47dd5072f62597f370b48fcf5f43319b14d573489a84e4109  src/WholeSquareHessePhaseResultant.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareHessePhaseResultant
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.hesse_elimination' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.face_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.norm_det_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.primitive_norm_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.grid_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.grid_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.grid_resultant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.carrier_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.det_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.norm_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.grid_norm_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.phase_coefficient' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.face_product_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.grid_axis_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.residual_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.residual_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.residual_transversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.overlap_coprime_of_other_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHessePhaseResultant.combined_norm_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9024c9fcd15b05c47dd5072f62597f370b48fcf5f43319b14d573489a84e4109  src/WholeSquareHessePhaseResultant.lean
+e94e7bc6a0dc10d898514df19cac7d34c74ce7a656204f03ce01a5a223bc4cd9  build/WholeSquareHessePhaseResultant.olean

@@ -1,0 +1,51 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3e8cf12825aa5836a0c6bca03d1e3edabb5bfed95f448e723078edccaa2eb2d4  src/WholeSquareTieWeierstrassCM.lean
+6aee0640959743ba0322c71cf4601e6733da04a5f834b484da2d2cfafd7b8bd6  src/WholeSquareTieWeierstrassEvaluation.lean
+Checking WholeSquareTieWeierstrassCM
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.rationalInclusion_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.rationalInclusion_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.conjugation_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.rational_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.rotation_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.rotation_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.conjugate_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.inclusion_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.base_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.rotation_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.conjugation_rotated_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.marked_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.marked_independence_mod_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassCM.no_three_surfaces_of_complex_surjectivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

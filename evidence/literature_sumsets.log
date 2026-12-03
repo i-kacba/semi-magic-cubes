@@ -1,0 +1,28 @@
+$ c++ -std=c++17 -O3 -Wall -Wextra -o /tmp/literature_sumsets literature_sumsets.cpp
+$ /tmp/literature_sumsets --control
+controls passed
+$ /tmp/literature_sumsets 4000
+pairs=31996000 gaps_with_3_starts=72062 eligible_rows=9905323 gap_pairs_with_2_rows=143476 max_rows_per_gap_pair=2 reflected_row_pairs=90044
+no signed grid with nonzero roots |n| <= 4000
+$ /tmp/literature_sumsets 12000
+pairs=287988000 gaps_with_3_starts=325192 eligible_rows=69114939 gap_pairs_with_2_rows=605397 max_rows_per_gap_pair=2 reflected_row_pairs=392749
+no signed grid with nonzero roots |n| <= 12000
+$ sort -u seeds-20000.txt seeds-partial-20000.txt | /tmp/literature_sumsets --pairs
+pairs=6831 max_signed_global_rows=2 pairs_with_a_negative_row=0 random_model_expected_third_rows=0.00215075
+$ /tmp/literature_sumsets --seeds 1000
+pairs=1999000 shared_gap_records=1046904 two_row_seeds=56232 reflected_seeds=47904 max_global_rows=2 random_model_expected_third_rows=1.13949
+every two-row seed has exactly two rows for nonzero roots |n| <= 1000
+$ /tmp/literature_sumsets --seeds 4000
+pairs=31996000 shared_gap_records=16332660 two_row_seeds=390092 reflected_seeds=336660 max_global_rows=2 random_model_expected_third_rows=1.18858
+every two-row seed has exactly two rows for nonzero roots |n| <= 4000
+$ /tmp/literature_sumsets --seeds 8000
+pairs=127992000 shared_gap_records=64857224 two_row_seeds=993784 reflected_seeds=865224 max_global_rows=2 random_model_expected_third_rows=1.20032
+every two-row seed has exactly two rows for nonzero roots |n| <= 8000
+$ /tmp/literature_sumsets --seeds 12000
+pairs=287988000 shared_gap_records=145480164 two_row_seeds=1704812 reflected_seeds=1492164 max_global_rows=2 random_model_expected_third_rows=1.20494
+every two-row seed has exactly two rows for nonzero roots |n| <= 12000
+$ python3 -B literature_sumsets.py 150
+R=150 two_row_seeds=3184 reflected_seeds=2712 max_global_rows=2
+$ /tmp/literature_sumsets --seeds 150
+pairs=44850 shared_gap_records=25062 two_row_seeds=3184 reflected_seeds=2712 max_global_rows=2 random_model_expected_third_rows=0.95206
+every two-row seed has exactly two rows for nonzero roots |n| <= 150

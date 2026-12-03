@@ -1,0 +1,46 @@
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Source SHA-256: ea2d84db161ad76d41a411da3ecee7f6e9afd89d7da1b8fc7f1485e4b9e28e0b
+Exit status: 0
+
+Checking WholeSquareNonunitPair
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+structure OMA.SemiMagicCubes.WholeSquareNonunitPair.ColumnPair (p : ℕ) (g : Grid ℤ) (r c : Equiv.Perm (Fin 3)) : Prop
+number of parameters: 4
+fields:
+  OMA.SemiMagicCubes.WholeSquareNonunitPair.ColumnPair.first : ↑p ∣ g (r 0) (c 2)
+  OMA.SemiMagicCubes.WholeSquareNonunitPair.ColumnPair.second : ↑p ∣ g (r 1) (c 2)
+  OMA.SemiMagicCubes.WholeSquareNonunitPair.ColumnPair.outside : ¬↑p ∣ g (r 2) (c 2)
+  OMA.SemiMagicCubes.WholeSquareNonunitPair.ColumnPair.unitBox : ∀ (i j : Fin 2), ¬↑p ∣ g (r i.castSucc) (c j.castSucc)
+  OMA.SemiMagicCubes.WholeSquareNonunitPair.ColumnPair.unitTail : ¬↑p ∣ g (r 2) (c 0) ∨ ¬↑p ∣ g (r 2) (c 1)
+constructor:
+  OMA.SemiMagicCubes.WholeSquareNonunitPair.ColumnPair.mk {p : ℕ} {g : Grid ℤ} {r c : Equiv.Perm (Fin 3)}
+    (first : ↑p ∣ g (r 0) (c 2)) (second : ↑p ∣ g (r 1) (c 2)) (outside : ¬↑p ∣ g (r 2) (c 2))
+    (unitBox : ∀ (i j : Fin 2), ¬↑p ∣ g (r i.castSucc) (c j.castSucc))
+    (unitTail : ¬↑p ∣ g (r 2) (c 0) ∨ ¬↑p ∣ g (r 2) (c 1)) : ColumnPair p g r c
+@residual_valuation_bound : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)] {g : Grid ℤ},
+  p % 3 = 2 →
+    SortedRootGrid g →
+      ∀ {r c : Equiv.Perm (Fin 3)},
+        ColumnPair p g r c →
+          padicValInt p (WholeSquareMixedVandermonde.residual g) ≤
+            2 * min (padicValInt p (g (r 0) (c 2))) (padicValInt p (g (r 1) (c 2)))
+@residual_valuation_bound_transpose : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)] {g : Grid ℤ},
+  p % 3 = 2 →
+    SortedRootGrid g →
+      ∀ {r c : Equiv.Perm (Fin 3)},
+        ColumnPair p (SixGaps.transpose g) r c →
+          padicValInt p (WholeSquareMixedVandermonde.residual g) ≤
+            2 * min (padicValInt p (g (c 2) (r 0))) (padicValInt p (g (c 2) (r 1)))
+'OMA.SemiMagicCubes.WholeSquareNonunitPair.gap_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitPair.pair_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitPair.residual_valuation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitPair.residual_valuation_bound_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

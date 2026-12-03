@@ -1,0 +1,66 @@
+H1 E_+: y^2 = x^3 + (3x + -257908/1147)^2: S = [2, 3, 7, 13, 31, 37, 61, 151, 631]
+    l=   2: dim im(alpha) 0 + dim im(alphah) 1 = 1 (certified, 4 tries)
+    l=   3: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 38 tries)
+    l=   7: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 33 tries)
+    l=  13: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 28 tries)
+    l=  31: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l=  37: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 10 tries)
+    l=  61: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 7 tries)
+    l= 151: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 71 tries)
+    l= 631: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 28 tries)
+    dim Sel^alpha = 1, dim Sel^alphah = 0, rank E(Q) <= 0
+H1 E_-: y^2 = x^3 + (3x + 262496/1147)^2: S = [2, 3, 7, 13, 31, 37, 61, 151, 631]
+    l=   2: dim im(alpha) 1 + dim im(alphah) 0 = 1 (certified, 15 tries)
+    l=   3: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 116 tries)
+    l=   7: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 10 tries)
+    l=  13: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 31 tries)
+    l=  31: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l=  37: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l=  61: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 12 tries)
+    l= 151: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 36 tries)
+    l= 631: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 9 tries)
+    dim Sel^alpha = 1, dim Sel^alphah = 2, rank E(Q) <= 2
+H2 E_+: y^2 = x^3 + (3x + 64477/16406)^2: S = [2, 3, 7, 13, 31, 37, 61, 151, 631]
+    l=   2: dim im(alpha) 0 + dim im(alphah) 1 = 1 (certified, 36 tries)
+    l=   3: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 6 tries)
+    l=   7: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 35 tries)
+    l=  13: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 4 tries)
+    l=  31: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 22 tries)
+    l=  37: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 4 tries)
+    l=  61: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 1 tries)
+    l= 151: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 25 tries)
+    l= 631: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    dim Sel^alpha = 1, dim Sel^alphah = 0, rank E(Q) <= 0
+H2 E_-: y^2 = x^3 + (3x + 1147/16406)^2: S = [2, 3, 7, 13, 31, 37, 61, 151, 631]
+    l=   2: dim im(alpha) 0 + dim im(alphah) 1 = 1 (certified, 36 tries)
+    l=   3: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 152 tries)
+    l=   7: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 12 tries)
+    l=  13: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 18 tries)
+    l=  31: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 1 tries)
+    l=  37: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 25 tries)
+    l=  61: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 76 tries)
+    l= 151: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 8 tries)
+    l= 631: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    dim Sel^alpha = 1, dim Sel^alphah = 3, rank E(Q) <= 3
+H3 E_+: y^2 = x^3 + (3x + 262496/64477)^2: S = [2, 3, 7, 13, 31, 37, 61, 151, 631]
+    l=   2: dim im(alpha) 1 + dim im(alphah) 0 = 1 (certified, 15 tries)
+    l=   3: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l=   7: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 14 tries)
+    l=  13: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 77 tries)
+    l=  31: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 4 tries)
+    l=  37: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 8 tries)
+    l=  61: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l= 151: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l= 631: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 5 tries)
+    dim Sel^alpha = 2, dim Sel^alphah = 1, rank E(Q) <= 2
+H3 E_-: y^2 = x^3 + (3x + -4588/64477)^2: S = [2, 3, 7, 13, 31, 37, 61, 151, 631]
+    l=   2: dim im(alpha) 0 + dim im(alphah) 1 = 1 (certified, 4 tries)
+    l=   3: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 38 tries)
+    l=   7: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l=  13: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 8 tries)
+    l=  31: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 9 tries)
+    l=  37: dim im(alpha) 2 + dim im(alphah) 0 = 2 (certified, 51 tries)
+    l=  61: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 6 tries)
+    l= 151: dim im(alpha) 1 + dim im(alphah) 1 = 2 (certified, 2 tries)
+    l= 631: dim im(alpha) 0 + dim im(alphah) 2 = 2 (certified, 12 tries)
+    dim Sel^alpha = 1, dim Sel^alphah = 1, rank E(Q) <= 1

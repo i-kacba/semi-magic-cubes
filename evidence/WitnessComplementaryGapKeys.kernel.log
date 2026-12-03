@@ -1,0 +1,53 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+2d43e4f0477b68cb325e45bfae3ded5e00c16c770b158a9c9d336008d43fa6e7  WitnessComplementaryGapKeys.lean
+ae6fa2ed23e6b3a1d8cf8970c7e2c35c81912ec227a2d182fd3396312597ff8a  WitnessComplementaryGapKeys13.lean
+ef3649ae44acc43db975112de3190eed36f90d19466d23888a373711fbc54a9e  WitnessComplementaryGapKeys14.lean
+d251a3d59a6c97184c7cbfea1f22b06cccc8cf3d648b6a03cbcee4be3200f983  WitnessComplementaryGapKeys.py
+abcd37da8fefc33bd8464ac74b469ccfc2117a13456bc691f2416558e2cbe836  WitnessComplementaryGapKeys.13.scan.jsonl
+bbae5cb45aa307b696b460eafd74bfb5762e0ba5a22c74b399c1a6838a60ae05  WitnessComplementaryGapKeys.14.scan.jsonl
+b5d1d9b8f5300daefe5d4aa18bb33257f3bd5fe05a0be60ee43b7f704f743608  WitnessTwoShiftBand.lean
+046eede8f9a2b58670d52cbcf4f3f967dc9a17c46506855371bed052d2e1ec12  WitnessTransposedSecants.lean
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+8074b7b1676413d6a0a29be32536f45f95273a8d9405b283ec667a2f5842084e  WitnessFixedSumFactor.lean
+b3a0efb9a5a156abab35f337e419e8bca7966a373e4954a432a83cb4b79ccbe3  complete.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+2f34e17e4ff4957a1ab66b9006d343a5d0143ec027a525f814a6731ffa0805d9  seeds-20000.txt
+
+Lean kernel and #print axioms
+Checking WitnessComplementaryGapKeys
+'OMA.WitnessComplementaryGapKeys.points_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.six_sums_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.keys_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.pairs_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.prime_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.joined_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.case_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.no_completion_on_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessComplementaryGapKeys13
+'OMA.WitnessComplementaryGapKeys.Seed13.source_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.check7' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.check921' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.check1748987' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.checked' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.control_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.control_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed13.empty_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessComplementaryGapKeys14
+'OMA.WitnessComplementaryGapKeys.Seed14.source_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed14.scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed14.check6' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed14.check1677' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed14.check1918583' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed14.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed14.checked' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessComplementaryGapKeys.Seed14.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]

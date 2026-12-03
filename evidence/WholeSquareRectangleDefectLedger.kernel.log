@@ -1,0 +1,75 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+d72a21d5e51fad2a60a04f18a0e2ae60563de1c75d9c5846a425b176a353b29c  src/WholeSquareRectangleDefectLedger.lean
+e541e2a2c3d52ae25ac296e6b6604096e10a02ef046185f05f0e7bb490685573  src/WholeSquareRectangleDefectOverlap.lean
+d7c7a0d927dcec8f55b43b762d0a04ccc3c370fc0805a28e380b7b5f269971a8  src/WholeSquareMixedCubicBand.lean
+23f38f2999c9841881ff73f00995fc31777b7c575216a736eb4153583f318603  src/WholeSquareRectangleDefectShape.lean
+Checking WholeSquareRectangleDefectOverlap
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.linear_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.row_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.row_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.row_large_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.column_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.column_large_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRectangleDefectLedgerAudit
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.defect_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.proportion_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.shape_proportion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.height_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.split_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.all_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.individual_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.crossed_content_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.retained_root_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.root_credits_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.linear_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.row_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.row_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.row_large_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.column_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectLedger.column_large_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

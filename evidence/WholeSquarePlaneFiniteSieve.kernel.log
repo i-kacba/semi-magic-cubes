@@ -1,0 +1,19 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e34205b858e7ea46121081837608772707d7cd424258e1c2afc46f7fdc60c72f  src/WholeSquarePlaneFiniteSieve.lean
+867e1ab9929c8008bfb589e72991ef517a5196b52793f489034fdc8e31c55aaf  src/WholeSquarePlaneSieveBridge.lean
+83e91f88a9dcfb1eb49d34d016146725b00eb0936ecf7adc843665f7fc8d7e0b  src/WholeSquareTieIndexCertificate.lean
+776a2647f96a74348a9511512a8b0e994df363f3646513dfe038256a4c29ccd1  src/WholeSquareTieEllipticPairEffectiveReview.lean
+912521994734be91dfcd88595822879412a1b3790fd9387bea8fb4132c37aa20  build/WholeSquarePlaneFiniteSieve.olean
+Checking WholeSquarePlaneFiniteSieve
+'OMA.SemiMagicCubes.WholeSquarePlaneFiniteSieve.no_plane_of_height_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFiniteSieve.large_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFiniteSieve.plane_requires_large_arm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneFiniteSieve.no_plane_of_arm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

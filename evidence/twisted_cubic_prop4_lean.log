@@ -1,0 +1,47 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release), checked oleans and kernel axiom reports
+sequential, from .oma/formal-conjectures: LEAN_PATH=/tmp/twisted-prop4-olean.IivlMz nice -n 19 lake env lean -j 1 -M 10240 -s 65536 -R ../semi-magic-cubes -o /tmp/twisted-prop4-olean.IivlMz/M.olean ../semi-magic-cubes/M.lean, 2026-12-01T06:13Z
+950816403ef62da5fb0ab351eec7b0fd6bbe4d01c4c59d8303e2c24c3dce83c2  TwistedCubicIntervals.lean
+2a4c25c1d7f559664bcf40ab107b1f194d86c93ccf2cb542c6d1ab77534c9ea2  TwistedCubicProp4.lean
+5b6a3fd0ae91621ecf9bf26d34d7cf0e4f5917a697e40829f13e940939148842  TwistedCubicProp4Roots.lean
+7573d934e403c012d74f4a6822e90e36d7ce0a813d35dc5e5660ff01f0098975  TwistedCubicProp4Solutions.lean
+148c0a587c3c0bc0bff3bc2ef7d290aed496e628b25994e014701fd1689207c5  TwistedCubicProp4Grid.lean
+== TwistedCubicIntervals  exit 0  9s  olean sha256 b087d8fe9035c3fd39f3052e21003b954dbec7225bcbbf66e8b8a13a9a33a688
+'OMA.SemiMagicCubes.TwistedCubicIntervals.RI.mem_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicIntervals.CI.mem_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicIntervals.Kel.mem_ival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicIntervals.root_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicIntervals.roots_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwistedCubicProp4  exit 0  37s  olean sha256 42b9f325c104f6419872b707f78e6a65ea03818425523df2f4b08e5d91876c39
+'OMA.SemiMagicCubes.TwistedCubicProp4.disksA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.disksB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.splitA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.splitB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.posA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.posB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.k1_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwistedCubicProp4Roots  exit 0  15s  olean sha256 e17fc9f25fceed77b8f9011cde5d86224b5edaf21ead5cfcae422db7f9f393c5
+'OMA.SemiMagicCubes.TwistedCubicProp4.xv_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.rv_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.isolate_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.isolateA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.isolateB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.boxes_of_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwistedCubicProp4Solutions  exit 0  25s  olean sha256 d42480495db0f558eeb996f44de4e1b8987c9bc72f1e070c88555e5675e94d92
+'OMA.SemiMagicCubes.TwistedCubicProp4.comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.rows_ident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.prop4A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.prop4B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.deltaF_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.prop4A_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.prop4B_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwistedCubicProp4Grid  exit 0  13s  olean sha256 db9115b3eb04ffebbd08f70a2d8cc0f2b2dda8252379d4d6e6351b53aaea7530
+'OMA.SemiMagicCubes.TwistedCubicProp4.rows_from_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.prop4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicProp4.third_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+olean dir: /tmp/twisted-prop4-olean.IivlMz

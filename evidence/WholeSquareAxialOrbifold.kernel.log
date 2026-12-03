@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+bac4bcb940ae94aa5b07cd410e9a7d30e5dbbb70ad52fc403fffb90f744969a2  src/WholeSquareAxialOrbifold.lean
+0beb05b2b1a318d951a8c9f95241fe322fbcd308f6419481d4f0c9a9ece92338  src/WholeSquareAxialOrbifoldLocal.lean
+Checking WholeSquareAxialOrbifold
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.tag_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.ratio_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.orders_one_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.tag_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.product_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.ratio_order_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.branch_tag_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.same_tag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.common_twist_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.twist_hyperelliptic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.cube_axis_not_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.reduced_fifth_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.some_bad_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.common_content_root_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareAxialOrbifoldLocal
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.local_values_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.local_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.local_cell_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.local_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialOrbifold.local_tag_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Final local build exit status: 0 (reused the checked base module at the SHA-256 above).

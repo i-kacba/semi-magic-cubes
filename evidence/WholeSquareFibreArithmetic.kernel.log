@@ -1,0 +1,25 @@
+$ lean --version
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+$ git -C ../fc rev-parse HEAD
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git -C ../fc/.lake/packages/mathlib rev-parse HEAD
+0df444a360eaa60ab8c11dca51a86af692955474
+$ shasum -a 256 src/WholeSquareFibreArithmetic.lean
+0b0857a6376b58801afb71e9fb60da2789b0b1db2a862be6f2f8c79c9c695c1d  src/WholeSquareFibreArithmetic.lean
+Checking WholeSquareFibreArithmetic
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.fibre_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.complement_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.clear_cube' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.residue_dvd_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.coprime_column_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.gcd_linear_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFibreArithmetic.seed_cancellation' depends on axioms: [propext]

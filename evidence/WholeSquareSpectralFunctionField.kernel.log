@@ -1,0 +1,23 @@
+f91716ebc87920650674aaaed1efd065d9efa7ffd5c016c51707ee3441fd10e3  src/WholeSquareSpectralFunctionField.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareSpectralFunctionField
+'OMA.SemiMagicCubes.WholeSquareSpectralFunctionField.hyperelliptic_form' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFunctionField.centered_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFunctionField.fixed_curve_degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFunctionField.fixed_scores_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFunctionField.opposite_contact_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFunctionField.moving_height_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralFunctionField.rational_moving_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

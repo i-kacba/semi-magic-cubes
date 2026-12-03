@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+905bfc18170a820a761a0d9389708619ade6a468e80edb46bb8724708e6b7970  src/WholeSquareBiaxialStabilizers.lean
+Checking WholeSquareBiaxialStabilizers
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.same_shape_direction' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.row_column_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.two_missing_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.opposed_characters_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.phase_degree_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.two_row_differences_and_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.dense_pole_phase_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.transposed_profile_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.profile_shape_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.mixed_form_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.shape_polynomial_degree_budget' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialStabilizers.common_phase_mixed_wedges' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,25 @@
+  ***   Warning: new maximum stack size = 128000000 (122.070 Mbytes).
+lines=1087; unique Gram entries=6522; matrices including symmetry=9783
+max residual, direct series vs PARI: 3.929880033612450173 E-66
+max residual, Theorem B plus arch/corrections vs PARI: 3.929880033819718218 E-66
+R2/log(2) = [0, 1/3, 2/3]; R3/log(3) = [-1, 0, -2/3, -1/2]
+coverage maxima in depth units: Map(["2 common", 4/3; "2 excess", 4; "3 common", 3/2; "3 excess", 3; "p|d common", 1/2; "p|d excess", 3/2])
+all three poles: 2974; example [[2, 1, 7], 569, [1/6, 1/6, 1/6], 1]
+one pole with gamma > 2x: 405; example [[2, 1, 7], 7, [0, 0, 1/3], 2]
+one-pole type 1 p does not divide d: 31; example [[344, 1, 16807], 7, [0, 0, 1], 6]
+one-pole type 1 p|d: 209; example [[7, 17, 143], 7, [1/3, 0, 0], 2]
+one-pole type omega p does not divide d: 38; example [[-19, 1, 343], 7, [0, 0, 1], 6]
+one-pole type omega p|d: 193; example [[2, 1, 7], 7, [0, 0, 1/3], 2]
+sample edge: 12; example [1, 1, 1]
+sample one-pole: 105; example [-9, 1, 25]
+sample random: 511; example [16, 63, -36]
+sample small-prime: 186; example [3, 1, 2]
+sample small-prime-cancellation: 106; example [-15, 1, 4]
+sample unequal-three-pole: 164; example [-49, 1, 25]
+sample unequal-three-pole-V12: 3; example [67754, 4, 25]
+unequal three-pole type 1 p does not divide d: 2; example [[67754, 4, 25], 5, [1, 1, 2], 12]
+unequal three-pole type 1 p|d: 49; example [[-124, 1, 25], 5, [1/6, 1/6, 7/6], 7]
+unequal three-pole type omega p does not divide d: 1; example [[171788, 16, 8281], 7, [1, 1, 2], 12]
+unequal three-pole type omega p|d: 62; example [[1010, 1, 49], 7, [1/6, 1/6, 7/6], 7]
+order-two and order-three standalone tests passed
+PASS

@@ -1,0 +1,17 @@
+c7f24cccd612e390885b484957a49c1551ac6821802b228508854a386d2390f5  src/WholeSquareThreeMixedModels.lean
+a4da77b55890ff54ac09f7d10ba6b3da40594195c6444c2a34fe0b6bcaf22580  src/WholeSquareThreeMixed.lean
+115466a47a146adf98f299b2ddbcbe1ced2f910116809024f67f09bce4aae89b  build/WholeSquareThreeMixed.olean
+8969797f901f43b4cc052a86e72d2352c8e4b86030a6486fde906c5315df50da  src/ThreeUnitDeterminant.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareThreeMixedModels
+'OMA.SemiMagicCubes.WholeSquareThreeMixed.full_collision_five_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeMixed.full_collision_smaller_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+fb4f56cfee5e2b4c5a2de67725af297b3f0a3fed991aaf327c8e02e70814f4d4  build/WholeSquareThreeMixedModels.olean

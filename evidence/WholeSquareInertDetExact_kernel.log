@@ -1,0 +1,25 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareInertDetExact
+'OMA.SemiMagicCubes.WholeSquareInertDetExact.confluent_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDetExact.common_residue_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDetExact.inert_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDetExact.inert_not_dvd_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDetExact.common_residue_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDetExact.confluent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertDetExact.power_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+c9c841a67cd40ab65a660abdf811628f6fbe65baeacfd217970ac18a228c1ecc  src/WholeSquareInertDetExact.lean
+4abf6f25583a3be6d10f7829685f013e14d6b1eb722cd327c1e50dd1bf4a2c7c  build/WholeSquareInertDetExact.olean
+682cec7d8429bcc0254ec328610d78f0bbedd2683b0ef14a3c174f69d23556bb  src/WholeSquareInertDetExact.md
+7b679a99751530b61c76a10bae82441f2203007183e36f850f82c3f6d503e246  src/CompatibleGapDeterminant.lean
+8aa8652635585cda3aad0378a97259ae52302e051455974ce31db9b18a78c230  src/PrimitiveGapContent.lean
+b0d55cceda3a530ea49a53707ca40248081f21c87ee23eadccb362780879d531  src/ResidualGapProduct.lean

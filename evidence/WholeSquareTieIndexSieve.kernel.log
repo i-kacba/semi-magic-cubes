@@ -1,0 +1,42 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+72ac1678b2b98852116b17c504dc054fb288b78bc1a1d201cc6a198979191189  src/WholeSquareTieIndexSieve.lean
+49c8ef2ec107375a25e68d88c2a58fa196018db91b2526d39875bc4b134f6217  src/WholeSquareTieEllipticPairEffective.lean
+c038deae98f6a614019c9a2f763afff12fbdc1995b5dcdf60ce09a3502b3211a  src/WholeSquareSixShiftReduction.lean
+3de21bcbd4e6c3d6bc0909fe963f126854f705eadd82795ece6e426af3471725  src/WholeSquareTieReadingProfile.lean
+Checking WholeSquareTieIndexSieve
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.localReading_eq_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.local_affine' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.linear_retrieval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.sum_local_swap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.localEquation_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.localEquation_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.localReading_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.localReading_of_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.classThree_localReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.reading_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.localReading_of_mulN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.fourth_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.profile_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieIndexSieve.no_rational_of_empty_two_prime_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

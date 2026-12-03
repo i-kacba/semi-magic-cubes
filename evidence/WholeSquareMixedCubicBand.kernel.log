@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9e812775702123f1801cf653a0651b5407f29c40ae12865bcb84c5364bbfd906  src/WholeSquareMixedCubicBandRatios.lean
+d7c7a0d927dcec8f55b43b762d0a04ccc3c370fc0805a28e380b7b5f269971a8  src/WholeSquareMixedCubicBand.lean
+Checking WholeSquareMixedCubicBandRatios
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.sextic_branch_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.isolated_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.finite_isolated_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.finite_ratio_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.finite_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMixedCubicBand
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.mixed_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.mixed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.ratio_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.ratio_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.ratio_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.rectangle_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.finite_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.finite_iff_band_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBand.absolute_gap_iff_band_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

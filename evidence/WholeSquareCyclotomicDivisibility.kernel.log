@@ -1,0 +1,37 @@
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ba46210c7e5b7dff73f82a8c2381e1b96ce6dbace7445142c76816e4737c9984  src/WholeSquareCyclotomicDivisibility.lean
+Checking WholeSquareCyclotomicDivisibility
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.gaussian_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.gaussian_no_common_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.three_digit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.mark_three_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.dual_isogeny_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.doubling_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.doubling_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.recover_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.doubling_derivative_numerator' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.level_derivative_numerator' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.half_kummer_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.finite_halving_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicDivisibility.finite_halving_grids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

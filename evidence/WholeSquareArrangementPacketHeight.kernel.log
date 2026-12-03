@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2335724ba23ed20ae33ec7de5e35c5f9f4c5356b4500006c19f734cabae6efad  src/WholeSquareArrangementPacketHeight.lean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean
+361034d5d12a4e2117fe5b376cd7f092f1a314a8aff6190f18d928f06fc48353  src/PrimitiveRootGrid.lean
+Checking WholeSquareArrangementPacketHeight
+'_private.WholeSquareArrangementPacketHeight.0.OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.cycle_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.recover_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.primitive_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.pivot_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.primitive_ratio_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.cube_grid_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.affine_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareArrangementPacketHeight.affine_ratio_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ec07d2349a19d6049b23c337bb6ab4f41dfa346d785772fa37c293e6cdd6b7f8  build/WholeSquareArrangementPacketHeight.olean

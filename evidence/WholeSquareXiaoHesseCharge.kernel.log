@@ -1,0 +1,15 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+c332037bbbe16bd4137188329d8fe5bbcba725143d9b94771f7ad5f3be3b8e83  src/WholeSquareXiaoHesseCharge.lean
+Checking WholeSquareXiaoHesseCharge
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.hesse_excess_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.height_with_hesse_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.excess_prime_location' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.excess_incident_gap_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.excess_dvd_reduced_axis_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.excess_dvd_axis_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.excess_square_dvd_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.excess_single_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoHesseCharge.excess_single_position_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

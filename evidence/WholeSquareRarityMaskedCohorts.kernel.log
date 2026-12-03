@@ -1,0 +1,51 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256 cfada1203a3079943b3f3e03b4bf98ca14c9b68c622892dfaa190b4e310b5ff0
+
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.profiles' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.displayed_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.row_face_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.transpose_display' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.transpose_masks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.orientation_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.square_le_gap_of_unit_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.masked_core_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.physical_powers' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.seven_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.eight_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.labelled_vs_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.baseline_quotients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.frozen_profile_arithmetic' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.frozenHits_visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.arm_content' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.frozen_masked_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCohorts.frozen_masked_height' depends on axioms: [propext]

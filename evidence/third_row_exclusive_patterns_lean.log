@@ -1,0 +1,10 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+450fc76ef1f47e79807f113c44010d9d990a648400b20970971187801e806eb5  ThirdRowFourPrimes.lean
+d73af7335c1b70b3a559f69a0848f5a8ce043a3168686d1e68865d2f3c255ebf  RowLabelDenominatorsIntegral.lean
+0c91457af88ef41d8499cf0ad22fa0e74cf6fdc00a21413ae464a41eb5b72a51  ThirdRowExclusivePatterns.lean
+'OMA.SemiMagicCubes.ThirdRowExclusivePatterns.known_of_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowExclusivePatterns.third_row_patterns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

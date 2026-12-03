@@ -1,0 +1,31 @@
+ec80a15e9c09f565794688c7a8c1dfff54d1c61ded0442d70a2d14e5fc525c18  src/WholeSquareMixedPhaseInvariant.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareMixedPhaseInvariant
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.invariant_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.norm_dvd_pair_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.norm_dvd_pair_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.norm_dvd_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.grid_substitution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.transversal_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.row_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedPhaseInvariant.mixed_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ec80a15e9c09f565794688c7a8c1dfff54d1c61ded0442d70a2d14e5fc525c18  src/WholeSquareMixedPhaseInvariant.lean
+f25ca53a42fb1ebbdf09477396ce11aea6743380e5b06d43c21aa72875103774  build/WholeSquareMixedPhaseInvariant.olean

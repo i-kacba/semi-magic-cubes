@@ -1,0 +1,16 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+7dd2349d3c9b9965ebe1172d546bc8afb748a279c98daba84110f7dc7692cffa  src/WholeSquareUnitaryCubes.lean
+47234619ebbb28691f8ae29a09795a0191d4378d3adca67c8db35d66eb210c5e  build/WholeSquareUnitaryCubes.olean
+Checking WholeSquareUnitaryCubes
+'OMA.SemiMagicCubes.WholeSquareUnitaryCubes.common_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryCubes.common_mordell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryCubes.rectangle_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryCubes.heron_cubes_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryCubes.disc_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryCubes.sign_controls' depends on axioms: [propext, Classical.choice, Quot.sound]

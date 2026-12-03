@@ -1,0 +1,58 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Pinned lake env, PREPEND the following lookup directories in order:
+
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorSieve.olean ../semi-magic-cubes/SlopeDenominatorSieve.lean
+3781d7fe789a453e1f3e9aeb49f6e00bf75a7a3bcd6bcdefb829fda1ad3f67b6  SlopeDenominatorSieve.lean
+826d0626a2d208f39675be5c2da82ad1d570d3b544e13816c853be10a3f96b1d  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorSieve.olean
+66738369535bd701a958f4df8f440b61b563109c0c6f908d3ee67136bf6ffc06  /tmp/semi-magic-local-nine.mr24KJrr/ThirdRowProductData.olean
+b38eade33050bc921a22f041d61c9af8ef61f6d2886a54e42086672a1044a5ce  ThirdRowProductData.lean
+
+exit 0
+
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorCompleteness.olean ../semi-magic-cubes/SlopeDenominatorCompleteness.lean
+cb4215a7a4516d7522db9ab13bf719d8d4d84cec6febd4523d36e2a6252ad78d  SlopeDenominatorCompleteness.lean
+9af15951cc30aacf720c7364d80a67a773735a7819b462a92de4d8de764c904c  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorCompleteness.olean
+826d0626a2d208f39675be5c2da82ad1d570d3b544e13816c853be10a3f96b1d  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorSieve.olean
+3781d7fe789a453e1f3e9aeb49f6e00bf75a7a3bcd6bcdefb829fda1ad3f67b6  SlopeDenominatorSieve.lean
+0870b273763d3e8e01a9b87fcff2c28837ccf2dceb369487b7fedc1ea96ef72b  /tmp/semi-magic-local-nine.mr24KJrr/SlopeScale133Height.olean
+4b04095d8717f883e6de115a180826c87ef8dbceae9f7f1544fe66e3aa2331f1  SlopeScale133Height.lean
+'_private.SlopeDenominatorCompleteness.0.OMA.SemiMagicCubes.SlopeDenominatorSieve.cube_bits' depends on axioms: [propext]
+'_private.SlopeDenominatorCompleteness.0.OMA.SemiMagicCubes.SlopeDenominatorSieve.mem_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SlopeDenominatorCompleteness.0.OMA.SemiMagicCubes.SlopeDenominatorSieve.excludes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.den_gt_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+nice -n 12 stdbuf -oL lean -M 3400 -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorCertificate.olean ../semi-magic-cubes/SlopeDenominatorCertificate.lean
+8fa9a1b59db1e28e1df7e1b63ba3351cd0efb637c0c77316ee9aa7d0cd6911f5  SlopeDenominatorCertificate.lean
+94d204958128b72b6957059525da04f5a074f159295cdeb0126d88b5af8ad1fa  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorCertificate.olean
+826d0626a2d208f39675be5c2da82ad1d570d3b544e13816c853be10a3f96b1d  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorSieve.olean
+3781d7fe789a453e1f3e9aeb49f6e00bf75a7a3bcd6bcdefb829fda1ad3f67b6  SlopeDenominatorSieve.lean
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.case65624' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.case4921' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.case182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.case26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.case38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.case8' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorTrillion.olean ../semi-magic-cubes/SlopeDenominatorTrillion.lean
+b0741dfc9211d16a79f864e407d8a97ce248e78a48140840bfb54f50b3ed4731  SlopeDenominatorTrillion.lean
+17a17ef2ce5f0cfd180f8a80c3ec1cc184b8aa4769d265dc9e2f1110cc3f6643  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorTrillion.olean
+9af15951cc30aacf720c7364d80a67a773735a7819b462a92de4d8de764c904c  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorCompleteness.olean
+cb4215a7a4516d7522db9ab13bf719d8d4d84cec6febd4523d36e2a6252ad78d  SlopeDenominatorCompleteness.lean
+94d204958128b72b6957059525da04f5a074f159295cdeb0126d88b5af8ad1fa  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorCertificate.olean
+8fa9a1b59db1e28e1df7e1b63ba3351cd0efb637c0c77316ee9aa7d0cd6911f5  SlopeDenominatorCertificate.lean
+fd1c61407eff4157518018fb6bd049db32bb57593073ef0c271d128e4db671d4  /tmp/semi-magic-local-nine.mr24KJrr/SlopeScaleRecognition.olean
+2d55ad55d65df801eec84c97ccdf218005038aa4a6ff0426245b55ad0aff6f69  SlopeScaleRecognition.lean
+'_private.SlopeDenominatorTrillion.0.OMA.SemiMagicCubes.SlopeDenominatorSieve.all_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.small_den_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDenominatorSieve.recognized_den_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

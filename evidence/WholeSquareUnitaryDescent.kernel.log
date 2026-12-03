@@ -1,0 +1,43 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+8f49c51010d9a44696441fa4ade08e368b464531bef401c9073503c08ba2c028  src/WholeSquareUnitaryDescent.lean
+7dd2349d3c9b9965ebe1172d546bc8afb748a279c98daba84110f7dc7692cffa  src/WholeSquareUnitaryCubes.lean
+a10db323d54fcd04ec3b85255468a974566f08abe46e4411952d5de40d36d186  src/WholeSquareUnitaryFiveControl.lean
+Checking WholeSquareUnitaryDescent
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.canonical_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.canonical_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.norm_cube_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.scaled_lift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.exists_multiplier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.determinant_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.multiplier_sum_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.normalized_lift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.cube_lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.cube_multiplier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.pivot_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.hermitian_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.squareclass_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.scale_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.mordell_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.complex_lift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryDescent.local_model_obstructs_standard_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

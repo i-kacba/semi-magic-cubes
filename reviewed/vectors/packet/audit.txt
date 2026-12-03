@@ -1,0 +1,8 @@
+exact signed pure-multiple triples on CM-exception indices 120
+exception sets and counts [((), 8), ((1,), 75), ((1, 2), 24), ((1, 2, 3), 6), ((1, 2, 3, 4, 5, 6), 1), ((1, 2, 4), 1), ((1, 3), 1)]
+rank two [-199, -188, -182, -157, -156, -139, -118, -109, -104, -87, -83, -59, -38, -31, -29, -23, 29, 33, 60, 68, 74, 82, 83, 96, 105, 109, 117, 137, 148, 172, 173, 181, 182, 199]
+rank three [-107]
+first modular triples 182 second 0
+CM checks by height and exact support 78295 981
+inert counterexample: d=3, G=(1,7), p=11, ord=12, 4G reduces to (0,2)
+exceptional rational packet (24, 144) (Fraction(-12, 1), Fraction(72, 1)) (Fraction(-8, 1), Fraction(-80, 1))

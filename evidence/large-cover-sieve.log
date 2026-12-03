@@ -1,0 +1,8 @@
+index exclusion 2 29
+index exclusion 3 23
+modulus 6 expanded 23328 constraints 41 survivors by torsion [64, 62, 64]
+modulus 12 expanded 6080 constraints 45 survivors by torsion [152, 149, 160]
+modulus 36 expanded 112023 constraints 55 survivors by torsion [105, 433, 699]
+modulus 72 expanded 39584 constraints 58 survivors by torsion [866, 3080, 7192]
+modulus 216 expanded 2706534 constraints 60 survivors by torsion [8677, 15857, 34466]
+final modulus and survivors (216, 59000)

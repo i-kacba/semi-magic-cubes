@@ -1,0 +1,25 @@
+1. survivors with c/a a cube: [(7, 49, 7)]
+2. lift line identity and disc = -3 Q(U), Q(U) = (pU^2-q)^2 - 4pqU(U-1)^2: ok
+3. (X^2+XY+Y^2)*T + p*(X+Y+Z)*(Z-X)*(Z-Y) == F identically: ok
+4. E_XYZ ~ Y^2 = X^3 - 432K^2 via X_E = -3192K (X+Y+Z)/T, Y_E = 12K G3/(Z T^2): ok (mod F)
+5. known row B: U = 8 = 2^3, (U-1)/7 = 1, -3Q(8) = 6259990856970816 is a square,
+   7x(B) = (-1/42)^3, X_E(B) = 1646631854569/441 = 456K (1/42)^3, so W = 1/42 on D13: ok
+6. genus of w^3 = gW^a g1^b g2^c over E_XYZ: {(0, 1, 0): 5, (0, 0, 1): 5, (0, 1, 1): 7, (0, 1, 2): 5, (1, 0, 0): 10, (1, 0, 1): 8, (1, 0, 2): 8, (1, 1, 0): 8, (1, 1, 1): 10, (1, 1, 2): 8, (1, 2, 0): 8, (1, 2, 1): 8, (1, 2, 2): 4}
+   D (all three cube roots) genus 82; D' (g1, g2 only) genus 19 ; D2 = (0,1,0) genus 5; D13 = (1,2,2) genus 4
+7. chord-generated rational points of E_XYZ (cube tests g1, g2, 7x, C10-lift):
+   (24, 55, 206) (False, False, False, True)
+   (115, 178, 619) (True, True, True, True)
+   (-349694, 237607, 1469200) (False, False, False, False)
+   (-24615547336305, 10322823449548, 96597950627879) (False, False, False, False)
+   (large) (False, False, False, False)
+   (51138895561348938, 62755113111399011, 187786205313672760) (False, False, False, False)
+   (large) (False, False, False, False)
+   (141709902096058, 688369045708651, 2644893340429240) (False, False, False, False)
+   (large) (False, False, False, False)
+   (large) (False, False, False, False)
+   (large) (False, False, False, False)
+   (large) (False, False, False, False)
+   (large) (False, False, False, False)
+   (large) (False, False, False, False)
+   only B satisfies all four; A lifts to C10 but is in class (31,151,182)
+8. on the surviving n = -1 mod 65520 class, any other lift has log H(U) > 5730000000

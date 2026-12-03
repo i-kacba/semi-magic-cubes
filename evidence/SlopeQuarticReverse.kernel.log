@@ -1,0 +1,56 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+507f039f7636273eabd11c5c5586fe1eeeb8bfb07d58286d98ca77d754ab9692  src/SlopeQuarticReverseBranches.lean
+12de88ae554bce812238a96becb18d5415579b8fc9f78f51d843c9a3bd817764  src/SlopeQuarticReverseFiniteness.lean
+bdffd509761f10eaf9481002a56b235ae2664b0f4edb6e4e20e32f1683b6fb9d  src/SlopeQuarticReversePair.lean
+547caf8cb07648acafb7ec1e6823043ae3dd125c8a03fa79363bbabd799e8993  src/SlopeQuarticReverseSplitPole.lean
+Checking SlopeQuarticReverseBranches
+'OMA.SemiMagicCubes.SlopeQuarticReverse.disc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.quartic_shape' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.rational_branch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.norm_param_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.root_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.outside_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.common_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.compatible_no_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.collision_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticReverseFiniteness
+'OMA.SemiMagicCubes.SlopeQuarticReverse.slope_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.slopes_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.normalized_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.product_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.fixed_slopes_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.slope_menu_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.small_slopes_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.ordinary_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.bounded_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.bounded_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticReversePair
+'OMA.SemiMagicCubes.SlopeQuarticReverse.numerator_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.pole_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.infinity_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.smaller_pole_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.compatible_pole_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.pair_square_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.dimensionless_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.integer_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.key_of_same_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.fixed_slope_and_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.fixed_pair_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.two_small_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.bounded_pair_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlopeQuarticReverseSplitPole
+'OMA.SemiMagicCubes.SlopeQuarticReverse.split_pole_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverse.nonsplit_inverse_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Final split-pole build exit status: 0 (reused the checked modules at the SHA-256 values above).

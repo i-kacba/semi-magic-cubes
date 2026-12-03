@@ -1,0 +1,49 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release), checked oleans and kernel axiom reports
+sequential, from .oma/formal-conjectures: LEAN_PATH=/tmp/twisted-geometry-olean.ognFwI nice -n 19 lake env lean -j 1 -M 10240 -s 65536 -R ../semi-magic-cubes -o /tmp/twisted-geometry-olean.ognFwI/M.olean ../semi-magic-cubes/M.lean, 2026-12-01T05:10Z
+5eea0e2e4c2ff1a02f09a23c92cb9c52eb79fdc5427df30158ecb330635e3e91  ConicSectionLines.lean
+964b65b2b2d69f240fb295912c284ca5ba36274125a4164f2acb9c255b720b4e  TwistedCubicGeometry.lean
+422ca97d80aaf5c1c1c7cad21d66bbc37f2d3d97bee74c21b05efe81eb694d1d  TwistedCubicGeometryBlocks.lean
+== ConicSectionLines  exit 0  olean sha256 98f992963c31418a80b2ddd071613b7a07f5c37ed422c4e50a00e294bce7a1e2
+'OMA.SemiMagicCubes.ConicSection.lineOn_iff_onSurface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.threeLines_of_onSurface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.line_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.no_rankTwo_line_through_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== TwistedCubicGeometry  exit 0  olean sha256 9d22cc336cadf87fa2003f3754aed69dbd1616d004d3d9b592361ce0493c9d2d
+'OMA.SemiMagicCubes.TwistedCubicGeometry.cube_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.cube_root_prop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.four_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.binary_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.no_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.no_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.nonproportional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.col_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.row_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.base_point_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.base_point_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.base_point_unique_infty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.cube_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.cube_diff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.no_common_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.no_common_zero_infty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.TwGrid.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.prop3_quadric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometry.prop3_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwistedCubicGeometryBlocks  exit 0  olean sha256 6fd3e9fc2969b1bc7329916b54b4cb5866ffbbd4aa08345212107eb1295c092e
+'OMA.SemiMagicCubes.TwistedCubicGeometryBlocks.admissible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TwistedCubicGeometryBlocks.orbit_reps' depends on axioms: [propext]
+-- sorry / native_decide / admit occurrences in TwistedCubicGeometry*.lean: 0
+-- premise checks (Python, not kernel): independent block enumeration reproduces 41 configurations in 5 orbits (same as TwistedCubicGeometryBlocks); twisted_cubic_lines.py re-run gives output identical to twisted_cubic_lines.log

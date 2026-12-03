@@ -1,0 +1,113 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+The pinned wrapper runs lean -j 1 -s 65536 -R $B/src -o $B/build/MODULE.olean $B/src/MODULE.lean.
+f77c9907824b4cad1a5bf814248b9b1f37fc01b8dfabb81cb1ec840e564a3a73  src/WholeSquareProductShapeLocal.lean
+f4ce6b26f6c0a03ae267155e76005223b6d8da9cf69a40e3718d5dd99b54ed9d  build/WholeSquareProductShapeLocal.olean
+Checking WholeSquareProductShapeLocal
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'_private.WholeSquareProductShapeLocal.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.of_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeLocal.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.mul_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeLocal.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.div_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeLocal.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WholeSquareProductShapeLocal.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeLocal.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.perturb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.boundary_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+7dd895d3924731f00944b9a7b160efbd62a39e120c139aa504cf38cc89499eaf  src/WholeSquareProductShapeLocalFinite.lean
+0e20d9f535f74c65bd478754e6898cfa4adb8262456d4b4c56c43374ff8fe472  build/WholeSquareProductShapeLocalFinite.olean
+Checking WholeSquareProductShapeLocalFinite
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.modulus_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.modulus_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.finite_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9af16a7f7162152bb597fced62984a452bda68ed689935a8eeb1a82a74752c68  src/WholeSquareProductShapeLocalSample.lean
+d464dc8b70230944a1a17f23e748a1113a62bb698d1df9cab2dd37f95be7027b  build/WholeSquareProductShapeLocalSample.olean
+Checking WholeSquareProductShapeLocalSample
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.finite_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.finite_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.no_finite_prime_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.no_individual_prime_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ba42aec849ec0c8dd99422ec0f1804d6545895e2bcc3190a006d57d0298b015e  src/WholeSquareProductShapeLocalGrid.lean
+310e63817a741a366b1ffc0e2e18923f4a96196d5ef8da900654aab5ae78f7d6  build/WholeSquareProductShapeLocalGrid.olean
+Checking WholeSquareProductShapeLocalGrid
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.rectangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeLocalGrid.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.positive_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeLocalGrid.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.local_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProductShapeLocalGrid.0.OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.from_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.local_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProductShape.Local.Sample.finite_grids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+2a6ca07b66c4f7df7787b8c482ce77b5a500ae357ac8a32398fec39289942da8  src/WholeSquareProductShape.lean
+a14169cb2b2c1d1848e7fb340f26afc0b8c060c7a5b9cb6e1ddb636e5cee37fa  src/SixGapSharpness.lean
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  src/CubeProgressions.lean
+1c9bad8df64b8feb70236eb98bbcbc675a27f549b33812b1892408f9d45d70e2  src/WholeSquareProductShapeLocal.md

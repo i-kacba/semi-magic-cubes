@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Command (from .oma/formal-conjectures): lake env lean -R ../semi-magic-cubes -o $out/RowThreeSplitLabelSieve.olean ../semi-magic-cubes/RowThreeSplitLabelSieve.lean, with $out holding RowThreeSplitMasks.olean built the same way
+RowThreeSplitMasks.lean sha256 86440339616bda068affd604aa68bcde182c846e2261c2578e727e93eee60571
+RowThreeSplitLabelSieve.lean sha256 a996f2b11c4efbb25007c89eea1455a816c15f8b288e6e038117a97cb40144d6
+exit 0, wall 77s, peak RSS kB 5865964
+Kernel computation: decide +kernel on sieve_eq_0 .. sieve_eq_3 (no native_decide, no sorry); compiler output follows
+'OMA.SemiMagicCubes.RowThreeSplitLabelSieve.mem_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitLabelSieve.allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

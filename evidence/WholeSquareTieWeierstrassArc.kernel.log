@@ -1,0 +1,52 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6d707db5773d4aabec5b0bb3379c7753dfe1c595254cbb8b176ef3e0dfb06ea7  src/WholeSquareTieWeierstrassArc.lean
+590bc9a5781f7f88c63a3ba52dcc2d738551185d703ea17ac908010ad11e4d45  src/WholeSquareTieCosetGeometry.lean
+8461e05d7ee8d96fe307d89e231af8bff10348510163b4d3aac6642331ef2000  src/WholeSquareTieTorusFlexPoints.lean
+Checking WholeSquareTieWeierstrassArc
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.arcEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_zsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.origin_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_infinity_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.constantPoint_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.arc_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_infinity_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.translate_near_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_affine_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_affine_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_affine_at_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_away_at_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.pole_abscissae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_pole_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,62 @@
+Exit status 0
+Parent lease True age seconds 258
+9ce7dbd8efa97fa7bee41daf66189ab0a6f0c33ddf710ee6e2e1dc52f1ce0cd3  src/WholeSquareTieNodalArithmetic.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieNodalArithmetic
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.same_characteristic' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.repeated_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.finite_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.boundary_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.ramified_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.defect_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.nodal_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.odd_node_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.cone_contact_parity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.axis_from_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.boundary_product_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.odd_tie_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.fourier_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.odd_fourier' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.odd_balance' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.spectral_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.spectral_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.spread_form' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.norm_content' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.inert_norm_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.odd_spectral_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.orbifold_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.exceptional_segre_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieNodalArithmetic.qs_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,45 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+(1, 1, 2) rank 0, torsion 6 nondegenerate points X/Z, Y/Z: [(Fraction(1, 1), Fraction(1, 1))]
+(1, 1, 38) rank 0, torsion 3 nondegenerate points X/Z, Y/Z: []
+(1, 1, 56) rank 1 infinitely many points
+(1, 1, 182) rank 2 infinitely many points
+(1, 1, 1064) rank 1 infinitely many points
+(1, 1, 1262) rank 0, torsion 3 nondegenerate points X/Z, Y/Z: []
+(1, 1, 3458) rank 2 infinitely many points
+(1, 1, 23978) rank 0, torsion 3 nondegenerate points X/Z, Y/Z: []
+(1, 1, 35336) rank 1 infinitely many points
+(1, 1, 114842) rank 0, torsion 3 nondegenerate points X/Z, Y/Z: []
+(1, 1, 671384) rank 1 infinitely many points
+(1, 1, 2181998) rank 2 infinitely many points
+(1, 7, 8) rank 1 infinitely many points
+(1, 61, 8) rank 1 infinitely many points
+(1, 133, 8) rank 1 infinitely many points
+(1, 151, 8) rank 1 infinitely many points
+(1, 151, 26) rank 2 infinitely many points
+(1, 151, 152) rank 3 infinitely many points
+(1, 151, 494) rank 2 infinitely many points
+(1, 1159, 8) rank 1 infinitely many points
+(1, 2869, 8) rank 3 infinitely many points
+(1, 451339, 8) rank 1 infinitely many points
+(1, 8575441, 8) rank 3 infinitely many points
+(7, 1, 8) rank 1 infinitely many points
+(7, 19, 26) rank 2 infinitely many points
+(19, 7, 26) rank 2 infinitely many points
+(19, 61, 728) rank 3 infinitely many points
+(19, 151, 8) rank 3 infinitely many points
+(31, 1, 1976) rank 3 infinitely many points
+(31, 7, 38) rank 2 infinitely many points
+(31, 151, 2) rank 2 infinitely many points
+(31, 151, 182) rank 2 infinitely many points
+(37, 1, 38) rank 2 infinitely many points
+(37, 7, 152) rank 3 infinitely many points
+(37, 19, 56) rank 3 infinitely many points
+(37, 19, 1262) rank 2 infinitely many points
+(37, 49, 1976) rank 3 infinitely many points
+(37, 140581, 1262) rank 0, torsion 3 nondegenerate points X/Z, Y/Z: []
+(133, 1, 8) rank 1 infinitely many points
+(259, 1, 8) rank 1 infinitely many points
+(1147, 931, 8) rank 3 infinitely many points
+(1147, 64477, 65624) rank 5 infinitely many points
+(4921, 1, 8) rank 3 infinitely many points
+(8029, 151, 494) rank 2 infinitely many points

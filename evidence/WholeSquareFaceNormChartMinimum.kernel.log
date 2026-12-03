@@ -1,0 +1,22 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+49e5adec78e299eae3d93328d7599ab1baa6054a89e965bfa18a9319c4b6d310  src/WholeSquareFaceNormChartMinimum.lean
+Checking WholeSquareFaceNormChartMinimum
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.gcd_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.normalized_cards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.normalized_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.weight_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.joint_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.cofactor_card_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.cofactor_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.complementary_credit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.card_credit_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.normalized_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.maximal_credit_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.maximal_cofactor_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.pivot_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormChartMinimum.ninth_product' depends on axioms: [propext, Classical.choice, Quot.sound]

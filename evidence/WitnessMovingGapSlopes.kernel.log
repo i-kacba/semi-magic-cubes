@@ -1,0 +1,22 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+85c6cf803bf773d7b40640f9abb35e3c7651162557daff1df16cb46f6915abb3  WitnessMovingGapSlopes.lean
+83ee21d7e03d10c29a57ab9e0e0286633c1b003e0659eba5ee7b2bae6cf3ab23  WitnessMovingGapSlopes.py
+
+1964025109f3d461154cf281902ed4360c5db58115eaccbaae61ba523e97b177  WitnessMovingGapSlopes.scan.jsonl
+
+Lean kernel and #print axioms
+'OMA.WitnessMovingGapSlopes.slope_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.slope_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.charts_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.words3_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.first_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.second_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.all_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovingGapSlopes.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+

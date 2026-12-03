@@ -1,0 +1,9 @@
+[1] identity s^3-d^3 = 3hv(2a+h+v) checked; 2878 rectangles with roots < 1500: every m > 0, gcd(m) = 6, least m = 6, m(a+M) < 2hv and 3(a+M) < hv hold
+[2] two-row configurations: 1477 primitive, Voutier-Yabuta cases {'c': 1477}
+    rows hhat / VY bound in [1.555, 5.557]
+    hhat(R0 - R1) / VY bound in [3.112, 10.905]
+    angle between the two rows in the height pairing >= 53.49 degrees
+    every row has y^2 < p, z^2 < q and hhat < rho; max hhat/rho = 0.280
+[3] single gaps with three primitive positive pairs: 25 gaps, Voutier-Yabuta cases {'c': 25}
+    rows hhat / VY bound in [1.031, 4.661]
+    exact relation P_i = +-P_j +- P_k holds for 17 of 25 gaps

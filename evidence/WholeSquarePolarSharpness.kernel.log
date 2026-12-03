@@ -1,0 +1,38 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+8703bcd0f31e1ecce4598e3778c5d814a987c72eaca5adf030823fa7367775a3  src/WholeSquarePolarSharpness.lean
+Checking WholeSquarePolarSharpness
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.inverse_steps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.sharp_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.near_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.primitive_cross_det_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.jet_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.cube_jet' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.combined_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.cutoff_from_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.fixed_endpoint_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.fixed_endpoint_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.perimeter_vertical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarSharpness.perimeter_center_cofactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

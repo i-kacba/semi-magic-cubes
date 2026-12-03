@@ -1,0 +1,35 @@
+Formal Conjectures pin 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+696e3bdcfbbdf607f08af10a01a9c2e5a2371150394820cf152c0d2ceccd2ec9  src/WholeSquareNarrowRectangleJets.lean
+Checking WholeSquareNarrowRectangleJets
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.displaced_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.second_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.rectangle_diagonal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.grid_diagonal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.full_width_with_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.shared_gap_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.full_width_with_inner_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.full_shallow_refinement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.corner_minor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.predictionDen_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNarrowRectangleJets.no_completion_of_small_prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

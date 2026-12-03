@@ -1,0 +1,51 @@
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Exit statuses: 0, 0
+
+SHA-256 of sources and dependencies
+02138220c9489e8c80dad061ca9ca7b6fbe36f6b6b147d0f11369f8318aaf4dd  src/WholeSquareInertRectangleLossLocal.lean
+12a12ef705760c0132c857287646c5cbdff0a74129a59239d3b4dde6ab818cef  src/WholeSquareInertRectangleLoss.lean
+91569c85d30afc382f791aed4ed9a3889109ddb6219b3fb711e103fa3e7dd9d8  src/WholeSquareLineResidual.lean
+7085e1e9beaab4f7346fd0451d6ca848750d2cbf165de3e116727306ea93d232  src/NonunitGapDeterminant.lean
+
+Checking WholeSquareInertRectangleLossLocal
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.diagonal_gap_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.minor_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareInertRectangleLoss
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.gap_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.residual_valuation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.exact_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.residual_valuation_bound_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.exact_loss_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.two_dvd_opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.rectangle_charge_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.rectangle_prime_power_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertRectangleLoss.rectangle_prime_part_dvd_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

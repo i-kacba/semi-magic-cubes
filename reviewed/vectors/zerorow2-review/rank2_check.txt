@@ -1,0 +1,21 @@
+indep|68|4|witnesses [p, root, exponent] for A, B, A+B not in 2E(N): [[47, 29, 48], [59, 38, 60], [47, 29, 48]]|height matrix determinant ~ 22.521860177883160972
+indep|181|1|witnesses [p, root, exponent] for A, B, A+B not in 2E(N): [[5, 0, 6], [5, 0, 6], [31, 27, 6]]|height matrix determinant ~ 8.115220368593665099
+indep|199|1|witnesses [p, root, exponent] for A, B, A+B not in 2E(N): [[5, 3, 6], [5, 3, 6], [31, 15, 6]]|height matrix determinant ~ 18.308425915052562232
+sat|68|4|[q, divisible combinations, combinations tested, of which settled by a reduction]: [[2, 0, 3, 3], [3, 0, 12, 12], [5, 0, 6, 6], [7, 0, 8, 8]]
+sat|181|1|[q, divisible combinations, combinations tested, of which settled by a reduction]: [[2, 0, 3, 3], [3, 0, 12, 12], [5, 0, 6, 6], [7, 0, 8, 8]]
+sat|199|1|[q, divisible combinations, combinations tested, of which settled by a reduction]: [[2, 0, 3, 3], [3, 0, 12, 12], [5, 0, 6, 6], [7, 0, 8, 8]]
+F7|values of D on all lines of P^2(F_7): [0, 1, 4, 5]|d mod 7 for the twelve classes: [[-182, 0], [-157, 4], [-109, 3], [-107, 5], [-23, 5], [33, 5], [68, 5], [96, 5], [173, 5], [181, 6], [182, 0], [199, 3]]
+F7|C(F_7) group [3, 3]|order 9
+F7|[181, 1]|y^3 - y^2 + 2*y - 5|factor degrees mod 7: [1, 2]|disc mod 7=3
+F7|[199, 1]|y^3 - y^2 + 13*y + 3|factor degrees mod 7: [1, 2]|disc mod 7=3
+F7|[68, 4]|y^3 - 6*y - 10|factor degrees mod 7: [1, 2]|disc mod 7=5
+F7|[68, 2]|y^3 - y^2 + y - 3|factor degrees mod 7: [1, 2]|disc mod 7=6
+res|181|1|p=7|type degree=2|exponent m=21|group=[21, 3]|allowed (i,j) mod m: 21 of 441|by reduction type: ["triple"; 21]
+   i mod 3: [0]|j mod 3: [0, 1, 2]|(i,j) mod 3: [[0, 0], [0, 1], [0, 2]]
+   (i,j) mod 7: [[0, 0], [1, 4], [2, 1], [3, 5], [4, 2], [5, 6], [6, 3]]
+res|199|1|p=7|type degree=2|exponent m=21|group=[21, 3]|allowed (i,j) mod m: 21 of 441|by reduction type: ["triple"; 21]
+   i mod 3: [0]|j mod 3: [0, 1, 2]|(i,j) mod 3: [[0, 0], [0, 1], [0, 2]]
+   (i,j) mod 7: [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4], [5, 5], [6, 6]]
+res|68|4|p=19|type degree=1|exponent m=9|group=[9, 3]|allowed (i,j) mod m: 63 of 81|by reduction type: ["regular", "triple"; 54, 9]
+   i mod 3: [0, 1, 2]|j mod 3: [0, 1, 2]|(i,j) mod 3: [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [1, 2], [2, 0], [2, 1], [2, 2]]
+   (i,j) mod 9 rejected: [[1, 1], [1, 4], [1, 7], [2, 0], [2, 3], [2, 6], [4, 2], [4, 5], [4, 8], [5, 1], [5, 4], [5, 7], [7, 0], [7, 3], [7, 6], [8, 2], [8, 5], [8, 8]]

@@ -1,0 +1,18 @@
+Exit status 0
+Audited declarations: 3
+Parent lease True age seconds 10
+759ab39161af3321dcbee2b1d5f489aadbc4e21ab4fd101b1a5760c724ce291a  src/WholeSquareIncrementPrimeDepth.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareIncrementPrimeDepth
+'OMA.SemiMagicCubes.WholeSquareIncrementPrimeDepth.inert_root_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementPrimeDepth.depth_of_agreeing_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementPrimeDepth.ramified_root_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

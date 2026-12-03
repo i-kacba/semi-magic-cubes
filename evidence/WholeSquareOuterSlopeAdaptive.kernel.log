@@ -1,0 +1,41 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+
+35f834647ac1e11739436d2d96975ff0750b0857934cc8823716f4f81b80154c  src/WholeSquareOuterSlopeAdaptiveDepth.lean
+4cd72f8ec126c284d2f876caa4cbdc025d21f910133c456c3a87aaf4bdc780df  src/WholeSquareOuterSlopeAdaptiveJoin.lean
+dbadfe77f23dc8692db9fd6ab0f61586e190852ace5ebc9460918bf5d3c8cc9a  src/WholeSquareOuterSlopeAdaptiveSigns.lean
+
+Checking WholeSquareOuterSlopeAdaptiveDepth
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.row_den_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.row_den_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.row_norm_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.horizontal_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.frame_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.frame_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.menu_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.horizontal_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.joined_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.row_drop_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveDepth.frame_power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+WholeSquareOuterSlopeAdaptiveDepth exit 0
+
+Checking WholeSquareOuterSlopeAdaptiveJoin
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.join_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.content_eq_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.corner_scale_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.center_dvd_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.center_reduced_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.whole_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.whole_frame_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveJoin.adaptive_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+WholeSquareOuterSlopeAdaptiveJoin exit 0
+Checking WholeSquareOuterSlopeAdaptiveSigns
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveSigns.allowed_row_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveSigns.allowed_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveSigns.allowed_joint_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveSigns.allowed_lcm_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveSigns.allowed_joint_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeAdaptiveSigns.allowed_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+WholeSquareOuterSlopeAdaptiveSigns exit 0
+

@@ -1,0 +1,13 @@
+7f7cda7da68ab5aa1f9cbd2c13245429f721b320394b3d00f90c5410de405a0f  src/WholeSquareSharpMixedArea.lean
+3809e60c7d6f1fd468ed406fa2ec0f0e27deb0d1db27a7b26fd1c8982554bffd  src/WholeSquareSharpMixedAreaKernel.lean
+d84dfb31f1c9bbe4df4b9a3d29be2b8db36f100d61b380534606ff45728a2dd0  build/WholeSquareSharpMixedAreaKernel.olean
+00fa223413b66ad5dc51327406458f9bf9255d1be44d3f06a6d74f2db8158f2f  src/WholeSquareMixedHeight.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSharpMixedArea
+'OMA.SemiMagicCubes.WholeSquareSharpMixedArea.height_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpMixedArea.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+1478c03742c3ca8d40c88bd882a0195691a26b396492bcbf69124fd686b640d6  build/WholeSquareSharpMixedArea.olean

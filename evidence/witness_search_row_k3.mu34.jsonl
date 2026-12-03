@@ -1,0 +1,8 @@
+{"p": 7, "bad_reduction": "leading coefficient of D vanishes"}
+{"p": 13, "S(F_p)": 390, "S(F_p^2)": 31098, "roots_of_D_in_Fp": 6, "roots_in_Fp2": 6, "trace_H2_p": 220, "trace_H2_p2": 2536, "e1": -14, "e2": 351, "charpoly_T": "x^4 + 14*x^3 + 351*x^2 + 2366*x + 28561", "weil_ok": true, "cyclotomic_factors": [3], "rho_Fpbar": 20}
+{"p": 19, "bad_reduction": "leading coefficient of D vanishes"}
+{"p": 31, "S(F_p)": 1542, "S(F_p^2)": 937398, "roots_of_D_in_Fp": 6, "roots_in_Fp2": 6, "trace_H2_p": 580, "trace_H2_p2": 13876, "e1": 22, "e2": 1953, "charpoly_T": "x^4 - 22*x^3 + 1953*x^2 - 21142*x + 923521", "weil_ok": true, "cyclotomic_factors": [], "rho_Fpbar": 18}
+{"p": 37, "bad_reduction": "leading coefficient of D vanishes"}
+{"p": 43, "bad_reduction": "leading coefficient of D vanishes"}
+{"p": 61, "S(F_p)": 4821, "S(F_p^2)": 13927461, "roots_of_D_in_Fp": 6, "roots_in_Fp2": 6, "trace_H2_p": 1099, "trace_H2_p2": 81619, "e1": 1, "e2": -7320, "charpoly_T": "x^4 - x^3 - 7320*x^2 - 3721*x + 13845841", "weil_ok": true, "cyclotomic_factors": [1], "rho_Fpbar": 20}
+{"p": 67, "S(F_p)": 5718, "S(F_p^2)": 20233614, "roots_of_D_in_Fp": 6, "roots_in_Fp2": 6, "trace_H2_p": 1228, "trace_H2_p2": 82492, "e1": 22, "e2": -603, "charpoly_T": "x^4 - 22*x^3 - 603*x^2 - 98758*x + 20151121", "weil_ok": true, "cyclotomic_factors": [], "rho_Fpbar": 18}

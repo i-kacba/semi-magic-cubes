@@ -1,0 +1,16 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+23f38f2999c9841881ff73f00995fc31777b7c575216a736eb4153583f318603  src/WholeSquareRectangleDefectShape.lean
+d7c7a0d927dcec8f55b43b762d0a04ccc3c370fc0805a28e380b7b5f269971a8  src/WholeSquareMixedCubicBand.lean
+361034d5d12a4e2117fe5b376cd7f092f1a314a8aff6190f18d928f06fc48353  src/PrimitiveRootGrid.lean
+Checking WholeSquareRectangleDefectShape
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectShape.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectShape.Shape.cross_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRectangleDefectShapeAudit
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectShape.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleDefectShape.Shape.cross_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

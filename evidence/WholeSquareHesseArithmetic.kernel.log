@@ -1,0 +1,29 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+WholeSquareHesseDenominator
+'OMA.SemiMagicCubes.WholeSquareHesseDenominator.bad_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseDenominator.three_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseDenominator.pole_at_integral_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseDenominator.joint_pole_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+46e9a7ece190f256c71780de82f25688e508e4766d054f52a4cc40072f932900  src/WholeSquareHesseDenominator.lean
+
+WholeSquareHesseInert
+'OMA.SemiMagicCubes.WholeSquareHesseInert.mixed_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseInert.collision_bad_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseInert.surviving_collision_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+e21f1911581618dee8a6248c02f69b8d17e8968ba25e3b0f5133097c8272ec15  src/WholeSquareHesseInert.lean
+
+WholeSquareHesseGrid
+'OMA.SemiMagicCubes.WholeSquareHesseGrid.scale_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseGrid.score_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseGrid.bounded_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+b6ae2011b8ee529d2c1c0790d84d08e6f0dc74a4345f8a0af3a5ed4dc2e1a1bf  src/WholeSquareHesseGrid.lean
+
+WholeSquareHesseStrip
+'OMA.SemiMagicCubes.WholeSquareHesseStrip.unit_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseStrip.normalized_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseStrip.single_diagonal_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseStrip.collision_product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseStrip.nonsplit_squarefree_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHesseStrip.one_zero_seed' depends on axioms: [propext, Quot.sound]
+a6c6f7244da3481b7ef4d67fbfe225350e13497eec6b23e22c00d13fa6c772dd  src/WholeSquareHesseStrip.lean

@@ -1,0 +1,19 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+a8a0f0f4928573d007d39d86c1ce9b3ea3e061d19a1473a800851c8dbd442f3c  src/WholeSquareXiaoEightGap.lean
+Checking WholeSquareXiaoEightGap
+'OMA.SemiMagicCubes.WholeSquareXiaoEightGap.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoEightGap.lineDifferences_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoEightGap.largest_cube_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoEightGap.outerArms_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoEightGap.outerValueProduct_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoEightGap.eight_cubic_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,28 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+9597d2c7b75a0e24e72569d2c1f4ec4accaba9551394a1aa0227a41d4a661d7d  WitnessBandCosets.py
+f156f8cd00accb478db6dc02af1e2d69d6be27ce5884eecd49a10df25c529fa6  WitnessBandCosetJoin.py
+ab081624c3979ea41a317817891902147be6c52c4da1646a953302e0a62e1202  WitnessBandCosetArithmetic.lean
+3825b8aef352590afacecc339f3ee460fd1e9e80945e636e3d6ab59d666687b0  WitnessBandCosetJoin.lean
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessBandCosetArithmetic
+Checking WitnessBandCosetJoin
+'OMA.WitnessBandCosetJoin.band_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetJoin.half_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetJoin.new_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetJoin.words_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessBandCosetJoin.search_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetJoin.all_six_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetJoin.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetJoin.control_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+8a01c5615acdcad91fde76ac13a1e772e1a2291d2e9442317b41b7aa27867e3a  WitnessSynchronizedBandShift.scan.jsonl
+85dec39557c004dfa45e682726a68f157dbfaab33e5ea4837575d1fd951f4af1  WitnessShiftGenusTwoContacts.scan.jsonl
+d3ff7e998bfea20559bbf2e3d93976cc1e158355449ec179760c52332c99a021  WitnessBandCosets.discovery.jsonl
+6f96f4d61befa8178b358967d838df36ad7e38d5f6078705d1ef775976c0fbc0  WitnessBandCosetJoin.scan.jsonl
+
+

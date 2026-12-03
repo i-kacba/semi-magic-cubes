@@ -1,0 +1,11 @@
+512 tested, good sublevels 50
+complements {'complement of empty sublevel': 1, 'corner and opposite block': 9, 'empty': 1, 'row or column, size 1': 9, 'row or column, size 2': 18, 'row or column, size 3': 6, 'transversal': 6}
+weak order types 400
+('corner and opposite block', 4) 153
+('corner and opposite block', 5) 81
+('empty', 0) 1
+('row or column, size 1', 1) 9
+('row or column, size 2', 2) 54
+('row or column, size 3', 3) 78
+('transversal', 3) 24
+PASS

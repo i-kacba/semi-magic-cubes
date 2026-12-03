@@ -1,0 +1,30 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/PrimitiveRowCensus.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 e73d275ea676e0ff5d5b35d55072fbae8cc72ad3b0e0798ba1514a3afa31dc7f; local imports: PrimitiveRowFibers.lean sha256 ee73fcad7142f4fc9847cf478f0a1ac4ea12e2e82e24d156cf8b6227d08681c0; SlopeQuarticFibers.lean sha256 3c97ae7eefbaffc3edd8f901add11bb0f3a58f80287521668715e416d77521ed; their own import closures built in README order from this folder; run under a 3 GiB cgroup cap without swap)
+'OMA.SemiMagicCubes.PrimitiveRowCensus.Row.Prim.census_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.Row.Prim.base_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.Row.Prim.atBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.row_of_atBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.base_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.shape_eq_iff_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.shape_eq_iff_proportional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.cube_div_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.collision_iff_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.collision_iff_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.eq_of_proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.bounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.start_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.official_iff_exists_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.official_iff_exists_census' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.census_iff_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.census_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus.official_of_census_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0
+# seconds=7
+# cgroup_memory_peak_MB=905

@@ -1,0 +1,4 @@
+G_A: conjugates collinear on y = (-589862450019/166984092577) x + (50710081586500084/191530754185819); Tr(G_A) = O  [exact]
+G_B: conjugates collinear on y = (-5069268691146579/985478843514943) x + (435801649865410632244/1130344233511639621); Tr(G_B) = O  [exact]
+T = (0, s) has order 3, Tr(T) = 3T = O.
+=> E+(K1) (x) Q = trace-zero part; phi(H1) lies in it; Chabauty via E+ gives N = infinity.

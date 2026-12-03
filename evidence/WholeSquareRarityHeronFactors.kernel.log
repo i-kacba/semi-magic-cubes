@@ -1,0 +1,58 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+741b76140e2202d7d3ad4a2d19b23430406601870ca475ea21d8c93cc1fb7024  WholeSquareRarityHeronFactors.lean
+Checking WholeSquareRarityHeronFactors
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.restored_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRarityHeronFactors.0.OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.phase_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.phase_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.nine_cube_specialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRarityHeronFactors.0.OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.phase_agreements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.split_gap_product' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.split_gap_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.split_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.right_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.primitive_kernel_from_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.entry_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.split_kernel_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.factor_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.conditional_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.charge_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.pooled_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.pooled_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.paid_floor_for_pool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityHeronFactors.pooled_remainder_gt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

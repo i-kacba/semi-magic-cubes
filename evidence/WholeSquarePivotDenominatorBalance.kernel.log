@@ -1,0 +1,67 @@
+Denominator escape module passed. Its source SHA-256 and the unchanged balance dependency SHA-256 match local.
+
+Final invocation
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e2615a19a371c4f842579092b95e32cb27fa913fe15082570059586e45aad793  src/WholeSquarePivotDenominatorEscape.lean
+d78c98c34910e3ca01b9e76d939f610101ac0ae055ae56d35cec79823980dc08  src/WholeSquarePivotDenominatorBalance.lean
+Checking WholeSquarePivotDenominatorEscape
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.samples' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.score_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.local_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.ellipse_minus_one_mod31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.ninth_non_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.retained_at_every_pivot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorEscape.simultaneous_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Balance dependency compiled on the preceding invocation under the same pins and source SHA-256
+d78c98c34910e3ca01b9e76d939f610101ac0ae055ae56d35cec79823980dc08  src/WholeSquarePivotDenominatorBalance.lean
+Checking WholeSquarePivotDenominatorBalance
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.numerator_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.arm_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.value_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.root_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.loss_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.numerator_loss_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.prime_power_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePivotDenominatorBalance.top_arm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

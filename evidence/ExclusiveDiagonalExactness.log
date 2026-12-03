@@ -1,0 +1,26 @@
+== ExclusiveDiagonalExactness
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalExactness.lean 61d4e907e302a9df1ea5b75123a796f6bd1671b8566fcbe3b1d3c5592f238cfb
+sha256 ExclusiveDiagonalSelmer.lean e81302bc2d802756c1e0308ee24cc080c5103ee42ccc3f1d5359fe1076b5f9c3
+sha256 ExclusiveDiagonalPhi.lean d605f4886cf481e1b1498eae845a2e4ff97916e6f3886507bc14063ecc4579d7
+sha256 ExclusiveDiagonalKummer.lean aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85
+sha256 ExclusiveDiagonalTorsion.lean b476226645d1456bdf5d837cf07903cf8043954deefd9aa11cef092e0e379922
+sha256 ExclusiveDiagonalMW.lean 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57
+sha256 RectangleQuotientRankDual.lean af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff
+sha256 RectangleQuotientRankFactorization.lean f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445
+sha256 exclusive_diagonal_exactness_cofactor.gp 24c6d7eab8e6cbdf67bafe13f62178024848259f5b67e37a5173346c66d19ea8
+-- (from .oma/formal-conjectures; mw/final: MW/Torsion/Kummer oleans; phi/deps: RectangleQuotientRankDual/Factorization; phi/final: Phi/Selmer oleans — see their logs)
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.triple_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.exact_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.exact_class0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.kernel_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 600 MB
+
+real	0m12.021s
+user	0m13.685s
+sys	0m3.078s
+-- cofactor (PARI, used only to find the linear_combination cofactor; Lean re-checks it):
+1
+remainder: 0
+cofactor terms: 845 chars
+t_POL 1

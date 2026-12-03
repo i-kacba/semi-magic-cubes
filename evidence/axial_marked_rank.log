@@ -1,0 +1,63 @@
+== control: 3-isogeny descent bound vs. PARI ellrank and analytic rank
+  D=       6 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=       7 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=       9 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      13 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      15 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      17 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      19 root number +1, descent <= 2, ellrank [2,2], analytic rank 2
+  D=      20 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      22 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      26 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      37 root number +1, descent <= 2, ellrank [2,2], analytic rank 2
+  D=      43 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=      65 root number +1, descent <= 2, ellrank [2,2], analytic rank 2
+  D=      91 root number +1, descent <= 2, ellrank [2,2], analytic rank 2
+  D=     133 root number -1, descent <= 1, ellrank [1,1], analytic rank 1
+  D=     721 root number +1, descent <= 2, ellrank [2,2], analytic rank 2
+  D=    1729 root number +1, descent <= 2, ellrank [2,2], analytic rank 2
+  D=    4921 root number -1, descent <= 3, ellrank [3,3], analytic rank 3
+  D=    5187 root number +1, descent <= 0, ellrank [0,0], analytic rank 0
+  D= 1983163 root number -1, descent <= 1, ellrank [1,1], analytic rank None
+  independence test on E_7 (rank 1) and E_91 (rank 2), P1=(5,6), P2=(-3,4):
+    G vs nG, n=2,3,5,6: [False, False, False, False]
+    (P1,P2), (2P1,2P2), (6P1,6P2), (P1,2P1), (P1,P2,P1+P2): True True True False False
+  alpha-hat closed form agrees at every place of S for 9 of 9 points
+  on E_3367: (9,16) + (33,34) = (2,15): True
+== two-row seeds: 6355 in seeds-20000.txt, 1477 up to a common cube
+  (curve, #marked, certified rank): [((('H', 0, 1), 2, 2), 1477), ((('H', 0, 2), 2, 1), 1), ((('H', 0, 2), 2, 2), 1476), ((('H', 1, 2), 2, 2), 1477), ((('V', 0, 1), 3, 2), 923), ((('V', 0, 1), 3, 3), 554)]
+  seeds by number of the four axial curves with certified rank >= 2: [(3, 1), (4, 1476)]
+  seeds with all four root numbers -1: 67
+  seeds by largest descent bound of the four curves: [(2, 21), (3, 191), (4, 893), (5, 317), (6, 54), (7, 1)]
+  the only rank-one curve: (3475953241, 21076554688, {('H', 0, 1): 2, ('H', 0, 2): 1, ('H', 1, 2): 2, ('V', 0, 1): 2}, {('H', 0, 1): 3, ('H', 0, 2): 1, ('H', 1, 2): 4, ('V', 0, 1): 3})
+  first seed with every descent bound 2 (all four ranks exactly 2): (721, 35929, {('H', 0, 1): 2, ('H', 0, 2): 2, ('H', 1, 2): 2, ('V', 0, 1): 2}, {('H', 0, 1): 2, ('H', 0, 2): 2, ('H', 1, 2): 2, ('V', 0, 1): 2})
+== eight-cube grids from the two-row seeds (positive, distinct): 1674
+  (#marked, certified rank): [((2, 2), 6696), ((3, 2), 1444), ((3, 3), 1904)]
+  grids by number of the six axial curves with certified rank >= 2: [(6, 1674)]
+  grids by number of axial root numbers +1: [(1, 17), (2, 90), (3, 270), (4, 496), (5, 653), (6, 148)]
+  (certified rank-3 curve, curve with rank >= 2 certified and root number -1): [((False, False), 95), ((False, True), 169), ((True, False), 53), ((True, True), 1357)]
+== record 1: a two-row grid whose four axial curves all have rank exactly 2
+    2^3  9^3  33^3
+    15^3  16^3  34^3
+  ('H', 0, 1): gap 721, class 721, marked 2, certified rank 2, descent bound 2
+  ('H', 0, 2): gap 35929, class 35929, marked 2, certified rank 2, descent bound 2
+  ('H', 1, 2): gap 35208, class 163, marked 2, certified rank 2, descent bound 2
+  ('V', 0, 1): gap 3367, class 3367, marked 3, certified rank 2, descent bound 2
+== record 2: an eight-cube grid with a rank-one axial curve carrying three marked points
+  third row from -4G on E_7, G = (1, 2); common scale 183:
+    118218^3  284199^3  507642^3
+    264252^3  341295^3  528504^3
+    1813664^3  5987127171824175311  1826660^3
+  ('H', 0, 1): class 3475953241, marked 2, root number -1, descent bound 3, certified rank 2, alpha-hat rank 2
+  ('H', 0, 2): class 7, marked 3, root number -1, descent bound 1, certified rank 1, alpha-hat rank 1, marked points = n*G with n = [-3, 1, -4]
+  ('H', 1, 2): class 17600601447, marked 2, root number +1, descent bound 4, certified rank 2, alpha-hat rank 2
+  ('V', 0, 1): class 49959, marked 3, root number -1, descent bound 3, certified rank 2, alpha-hat rank 2
+  ('V', 0, 2): class 108692460315721, marked 2, root number +1, descent bound 4, certified rank 2, alpha-hat rank 2
+  ('V', 1, 2): class 1975256729, marked 2, root number -1, descent bound 3, certified rank 2, alpha-hat rank 2
+== rectangles with dependent rows: P = kG, Q = lG, G = (a, b), |a|,|b| <= 40, 1 <= k <= 5, |l| <= 5, gcd(k, l) = 1, l != +-k
+  ('positive', 'mod2', 2, 'mod3', 2): 78
+  ('positive', 'mod2', 2, 'mod3', None): 4801
+  ('signed', 'mod2', 2, 'mod3', 2): 1038
+  vertical pairs not proved independent: []
+== integer rectangles a^3 + d^3 = b^3 + c^3, a < b < c < d <= 400, primitive
+  (smaller, larger) F_2-rank of the two marked pairs in E(Q)/2E(Q): [((1, 2), 3), ((2, 2), 164)]

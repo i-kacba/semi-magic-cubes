@@ -1,0 +1,52 @@
+Lean 4.33.1 (819816b2e0a3), from .oma/formal-conjectures with the indexed dependencies on LEAN_PATH.
+lake env lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+2d89c20afe31fab6813685f3e25f39a8f9918f10b18fcabe6e33078271655970  FourthLabelRatio.lean
+defa6c66613570bec503efafbb6a19fca27b014d900b0798440502cd6311e360  ThreeRationalTranslates.lean
+3ae3d2c5767cac315e3d31dffa2cbc1303c4fef5ce08026a5969513ee1e1719b  ExclusiveDiagonalSignatureRow.lean
+c9d673473adb864af6f46d2f32802ed3cecfe22d2b040b6a840c58d1c267c337  ResidualMultiplierClasses.lean
+7c3bb0f1549013b2a3be79777992ea6fa21911aacf3d5b50e1af3c3fbca50f92  DifferencePrimeCharacters.lean
+dbf251e8447b788bcb80b5770ecbd2239c70272c6c1bb5b7e487023c83561297  ResidualRowDenominator.lean
+9930b56dd87413777fa4da7c75d609f79506e6765bbb196cb64052a8651c2fa0  ResidualRowNorms.lean
+1f1212b951e5d00cb6c1a666f1f8e5439fd513828c51a63a98338bcf3ff24b91  ResidualRowThree.lean
+7cb7b129ebe83d787f25fee7bf99fcc100e87c94291e3e136c3700e4fc0bf439  ResidualRowFibers.lean
+2d00b06d0849f4461818f67f37323833a311b923ea7aa32887264c1d106aab34  ResidualMultiplierThree.lean
+DifferencePrimeCharacters  exit 0  olean sha256 17b12606b13ebde14f0cf6d2440a219adf3bdeec7001f697859af3ead93f7848
+'OMA.SemiMagicCubes.DifferencePrimeCharacters.step_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.DifferencePrimeCharacters.denominator_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.DifferencePrimeCharacters.unmarked_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.DifferencePrimeCharacters.failed_tests_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ResidualRowDenominator  exit 0  olean sha256 f6233672817749275b2364e370d225e3b1d32d73f425c0cdc2950219aaa9e7b6
+'OMA.SemiMagicCubes.ResidualRowDenominator.cube_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowDenominator.residual_cube_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowDenominator.coprime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowDenominator.common_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowDenominator.residual_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ResidualRowNorms  exit 0  olean sha256 3fbcadcc7d229662c1c6e7c33e53b5a883660e25572828eedaa354a816aceb76
+'OMA.SemiMagicCubes.ResidualRowNorms.norm_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowNorms.three_dvd_multiplier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ResidualRowThree  exit 0  olean sha256 3e14838f30e49232d38a6494514368feff06dcfc3c17276f846096c7c4b5896e
+'OMA.SemiMagicCubes.ResidualRowThree.divisor_399' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowThree.scale133_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowThree.outer_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowThree.classes_filter' does not depend on any axioms
+'OMA.SemiMagicCubes.ResidualRowThree.row_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualRowFibers  exit 0  olean sha256 345f90889169585ea0468c10558324c230ccd12b266413eda339cc7aecac828b
+'OMA.SemiMagicCubes.ResidualRowFibers.start_of_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowFibers.factors_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowFibers.factors_of_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowFibers.values_eq_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ResidualRowFibers.no_official_iff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidualMultiplierThree  exit 0  olean sha256 51a0ed6551eba04f916773327fe6de8e978ee4ae117b2eecb69305ff2e49a80b
+'OMA.SemiMagicCubes.ResidualMultiplierThree.divisible_list' does not depend on any axioms
+'OMA.SemiMagicCubes.ResidualMultiplierThree.unit_list' does not depend on any axioms
+'OMA.SemiMagicCubes.ResidualMultiplierThree.row_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

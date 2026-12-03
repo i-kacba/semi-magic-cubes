@@ -1,0 +1,50 @@
+Lean, formal-conjectures revision, mathlib revision, and source SHA256 follow.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b991e9b05b99c83f73506fcdc4affaf4fab9b6f00b54ed4e355153b102b711d9  src/WholeSquareRaritySplitCorrelation.lean
+5b5ab824bfd7cf37fc6cd2ff259589063f826cb80fbd14cb975d3a7b997797ca  WholeSquareRaritySplitCorrelation.md
+Checking WholeSquareRaritySplitCorrelation
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.support_census' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.pointwise_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.row_fubini' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.row_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.jacobi_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.jacobi_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.phase_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.triangle_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.pair_contributions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.collapsed_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.leading_coefficients' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.ratio_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.positive_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRaritySplitCorrelation.log_ratio_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+107 math expressions extracted
+pdflatex rendered the extracted expressions successfully.

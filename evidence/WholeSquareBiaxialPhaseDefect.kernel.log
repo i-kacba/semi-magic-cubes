@@ -1,0 +1,77 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+47e008a3f6bb8c700fdb1bd64e015e1621817645c5c24b0534510085d3bfe25e  src/WholeSquareBiaxialPhaseDefect.lean
+Checking WholeSquareBiaxialPhaseDefect
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.control_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.control_exact_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.mask_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.content_mask_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.lift_content_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.biaxial_profile_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.primitive_pair_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.rank_of_primitive_phase_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.norm_gcd_divides_of_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.reduced_ratio_divides_of_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.padic_split_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.gap_lcm_gcd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.content_triangle' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.no_common_prime_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.binary_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.rank_of_normalized_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.split_binary_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.restore_split_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.common_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.gap_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.odd_common_norm_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.even_norm_ratio_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.two_depth_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.angle_cancellation_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.axial_content_product_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialPhaseDefect.sorted_grid_axial_content_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

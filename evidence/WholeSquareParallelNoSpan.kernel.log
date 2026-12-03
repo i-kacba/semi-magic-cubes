@@ -1,0 +1,41 @@
+Both modules compiled successfully at their recorded source hashes.
+Audited declarations: 11
+
+af65ecbaf8355118964d7c8fde76055bfa139728ff45b1141598f1f09f28fe63  src/WholeSquareParallelNoSpan.lean
+ad03b329991d66a93ca92eed99b27d03cbf35d71ac45ddbae58dc228a7f9ef34  src/WholeSquareParallelNoSpanControl.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareParallelNoSpan
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.parallel_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.span_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.span_of_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.critical_quotient_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.height_of_three_and_perpendicular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.height_of_one_and_perpendicular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.steps_of_endpoint_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.height_of_square_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.height_of_early_outer_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareParallelNoSpanControl
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.real_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelNoSpan.integral_rectangle_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

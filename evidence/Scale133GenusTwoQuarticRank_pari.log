@@ -1,0 +1,17 @@
+gp -q -f -s 180M (one thread)
+default(nbthreads,1);
+k=257908/1147;
+E=ellinit([0,9,0,-6*k,k^2]);
+print("version ",version());
+print("rational torsion ",elltors(E));
+default(debug,2);
+R=ellrank(E);
+default(debug,0);
+print("rational E rank ",R);
+quit();
+version [2, 17, 4]
+rational torsion [3, [3], [[0, 257908/1147]]]
+Selmer rank: 2
+Cassels Pairing: [0, 1; 1, 0]
+rational E rank [0, 0, 2, []]
+GP exit status 0

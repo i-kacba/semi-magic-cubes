@@ -1,0 +1,88 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+2ee9def0f042c456d5f284e70d54707e0098c186bcf6086f499a549711f9c0bb  src/WitnessCrossAttachments.lean
+9bfbe019221b5546a1807caed97fda270dc03710b0840536dd4d2312f30e2389  src/WitnessCrossAttachmentsScope.lean
+db721094ac2beb5449bd4d7ea018bae4feb1ca9850259d1b1e3572b8d56eeadb  src/WitnessCrossAttachmentsCertified.lean
+8ad6c1d6cce19fd60867502c98eab6ca4549fc50bcd9c28fe9f19041cac768bd  src/WitnessCrossAttachments.py
+e8f47321524bcf530d3afe3a28c9eede3d3728d06f9fe39d484728c89225c4ed  src/WitnessCrossAttachmentsEmit.py
+813374fce650438f248fd73049dc44259bb9a748a3c2f652eeb8ea757eae8cd0  src/WitnessCrossAttachmentsFresh0.lean
+8b5a5a4eca41eb053d0a9b46280751326106a806242466dd2a0c4d9ffa3a96d8  src/WitnessCrossAttachmentsFresh1.lean
+cf3c00edaea9f65baa5b53284071b998258ecfda142de250cc4fb57fb59da4e8  src/WitnessCrossAttachmentsFresh2.lean
+66099379511f5dc97e228cef7541df87990ab2feb67b347719a164a472ccc74e  src/WitnessCrossAttachmentsFresh3.lean
+8cc2952b18e2d9c039b55f73018c05ce3c09e7ced2e053f1fbd47849b1d34553  src/WitnessCrossAttachmentsP1930.lean
+aa7ee97e0caeeae5f513f2fb5f77fae1191732144f78b66a40768f2a49595cce  src/WitnessCrossAttachmentsP1931.lean
+cd13a9f09ba59b19ca069d55533047f1ae06976836771816d8da021e5d691fcb  src/WitnessCrossAttachmentsP1932.lean
+1898d6fe61aeb3e9c4a2d4688197daeae91e57d55049255b17ca60960d6628f3  src/WitnessCrossAttachmentsP1933.lean
+642aa8803a69127d89b1575b36d0323f6a52559f8fa8c497847f3b299cffd068  src/WitnessCrossAttachmentsR120.lean
+514666cc43850235ef34c296632ad7b99488eded0aaabf419f3d275549618474  src/WitnessCrossAttachmentsR121.lean
+2082607b390f22ff9c987cd10104a75a7c367e52e412dd2c47724038f55645f1  src/WitnessCrossAttachmentsR122.lean
+d3bbfecde7c164372223ba080569dcd49dfda57f93484244e9231ab9bf34b349  src/WitnessCrossAttachmentsR123.lean
+
+2026-12-01T15:11:49Z WitnessCrossAttachmentsFresh0
+Checking WitnessCrossAttachments
+'OMA.WitnessCrossAttachments.attachments_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.mem_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.expanded_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.mem_eligible' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessCrossAttachments.shared_coordinate_screened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.expanded_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossAttachmentsScope
+'OMA.WitnessCrossAttachments.screen_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.no_equal_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossAttachmentsFresh0
+'OMA.WitnessCrossAttachments.fresh0_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:02Z WitnessCrossAttachmentsFresh1
+Checking WitnessCrossAttachmentsFresh1
+'OMA.WitnessCrossAttachments.fresh1_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:07Z WitnessCrossAttachmentsFresh2
+Checking WitnessCrossAttachmentsFresh2
+'OMA.WitnessCrossAttachments.fresh2_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:12Z WitnessCrossAttachmentsFresh3
+Checking WitnessCrossAttachmentsFresh3
+'OMA.WitnessCrossAttachments.fresh3_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:16Z WitnessCrossAttachmentsP1930
+Checking WitnessCrossAttachmentsP1930
+'OMA.WitnessCrossAttachments.p1930_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:21Z WitnessCrossAttachmentsP1931
+Checking WitnessCrossAttachmentsP1931
+'OMA.WitnessCrossAttachments.p1931_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:26Z WitnessCrossAttachmentsP1932
+Checking WitnessCrossAttachmentsP1932
+'OMA.WitnessCrossAttachments.p1932_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:31Z WitnessCrossAttachmentsP1933
+Checking WitnessCrossAttachmentsP1933
+'OMA.WitnessCrossAttachments.p1933_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:36Z WitnessCrossAttachmentsR120
+Checking WitnessCrossAttachmentsR120
+'OMA.WitnessCrossAttachments.r120_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:40Z WitnessCrossAttachmentsR121
+Checking WitnessCrossAttachmentsR121
+'OMA.WitnessCrossAttachments.r121_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:12:45Z WitnessCrossAttachmentsR122
+Checking WitnessCrossAttachmentsR122
+'OMA.WitnessCrossAttachments.r122_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T15:13:54Z WitnessCrossAttachmentsR123
+Checking WitnessCrossAttachmentsR123
+'OMA.WitnessCrossAttachments.r123_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossAttachmentsCertified
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'OMA.WitnessCrossAttachments.checked_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.covers_both_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.no_fresh_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossAttachments.only_old_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

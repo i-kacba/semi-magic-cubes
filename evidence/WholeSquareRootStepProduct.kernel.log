@@ -1,0 +1,18 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+5a8837f90450b2c6cce1bbbe503dd7a319e0319c913c4a62454c651bc893210a  src/WholeSquareRootStepProduct.lean
+Checking WholeSquareRootStepProduct
+'OMA.SemiMagicCubes.WholeSquareRootStepProduct.rectangle_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootStepProduct.grid_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootStepProduct.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootStepProduct.horizontal_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootStepProduct.quartic_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootStepProduct.two_axis_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

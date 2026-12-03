@@ -1,0 +1,67 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+a7ba157e15c28a109c6308986e4bb8aa5b43c2dcccc673b1861899aded82b49a  src/WholeSquareCofactorContentSplit.lean
+a6ec8afa15958de2050a4a61444e9e73b74fdc242e6656c56076eec31a3b705b  src/WholeSquareCofactorContentSplitControl.lean
+Checking WholeSquareCofactorContentSplit
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.outside_gap_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.cofactor_axis_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.frame_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.cofactor_frame_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.outside_cross_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.content_dvd_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.content_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.content_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.support_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.supported_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.cofactor_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.outside_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.supported_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.outside_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.geometric_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.cubic_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.finite_iff_uniform_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCofactorContentSplitControl
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.ellipse_content_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.ellipse_non_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorContentSplit.ellipse_frame_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

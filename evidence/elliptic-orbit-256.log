@@ -1,0 +1,9 @@
+depth=0 grids=7 modular_survivors=0 signed=0 positive=0
+depth=0 outgoing_over_height=126 next=123
+depth=1 grids=123 modular_survivors=0 signed=0 positive=0
+depth=1 outgoing_over_height=326 next=2302
+depth=2 grids=2302 modular_survivors=15 signed=0 positive=0
+depth=2 outgoing_over_height=16216 next=25884
+depth=3 grids=25884 modular_survivors=173 signed=0 positive=0
+depth=3 outgoing_over_height=337062 next=171448
+depth=4 grids=171448 modular_survivors=1485 signed=0 positive=0

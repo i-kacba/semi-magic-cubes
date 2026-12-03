@@ -1,0 +1,259 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+62c0baf1456b151d4f7aef73f41686fe1bcce8b1a45ac18a1c5b79ce6580efd7  src/WholeSquareParityFrameFiniteness.lean
+bfcb003134e06b8e0c49db25d77ea368f392939545606d5399cf6ec3793de267  src/WholeSquareParityTieHarmonic.lean
+b583061606908332d9e9485d9457981c1b7beab2957ad69276b1476ac8738c3d  src/WholeSquareParityTieAlbanese.lean
+57f358958592bf91c399a4886e214cc1f16e085b60980ac791c9b0038cbc62f1  src/WholeSquareParityFrameDirection.lean
+56fc44bfeef2ac5c4b401da462a99d866d7e8724a94ff92092c9858035cc0e39  src/WholeSquareParityFrameDivisors.lean
+b63531383464f0851f4be238ca598ac43392b65c8ce209a12ebc454956b8def9  src/WholeSquareParityFrameCosetChecks.lean
+18679eefa6cd650184a60dc648c4869d2419b3168063af4d3510b66e9821f7f9  src/WholeSquareScoreFrames.lean
+Checking WholeSquareParityTieAlbanese
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.barycentric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.score_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.aligned_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.raw_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.grid_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.aligned_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.aligned_grid_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.finite_gap_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.frame_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.twist_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.pencil_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.pencils_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.pencil_no_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.weight_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.triple_centres' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.point_masses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.separators' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.exceptional_rows' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.row_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.irregularity_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.no_fixed_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.mordell_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.physical_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.physical_kummer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.frame_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.graph_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.graph_symmetric' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.six_radical_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.radical_ratios' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.kummer_pivots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.rational_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.kummer_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.special_fibres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.cycle_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.physical_arcs' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.fixed_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.fixed_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.all_moving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.one_moving' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.two_moving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.three_moving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.no_released' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.pair_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.pair_right_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_split_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.critical_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.critical_fibres' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.reverse_fibres' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.critical_no_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.tie_genus_counts' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.tie_twist_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.boundary_orders' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.physical_frame_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.frame_matrix_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.same_coords_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_chart_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_class_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_with_split_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_class_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.class_pair_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.direction_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_with_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.tie_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameFiniteness.finite_iff_menus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.depth_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.control_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.fixed_twist_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.control_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.control_61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.form_determinants' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.affine_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.normalized_K' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.forms_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.harmonic_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.cube_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.harmonic_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.integral_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.support_at_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.harmonic_cube_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieHarmonic.anchor_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.barycentric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.score_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.aligned_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.raw_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.grid_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.aligned_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.aligned_grid_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.finite_gap_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.frame_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.twist_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.pencil_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.pencils_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.pencil_no_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.weight_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.triple_centres' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.point_masses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.separators' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.exceptional_rows' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.row_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.irregularity_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTieAlbanese.no_fixed_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

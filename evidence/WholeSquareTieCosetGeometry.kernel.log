@@ -1,0 +1,48 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+590bc9a5781f7f88c63a3ba52dcc2d738551185d703ea17ac908010ad11e4d45  src/WholeSquareTieCosetGeometry.lean
+764673b293838927d765cf5bf50289a68e02f9b1aadde5b613dc36373be1d0ed  src/WholeSquareTiePoleCoincidence.lean
+6e766eeee6d4ec2aec7e4c16e06774f0e2c5ec36a635b66b78ab7b96a019b8ff  src/WholeSquareTieEllipticPair.lean
+Checking WholeSquareTieCosetGeometry
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.infinity_ordinate_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.WeierstrassLineExpansions.toLineExpansions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.weierstrass_chamber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.cm_third_pole' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.weierstrass_no_three_surfaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.strict_shift_affine_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.strict_shift_ordinate_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.no_sum_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.no_product_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.cm_difference_square' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.conjugate_difference_nontorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.cm_nonreal_multiples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.cm_nonreal_multiples_mod_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.base_nontorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetGeometry.base_nontorsion_after_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+84424cb8a152e6de916d41a9bdcf045a6134f5e8b5ce77066ca6540734e527f8  build/WholeSquareTieCosetGeometry.olean

@@ -1,0 +1,29 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+1bad4eeefbac8ea3faf08153e7a61522d084d2e53762bba539ec0b3837c18487  WitnessUpperGapJoin.lean
+c6ccf7bbb1cad14a7979de6d2d1264dcda3746bc2d998483f055af97c07c7ec4  WitnessUpperGapJoinCertified.lean
+32c3784f2b05fd00626920e50fc296ba772e37dde8b3f398541db9955691a1b2  WitnessUpperGapJoin.py
+918023dcde016d3855d44e2e048a5555c4b5bedbee70687208f6955ebf058d2d  WitnessUpperGapJoin.data.json
+8d883a1f90f96d13d76bf19d7d9eced6b383f7b85f4abded65908c66a1136ccb  WitnessUpperGapJoin.scan.jsonl
+a4de49dd6ea01c301da53cd11255176517646c8a2dae26885d9746c22b299c75  WitnessGapJoin.data.json
+2803bf79db1d3ab3e1a85f13925e9406aa425de281a1606580ee6b342059dc7b  WitnessGapJoinFresh.scan.jsonl
+4d2e74f29b36335e58b52e26c76c19719286b4ae4362773ded8720b8bdd1a111  WitnessGapJoin.kernel.log
+536fd3f5225aceab10f3c3e880707833bed4c99dbf701496a55dca5c802084c7  WitnessTaxicabGraph.data.json
+baac1ff4e43e33d4ae60826e5aee3b507c684e93d30d054d346aec59fddde335  WitnessTaxicabGraph.kernel.log
+
+Lean kernel and #print axioms
+Checking WitnessUpperGapJoin
+'OMA.WitnessUpperGapJoin.input_complete' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessUpperGapJoin.primary_complete' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessUpperGapJoin.secondary_complete' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessUpperGapJoin.upper_order' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessUpperGapJoin.matching_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessUpperGapJoin.self_upper_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessUpperGapJoinCertified
+'OMA.WitnessUpperGapJoin.upper_joins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessUpperGapJoin.only_upper_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessUpperGapJoin.matched_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessUpperGapJoin.no_upper_archive' depends on axioms: [propext, Classical.choice, Quot.sound]

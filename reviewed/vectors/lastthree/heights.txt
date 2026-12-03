@@ -1,0 +1,13 @@
+signed primitive line height > 10^ 494
+zero axis 68 x candidates 4 least lower bound 692591/3072000 Z > 10^ 247
+signed primitive line height > 10^ 2093
+zero axis 181 x candidates 1 least lower bound 4776921/5120000 Z > 10^ 1046
+signed primitive line height > 10^ 6302
+zero axis 199 x candidates 1 least lower bound 21723947/7680000 Z > 10^ 3151
+nonzero coset 68 x(2B) -32/9 h upper 121421/76800 Z > 10^ 229
+68 other signed primitive line height > 10^ 458
+full bases and three distinct points on an axis
+full basis 68 second minimum > 39/100 zero-axis Z > 10^ 438
+nonzero-coset Z > 10^ 413
+full basis 181 second minimum > 109/50 zero-axis Z > 10^ 2453
+full basis 199 second minimum > 431/100 zero-axis Z > 10^ 4850

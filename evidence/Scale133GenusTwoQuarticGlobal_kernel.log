@@ -1,0 +1,170 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+For each stale source the wrapper invokes lean -j 1 -s 65536 -R $B/src -o $B/build/MODULE.olean $B/src/MODULE.lean with the pinned lake environment.
+4e8e63c94efed4cb53ca3ab1396da02238c1fe7d319b469b0e358b7d78c225f0  src/Scale133GenusTwoQuarticUnitData.lean
+45872adb7c30fd6160f8751652260b909f3e8dad8f5e8410ba806087c9c8d91b  build/Scale133GenusTwoQuarticUnitData.olean
+Checking Scale133GenusTwoGlobalOrdinaryCubicData
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.Triple' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.mul' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.adj' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.norm' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.u' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.norm_one' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.residue_two' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.CubicUnitData.residue_29' does not depend on any axioms
+Checking Scale133GenusTwoGlobalUnitCoverData
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.prior' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.small' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.offset' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.prior_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.Entry' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.row_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.product_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Scale133GenusTwoQuarticUnitData
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.col' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.part' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.six' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.factor' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.obstacle' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.crossTerm' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.columns' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.constants_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.conic_digits' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.cover_digits' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.form' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.quart' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.tern' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.conic_frame' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.cover_frame' depends on axioms: [propext, Quot.sound]
+95170a8e06900d731a6104a7b3fa6ad3043baf3d615fc8df157aa65bb942e1bd  src/Scale133GenusTwoQuarticCubicDescent.lean
+934634dd91fe829c3125abd038852908691db9aa22a5f015e1caf97ca08b1d51  build/Scale133GenusTwoQuarticCubicDescent.olean
+Checking Scale133GenusTwoQuarticCubicDescent
+'OMA.SemiMagicCubes.Scale133Global.QuarticDescent.square_descends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.QuarticDescent.degree_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.QuarticDescent.interpolate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.QuarticDescent.affine_cubic_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8aa765fa66a3a70edc1462d755c87b2b528f9636def2510fcfc66ab1f7bda5a7  src/Scale133GenusTwoQuarticUnitRational.lean
+e2dff6450dc8329a5b91c75161d6a9d767302268e9d146dd8ea740f60bd89cd1  build/Scale133GenusTwoQuarticUnitRational.olean
+Checking Scale133GenusTwoQuarticUnitRational
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.Normal' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.leading_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.poly_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.eval_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.normal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.binary' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.coeffsH' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.quart_eq_binary' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.rational_no_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.projective_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.rational_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.rational_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+e2cff85fd9b7ac2c5759340dee1f84c751b694a3fa72d2da6394969df0f259a6  src/Scale133GenusTwoQuarticUnitMap.lean
+d29e31d3eee71229dc0f2071899ae3a1b0e67000b8ed14a49e01a5ed6bf94261  build/Scale133GenusTwoQuarticUnitMap.olean
+Checking Scale133GenusTwoQuarticUnitMap
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.numCoeffs' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.num' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.num_eq_binary' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.num_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.num_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.sextic' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.map_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.nonzero_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.excludes_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6592541191502897a33c86f7e3c5bf7ba7e40763e0feec5d3c5aa38cc052e0c6  src/Scale133GenusTwoQuarticUnitField.lean
+3fc4cce71e5d0a40d2e9b5e4d1f7be1af2df08b80564dabb23cf04d087213ae0  build/Scale133GenusTwoQuarticUnitField.olean
+Checking Scale133GenusTwoQuarticUnitField
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.c₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.c₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.betaL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.gammaL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.raw_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.raw_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.raw_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.val_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.theta_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.beta_expression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.val_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.norm_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.norm_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.u_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.fieldUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.unitClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.prior_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.off_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.prior_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.adjust_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.adjusted_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.neg_theta_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.soluble_iff_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.class_identification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+0179ce5443764232952ed11336cbb65762b0976087c2a6be05a273aaf2ae3d32  src/Scale133GenusTwoQuarticUnitGlobal.lean
+1072f380b1aee82b72de5533783f00b61081c25ffaca2e625fb978a49324c901  build/Scale133GenusTwoQuarticUnitGlobal.olean
+Checking Scale133GenusTwoQuarticUnitGlobal
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.finiteF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.combination_spans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.coordinates_squared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.frame_iff_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.soluble_iff_rational_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.rational_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitQuartic.excluded_if_only_zero_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9790524b2764350a20ac0ddf179da226f1968f90b679eaac82ba8baed51d1532  src/Scale133GenusTwoGlobalOrdinaryCubicData.lean
+7ce1eb45a28eba2cd3b5f6639f9f1a8182fe35a36add729c7e9967f370a143e9  src/Scale133GenusTwoGlobalUnitCoverData.lean
+ad4a20fe942241e490fe6c197db8b27f593e014387eb51f6e9f815b601c01d6e  src/Scale133GenusTwoGlobalNormForm.lean
+aba2d6c4847881600c818b7dd54588c785f04edac9df8f486ac99e8ebc9eaacb  src/Scale133GenusTwoGlobalSignature.lean
+8d57a394a177d4e2a41f73853a6b5a76e3a075946e0e2c7770abc43a54ef6bf5  src/Scale133GenusTwoGlobalPadic.lean
+f95d0142ac504ca0ba7db3b667bdf9c95a899fd63447be95fadf91640d766f60  src/Scale133GenusTwoLocalGroup.lean
+f853bdcc62695dec832f0097e3a26dac942b48c2a587e08a7aab66131486bb99  src/Scale133GenusTwoQuarticRank_pari.log
+a65dff1527ec10da7d40824977368e2e9d1bd3277405e50cc97fd473e12b3000  src/Scale133GenusTwoQuarticGlobal.md

@@ -1,0 +1,26 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e1b7db76058826ee4db1c61ece94890f971db614b4bc2d62c751512d993b42c9  src/WholeSquareAxialSecantHeight.lean
+16081e61b077deab0f1d76b1d19e84f2ed823ceeb04597e7d886a5b6685232da  build/WholeSquareAxialSecantHeight.olean
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.tangent_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.common_dvd_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.arch_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.duplication_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.orbit_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.canonical_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.narrow_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.narrow_by_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantHeight.printed_example' depends on axioms: [propext]

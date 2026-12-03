@@ -1,0 +1,24 @@
+ff43e78f7bebdb0ccbedddfe1b32bd9bdacc0d4afd60aea1d16185ae06920671  src/WholeSquareAdaptivePrimeControl.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareAdaptivePrimeControl
+'OMA.SemiMagicCubes.WholeSquareAdaptivePrimeControl.cubeContent_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdaptivePrimeControl.cross_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdaptivePrimeControl.bounded_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdaptivePrimeControl.Control.logarithmic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdaptivePrimeControl.finite_test_and_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ff43e78f7bebdb0ccbedddfe1b32bd9bdacc0d4afd60aea1d16185ae06920671  src/WholeSquareAdaptivePrimeControl.lean
+de04cbd908cda833579e633c30c3691a574db5bcbfa11dec4df6c6972d27f963  build/WholeSquareAdaptivePrimeControl.olean

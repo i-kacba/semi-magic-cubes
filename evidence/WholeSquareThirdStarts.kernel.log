@@ -1,0 +1,39 @@
+13e4329ab6fd48f5767c24a7b4ace2e8d36eabdd786aca46e381d981bffa52fb  src/WholeSquareThirdStarts.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareThirdStarts
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.markEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.primitiveRayEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.all_count_eq_primitive_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.triple_count_eq_primitive_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.startTripleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.primitive_scale_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThirdStarts.primitiveScaleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.translated_cells_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalPrimitive.primitive_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRoots.primitive_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRoots.sorted_scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.semiMagic_iff_sortedRootGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSumsetAmplification.offsets_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSumsetAmplification.gap_step_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementCross.cycle_coordinates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementCross.cycle_cube_equation' depends on axioms: [propext, Quot.sound]

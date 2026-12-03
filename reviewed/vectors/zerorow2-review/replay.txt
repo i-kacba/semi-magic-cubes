@@ -1,0 +1,23 @@
+Verified nine class exclusions, the conditional direction-2 obstruction at 68, 16 points, three rank-two bases, three genus-two descents, and the control calculations.
+
+real	0m45.118s
+user	0m45.821s
+sys	0m4.099s
+exit=0
+same zerorow2/certificate-ind.txt
+same zerorow2/certificate-logrank.txt
+same zerorow2/certificate-max.txt
+same zerorow2/certificate-one.txt
+same zerorow2/certificate-pair.txt
+same zerorow2/certificate-rank2.txt
+same zerorow2/certificate-sat2.txt
+same zerorow2/jacobian.txt
+same zerorow2/disks.txt
+same zerorow2/controls.txt
+same zerorow2/oldcontrols.txt
+same zerorow2/pairfields.txt
+same zerorow2/cubepoints.txt
+same zerorow2/lastpoint.txt
+same zerorow2/genus.txt
+same zerorow2/tangent.txt
+same zerorow2/shared.txt

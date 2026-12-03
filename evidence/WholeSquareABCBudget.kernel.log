@@ -1,0 +1,20 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f9d4c47f48847f5b0381fbb291f4472f24d83774cf62ccb47d5c30fa8cef50a4  src/WholeSquareABCBudget.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  src/ResearchClaims.lean
+Checking WholeSquareABCBudget
+'OMA.SemiMagicCubes.WholeSquareABCBudget.primitive_edge' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareABCBudget.primitive_sum' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareABCBudget.primitive_edge_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareABCBudget.crude_edge_redundant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareABCBudget.four_occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareABCBudget.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareABCBudget.sum_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareABCBudget.weighted_recession' depends on axioms: [propext, Classical.choice, Quot.sound]
+430f171169b880756670b3860efc5e00ae02fb0239bde6c702324187f8e15720  build/WholeSquareABCBudget.olean

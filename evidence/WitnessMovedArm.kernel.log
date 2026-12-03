@@ -1,0 +1,46 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+76424faa2d602e1f8ed9026a9c21fcecee0ad4c40c37d5d5250efc9c7a1f161c  WitnessMovedArm.lean
+ac7e3c91fb4a7556b273405a2669a7bd3d05456f904831deff58c9ed67c81b5a  WitnessMovedArmCertified.lean
+387c60acb4030b985bd6be03acac1464c6f8deb83e18be2124d18d900c3401fc  WitnessMovedArmControl.lean
+7dd6e3ff8d29beb890369f203f620dbef9180caba558d320740eefde51a9ad5b  WitnessMovedArm.py
+d5d359aa28dd8c98f2fc503d98ccf506ed0ddad858a6568e4b32c741488e4572  WitnessMovedArm.scan.jsonl
+ede21ee0c1764bba63b5aa0b48b8655450592cff311776da6e9dc4774f9178bc  WitnessDoubleArmControl.lean
+66de92accc5ad3d41ffe616b78540414b6a55e3e77e0c985227c788eb3c3a36f  WitnessDoubleArm.scan.jsonl
+214fb8d06db2c8cc349c9ded85c4df86e4e9674118db8576902bd9fd79e1ab81  WitnessDoubleArm.py
+41abff41f6034aec79818b87a6d3d9c7ef7a16734b23343ceeb41df584ae3d40  WitnessReverseHole.lean
+53937999a307d26f97aa123ce8e33a1fef06637997c9e431739a924d2863fdb0  WitnessReverseHole.py
+732f4d71122bc116d48586787c6cb9f294753149bc83de591c8bb9c7e9a0093c  WitnessReverseHoleCatalogue.lean
+fd0ac08466a579e0a2d958a7d0d7d4f83e68917ba8d12c4323abeb35e3a28c27  WitnessMixedDoubles.lean
+93acb18748eb56cb466bebd9122df6ca754b0863ef13a280b8bb5b5585747bea  WitnessMixedDoubles.py
+669e9bfa1bf64bd5ae3120e278fa144af7edb72d556e61546d13c536ca2fff9c  WitnessCubeClassJoin.groups.jsonl
+e861a81c138f60dcf8505bf98bd3bb4cf2ace6e55a99e99529b119907acf4248  WitnessCubeClassJoin.py
+
+Lean kernel and #print axioms
+Checking WitnessMovedArm
+'OMA.WitnessMovedArm.moved_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.lane_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.stage_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.rational_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.points_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMovedArmCertified
+'OMA.WitnessMovedArm.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.on_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.no_old_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.no_archive_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.rows_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.columns_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMovedArmControl
+'OMA.WitnessMovedArm.Control.tested_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.Control.both_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.Control.ninth_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.Control.both_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.Control.local_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.Control.all_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMovedArm.Control.both_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+f8c949330334da3b3558a4c3ec1eb0607f015e143d3fa088c8e21c0828ac596a  src/WholeSquareRectangleCoprime.lean
+Checking WholeSquareRectangleCoprime
+'OMA.SemiMagicCubes.WholeSquareRectangleCoprime.crossing_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCoprime.prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

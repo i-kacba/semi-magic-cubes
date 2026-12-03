@@ -1,0 +1,24 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b825b86c46d3e6fa8400acf4d93fe0351931d85ae0b6bdea0abbadf625e560ac  src/WholeSquareUniformFamily.lean
+Checking WholeSquareUniformFamily
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.critical_sum' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.normalized_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.ordinate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.finite_marked_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.fresh_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.cm_fixed_multiple' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.integral_ratio_mark' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.band_product_and_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformFamily.cubic_count_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

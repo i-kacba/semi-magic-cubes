@@ -1,0 +1,11 @@
+S1|pair-prime cases with both lines regular (p=1 mod 3, p<200): 8101|D ratio not a sixth power: 0|equal key sets: 8101|different key sets: 0
+S2|pair-prime cases with exactly one line singular (5<=p<200): 7|singular line has all coefficients nonzero (double collision; would contradict the valuation argument): 0|singular line is a flex tangent or has p-divisible coefficient: 7
+S3|pairs with projectively equal unordered triples: 0 of 400
+S4|p=7|split regular control lines: 0|arms with unit derivative: 0|arms with non-unit derivative: 0|arms violating v=delta+v_p(m) for some m<=p+2: 0|lines whose three embeddings have different depths: 0
+S4|p=13|split regular control lines: 0|arms with unit derivative: 0|arms with non-unit derivative: 0|arms violating v=delta+v_p(m) for some m<=p+2: 0|lines whose three embeddings have different depths: 0
+S4|p=19|split regular control lines: 120|arms with unit derivative: 357|arms with non-unit derivative: 3|arms violating v=delta+v_p(m) for some m<=p+2: 0|lines whose three embeddings have different depths: 12
+S4|p=31|split regular control lines: 171|arms with unit derivative: 322|arms with non-unit derivative: 191|arms violating v=delta+v_p(m) for some m<=p+2: 0|lines whose three embeddings have different depths: 4
+
+real	0m1.264s
+user	0m1.258s
+sys	0m0.003s

@@ -1,0 +1,34 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b96679d2c2827bf29d17085525da1a790323e5b60aa5eb9f5ea2eaeac0db10d1  src/WholeSquareGenusTenUniformCount.lean
+Checking WholeSquareGenusTenUniformCount
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.eisenstein_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.rank_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.gap_product_bound' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.prime_support_subpower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.shift_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.uniform_shift_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.column_key' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.count_one_key' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.count_from_one_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTenUniformCount.count_two_core_catalogues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

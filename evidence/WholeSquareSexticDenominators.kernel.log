@@ -1,0 +1,25 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+d76ab7dc9cdd7be11a7cb53a2fc801786415b01e5b7701ccbc83e0917bfa0286  src/WholeSquareSexticDenominators.lean
+Checking WholeSquareSexticDenominators
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.on_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.pair_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.scale_from_abscissas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.height_from_abscissas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.marked_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.scale_dvd_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.height_of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDenominators.polar_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

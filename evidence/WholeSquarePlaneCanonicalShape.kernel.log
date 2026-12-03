@@ -1,0 +1,21 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ec9d59f590ba33d18ae7b59c960f34b1325d87b6601f8f688e15bd926346db5f  src/WholeSquareTieTranslation.lean
+7cba599af080fc7cf01daa6d0971317e1c77e4d14bb6dc12026a3fe2c16d3bb7  src/WholeSquareTieTranslationPrimitive.lean
+8b8c21beeecce3fc88ad85525c738053d632ac205fa876ef0e76f8e488328f14  src/WholeSquareTieTranslationHeight.lean
+259e7c43d33b2d7533fb5975e30b643522cf1b5d99366eb656431f0917f23dc2  src/WholeSquareSixShiftGlobal.lean
+6e30296f8f720a7b6a37db6ef438a55cf7aaf6b6c2e3cc96775adf5678fb7763  src/WholeSquarePlaneCanonicalShape.lean
+Checking WholeSquarePlaneCanonicalShape
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.canonical_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.plane_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.plane_cell_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.plane_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

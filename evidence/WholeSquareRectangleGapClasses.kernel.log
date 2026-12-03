@@ -1,0 +1,62 @@
+d0bf7e56d99436535c993287af56b6844c25cdb43fa7cd303ee4c3fdb499dcf0  src/WholeSquareRectangleGapClasses.lean
+bd3770232c047c86a84e24ed89686eb8da27bbba0a25e3572440edae33ea2997  src/WholeSquareRectangleGapLocal.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareRectangleGapClasses
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.signed_rectangle_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.reduced_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.M_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.horizontal_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.horizontal_class_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.corrected_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.corrected_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.class_from_one_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.transversal_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.delta_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapClasses.class_from_delta_and_contrasts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRectangleGapLocal
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.first_six_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.second_six_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.second_mark_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.fixed_six_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.fixed_polar_coordinate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.local_gap_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.first_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.second_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleGapLocal.fixed_line_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

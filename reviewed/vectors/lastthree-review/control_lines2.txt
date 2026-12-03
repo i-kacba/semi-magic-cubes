@@ -1,0 +1,2 @@
+d=96 bounds [400, 400, 400]: survivors 1730, boundary 1728, non-boundary 2; non-boundary survivors are exactly the line packet and its negative: True
+d=-23 bounds [400, 1200, 1500]: survivors 1998, boundary 1728, non-boundary 270; non-boundary survivors are exactly the line packet and its negative: False

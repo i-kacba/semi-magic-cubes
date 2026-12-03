@@ -1,0 +1,12 @@
+B2|-23|p=151|j1=1|j2=7|depth=1|coincidences v>=1: 162|of them deeper than depth: 27|tuning roots producing deep ones: [2]|root # for which ALL coincidences satisfy v=depth+v(zeta*n2-n1): 2|its order: 3|max valuation seen: 4
+B2|-23|p=151|j1=1|j2=8|depth=1|coincidences v>=1: 162|of them deeper than depth: 27|tuning roots producing deep ones: [3]|root # for which ALL coincidences satisfy v=depth+v(zeta*n2-n1): 3|its order: 6|max valuation seen: 4
+B2|-23|p=151|j1=10|j2=13|depth=1|coincidences v>=1: 162|of them deeper than depth: 27|tuning roots producing deep ones: [2]|root # for which ALL coincidences satisfy v=depth+v(zeta*n2-n1): 2|its order: 3|max valuation seen: 4
+B2|-23|p=151|j1=10|j2=23|depth=1|coincidences v>=1: 162|of them deeper than depth: 27|tuning roots producing deep ones: [3]|root # for which ALL coincidences satisfy v=depth+v(zeta*n2-n1): 3|its order: 6|max valuation seen: 4
+B2|-23|p=151|j1=1|j2=10|no coincidence of positive valuation at all (inequivalent residue orbits)
+B2|-23|p=151|j1=1|j2=1|depth=1|coincidences v>=1: 162|of them deeper than depth: 27|tuning roots producing deep ones: [1]|root # for which ALL coincidences satisfy v=depth+v(zeta*n2-n1): 0|its order: 0|max valuation seen: 999
+B2|96|p=1123|j1=1|j2=10|depth=1|coincidences v>=1: 162|of them deeper than depth: 27|tuning roots producing deep ones: [6]|root # for which ALL coincidences satisfy v=depth+v(zeta*n2-n1): 6|its order: 2|max valuation seen: 4
+B2|96|p=1123|j1=3|j2=8|depth=1|coincidences v>=1: 162|of them deeper than depth: 27|tuning roots producing deep ones: [6]|root # for which ALL coincidences satisfy v=depth+v(zeta*n2-n1): 6|its order: 2|max valuation seen: 4
+B2|96|p=1123|j1=1|j2=3|no coincidence of positive valuation at all (inequivalent residue orbits)
+B2|-107|p=2179|j1=1|j2=37|no coincidence of positive valuation at all (inequivalent residue orbits)
+B2|-107|p=2179|j1=5|j2=41|no coincidence of positive valuation at all (inequivalent residue orbits)
+B2|-107|p=2179|j1=1|j2=5|no coincidence of positive valuation at all (inequivalent residue orbits)

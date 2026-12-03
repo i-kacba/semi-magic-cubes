@@ -1,0 +1,145 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a2d89fe2a5fe52bb6dbff969f0132f6c3377d32f007d9a92048974fff0d97963  src/WholeSquareParityShiftedScores.lean
+Checking WholeSquareParityShiftedScores
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.double_at_61' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.four_period_sieve' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.singleton_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.harmonic_forms' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.local_gap_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.depth_away_from_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.lost_depth' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.two_at_61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.companion_derivative' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.opponent_parameter' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.fourth_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.tune_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.tune_depth' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.doubling_from_ordinary_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.nonzero_digit_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.four_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.signed_multiplier' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.residue_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.finite_iff_shift_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.three_cubic_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.ordinary_shift_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.aligned_shift_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.aligned_shift_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.angular_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.identical_first_jet' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.finite_resonant_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.shifted_companions' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.pole_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.common_shift_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.finite_from_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.duplication_numerator' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.chord_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.duplication_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.contact_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.contact_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.contact_unit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.residual_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.residual_twist_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.no_physical_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.ordinary_after_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.affine_agreement' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.shifted_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.harmonic_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.normalized_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.swapped_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.square_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.cube_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.square_isogeny_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.no_square_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.two_square_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.unit_cube_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.cube_ne_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.frame_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.score_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.incidence_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.finite_shifted_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.fixed_score_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.finite_full_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.conjugate_pole' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityShiftedScores.residues_cannot_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

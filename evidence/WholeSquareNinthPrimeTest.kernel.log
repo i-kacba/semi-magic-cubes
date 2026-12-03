@@ -1,0 +1,27 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+8f9a6f56033d65e34e0a4647eab097b1ccccc9a858f794def059fe822098b9dd  src/WholeSquareNinthPrimeTest.lean
+Checking WholeSquareNinthPrimeTest
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.missing_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.phase_prime_bound' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.prime_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.prime_power_rejects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.complete_bounded_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.distinct_valuation_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.phase_at_missing_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.three_shifts_avoid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNinthPrimeTest.shifted_norm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

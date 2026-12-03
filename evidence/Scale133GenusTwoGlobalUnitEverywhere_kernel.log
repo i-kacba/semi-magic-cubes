@@ -1,0 +1,206 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+0df444a360eaa60ab8c11dca51a86af692955474
+8:   "rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+9:   "name": "mathlib",
+
+Every theorem has an axiom query. Number of named new theorems: 62
+New module source and olean SHA-256
+26aae7a6a3b3ad4be11f10ff3a6e4ac667a7ca80c5ffa5e053aaadcac70357c8 Scale133GenusTwoGlobalUnitLocalLift.lean
+93069f7124f993c85450144996053727130175f059223cfb41c4bc9e4875a514 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitLocalLift.olean
+b288870e3ab11cff3bc0540a114007b9622aa82c8d7b3cc6d7a5d30b48030c26 Scale133GenusTwoGlobalUnitLocalData.lean
+b36e4f53c51410ad9e195464eedd386fa7364bf6482f73e18b29c3482701ce65 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitLocalData.olean
+78f8283efdb89fa1ab8f059089b0e48b5d4b0e1c1f0333f0d7bb4fe369c0cf50 Scale133GenusTwoGlobalUnitLocalFrame.lean
+7d50da99efa7c022927605dfc294823f255d495c6d0897a1b1e3e3c07a219063 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitLocalFrame.olean
+73866ebc05c27a561149b366d59bb803d103b5be4ebb38a74a2a6fb4b0a1ff3f Scale133GenusTwoGlobalUnitLocalFinite.lean
+d4a58c27b306081fd4c7dd9dedb2b282edf88ca49e56941744bdffa2be1c0640 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitLocalFinite.olean
+8f6f5fee0690a5714b5629bc0ef1d7376d8e53a20b33d2b3dd5ee170c56e32f4 Scale133GenusTwoGlobalUnitLocalArch.lean
+5a1403524a1adc1d4f3d78462d01f2cec8347ddfce21c26b203c1bc54951c343 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitLocalArch.olean
+7ce1eb45a28eba2cd3b5f6639f9f1a8182fe35a36add729c7e9967f370a143e9 Scale133GenusTwoGlobalUnitCoverData.lean
+3adf153f3b7c1d7dad65a3fad8a9e09a7b20aed26ce77a1a5ed1d79c2b6f8bca /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitCoverData.olean
+a8c6840a1f3de9ccacd8fc4637d910306153b8aab672f7cebb4d6a9b0dc277f1 Scale133GenusTwoGlobalUnitCoverValue.lean
+0af517096ee34d1ea5439ae0e812c945388125a5779c2e0c605fc5d907fd9a69 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitCoverValue.olean
+a52dccd72caee8a737b5fa4cfbc6b13011be8743cb12723eabf4098deb0d16c1 Scale133GenusTwoGlobalUnitCoverPrimes.lean
+39998781feae196220140ccebfdb094e83bc68e8c163b147b75959da3c49a5f2 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitCoverPrimes.olean
+0a5f9d3f98660c25c3ba9f4a5dad6236d4e04852fb46d2d5ec72a7808ffabbc8 Scale133GenusTwoGlobalUnitEverywhere.lean
+1d8497e57124fd77f827bf48e37984890a21944749269a75d14ecfbbe27ab513 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitEverywhere.olean
+e31182533ae946c0815026a723e57fb0e14ce338ce6c444b56343469bf0399ff Scale133GenusTwoGlobalUnitCompletions.lean
+39d8b6e185131e8c653e8c58aa6e92a649eee7193b820e9c04becfaf68cbb479 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalUnitCompletions.olean
+Direct earlier local imports, source and olean SHA-256
+9790524b2764350a20ac0ddf179da226f1968f90b679eaac82ba8baed51d1532 Scale133GenusTwoGlobalOrdinaryCubicData.lean
+0bef74cfaefeefbe4431763c6c6de8af3f1972149acf680d98e77db732ff0173 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalOrdinaryCubicData.olean
+8dd6ff31b063d0f00af1691c3cd6864b258aac84c20dbd2d6f270db1c26feabb Scale133GenusTwoGlobalOrdinaryCubicMarked.lean
+49af2acfcf3395467c90f81c83179712ca2c65ccc81e640e4502e6f077ec73ed /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalOrdinaryCubicMarked.olean
+5ad1cacd00be01d69d003f8827dc8b0076eddd07b53d309e961914e240df558d Scale133GenusTwoGlobalOrdinaryCubicNorm.lean
+8e9e60e0dc45289de8ccb77fc1ce10666a6f8b3595a2006ce89fa6a619d8c1e1 /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoGlobalOrdinaryCubicNorm.olean
+Research note SHA-256 48765d942a39db80067b7cdba3ee0c29029d3603075c5fb1cf47badc03396ee8 Scale133GenusTwoGlobalUnitEverywhere.md
+
+Main theorem: OMA.SemiMagicCubes.Scale133Global.UnitLocal.everywhere_outside_marks.
+Arithmetic hypotheses: none. Finite places range over the height-one spectrum of the full ring of integers of F. Infinite places range over NumberField.InfinitePlace F. Both use the actual mathlib completion with its canonical F-algebra. LocalPoint requires a nonsingular affine point and an invertible multiplier in the whole tensor product. The p-adic and archimedean base-extension lemmas separately take the displayed field, characteristic-zero and F-algebra instances, together with a ring homomorphism from the corresponding local ground field.
+Open: CubicUnits.extend CubicUnits.gen ∈ solubleClasses. The global upper bound Nonempty ((G ⧸ twice G) ↪ Fin 4) implies nonmembership. Membership implies finrank ≥ 3 under [Module.Finite ℤ G]. No global point or rank upper bound follows from this certificate.
+
+Sequential command (replace MODULE by each listed module).
+
+set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+python - MODULE <<'WATCH'
+import json,os,signal,subprocess,sys,time
+from pathlib import Path
+name=sys.argv[1]; root=Path('../semi-magic-cubes'); flags=(root/'../beat.json',root/'lease-beat.json')
+def stopped(): return not all(json.loads(p.read_text()).get('ok') for p in flags) or any(p.exists() for p in [root/'STOP',root/'../STOP'])
+if stopped(): raise SystemExit('STOP')
+cmd=['nice','-n','15','lean','-j','1','-M','8192','-s','65536','-R',str(root),'-o','/tmp/oma-supported-shapes.Jr4ljYyk/'+name+'.olean',str(root/(name+'.lean'))]
+p=subprocess.Popen(cmd,start_new_session=True); start=time.monotonic(); peak=0
+try:
+ while p.poll() is None:
+  stats={l.split(':')[0]:int(l.split()[1]) for l in Path('/proc/'+str(p.pid)+'/status').read_text().splitlines() if l.startswith(('VmRSS:','VmSwap:'))}
+  peak=max(peak,sum(stats.values()))
+  if stopped(): raise RuntimeError('STOP')
+  if sum(stats.values())>7100*1024: raise RuntimeError('RSS + swap exceeded 7100 MiB')
+  if time.monotonic()-start>1200: raise RuntimeError('time limit 1200s')
+  time.sleep(1)
+ print('exit',p.returncode,'seconds',round(time.monotonic()-start,1),'peak RSS+swap MiB',peak//1024,flush=True)
+ sys.exit(p.returncode)
+finally:
+ if p.poll() is None: os.killpg(p.pid,signal.SIGTERM); p.wait()
+WATCH
+LEAN
+
+Final compiler stdout and monitored process results.
+
+Scale133GenusTwoGlobalUnitLocalLift
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.sq_zero' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.sq_one' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.sq_two' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.Vec' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.sqv' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.val3' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.Table' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.val_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.O' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.add_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.sub_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.mul_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.small_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.simultaneous_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0 seconds 6.0 peak RSS+swap MiB 3257
+
+Scale133GenusTwoGlobalUnitLocalData
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.P' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.Xnum' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.Yaux' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.Waux' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.znum' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.adjusted' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.residual' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.cubic_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.scaledRhs' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.scalarResidual' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.scalar_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.aux_nonzero' depends on axioms: [propext]
+exit 0 seconds 5.0 peak RSS+swap MiB 3664
+
+Scale133GenusTwoGlobalUnitLocalFrame
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.abscissa' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.amplitude' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.rhs_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.znum_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.x_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.adjusted_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.W_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.amplitudeK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.unit_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 10.0 peak RSS+swap MiB 6966
+
+Scale133GenusTwoGlobalUnitLocalFinite
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.AffineAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.affine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.mapped_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.scalar_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.abscissa_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.local_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.tensor_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.all_base_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 6935
+
+Scale133GenusTwoGlobalUnitLocalArch
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.mixHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.mix_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.cubic_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.tensor_real_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.real_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.arch_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 12.0 peak RSS+swap MiB 6954
+
+Scale133GenusTwoGlobalUnitCoverData
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.prior' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.small' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.offset' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.prior_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.Entry' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.row_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.product_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 5.0 peak RSS+swap MiB 3704
+
+Scale133GenusTwoGlobalUnitCoverValue
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.prior_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.offset_ne' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.prior_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.root_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.entry_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.frame_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.row_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.affine_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 29.0 peak RSS+swap MiB 6846
+
+Scale133GenusTwoGlobalUnitCoverPrimes
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.extra17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.extra89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.extra101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.extra1051' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.three_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.hensel_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.generic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.fourth_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitCover.every_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 65.0 peak RSS+swap MiB 5610
+
+Scale133GenusTwoGlobalUnitEverywhere
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.LocalPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.rhs_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.point_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.finite_everywhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.arch_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 200.3 peak RSS+swap MiB 6602
+
+Scale133GenusTwoGlobalUnitCompletions
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.finiteChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.infiniteChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.finite_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.infinite_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.digits67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.UnitLocal.everywhere_outside_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At67.upper_excludes_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Global.At67.rank_three_if_soluble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 6528

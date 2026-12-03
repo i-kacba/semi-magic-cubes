@@ -1,0 +1,97 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+bc1334bc7c8763bb428ab5b68fde269a7e791fed483843e8be6cb1f20a7dbca7  src/WholeSquareSixReadTies.lean
+0d2e09dcd21bf06fb3a493289ff9dc7e4fa214f7d81d3f594dec1f8bf4655ba8  src/WholeSquareSixReadCone.lean
+d308a5397487cf9772c47f3b0232033b814089b577a4eb1b50a3abf220382db3  src/WholeSquareSixReadPole.lean
+8a383ab25f831464f1c7745e16b9bf23fa6f2f9d4f639a578c4735553494fba9  src/WholeSquareSixReadEllipse.lean
+38bbd19b75b9fe99e373b1def8064a3bfe57f963cf33a5a7ca86cba1d40893c4  src/WholeSquareSixReadSplit.lean
+86c9570cf77069e9754979550ee456cc1196209d7b9cc9f387da10cd366fdf09  src/WholeSquareSixReadQuotient.lean
+Checking WholeSquareSixReadTies
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.tie_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.physical_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.signed_tie_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.exclude_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.physical_no_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.signed_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.tie_characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSixReadCone
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.discriminant_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.projected_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.relation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.reduced_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.bounded_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.hadamard_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.twist_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.rational_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.projection_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.spectral_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.eigen_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.large_physical_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.all_rank_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.pair_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.minkowski_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadCone.eisenstein_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSixReadPole
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.axial_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.quintic_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.pole_genera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.pole_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.physical_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.branch_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.clear_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadPole.pole_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSixReadEllipse
+'OMA.SemiMagicCubes.WholeSquareSixReadEllipse.gap_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadEllipse.leading_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadEllipse.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadEllipse.private_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadEllipse.differential_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadEllipse.different_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSixReadSplit
+'OMA.SemiMagicCubes.WholeSquareSixReadSplit.rooted_rational_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadSplit.affine_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadSplit.shared_pole_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadSplit.no_three_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadSplit.complementary_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadSplit.stationary_middles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadSplit.split_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSixReadQuotient
+'OMA.SemiMagicCubes.WholeSquareSixReadQuotient.fibre_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadQuotient.two_relations' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadQuotient.squared_digit' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSixReadQuotient.norm_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadQuotient.quotient_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadQuotient.cubic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadQuotient.high_rank_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

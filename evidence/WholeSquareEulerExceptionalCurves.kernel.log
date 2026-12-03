@@ -1,0 +1,71 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+85189fa622bc177e9cb179004f9d60c692cfb54882a21a3bfb15bf3dc5c00415  src/WholeSquareEulerExceptionalCurves.lean
+52a28b6250d440de1ce9eac2c1c3001c76766fbc7348675d06985a7651af62e7  src/WholeSquareEulerCubicSurface.lean
+Checking WholeSquareEulerExceptionalCurves
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.physical_GH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.physical_J' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.minus_third_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.physical_m_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.mixed_signatures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.all_signatures_contact_credit' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.contact_loss' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.necessary_loss' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.infinity_root_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.mobius_square_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.no_mobius_quartic_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.affine_node_no_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.pointed_mobius_no_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.mobius_branch_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.node_candidate_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.node_good_reduction' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.infinity_square_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.infinity_contact_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.m_fibre_genus_four' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.plane_invariants' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.canonical_degree_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEulerExceptionalCurves.smooth_degree_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+106785c0be104b3ebb80df186f297144ea578ebde4e52a501d63437f0a45f578  build/WholeSquareEulerExceptionalCurves.olean
+Exact residue certificate at 31
+459769205a531b1cb557fc8eb773d17752fa2f80fd533e2c9f833d50cfcee344  src/WholeSquareEulerExceptionalInfinity.py
+s=7, factor=(1, 9), degree=11, gcd(P,P')=1
+s=7, factor=(1, 20), degree=11, gcd(P,P')=1
+s=7, factor=(1, 3, 15), degree=11, gcd(P,P')=1
+s=28, factor=(1, 11), degree=11, gcd(P,P')=1
+s=28, factor=(1, 21, 5, 13), degree=11, gcd(P,P')=1
+s=29, factor=(1, 1, 21, 5, 21), degree=11, gcd(P,P')=1

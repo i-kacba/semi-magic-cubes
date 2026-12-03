@@ -1,0 +1,12 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+00fa223413b66ad5dc51327406458f9bf9255d1be44d3f06a6d74f2db8158f2f  src/WholeSquareMixedHeight.lean
+Checking WholeSquareMixedHeight
+'OMA.SemiMagicCubes.WholeSquareMixedHeight.area_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedHeight.height_of_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedHeight.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedHeight.finite_iff_bounded_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

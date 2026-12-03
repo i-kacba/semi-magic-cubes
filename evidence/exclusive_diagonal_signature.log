@@ -1,0 +1,7 @@
+7 mu [1, 2, 4] gap sigs [(1, 4), (2, 4), (1, 4)] allowed 27 alive 20
+19 mu [1, 7, 11] gap sigs [(1, 1), (1, 11), (1, 7)] allowed 15 alive 9
+67 mu [1, 29, 37] gap sigs [(0, 1), (0, 37), (0, 29)] allowed 21 alive 7
+final == seven: True
+7 n3 ok: True e: 2 3e=l-1: True
+19 n3 ok: True e: 6 3e=l-1: True
+67 n3 ok: True e: 22 3e=l-1: True

@@ -1,0 +1,35 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+== ResearchClaims
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_missing_cell' depends on axioms: [propext, Quot.sound]
+== RectangleQuotient
+'OMA.SemiMagicCubes.RectangleQuotient.from_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.rectangle_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.rectangle_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.grid_ratio_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.eight_ratio_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RatioThreeExclusion
+'OMA.SemiMagicCubes.RatioThreeExclusion.positivePoint_three_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.minimal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.minimal_model_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.quotient_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.four_cubes_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.cubic_to_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_four_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_ratio_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_ratio_three'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.general_rectangle_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.general_factor_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.three_dvd_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.fourier_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.fourier_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.fourier_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.primitive_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_ratio_three_of_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== done

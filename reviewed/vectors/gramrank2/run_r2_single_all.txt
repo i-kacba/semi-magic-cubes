@@ -1,0 +1,2 @@
+# r=2 kinds=('single', 'all') atoms=46 floors=10035
+# feasible in 0 of 150 trials; distinct height profiles: 0

@@ -1,0 +1,28 @@
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a649afa631f7f3e87d26538f0080dbab47bb89607789a41b77cf928e1f7274be  src/WholeSquareRectangleFamily.lean
+310bb827680be2dcd2e8d2e57dca5982c3e2b23ed40701e35852cab6f1a4a29a  src/WholeSquareRectangleProductRigidity.lean
+677ae2a3f06f76ceeec50e71d2143af89b0d77c9a71d6acf67de117f32e9be5b  src/WholeSquareProjectiveUniform.lean
+Checking WholeSquareRectangleFamily
+'OMA.SemiMagicCubes.WholeSquareRectangleFamily.rectangle_untwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleFamily.untwisted_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleFamily.private_branch_directions' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleFamily.extension_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleFamily.extensions_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleFamily.count_one_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleFamily.count_from_corner_catalogue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

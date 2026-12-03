@@ -1,0 +1,48 @@
+Final toolchain, revision, source SHA-256, and checked rank module:
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+fb594953f10e59008c4c819cf729ec3b351dccef1c6a6e8ca4f99af650b4f463  src/WholeSquareGenusTenCharacters.lean
+6dde0cc644cfb14558b94c59b29f051a2ab03294f966b395beddd31f9f2ef9a9  src/WholeSquareGenusTenDemjanenko.lean
+Checking WholeSquareGenusTenDemjanenko
+'OMA.SemiMagicCubes.WholeSquareGenusTen.quadratic_chabauty_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.pair_quadratic_chabauty_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.common_marked_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.integral_j_middle_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.cm_extreme_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.cm_middle_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.two_row_control_distinct_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.evaluation_rank_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean check of the unchanged character module (same SHA-256):
+Checking WholeSquareGenusTenCharacters
+'OMA.SemiMagicCubes.WholeSquareGenusTen.reciprocal_character_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.reciprocal_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.norm_hyperplane_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.sign_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.branch_support_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.elliptic_character_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.genus_two_character_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.gap_triple_product_noncube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.no_repetition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenusTen.rank_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

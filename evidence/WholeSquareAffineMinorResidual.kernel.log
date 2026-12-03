@@ -1,0 +1,82 @@
+Formal Conjectures pin and Lean toolchain, followed by source SHA-256 and kernel output
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+87e5d7d3034db0191f613bc054dbe9edede0ef12af3828cf0546567bee80c407  src/WholeSquareAffineMinorResidual.lean
+45a25e23acf315ab1101d600ea588a64f4857727d0ad23016d979d7fc68e6bf1  src/WholeSquareAffineMinorMissed.lean
+3b7c63a816ef8698a2c9b239b4acf024c2acdce5c3e55d29f9d12b3a05c303aa  src/WholeSquareAffineMinorCaptureFrames.lean
+
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.minor_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.factor_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.factor_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.remaining_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.remaining_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.remaining_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorResidual.height_of_residual_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.captured_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.remaining_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.nonunit_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.inert_unit_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.split_unit_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.val_vdm_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.three_unit_remaining_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.three_unit_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorMissed.missed_prime_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorCaptureFrames.gap_abs_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorCaptureFrames.exponent_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorCaptureFrames.factor_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorCaptureFrames.remaining_magnitude_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorCaptureFrames.factor_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorCaptureFrames.prediction_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAffineMinorCaptureFrames.affine_translation_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

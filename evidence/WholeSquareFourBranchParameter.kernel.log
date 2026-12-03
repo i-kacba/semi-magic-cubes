@@ -1,0 +1,40 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f25a4a8292d829c2a2fe5f0c276af6249c5b4bc20ba5bd4c1f0983959794f8bc  src/WholeSquareFourBranchParameter.lean
+Checking WholeSquareFourBranchParameter
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.values_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.single_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.balanced_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.finite_iff_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.denominator_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.denominator_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.shifted_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.finite_iff_shifted_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.shifted_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.shifted_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.shifted_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchParameter.shifted_zero_one' depends on axioms: [propext, Quot.sound]

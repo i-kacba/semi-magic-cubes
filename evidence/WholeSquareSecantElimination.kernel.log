@@ -1,0 +1,111 @@
+Successful module checks. Source SHA-256 (matches local):
+e88205ad879ae5dc453ae6da0db4c54b702134f040f59af7d4d3a218c75025fc  src/WholeSquareSecantElimination.lean
+091e5b087faa8a0d239b911699bdc50c8635cebcaaddccd89c93e6639f8a48a2  src/WholeSquareSecantEliminationSaturation.lean
+c6cf2c64e02dc4db30d6b84a7cdc4a05537a9cca68a6f022a955bcb46be389ff  src/WholeSquareSecantEliminationControl.lean
+b0b0eef3b2ed94e514dc19d5e43f8667f0510a47e6c36a233fd06339e5c9e00d  src/WholeSquareSecantEliminationPell.lean
+ca54a8496d7472b8fc1e1e71091cb7b7004c394e77bef42d931e6c585253f2a9  src/WholeSquareSecantEliminationOtherChart.lean
+6b2df45994a6a94f782c3eca803576fdbaa79dcd1d07dee18c6e6c77affb47d9  src/WholeSquareSecantEliminationResultant.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareSecantElimination
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.cleared_scale' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.linear_scale' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.all_cleared_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.cleared_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.denominator_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.chart_of_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.grid_of_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.base_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.raw_residual_factor' depends on axioms: [propext, Quot.sound]
+Checking WholeSquareSecantEliminationSaturation
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.diagonal_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.covered_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.covered_den_num' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.diagonal_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.full_denominator_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.height_of_saturated_diagonals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.height_of_diagonal_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSecantEliminationControl
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.pell_control_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.pell_offset_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.pell_control_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.pell_control_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.pell_control_den_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.pell_unbounded_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSecantEliminationPell
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.pell_saturated_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSecantEliminationOtherChart
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.other_diagonal_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.chart_gcd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.overlap_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.joint_square_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.height_of_other_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.rectangle_translation_rigid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.same_seven_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.cross_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.cross_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.cross_square_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.cross_norm_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.omitted_norm_elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSecantEliminationResultant
+'OMA.SemiMagicCubes.WholeSquareSecantElimination.missing_cubics_elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

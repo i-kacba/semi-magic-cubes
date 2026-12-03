@@ -1,0 +1,23 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareOneLineHeight
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Xp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _zp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _tp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.pair_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.rational_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.cancelled_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6c9bfa9e3600e9cb92a9809b8de98619291bd147644c5df694c4390a925ea6ee  src/WholeSquareOneLineHeight.lean

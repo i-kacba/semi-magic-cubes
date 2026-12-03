@@ -1,0 +1,18 @@
+3ed5d0f726a6f4a29dca1e49581a94a80e61eb27b83d4df08a05834946260d24  src/WholeSquareSplitIdealHeight.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSplitIdealHeight
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.exact_norm_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.split_root_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.cap_of_coordinate_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3ed5d0f726a6f4a29dca1e49581a94a80e61eb27b83d4df08a05834946260d24  src/WholeSquareSplitIdealHeight.lean
+887a5132f285dd9e7a55fd7997b2c381b3054eacade4b52991d6f6175b34d484  build/WholeSquareSplitIdealHeight.olean

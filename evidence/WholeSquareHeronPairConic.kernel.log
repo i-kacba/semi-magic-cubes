@@ -1,0 +1,37 @@
+Local source SHA-256 4dea7ac35568ef6f9315961e656ea47aa882e2259b75312fa75a7a189d7a4f6a
+1796222324
+{"beat": 1796222190, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+4dea7ac35568ef6f9315961e656ea47aa882e2259b75312fa75a7a189d7a4f6a  src/WholeSquareHeronPairConic.lean
+7dd2349d3c9b9965ebe1172d546bc8afb748a279c98daba84110f7dc7692cffa  src/WholeSquareUnitaryCubes.lean
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  src/CubeProgressions.lean
+Checking WholeSquareHeronPairConic
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.conic_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.diagonalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.level_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.cubic_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.endpoint_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.opposite_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.same_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.repeated_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.same_collision_row_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.same_collision_unique_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPairConic.ratio_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+4dea7ac35568ef6f9315961e656ea47aa882e2259b75312fa75a7a189d7a4f6a  src/WholeSquareHeronPairConic.lean
+Exact local source matched before and after the forced build

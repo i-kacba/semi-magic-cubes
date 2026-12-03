@@ -1,0 +1,74 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+1fe2871d6bb8fdbab0dbb3d3ae2d429659d07ca3af18a905304ee8c2fc910a19  src/WholeSquareAllAxisSecantBudget.lean
+f8926e02a77ef963efcd3e9f293f42f8d2c4dae2ed9fcc40801a278ee1622d84  src/WholeSquarePairSecantGram.lean
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  src/CubeProgressions.lean
+63c7e02017797059e12a79060015469ad94b393a990f5a8a65b82942e10ccba9  src/EdgeProductGluing.lean
+Checking WholeSquareAllAxisSecantBudget
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.slope_numerators' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.step_shared' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.plus_center' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.minus_center' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.minus_both' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.arch_cross' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.diagonal_steps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.denominator_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.shared_complement' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.slope_eliminates_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.antipodes_at_shared_good_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.adjacent_gaps_unequal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.cubefree_square_budget' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.square_twist_loss' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.inert_ordinate_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.twist_digit_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.inert_twist_digit_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.height_floors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.three_layouts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.layout_from_weighted_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.weighted_parallelogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.packet_switch_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.layout_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.additive_absorption_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.relative_margin_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.class_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.inert_class_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAllAxisSecantBudget.spectral_class_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ exit: 0

@@ -1,0 +1,70 @@
+Lean 4.33.1 (arm64-apple-darwin24.6.0), commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+2d0561d51179cc3ba3a7d02235b177dc2b609189a62d5338ea54422dd2acec08  WholeSquareRarityCofactorBudget.lean
+94bf6621efdd24ca4fca5a226d9b5c424d7928facfc48ea97d823f0731679d81  WholeSquareRarityCofactorBudget.py
+9e91212016a7a5057b2d6cda4105b4db4ed804e6fa11df1176161fcb9f9bebd3  WholeSquareRarityCofactorBudget.md
+
+strip roots: 6 integral identities
+norm and root: 54 integral identities
+norm and determinant: 12 integral identities
+norm and two agreements: 108 integral identities
+bad-prime modulus: 1688 bits
+norm product at -1: 8590968926318175577420961836040418511750079693266733721
+progression modulus: 1998 bits
+determinant leading coefficients: 152178737949056, 713959104
+
+Checking WholeSquareRarityCofactorBudget
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.critical_avoids_eligible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.dropped_strip_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.diagonal_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.weighted_vertical_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.projected_survival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.norm_avoids_inert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.unpaid_product_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.strips_avoid_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.critical_cofactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.strip_avoids_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.critical_minor_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.col_content_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.row_part_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.gap_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.determinant_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.determinant_height_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCofactorBudget.clipped_height_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+100 math expressions extracted
+pdflatex rendered the extracted expressions successfully.

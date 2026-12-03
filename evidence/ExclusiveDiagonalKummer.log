@@ -1,0 +1,34 @@
+== ExclusiveDiagonalKummer and ExclusiveDiagonalKummerRow
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalKummer.lean aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85
+sha256 ExclusiveDiagonalKummerRow.lean 93ad3dd3ce26031ad2bc8585f55a4b5f74b808c29761f631ffc058ff7f27d86a
+sha256 ExclusiveDiagonalTorsion.lean b476226645d1456bdf5d837cf07903cf8043954deefd9aa11cef092e0e379922
+sha256 ExclusiveDiagonalMW.lean 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57
+sha256 ExclusiveDiagonalSieveRow.lean e1cf8cdd9057147527a37c3ca3119426466052a1bf290da0c9d9fe1e1c6b21da
+sha256 RowDifferenceLabelHeight.lean 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummer.kummer_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummer.kap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummer.kummer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummer.kummer_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummer.not_781_of_finiteIndex'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummer.not_781_of_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummer.weak_of_finiteIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 625 MB
+
+real	0m9.629s
+user	0m16.043s
+sys	0m3.526s
+   (eds/chain: the parent's olean chain for RowDifferenceLabelHeight; eds/final: ExclusiveDiagonalSieve and ExclusiveDiagonalSieveRow)
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummerRow.row_not_781_of_weak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalKummerRow.row_not_781' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 450 MB
+
+real	0m7.859s
+user	0m5.974s
+sys	0m3.552s

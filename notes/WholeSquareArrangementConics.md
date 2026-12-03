@@ -1,0 +1,33 @@
+# No low-genus lift of a cube-value conic through the physical chamber
+
+Let the nine cell sections on a smooth value conic be the restrictions of the additive-value coordinates. Each is a nonzero binary quadratic on its normalization, and the nine sections have no common zero. At each zero the order is one or two, so every geometric point of their zero union branches in the projective cubing cover. On this rational normalization the residue vectors of the cube classes sum to zero. Riemann–Hurwitz and the degree relation \(3\deg C=3^r\deg B\), for Kummer rank \(r\), then leave the following possibilities for a lift of genus at most one. A degree-two root conic is excluded by the real plane theorem, because the lift through a positive point is smooth over the arrangement complement and its unique component there is fixed by conjugation. The only other possibility has exactly three branch points, rank two and a genus-one lift of root degree six. [Earlier curve test](WholeSquareArrangementLines.md) · [Real plane theorem](../lean/PlaneEquation.lean)
+
+## Normalized intersections
+
+Over \(\mathbb C\), place the three branch points at \([0:1],[1:0],[1:-1]\). A cell vanishes at either one marked point with multiplicity two, or at two marked points with multiplicity one. If \(k\) is the three-bit mask of the zero points of a cell, its quadratic is a nonzero scalar \(x_e\) times the corresponding form below. The affine representatives are chosen so that a nonzero value of any displayed form at a branch point is always one.
+
+| Zero mask \(k\) | Form in \(s,t\) | Evaluations at the three points |
+| --- | --- | --- |
+| 1 | \(s^2\) | \((0,1,1)\) |
+| 2 | \(t^2\) | \((1,0,1)\) |
+| 3 | \(-st\) | \((0,0,1)\) |
+| 4 | \((s+t)^2\) | \((1,1,0)\) |
+| 5 | \(s(s+t)\) | \((0,1,0)\) |
+| 6 | \(t(s+t)\) | \((1,0,0)\) |
+
+Let \(a,b,c\) be the nine-bit masks of the **cells** vanishing at each of the three points, with indices in row-major order. Each mask is nonempty and proper. Their union is all nine cells and their triple intersection is empty. The masks are distinct. If two masks agreed, all cells off them would vanish at the third point and have the same normalized evaluation at the first two. Both branch evaluations would then produce identical nonzero value vectors, contradicting the embedding of the conic. Each mask satisfies the zero-rectangle rule, since three zero corners of an additive rectangle force the fourth to vanish.
+
+The 126 nonempty proper masks satisfying this rule consist of disjoint complete bipartite blocks. Indeed a path of zero edges identifies the labels of its row and column vertices. Up to row and column permutations and transpose, a single block has size \(1\times1,1\times2,1\times3,2\times2,2\times3\). Two blocks are \((1\times1)+(1\times1)\), \((1\times1)+(1\times2)\), \((1\times1)+(2\times2)\), or \((1\times2)+(2\times1)\). Three blocks are single cells. The least binary masks for these ten types under the same permutations, in increasing order, are \(1,3,7,10,14,27,63,78,84,118\). Choose a mask and a reindexing realizing the smallest mask over the three orbits. Under that reindexing the two other masks are larger. Relabel the branch points so that \(a<b<c\) and then make the indicated binary coordinate change. Reindexing preserves additivity and the physical conditions. `minimum_mask` checks the reduction of a stable collection of masks to the ten representatives and `reindexMask_bit` verifies the bit reindexing used in the test.
+
+At a rational cube point there is also a short incidence check using the classification of physical value planes. Six lines are necessary, so all six types in the table must occur. Their three points on the conic are triple intersections. The six-line plane through a rational cube point has only two triple intersections. The integer row certificate gives the contradiction for real positive distinct values as well. [Six-line plane classification](WholeSquareArrangementLinear.md#how-many-distinct-divisors-survive)
+
+## Exact row relations
+
+At each branch point the value array has coordinates \(x_e\) off its zero mask and zero on it. Its four anchored rectangle identities have integer coefficients in \(\{-1,0,1\}\). This gives twelve linear equations for the nine amplitudes \(x_e\), over \(\mathbb C\). The exhaustive integer search tests all 7,539 eligible unordered triples. For 7,229 a row after elimination gives an obstruction and for 310 a combination of two reduced rows does. The corresponding normalized table contains all 1,926 triples whose smallest mask is an orbit representative. Each retained row is an integer linear combination of the original twelve.
+
+- A single nonzero coefficient forces the corresponding amplitude to be zero.
+- Two nonzero coefficients can give an obstruction if their cells have the same three-bit type. Multiplying the row equation by their common quadratic gives the identical linear relation on the two actual cell values. Coefficients of the same sign contradict positivity, and opposite coefficients of equal magnitude force equal values.
+
+These tests apply at complex parameters because the final relation is between the positive real values. The exhaustive test leaves zero physical cases, including all possible degree-six elliptic lifts. Faltings therefore gives finiteness on each fixed value conic over a number field, including reducible conics by the line theorem on each component. For an irreducible conic the normalized components are smooth over the arrangement complement, so every physical point lifts to the normalization. An arbitrary complex conic with infinitely many rational points would descend to \(\mathbb Q\), by taking the span and then the unique equation through a Zariski-dense set of rational points. The finiteness argument treats fixed conics and supplies no uniform height bound. [Exact search and certificate generator](../evidence/WholeSquareArrangementConics.scan.py) · [Scan audit](../evidence/WholeSquareArrangementConics.scan.log) · [Packed integer rows](../lean/WholeSquareArrangementConicsData.lean) · [Lean source](../lean/WholeSquareArrangementConics.lean)
+
+The projective normalization, Kummer inertia, the degree formula, Riemann–Hurwitz and Faltings enter the written proof. The Lean modules check the binary form identities, completeness of the normalized table, the integer row witnesses and their implication for a positive distinct point. The projective binary chart is supplied by the written argument. [Pinned audit](../evidence/WholeSquareArrangementConicsCertificate.kernel.log) [Kummer theory](https://stacks.math.columbia.edu/tag/09I6) · [Riemann–Hurwitz](https://stacks.math.columbia.edu/tag/0C1B) · [Faltings](https://doi.org/10.1007/BF01388432)

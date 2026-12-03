@@ -1,0 +1,13 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCubicSlopeGrid
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.primitive_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.stepGcd_coprime_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.shared_dvd_columnProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.pair_contents_dvd' depends on axioms: [propext, Classical.choice]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.all_contents_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.raw_score_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.reduced_score_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.crossed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.raw_score_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.crossed_score_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+557c3398d7e2832c5f1141314aa29aac6a626d052d8b1a52bc5583e2540a700b  src/WholeSquareCubicSlopeGrid.lean

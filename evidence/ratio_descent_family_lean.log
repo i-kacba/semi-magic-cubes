@@ -1,0 +1,46 @@
+Pinned Lean 4.33.1 (819816b2e0a3).
+Dependencies: the oleans of the clean sequential build from empty oleans recorded in supplied_gap_ratios_lean.log (same sources; sha256 below match that log).
+Closure order: ResearchClaims RectangleQuotient RatioThreeExclusion RatioThreeTripling RectangleQuotientRankDual RectangleQuotientRankFactorization RatioThreeDescent SuppliedFirstCurve RectangleQuotientRank RectangleQuotientRankDescent ShapeTranslate SuppliedShapeExclusion RectangleQuotientRankScale RectangleQuotientRankTermination RectangleGapRatio RatioDescentFamily
+
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  ResearchClaims.lean
+86bf6557aa4bbb62adb19d8fbd04d8f6e46fcabc1582573a0f9680629dd6f165  RectangleQuotient.lean
+ff1bfe46ad9fd27bf4e162f142a3bd7416b4486f344da1f61bc49d6b6de28760  RatioThreeExclusion.lean
+fc28f1d2f342c28ba64ad548fc5daeabf9d6ecef3779fe1a1ad6850057b07cc1  RatioThreeTripling.lean
+af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff  RectangleQuotientRankDual.lean
+f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445  RectangleQuotientRankFactorization.lean
+a9d5857451b9245834c95edcb60b2cb60775bf351e2a0ca1a99866a4212fc4f0  RatioThreeDescent.lean
+79e2314a0aba439ef7ec62d83c10cf839837ba4af51747560aab78af6a74538a  SuppliedFirstCurve.lean
+1ddfc114b45823f679bc0c0f02aabf3d485b9845db4805e2662fbba522ccf090  RectangleQuotientRank.lean
+5cd834789f3ef20c8041c961cf6ecadee7df950de9491011f4a15e13e4decdf3  RectangleQuotientRankDescent.lean
+eea734e2e143ee348fb8bfd6efcf3b8c1eadf373b72743041229d88841c4da09  ShapeTranslate.lean
+9f93d14666ee966ea9865eb3b185609dd6b7ec63b81810a75826e28fe46a7db5  SuppliedShapeExclusion.lean
+773bf53c98cf98520201d57ec14f7513eff0730944bfa98a8ba10ca0cd5e0edb  RectangleQuotientRankScale.lean
+a437fd869d41c2a7a95467eb9cd3582a0ff40837bcbea5830353ea0d565f14ee  RectangleQuotientRankTermination.lean
+f2c7da917ede2ed6d2c133c4349f4d50b82021bcdcebad98a43f627e8767470d  RectangleGapRatio.lean
+118f8920203331f251679384ff6e928e10c3d39f2205a3952c260fc0e1b14c31  RatioDescentFamily.lean
+
+== RatioDescentFamily (exit 0, no errors, no warnings)
+'OMA.SemiMagicCubes.RatioDescentFamily.triple_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.add_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.tripling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.triple_of_trivial_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.weak3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.rational_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.no_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.delta_val_crit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.S1_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.class_inert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.local3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.family_three_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.grid_three_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.no_positivePoint_3_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.grid_3_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.no_positivePoint_3_1331' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioDescentFamily.no_positivePoint_3_4913' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

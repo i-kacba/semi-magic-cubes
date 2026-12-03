@@ -1,0 +1,34 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+From .oma/formal-conjectures under lake env with the indexed dependencies on LEAN_PATH, in the order below:
+  nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+
+01f0ac35302276dcb51231e4668101322948b379262b4d753c575cb939493427  SlopeQuarticLocalClasses.lean
+50945e1a328c5b112697b02f336a8ffea3d76d6b07f6eb964d87c1c01d2807f7  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticLocalClasses.olean
+7f4423dd0c93b9ead1dccfa2aa5e7c4357584005d0491c3b381d6a412838fe88  SlopeQuarticRamification.lean
+5691bdcd4ca0a785e0977a03cf0eb8bdc026f22fc63a621fcef988b155e2f1eb  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticRamification.olean
+4617888e54ad5803c2e1998549b8e1550aa2426b56f428609e10ccec3bd3d2bf  SlopeQuarticScale133Lift.lean
+9600e21bb456e77ca2ec0edf0cca576952dc393137adfaa48d3679dc4864d52f  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticScale133Lift.olean
+43796fe2d41f60c0e42e31330e2b155cb6d45f5c74120002135da4f804185e28  SlopeQuarticScale133Digits.lean
+7af5282073c6a878ad9d7102af8587e0ac06ef63653971d8a66db8761b5265a0  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticScale133Digits.olean
+
+SlopeQuarticRamification
+'OMA.SemiMagicCubes.SlopeQuarticRamification.sextic_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticRamification.skip_two_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeQuarticScale133Lift
+'OMA.SemiMagicCubes.SlopeQuarticScale133Lift.row_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticScale133Lift.row_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticScale133Lift.lines_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticScale133Lift.row_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticScale133Lift.excludes_six_over_fiftythree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0
+
+SlopeQuarticScale133Digits
+'OMA.SemiMagicCubes.SlopeQuarticScale133Digits.row_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticScale133Digits.passes_scale' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticScale133Digits.unique_digit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticScale133Digits.row_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

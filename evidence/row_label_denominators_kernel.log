@@ -1,0 +1,62 @@
+Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Source SHA-256
+e7337f33ddc7f359d9975c2cc16b993d555df720f803cf04f7dbc2805b270871  RowLabelDenominatorsLocal.lean
+3cb886ef8884285de1b53a3ab95dda168f816b5df0690c1461bb0c3765529e12  RowLabelDenominators.lean
+d73af7335c1b70b3a559f69a0848f5a8ce043a3168686d1e68865d2f3c255ebf  RowLabelDenominatorsIntegral.lean
+74483833ecdae4e70867b7a46db41b323b164a4c3d512156c80122a26bd5ccd5  RowLabelDenominatorsHeight.lean
+
+Replay from .oma/formal-conjectures in Bash with local dependency oleans:
+set -eu
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+lean --version
+for module in RowLabelDenominatorsLocal RowLabelDenominators RowLabelDenominatorsIntegral RowLabelDenominatorsHeight; do
+  lean -j 1 -R ../semi-magic-cubes -o "/tmp/oma-supported-shapes.Jr4ljYyk/$module.olean" "../semi-magic-cubes/$module.lean"
+done
+LEAN
+Output from the individual kernel checks:
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.three_clears_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.marks_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.lift_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.sum_iff_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.lift_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.nonsplit_clears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.rootDen_eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.label_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.label_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.label_den_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.prime_dvd_label_den_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.den_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.only_iff_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.four_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.label_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.label_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.projection_on_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.integral_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.projection_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.integral_onLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.integral_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.inactive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.root_cube_dvd_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.relative_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowLabelDenominators.Row.finite_integral_starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

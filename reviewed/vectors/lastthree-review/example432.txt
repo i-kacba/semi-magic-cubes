@@ -1,0 +1,2 @@
+line (-3,-2,1), D=432, v=1: marks [(-8, -80), (-12, 72), (24, 144)] = (3P, 2P, P) with P = (24, 144)
+modulo 3E(Q) this is (O, -P, P): a boundary configuration at modulus 3, but 3P is not O

@@ -1,0 +1,10 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+65bac3a03ad5d1523f354a1d49392a3e4c5ec32e46ef55e4399e658ca9241e66  src/WholeSquareMixedCubicLocal.lean
+Checking WholeSquareMixedCubicLocal
+'OMA.SemiMagicCubes.WholeSquareMixedCubicLocal.product_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicLocal.all_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicLocal.distinct_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicLocal.nine_local' depends on axioms: [propext, Classical.choice, Quot.sound]

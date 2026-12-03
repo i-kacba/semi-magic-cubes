@@ -1,0 +1,46 @@
+6199385b4929db0ae65963e58ec97269021aa2875362aad6f151747c543e11ce  src/WholeSquareHeronEtaleReconstruction.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeronEtaleReconstruction
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.labelled_sign_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.labelled_projective_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.normalized_lines_reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.even_line_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.odd_line_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.packet_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.packet_transpose' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.unordered_coefficients_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.latin_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.latin_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.latin_reciprocal_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.latin_three_values_one_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.binary_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.binary_packet_scalene_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronEtaleReconstruction.binary_positive_cubes_four_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

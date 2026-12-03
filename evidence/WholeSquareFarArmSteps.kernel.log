@@ -1,0 +1,28 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+WholeSquareFarArmSteps compiled and produced an .olean. The grouped invocation continued to the separate leading-coefficient module.
+
+SHA-256 of checked sources
+7683db380a2e71fa127d113fe66d463e13b40a50fcf74afcce2df3bf3e43f199  src/WholeSquareFarArmSteps.lean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean
+919c58a637773a746941f070e989b32e34e1ff4be2148cffdf0255720384037c  src/CubeRectangle.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  src/ResearchClaims.lean
+
+Kernel output
+Checking WholeSquareFarArmSteps
+Line 186:47: linter warning unnecessarySeqFocus.
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.gap_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.touching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.ninth_cube' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.far_arm_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.lower_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.both_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.one_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.quadratic_gaps_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.one_incident_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.disjoint_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarArmSteps.corner_or_large_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,41 @@
+Successful module checks. Source SHA-256 (matches local):
+5289244d4de28e2bab8caeb7cb62d8f148d2c1f6449b87d1acb220ef4e67d5e3  src/WholeSquareTwistMenuDescentStrip.lean
+f30ce3c885e9ca442040eb688c6a7cce7ab569489e45d1ac5788cb33fea29211  src/WholeSquareTwistMenuDescentStripHeight.lean
+844d770ccb2085c6c979da815f4472a5aeac01636064ce70cad7370bef840c56  src/WholeSquareTwistMenuDescentStripGlue.lean
+c40e40b56fe4869d4730fe60e84538ca57669692460069484b24e278043ccf67  src/WholeSquareTwistMenuDescentStripEscape.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTwistMenuDescentStrip
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.side_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.finite_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.finite_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentStripHeight
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.strip_contents_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.height_of_two_strips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentStripGlue
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.finite_raw_pair_from_strips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.finite_paired_from_strips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentStripEscape
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.crossed_eight_escapes_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentStrip.crossed_seed_inequivalent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

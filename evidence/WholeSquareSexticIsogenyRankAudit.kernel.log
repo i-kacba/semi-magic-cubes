@@ -1,0 +1,59 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+256562d236287219375ebbf8a7fd54747380167c9cfed65d718cda3229a7996a  src/WholeSquareSexticIsogenySupport.lean
+8bec9d594538983cbcadcd22d2f5277675eeaf550dd929aa834347071fcf5537  src/WholeSquareSexticIsogenyRankAudit.lean
+Checking WholeSquareSexticIsogenySupport
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.no_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.numerator_collision' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.numerator_cube_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.first_denominator_collision' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.second_denominator_collision' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.signature_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.coarse_bound_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.rational_cube_coarse_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.unit_class_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.unit_gaps_torsion_at_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenySupport.unit_annihilator_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticIsogenyRankAudit
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenyRankAudit.nsmul_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenyRankAudit.isogeny_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenyRankAudit.rank_from_isogeny_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenyRankAudit.exact_rank_from_isogeny_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenyRankAudit.rank_from_support_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenyRankAudit.rank_from_character_images' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticIsogenyRankAudit.overlap_one_of_index_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+{"beat": 1796226394, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+07ab92f689173571a07678bf37815344c4a58496bf8cd53653e32d589135dc5b  src/WholeSquareHeronRankTwoAudit.lean
+Checking WholeSquareHeronRankTwoAudit
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoAudit.slope_has_left_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoAudit.slope_image_iff_integer_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRankTwoAudit.slope_torsion_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

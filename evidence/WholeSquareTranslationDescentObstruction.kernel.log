@@ -1,0 +1,43 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTranslationDescentObstruction
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.positive_cube_gap_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.conjugate_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.conjugate_first_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.anti_invariant_square' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.descent_decompositions' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.positive_chart_y' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.branch_differences_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.difference_outside_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.three_multiple_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.dual_image_three_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.card_at_least_twenty_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.differences_injective' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.card_at_least_sixty_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.card_at_least_forty_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTranslationDescentObstruction.card_at_least_one_hundred_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4e15ef9be0cf9a6c97d28b695aad6c2135c831ae8c9218f4c49fb729f1c455e5  src/WholeSquareTranslationDescentObstruction.lean

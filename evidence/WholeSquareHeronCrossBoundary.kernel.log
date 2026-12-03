@@ -1,0 +1,36 @@
+29931d2da97dbf7cbb98b104c578d4b875a71e8efd2123a7bb4f8d67af383531  WholeSquareHeronCrossBoundary.lean
+1796230904
+{"beat": 1796230603, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+29931d2da97dbf7cbb98b104c578d4b875a71e8efd2123a7bb4f8d67af383531  src/WholeSquareHeronCrossBoundary.lean
+f53f5128253e7fd02e2829c9a5bbbd056c3fdeecb4a4973c4ec76f31acc74b26  src/WholeSquareHeronFourfoldSurface.lean
+Checking WholeSquareHeronCrossBoundary
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.transverse_pole_coefficient_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.pole_phase_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.flex_phase_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.double_pole_cross_coefficient' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.translation_zero_of_surjective_branch' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.cube_root_pair_from_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.two_complement_cycle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.four_complement_constant_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.four_complement_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossBoundary.sum_complements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+29931d2da97dbf7cbb98b104c578d4b875a71e8efd2123a7bb4f8d67af383531  src/WholeSquareHeronCrossBoundary.lean
+Exact local source matched before and after the forced build

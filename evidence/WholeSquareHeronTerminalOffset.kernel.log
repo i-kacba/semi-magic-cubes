@@ -1,0 +1,31 @@
+0d2385b93b84e8c8e16ac5400bedb83c7bdbd8c559f625ee522e1e9cdeeb3e00  WholeSquareHeronTerminalOffset.lean
+1796228676
+{"beat": 1796228498, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+0d2385b93b84e8c8e16ac5400bedb83c7bdbd8c559f625ee522e1e9cdeeb3e00  src/WholeSquareHeronTerminalOffset.lean
+72630d9853951a57efeabba1a5488fd302ec891d66c95710be6a5f32dd5ddd4a  src/WholeSquareHeronOffsetDescent.lean
+ccb7a354ae438562c26bdb25b8e61d2771127a5e87a979e896195f420b1d78ad  src/WholeSquareHeronOffsetField.lean
+Checking WholeSquareHeronTerminalOffset
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.inversion_line_parity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.inversion_footprints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.inversion_fixed_count' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.allowed_inertia_fixes_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.fivefold_second_packet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.elliptic_quotient_genus_floor' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.low_genus_needs_ramification' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.elliptic_scalar_base_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTerminalOffset.derivative_constant_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+0d2385b93b84e8c8e16ac5400bedb83c7bdbd8c559f625ee522e1e9cdeeb3e00  src/WholeSquareHeronTerminalOffset.lean
+Exact local source matched before and after the forced build

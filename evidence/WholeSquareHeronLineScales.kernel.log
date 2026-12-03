@@ -1,0 +1,15 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2801d90dcd0df3c95ea02419f42308f457de798b51b8aa8c49eb925a8cf438a5  src/WholeSquareHeronLineScales.lean
+Checking WholeSquareHeronLineScales
+'OMA.SemiMagicCubes.WholeSquareHeronLineScales.physical_scale_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineScales.physical_common_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLineScales.physical_divided_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+b04234614b0d3d3afe197d6dca2acc673c33072bf219af899963f6e34bfb0ca8  build/WholeSquareHeronLineScales.olean

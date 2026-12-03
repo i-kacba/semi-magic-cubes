@@ -1,0 +1,57 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareMordellSquareTorsion
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.nonsingular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.order_dvd_six_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.reduction_preserves_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.short_torsion_order_dvd_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.torsion_order_dvd_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.affine_two_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.two_torsion_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.affine_three_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.affine_torsion_noncube_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.nontorsion_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.three_torsion_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.two_torsion_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.torsion_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMordellSquareTorsion.torsion_card_dvd_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareParityMordellTorsion
+'OMA.SemiMagicCubes.WholeSquareParityMordellTorsion.nontorsion_from_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellTorsion.grid_nontorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityMordellTorsion.grid_nontorsion_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f353f6a9fba55f459e98da6964a1a05ee419c947b4d068ded9b992b3c7e78dec  src/WholeSquareMordellSquareTorsion.lean
+a830eb6bc740be9a5990962cd08a3aaaeaee3b90b8e830bb865e5715b19369b3  src/WholeSquareParityMordellTorsion.lean

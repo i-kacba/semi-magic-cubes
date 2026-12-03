@@ -1,0 +1,36 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e992fda4b041c210974a999ba4ab56465eadeb7cd5944a67ed226ea5573e1d0e  src/WholeSquareFullEllipticProduct.lean
+Checking WholeSquareFullEllipticProduct
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.pair_mark' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.row_mark' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.gap_mark' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.recover_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.reconstruct_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.distinct_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.direction_degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.private_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.control_cells_ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.control_off_ties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.height_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFullEllipticProduct.residual_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

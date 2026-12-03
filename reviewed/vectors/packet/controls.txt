@@ -1,0 +1,17 @@
+('good-root', 'nontrivial', 'unit x') 35
+('good-root', 'nontrivial', 'x=0') 1
+('good-root', 'one', 'unit x') 41
+('p', 2, 'excluded') 24
+('p', 3, 'excluded') 207
+('p', 5, 'good') 6
+('p', 7, 'excluded') 4
+('p', 7, 'good') 71
+excluded 235
+good 77
+packets 800
+example ('excluded', 2) (10, (0, 1, 2), 0, 2, 1, 5, 18, 1, 8)
+example ('excluded', 3) (1, (0, 1, 2), 1, 3, 1, 1, 6, 1, 27)
+example ('excluded', 7) (70, (0, 1, 2), 2, 7, 1, 0, 3, 1, 343)
+example ('good-root', 'nontrivial', 'unit x') (2, (1, 0, 2), 2, 7, 1, 0, 3, 18, 343)
+example ('good-root', 'nontrivial', 'x=0') (77, (0, 1, 2), 0, 7, 1, 2, 9, 324, 343)
+example ('good-root', 'one', 'unit x') (2, (0, 1, 2), 2, 7, 1, 0, 3, 1, 343)

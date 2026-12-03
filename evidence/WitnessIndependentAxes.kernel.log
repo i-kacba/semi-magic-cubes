@@ -1,0 +1,69 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+31c279adfac9ec7f14847f31d845b370f6436c6859fb720cbd9d465132297d68  WitnessIndependentAxes.lean
+90e9e05e4122604b900736af940ba75049a71eae5f4b842b7eed29ea37bedce4  WitnessIndependentAxesCertified.lean
+a82f399442c44141d6d295332efd616436de14426e5c5722c3cd044e690775ed  WitnessIndependentAxesCheck0.lean
+fd1799a21cc6e7fa93167e9d99a6dc057600ddfc1555615e6e7c2cd9c41b66be  WitnessIndependentAxesCheck1.lean
+d61b0333813a111e6436f3bb3ede35a746feeeed4cd7d09d90c3d25250f0db01  WitnessIndependentAxesCheck2.lean
+c41eafa17157fd170d30e6d39f08c8deaf8272a5c5c87e72d82e67c01eb2fdae  WitnessIndependentAxesCheck3.lean
+e69bf91b1877126cd8650bed7d57a17cc588a8b1b095a1badbcdf0415141addc  WitnessIndependentAxesCheck4.lean
+390e0c22e4db4753ca13f4104a756d48dbf45041a625b8b219425eaaf988f155  WitnessIndependentAxesCheck5.lean
+47465035e3ddcf9944db0553988b3811a278dc281a83c7b32e7f5e8cd3890376  WitnessIndependentAxesCheck6.lean
+13ac80a2b3956b726724799e8da6833e506e988cbcca0cbf0ad2f089bf57d3e1  WitnessIndependentAxesCheck7.lean
+15196af43fea0cf5ec263cfa3488463a139bacc49e5b4e9ffcacdb0996d4a411  WitnessIndependentAxesData.lean
+143ab8da9c2a74d316138999faee843bcf943239948285974544f5b9e08d1672  WitnessIndependentAxes.py
+913ebd8414ff1fea451d07aa3bcc9d0ce5ccbadea16f261c0b992fde84979e82  WitnessIndependentAxes.scan.jsonl
+8f36f1233e2b00852b31862e8499eddf68d6860d35c1baaa116e959e8355b633  WitnessCommonScaleJoin.lean
+acf4e6317c1cb19a466a4ea9e3d1b8d1907fdda96a36ceba8cc745808684c454  WitnessCommonScaleJoinCertified.lean
+aaa76a195fc355ee114b77ffd60aa298625519949abc31b0cdbe65b6e36ae226  WitnessCommonScaleJoinH13.lean
+6d40b2b9b93227fcf1ca59bda30dc94ffb6e7e6888961b5230507551a251fc78  WitnessCommonScaleJoinH14.lean
+20094a0acf10d097dd40c2af37b927654ae973a55bcb32bfa390a7a08dc93f56  WitnessCommonScaleJoinV13.lean
+797f38570b831b1cec2d4148343ae309731598e3ee4d6824d31a98c4ebff1adf  WitnessCommonScaleJoinV14.lean
+20741881ab3778898bbc202df408ebdc715bdf32c88af9e5f706d531d554eac2  WitnessCommonScaleJoin.py
+92db8405200b165372734de28f8ea7cf99aa277b94e5dc05592dd1c5f0255728  WitnessCommonScaleJoin.13.scan.jsonl
+0ac95f8a05c48ac16b682e31e5399cf595142fbe635ce44f6c8f73676fb5c9b1  WitnessCommonScaleJoin.14.scan.jsonl
+103fce7838b134cf90d3075e921ac15a619c128f6a1e0c307f3104602388d008  WitnessCommonScaleJoin.kernel.log
+8799f941f31baa3935bfa5958db076c0b9866a9ad24f5f77895bbccea1f5d0bc  WitnessTwistedCubic.lean
+b3a0efb9a5a156abab35f337e419e8bca7966a373e4954a432a83cb4b79ccbe3  complete.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+
+Lean kernel and #print axioms
+Checking WitnessIndependentAxes
+'OMA.WitnessIndependentAxes.pivots_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.relative_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.cross_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.swap_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.six_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.every_cross_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.integer_cube_of_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.cube_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.every_pair_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessIndependentAxesData
+'OMA.WitnessIndependentAxes.Data.codes_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.Data.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.Data.good_masks' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessIndependentAxes.Data.scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessIndependentAxesCheck0
+'OMA.WitnessIndependentAxes.Data.checked0' depends on axioms: [propext]
+Checking WitnessIndependentAxesCheck1
+'OMA.WitnessIndependentAxes.Data.checked1' depends on axioms: [propext]
+Checking WitnessIndependentAxesCheck2
+'OMA.WitnessIndependentAxes.Data.checked2' depends on axioms: [propext]
+Checking WitnessIndependentAxesCheck3
+'OMA.WitnessIndependentAxes.Data.checked3' depends on axioms: [propext]
+Checking WitnessIndependentAxesCheck4
+'OMA.WitnessIndependentAxes.Data.checked4' depends on axioms: [propext]
+Checking WitnessIndependentAxesCheck5
+'OMA.WitnessIndependentAxes.Data.checked5' depends on axioms: [propext]
+Checking WitnessIndependentAxesCheck6
+'OMA.WitnessIndependentAxes.Data.checked6' depends on axioms: [propext]
+Checking WitnessIndependentAxesCheck7
+'OMA.WitnessIndependentAxes.Data.checked7' depends on axioms: [propext]
+Checking WitnessIndependentAxesCertified
+'OMA.WitnessIndependentAxes.Certified.all_checked' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessIndependentAxes.Certified.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessIndependentAxes.Certified.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

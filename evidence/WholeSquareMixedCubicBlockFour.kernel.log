@@ -1,0 +1,39 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareMixedCubicBlockFourRatios
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFourRatios.fourth_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFourRatios.card_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFourRatios.ratio_orientation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFourRatios.anchored_rank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFourRatios.anchored_opposite_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFourRatios.oriented_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMixedCubicBlockFour
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFour.ordinate_ratio_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFour.three_quarters_cannot_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFour.all_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFour.finite_ratio_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicBlockFour.finite_four_mixed_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoRectangleLines.finite_two_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+33a70a12d38a7bbcb93566a3609e657c8377bf9742947a486dbaaabc75f96de4  src/WholeSquareMixedCubicBlockFourRatios.lean
+26d741422ca1e8b1b0e3c8a123bc23795a92eec8cfbd9fca104fed5aa2331e99  src/WholeSquareMixedCubicBlockFour.lean

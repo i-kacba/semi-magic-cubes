@@ -1,0 +1,13 @@
+74cd1e5bb42d9e9f2b6792e4bd59a8532cf01fbc78c45e124da708a912882647  src/WholeSquareHeronSixShapes.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeronSixShapes
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.packet_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.row_no_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.mixed_no_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.packet_no_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.shape_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.shape_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.packet_shapes_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSixShapes.class_menu_ge_six' depends on axioms: [propext, Classical.choice, Quot.sound]

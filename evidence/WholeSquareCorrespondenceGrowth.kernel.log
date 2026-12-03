@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f5f35e515a68a3a7827ce83c8f16ccb09488815397fe13a2c1eb9867639a7858  src/WholeSquareCorrespondenceGrowth.lean
+Checking WholeSquareCorrespondenceGrowth
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.rational_lift_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.same_level_of_permutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.arrangement_euler' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.same_cover_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.same_boundary_multiplicity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.siegel_kummer_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.unipotent_degree_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.layer_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.iterated_growth' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.growth_conflict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCorrespondenceGrowth.two_arrows_integer_threshold' depends on axioms: [propext]
+Exit status: 0

@@ -1,0 +1,64 @@
+9476afbec608c8545285f80da3f36051dc2f824cccbabeb7362804da89e56502  src/WholeSquareCornerRatioLine.lean
+64c273a443473f41c61fcc8cea71b8b6c6f5df7b2d1805bd59b142e0ee5fcdc1  src/WholeSquareCornerRatioGrid.lean
+a49a185054ecf173479dd83c8b3cb7399819a8a3dafa369cc5e21689621938d7  src/WholeSquareCornerRatioPower.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCornerRatioLine
+'OMA.SemiMagicCubes.WholeSquareCornerRatioLine.vertical_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioLine.graph_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioLine.finite_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioLine.line_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareCornerRatioGrid
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.chartOrder_first_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.chartOrder_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.ratio_line_nontrivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.chart_cube_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.physical_ratio_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.key_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.finite_corner_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.finite_two_fixed_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.rectangleRatio_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioGrid.finite_two_ratio_menus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCornerRatioPower
+'OMA.SemiMagicCubes.WholeSquareCornerRatioPower.finite_value_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioPower.finite_pair_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioPower.finite_completions_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioPower.finite_completions_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioPower.finite_side_value_completions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerRatioPower.finite_side_pair_completions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

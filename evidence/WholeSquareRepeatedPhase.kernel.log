@@ -1,0 +1,28 @@
+63043b7ff9b7a0a647e8da07050873f964562b0e2f41bd93e68df33346a1c585  src/WholeSquareRepeatedPhase.lean
+a629eca014009c2b3d804ce3ad045ae18a04ca518ada101e83fb7d2d8ea6cd42  src/WholeSquareSplitPhase.lean
+1957a3cf6c31f982cf55206632a4aab5970662718ec0e8a526d7db912b0034f4  build/WholeSquareSplitPhase.olean
+322f593f577e05ba47cbf33757eb9d367da552764224e43abcc8a12e266925a8  src/WholeSquareSplitPhaseHeight.lean
+6aa4e26198e4c3da308989719f1c99cc21fbde71d9a2bcac13a42a71e1f87d08  build/WholeSquareSplitPhaseHeight.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRepeatedPhase
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.equal_phase_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.cross_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.cross_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.no_trivial_has_equal_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.equal_pair_aggregate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.one_trivial_aggregate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.repeated_aggregate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedPhase.joint_norm_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3ef0f3da0513d5ecdd8f7bfb04f55282c657dfd48e7039726473b558dc03d85  build/WholeSquareRepeatedPhase.olean

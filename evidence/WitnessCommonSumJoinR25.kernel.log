@@ -1,0 +1,58 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+ac56dfe7cc79b0ddfd9b45914e4c3e382bce9fe010723734867fa248ba73dd73  src/WitnessCommonSumJoinCertified.lean
+Checking WitnessCommonSumJoin
+'OMA.WitnessCommonSumJoin.reduced_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.reduce_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.character_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.signature_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.same_marked_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.six_lines_need_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.no_trade_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonSumJoinPrimes
+'OMA.WitnessCommonSumJoin.characterPrimeChain_ok' depends on axioms: [propext]
+'OMA.WitnessCommonSumJoin.primes_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonSumRematch
+'OMA.WitnessCommonSumJoin.orders_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.checkedRoot_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.integer_cube_of_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.rematch_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.no_three_rational_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.two_only_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonSumJoinData0
+'OMA.WitnessCommonSumJoin.groups0_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups0_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinData1
+'OMA.WitnessCommonSumJoin.groups1_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups1_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinData2
+'OMA.WitnessCommonSumJoin.groups2_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups2_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinData3
+'OMA.WitnessCommonSumJoin.groups3_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups3_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinData4
+'OMA.WitnessCommonSumJoin.groups4_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups4_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinData5
+'OMA.WitnessCommonSumJoin.groups5_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups5_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinData6
+'OMA.WitnessCommonSumJoin.groups6_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups6_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinData7
+'OMA.WitnessCommonSumJoin.groups7_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.groups7_rematches' depends on axioms: [propext]
+Checking WitnessCommonSumJoinCertified
+'OMA.WitnessCommonSumJoin.all_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.all_rematched' depends on axioms: [propext]
+'OMA.WitnessCommonSumJoin.archive_coverage' depends on axioms: [propext]
+'OMA.WitnessCommonSumJoin.class_count' does not depend on any axioms
+'OMA.WitnessCommonSumJoin.increasing_chain' depends on axioms: [propext]
+'OMA.WitnessCommonSumJoin.signatures_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.distinct_signatures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.archived_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.same_class_same_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.no_trade_on_archived_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.no_full_rematch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonSumJoin.no_new_eight_rematch' depends on axioms: [propext, Classical.choice, Quot.sound]

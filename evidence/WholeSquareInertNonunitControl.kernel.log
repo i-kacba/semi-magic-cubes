@@ -1,0 +1,47 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+aed2e56963e0672f36434772157768de766e52908a95cb310dbc2c92b6af5038  src/WholeSquareInertNonunitControl.lean
+Checking WholeSquareInertNonunitControl
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.additive_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.gapProduct_cubes_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.gap_factorization' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.model_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.principal_root_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.cube_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.additive_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.root_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.det_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.det_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.gap_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.zero_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.no_zero_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertNonunitControl.unbounded_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c1ead89b527565d9bff3cba29be001e3e76f616e780870bca3e7ed1c2c16524c  build/WholeSquareInertNonunitControl.olean
+Exit status 0

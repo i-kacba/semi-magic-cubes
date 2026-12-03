@@ -1,0 +1,66 @@
+Lean: 4.33.1 (slot toolchain)
+Final build exit status: 0
+Source SHA-256 (matches local):
+75d7ab8b7609894a31f9c98cf4185f4a1a00eb96a72181384beb86b6b58fabaf  src/WholeSquareEightGapContent.lean
+2041d2a6ed19e3c2e90d4fa7860b31bb29624b62d8611d1a594fbcc963c28c7e  src/WholeSquareEightGapContentFull.lean
+acdcbdb1fcfa9e18e689c7c24a0940bf9010714d9473ec15020272d304d9042c  src/WholeSquareEightGapContentPell.lean
+7169622f5f38f8bcec7d0efd1bca32ce71cfa69ea4acfad05d0093b4243101c0  src/WholeSquareEightGapContentScale.lean
+fc2d35be6da796a3fdcc2d193fdff3800bbbbf4c4c61c566c096023ff5013f65  src/WholeSquareEightGapContentTangent.lean
+
+Kernel output from successful module checks. The final build reused checked dependencies.
+Checking WholeSquareEightGapContent
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.values_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.base_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.fixed_content_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.control_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.control_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.control_corner_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareEightGapContentScale
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.primitive_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.compatible_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.gaps_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.pell_inert_content_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareEightGapContentFull
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.pell_prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.pell_periodic_no_common_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.pell_full_content_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareEightGapContentTangent
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.normalized_vertical_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.pell_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.third_rational_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareEightGapContentPell
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.periodic_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.arbitrarily_large_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.no_quartic_gap_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

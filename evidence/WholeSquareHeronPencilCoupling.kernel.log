@@ -1,0 +1,26 @@
+2b946ac20dcc8feb14632065255a395f1f46d9cfef64467695ab113178de163b  src/WholeSquareHeronPencilCoupling.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeronPencilCoupling
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.signed_ordinate_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.cross_abscissa_product' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.cross_ordinate_square' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.twist_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.transport_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.cayley_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.common_gauge' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.coefficients_distinguish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.gauge_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.gauge_arm_products' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencilCoupling.degree_six_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

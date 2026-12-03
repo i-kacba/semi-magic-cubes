@@ -1,0 +1,71 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Integrated check (exit status 0)
+
+SHA-256 of sources and dependencies
+Local and remote source hashes match for the six new modules. The six remote .olean files are newer than their sources.
+49c3c39bc553a0d1145ca5190f2679f179b85b2338c39ccc3ed88cf948200c91  src/WholeSquareRamifiedCofactorSteps.lean
+fc5873d4a1a93547507f441e6b2e8a44ce44b39a9f7611174c49374959f7904b  src/WholeSquareRamifiedCofactorDoubleLine.lean
+39605ba9372a1706200ec645864c1e1a8534efb9af6fefbcde1be6fa09f29b8d  src/WholeSquareRamifiedCofactorBudget.lean
+d5b264ac965fa0ebf68b34c662190d97c438d2ee71a57e7e4be3a784f304397a  src/WholeSquareRamifiedCofactorHeight.lean
+0c2e77b6de7d04a823187ffb8bfa94a5397f5883edaa6621619b44a28ec34509  src/WholeSquareRamifiedCofactorControl.lean
+7c6a6b1ca71cd7eca7455d029c65498b83455a0aad3aa7d77cd9fe2c59c9b831  src/WholeSquareRamifiedCofactorTransverse.lean
+3430033067eb263674ce656a0f63e3fae28af4bc61b8937b3737609cfb3cb2b7  src/WholeSquareDoubleLineCofactorAspect.lean
+4c026b3695381879c4c6e16dd71959487eddfba965d75609d31fde9ff5b8554a  src/WholeSquareDoubleLineCofactorBudget.lean
+180f3afdc907b73236055155aedea7f251a70c389b193e645e8f85c8dc93cd01  src/WholeSquareRamifiedNonunits.lean
+d64eceec44404e3bd8b702d65bbc3896015eb3a7b304e43ac1515f9199e753cf  src/WholeSquareRamifiedNonunitsFour.lean
+018b0b4f857f49f1bdfe8a2e05b44d7e8f6174feee14984ea5fdc91a84106f0e  src/WholeSquareRowProductCredit.lean
+a4da77b55890ff54ac09f7d10ba6b3da40594195c6444c2a34fe0b6bcaf22580  src/WholeSquareThreeMixed.lean
+c7f24cccd612e390885b484957a49c1551ac6821802b228508854a386d2390f5  src/WholeSquareThreeMixedModels.lean
+261ca55eb83969038aa19364972642243238c871ac07e8424706339440eb4601  src/WholeSquareTransverseCofactor.lean
+bfec02876c6c35b5807699e8a64ecd5ca09282a516ead60289793a283745a4b0  src/WholeSquareOuterSpanFloor.lean
+6d446d44ecd1b7785a14658653f5910fa55bfbeed14bfdf4428f68eed706d143  src/WholeSquareAspectSteps.lean
+6a0a57166659e72aecc159d24a4304c0a2b96a7d2c8d86930121b059120a9c7e  src/EdgeProductThreeValuation.lean
+
+Kernel output
+Steps and DoubleLine were compiled as dependencies before the integrated check used their cached .olean files.
+Checking WholeSquareRamifiedCofactorSteps
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.edge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.minor_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.normal_grid_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRamifiedCofactorDoubleLine
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.double_column_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRamifiedCofactorControl
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.full_collision_five_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.full_collision_smaller_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRamifiedCofactorBudget
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.ramified_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.split_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.split_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.joint_steps_after_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRamifiedCofactorHeight
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.aspect_lower_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.height_lower_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRamifiedCofactorTransverse
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.transverse_height_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedCofactor.split_cutoff_of_seven_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

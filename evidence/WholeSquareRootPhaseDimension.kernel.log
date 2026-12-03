@@ -1,0 +1,92 @@
+Parent lease: True age seconds: 151 STOP absent
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6ee47105471781b803c518ea00f00d85fa73044bcc9ef33c7738cfcd06984976  src/WholeSquareRootPhaseDimension.lean
+08601d94efa107aea5aeec9ae36f5baf9a25a2663eecc89cfc252a81386f5fd5  src/WholeSquareRootPhaseDimensionBudget.lean
+f1017e7451cb951e35c71e33c0300a448a895639757a41ebac793886a48cb26d  src/WholeSquareRootPhaseDimensionDifferences.lean
+Checking WholeSquareRootPhaseDimension
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.phaseGroup_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.common_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.root_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.coe_rootUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.residuePhase_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.product_eq_of_congruent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.no_three_phase_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRootPhaseDimension.0.OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.possible_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRootPhaseDimension.0.OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.no_product_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRootPhaseDimensionDifferences
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.binary_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.binary_rectangle_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.binary_has_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.transversal_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.transversal_square_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.rectangles_or_transversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.rectangle_cube_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.transversal_cube_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.lift_product_gap_ramified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.lift_product_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareRootPhaseDimensionBudget
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.width_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.prime_power_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.common_divisor_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.rectangle_ramified_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.transversal_ramified_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.local_fourth_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRootPhaseDimension.prime_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

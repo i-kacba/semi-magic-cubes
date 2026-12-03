@@ -1,0 +1,15 @@
+882f76decd48aa4c6943d03214e84dfc24b2b324c822da802ba41690b0af576e  src/WholeSquareGridApproximant.lean
+00fa223413b66ad5dc51327406458f9bf9255d1be44d3f06a6d74f2db8158f2f  src/WholeSquareMixedHeight.lean
+952833336328f4b2835e233be765f850b9fc0259ec470cebc29c90bd76e11fff  build/WholeSquareMixedHeight.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareGridApproximant
+'OMA.SemiMagicCubes.WholeSquareGridApproximant.error_of_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGridApproximant.grid_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGridApproximant.grid_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+f2e6c22efee2bc3ed9073c6cea191f4bf63be881dcb254e34e026ccfbcaa62e3  build/WholeSquareGridApproximant.olean

@@ -1,0 +1,11 @@
+-157|13|type f=3|flex allowed=0|g=42|possible h=[]|admissible separable lines=0
+-109|67|type f=1|flex allowed=0|g=21|possible h=[]|admissible separable lines=147
+173|43|type f=3|flex allowed=1|g=741|possible h=[1, 247]|admissible separable lines=108
+173|67|type f=3|flex allowed=0|g=21|possible h=[19, 266]|admissible separable lines=270
+182|19|type f=3|flex allowed=1|g=21|possible h=[1, 14]|admissible separable lines=54
+182|31|type f=2|flex allowed=0|g=84|possible h=[2, 14, 28]|admissible separable lines=81
+182|61|type f=3|flex allowed=1|g=60|possible h=[1, 20]|admissible separable lines=378
+
+real	0m0.397s
+user	0m0.391s
+sys	0m0.011s

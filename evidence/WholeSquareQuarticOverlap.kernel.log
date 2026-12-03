@@ -1,0 +1,45 @@
+Formal Conjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+1c44d62f8277fcb8f6d1378f586672739d9494e7cbd979480104e1c1cfde93fe  src/WholeSquareQuarticOverlap.lean
+6bc99476f6b054351ccf90136cd1cda8a2218a5b2653b76dc887fe0c69767238  src/WholeSquareQuarticUnitSupport.lean
+f7796eb28429baa1fe7d7d1e7c4ff0b9dc95f155e0f80cab91d97aa0e2d2a036  src/WholeSquareQuarticOverlapLocal.lean
+Checking WholeSquareQuarticOverlapProofAudit
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.exact_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.inside_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.outside_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.loss_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.kept_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.kept_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.kept_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.outside_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.subset_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlap.triple_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticUnitSupport.phase_support_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticUnitSupport.phase_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticUnitSupport.split_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticUnitSupport.local_outside_fixed_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlapLocal.whole_depth_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlapLocal.thin_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlapLocal.corrected_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlapLocal.same_residue_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticOverlapLocal.rank_one_credits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

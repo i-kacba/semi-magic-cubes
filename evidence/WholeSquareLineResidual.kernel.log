@@ -1,0 +1,20 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+91569c85d30afc382f791aed4ed9a3889109ddb6219b3fb711e103fa3e7dd9d8  src/WholeSquareLineResidual.lean
+Checking WholeSquareLineResidual
+'OMA.SemiMagicCubes.WholeSquareLineResidual.residual_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.linePart_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.linePart_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.line_le_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.line_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.remaining_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.gap_of_linear_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.remaining_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidual.height_of_linear_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

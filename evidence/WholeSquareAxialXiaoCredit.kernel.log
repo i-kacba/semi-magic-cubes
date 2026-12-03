@@ -1,0 +1,20 @@
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareAxialXiaoCredit
+'OMA.SemiMagicCubes.WholeSquareAxialXiaoCredit.line_coprime_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialXiaoCredit.physical_factor_dvd_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialXiaoCredit.strip_dvd_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialXiaoCredit.content_retention' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialXiaoCredit.weighted_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f25a3521058a3f3e454d19a8d467143162cb297e559a9587521cef1ac47ec88d  src/WholeSquareAxialXiaoCredit.lean

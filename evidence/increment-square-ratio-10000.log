@@ -1,0 +1,10 @@
+gap 71014750128576, last cell 17331898827439104, floor cube root 258790
+gap 71014750128576, last cell 738171007596105, floor cube root 90375
+gap 35869798254528, last cell 38185395527881792, floor cube root 336743
+gap 33048484775488, last cell 12340204266836564, floor cube root 231086
+max increment 10000, excluding previously checked gaps through 10000000000000
+rectangles 18087
+has_third_row 255
+both_extensions 3
+positive_distinct_candidates 4
+largest candidate gap 1363786482266155754072, no witness

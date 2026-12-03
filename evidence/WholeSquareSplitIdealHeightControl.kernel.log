@@ -1,0 +1,22 @@
+befa406a6c8e53d1fd875a352649bd86dbcc9dde31c54c75fd98ac0f0fedcf1b  src/WholeSquareSplitIdealHeightControl.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSplitIdealHeightControl
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.control_additive_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.control_single_collisions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.control_no_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.control_no_pair_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.control_no_column_content' depends on axioms: [propext]
+befa406a6c8e53d1fd875a352649bd86dbcc9dde31c54c75fd98ac0f0fedcf1b  src/WholeSquareSplitIdealHeightControl.lean
+d059c1f7d5218ce66bfa99857f6f6b8003a144e72ca7bc1ceb3d754cbc95c277  build/WholeSquareSplitIdealHeightControl.olean

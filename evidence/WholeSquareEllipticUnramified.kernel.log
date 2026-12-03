@@ -1,0 +1,26 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6dc48fd7f89340f98d42b1a85f3a134917793c90c416dab887480081c98ffe93  src/WholeSquareEllipticUnramified.lean
+8696daec72567f66423f0ee498cc7d408b4d8937abac75d68a1e7b1da4a88e6d  src/WholeSquareArrangementLines.lean
+Checking WholeSquareEllipticUnramified
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.real_torsion_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.pencil_at_most_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.pencil_three_saturates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.surviving_degrees' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.orbit_escapes_pair' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.three_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.latin_survives' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.neutral_eval' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.plus_eval' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticUnramified.minus_eval' depends on axioms: [propext, Quot.sound]
+9aeeb2386c760eb56d27366f338bd58f3e03525b476fd0ac6cc0ab32de87a464  build/WholeSquareEllipticUnramified.olean

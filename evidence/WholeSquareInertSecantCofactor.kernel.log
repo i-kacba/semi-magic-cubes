@@ -1,0 +1,82 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+4aa37a341fb4f5ceafdcb6cadcf47a7efed5967e704bb7657865a714a650f2dc  src/WholeSquareInertSecantCofactor.lean
+1fe2871d6bb8fdbab0dbb3d3ae2d429659d07ca3af18a905304ee8c2fc910a19  src/WholeSquareAllAxisSecantBudget.lean
+bc6636cd803b573c3403cf614451e5cb8b6e79b5c243433810c7cab6ce593d7b  src/WholeSquareDeterminantPaid.lean
+Checking WholeSquareInertSecantCofactor
+'_private.WholeSquareInertSecantCofactor.0.OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.product_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareInertSecantCofactor.0.OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.product_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.packets_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.packets_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.digit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.credited_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.loss_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.isolated_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.loss_requires_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.isolated_packets_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.retained_packets_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.combined_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.pair_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.two_axis_cut_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.remaining_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.isolated_pair_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.exceptional_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.exceptional_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.double_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.six_double_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.single_collision_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.split_seed_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.LogProfile.per_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.LogProfile.six_layouts_fail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertSecantCofactor.LogProfile.meets_both_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

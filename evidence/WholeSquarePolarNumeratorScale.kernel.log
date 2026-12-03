@@ -1,0 +1,37 @@
+a53a2b254aaa7d02fdb8773b5adee4680e1fe6ba27026996b848e9f9a2eb1865  src/WholeSquarePolarNumeratorScale.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquarePolarNumeratorScale
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.opposite_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.opposite_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.scaled_contents_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.trim_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.dvd_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.trim_eq_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.crossed_budget_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.crossed_budget_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.crossed_height_of_trim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorScale.trimmed_le_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a53a2b254aaa7d02fdb8773b5adee4680e1fe6ba27026996b848e9f9a2eb1865  src/WholeSquarePolarNumeratorScale.lean
+ef0c91126b32ed6e52b8901a3ad26a3b212fb96429d5c7112d476cfda06cae9c  build/WholeSquarePolarNumeratorScale.olean

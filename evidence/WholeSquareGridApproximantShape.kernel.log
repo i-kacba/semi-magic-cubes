@@ -1,0 +1,18 @@
+5d393b1168c8685345e78fff56bada0bf403e756df326df8ea3ec7a46433e648  src/WholeSquareGridApproximantShape.lean
+5c8f90cff2898765e04d104fceab9222433b56f34d73f17b809f84c36cb4f192  src/WholeSquareCubicMixedHeight.lean
+9caca853b351fd534c49928dd46b8148b1649610d658e074edc58005c44e088d  build/WholeSquareCubicMixedHeight.olean
+f299b65553c05c1f223678eedcafe47b833569bca0d9a28439b75f27735902d6  src/WholeSquareCoupledSecants.lean
+e6a7d419dcb4656bc8fb1e1327dd6db070d7f3c1fe783aee6d55bd5d92764bf7  build/WholeSquareCoupledSecants.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareGridApproximantShape
+'OMA.SemiMagicCubes.WholeSquareGridApproximant.thin_axis_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGridApproximant.shape_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+dd026950d2f32af763104961021fc27682b9a9e2aca1cab126a69dbf3d6b646f  build/WholeSquareGridApproximantShape.olean

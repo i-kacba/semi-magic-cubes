@@ -1,0 +1,33 @@
+3573f01d271f6a506866a13f95b57fd0fa375f237b0988e69abde08d03a28f1c  src/WholeSquareTensorCurvature.lean
+0eeefec738d42417bcc3603ff4ff3d128e4e60e149d4cccfcd698755cf96ec3f  src/WholeSquareTensorCurvatureCutoff.lean
+901fb5d0b2e9771df9d16edc160df956f745d6dc48b5076149e471b1a448ccab  src/WholeSquareTensorCurvatureControl.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTensorCurvature
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.real_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.integer_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareTensorCurvatureCutoff
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.normalized_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.power_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.cutoff_from_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTensorCurvatureControl
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.control_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.control_congruence' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.control_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTensorCurvature.control_escapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

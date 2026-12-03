@@ -1,0 +1,14 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+58208440d7f7522d3f93b1f16cc4295b4ed17c21476af67b7f0daf65d9b4f149  src/WholeSquareLocalGlobal.lean
+2cfd8aea04037a2b92f4aa3ee49571ed98fad99adac2bbb413b2728e74c39480  src/WholeSquareQTwoDescent.lean
+f67e70a2c23cb79a10e3fecad0f7cce7dc01d2868998d992bce463c8ed4a55ca  src/WholeSquareRectangleQuotients.lean
+Checking WholeSquareLocalGlobal
+'OMA.SemiMagicCubes.WholeSquareLocalGlobal.ratio_ne_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLocalGlobal.taxicab_product_ne_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLocalGlobal.finite_tests_without_rational_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0

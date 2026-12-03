@@ -1,0 +1,27 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+20a74de271434c622b02a9724924324c086a681c012c557d0c0589f7534231f9  WitnessPairedSwitches.py
+3238e57709f0d17d60641516c739f0d244a75d4a1eb88cd8bdc91ae61e4cf149  WitnessPairedSwitches.lean
+6694552559b5f8c39a54f19a5ead576e4e3c0b99d4dc514f22561b78381c6e9a  WitnessFourArmJoin.py
+a9e34c6daeda09313aec5bdfc0fe9f706ff420c20968bcc47271d21f2f7ee178  WitnessMovingHalfBands.py
+28f7877faa9b9e278e7628569a4e0f3d3ebcfd56f329156563235bc1cd630d56  WitnessMovingHalfBands.lean
+de27057c745f7f8803d05f16d060473482fe1ad528378c3f27a1af0754301b29  witness_fixed_sum.eight_cube.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessPairedSwitches
+'OMA.WitnessPairedSwitches.side_test_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairedSwitches.preserves_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairedSwitches.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairedSwitches.zero_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairedSwitches.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairedSwitches.control_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+0905f21a56f0c5c731c08dab9734dc8ec0a8d62a547e0f056957d0eb0ca38678  WitnessMovingBandCollisions.scan.jsonl
+8a01c5615acdcad91fde76ac13a1e772e1a2291d2e9442317b41b7aa27867e3a  WitnessSynchronizedBandShift.scan.jsonl
+85dec39557c004dfa45e682726a68f157dbfaab33e5ea4837575d1fd951f4af1  WitnessShiftGenusTwoContacts.scan.jsonl
+7c0d715bbb44f07ff5aa7bfe8da55fc51ad3e5bd678ef1b3aa3ebf334f4a4ebb  WitnessPairedSwitches.scan.jsonl
+
+

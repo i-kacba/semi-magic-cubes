@@ -1,0 +1,9 @@
+-157 rows [(13, 42, [])] -> EXCLUDED (no consistent choice)
+-109 rows [(67, 21, [])] -> EXCLUDED (no consistent choice)
+173 rows [(43, 741, [1, 247]), (67, 21, [19, 266])] -> EXCLUDED (no consistent choice)
+182 rows [(19, 21, [1, 14]), (31, 84, [2, 14, 28]), (61, 60, [1, 20])] -> EXCLUDED (no consistent choice)
+173 without prime 43 -> not excluded
+173 without prime 67 -> not excluded
+182 without prime 19 -> not excluded
+182 without prime 31 -> not excluded
+182 without prime 61 -> not excluded

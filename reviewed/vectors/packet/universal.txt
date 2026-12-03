@@ -1,0 +1,2 @@
+nonpreperiodic candidates checked 963 lowest fifth-iterate bit length (667, Fraction(1, 2))
+recognized torsion values [Fraction(-1, 1), Fraction(0, 1), Fraction(2, 1), Fraction(-1, 4)] uniform index cap 2345

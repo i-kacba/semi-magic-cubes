@@ -1,0 +1,15 @@
+d7cfbca6b443f2eedc91dffbcd08faf705b3feab867cf4301f07222fbabca485  src/WholeSquareRowProductErrorControl.lean
+9b1e21b0984b350774b5def2a514481d924d8855b0a05e290b518527c75325cc  src/WholeSquareDistinctPhaseControl.lean
+abd95298ed4eb582ae630922bc901da3304392bcda4bc772f7a8229c7f9db204  build/WholeSquareDistinctPhaseControl.olean
+252368843ff4f2894b15ab1d57477affb327f1c82b120e9e4ee8fd8534bcbc63  src/WholeSquareRepeatedPhaseLocal.lean
+649e0c957793c7f6aefa3367d5edc0afa7c3e918a07d0806964382952dceefb3  build/WholeSquareRepeatedPhaseLocal.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRowProductErrorControl
+'OMA.SemiMagicCubes.WholeSquareRowProductErrorControl.both_unit31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a8d84992b5483c560e99304316fcf508ed0e7165a02eb6b83380069b29106f76  build/WholeSquareRowProductErrorControl.olean

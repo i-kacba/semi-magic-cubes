@@ -1,0 +1,9 @@
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Sieve.tors3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Sieve.res23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Sieve.cert2' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Sieve.cert3' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Sieve.gen12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Sieve.sieve' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Sieve.sieve_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0 seconds=8
+# cgroup_memory_peak_MB=848

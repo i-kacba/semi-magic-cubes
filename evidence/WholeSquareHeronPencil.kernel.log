@@ -1,0 +1,22 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+97c8cd698649e9ee73a0d5aa506765e4c9b93222efdc4a4e0e1a41f367f11f87  src/WholeSquareHeronPencil.lean
+77b79093fdc67add09ee35edc7775ca1eb38c2569d4802b31b037a200d670b3a  build/WholeSquareHeronPencil.olean
+Checking WholeSquareHeronPencil
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.quadratic_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.short_model' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.six_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.ordinate_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.delta_eq_neg_heron' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.delta_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.physical_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.physical_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.height_lt_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronPencil.primitive_ordinate_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

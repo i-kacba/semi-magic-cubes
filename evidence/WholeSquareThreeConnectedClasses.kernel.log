@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+cccfa8667384c0e3f2a3e22a3debb7fd71ae2ae1db581498374a233ba37af0e4  src/WholeSquareThreeConnectedClasses.lean
+Checking WholeSquareThreeConnectedClasses
+'OMA.SemiMagicCubes.WholeSquareThreeConnectedClasses.finite_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeConnectedClasses.connected_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeConnectedClasses.finite_band_or_elbow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

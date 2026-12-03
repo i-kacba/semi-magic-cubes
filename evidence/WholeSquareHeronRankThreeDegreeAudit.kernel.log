@@ -1,0 +1,10 @@
+{"beat": 1796230603, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+1c49ff5c513f5b3a8315f52944348f75dc3c5f2e9deffec032c075471a1cd05e  src/WholeSquareHeronRankThreeDegreeAudit.lean
+Checking WholeSquareHeronRankThreeDegreeAudit
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegreeAudit.crossed_flex_directions' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronRankThreeDegreeAudit.two_lifts_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,34 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+1f725ac3ef430e1b5916676131ca445edc50578fed83665199f7ac767b86dfa3  src/WholeSquareHeronSingleQuotient.lean
+70fa466c620ea867b14786e38cf8c1120a68521629f2c767460f46bfe61ddace  build/WholeSquareHeronSingleQuotient.olean
+Checking WholeSquareHeronSingleQuotient
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.clear_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.signed_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.physical_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.form_bound' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.one_read_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.single_class_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.finite_iff_one_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.reduced_fraction_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.quotient_gcd_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSingleQuotient.class_menu_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

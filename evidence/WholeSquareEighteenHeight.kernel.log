@@ -1,0 +1,49 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fc66872b2fa428a1318d00d1ee9ac5f644b611e37a84b48aec827f437cfadf13  src/WholeSquareEighteenWedges.lean
+e992fda4b041c210974a999ba4ab56465eadeb7cd5944a67ed226ea5573e1d0e  src/WholeSquareFullEllipticProduct.lean
+Checking WholeSquareEighteenWedges
+'OMA.SemiMagicCubes.WholeSquareEighteenWedges.det4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenWedges.distinctCodes_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenWedges.distinct_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenWedges.unique_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenWedges.remaining_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenWedges.no_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenWedges.wedge_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fc66872b2fa428a1318d00d1ee9ac5f644b611e37a84b48aec827f437cfadf13  src/WholeSquareEighteenWedges.lean
+ded1636527a0a1577791963fae606f398243c1a02e20af6140bbf0631b1d6458  src/WholeSquareEighteenHeight.lean
+e992fda4b041c210974a999ba4ab56465eadeb7cd5944a67ed226ea5573e1d0e  src/WholeSquareFullEllipticProduct.lean
+4e2bb463132156c41bb375bfccb3b38b279085d1e0ee146f4bc594f5001010ab  src/WholeSquareConnectedDenominators.lean
+Checking WholeSquareEighteenHeight
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.freezing_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.optimal_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.possible_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.generic_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.six_distinct_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.all_packets_rank_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.merged_two_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.extreme_mark_endpoints' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.extremes_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.primitive_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEighteenHeight.finite_of_four_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

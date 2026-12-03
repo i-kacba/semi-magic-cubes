@@ -1,0 +1,24 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f6adc5bd436048276e08d7ac24618dfbda4944148ffe5789a9f896e9dac18c0c  src/WholeSquareEisensteinRectangleBlocks.lean
+35e8b4a658b7c31133cf4bf82bd09b21786ae22213367377f9d7fa628a5e1810  build/WholeSquareEisensteinRectangleBlocks.olean
+f8926e02a77ef963efcd3e9f293f42f8d2c4dae2ed9fcc40801a278ee1622d84  src/WholeSquarePairSecantGram.lean
+e59e19dcae676e5121405d11111846979b116f6f0ce8cc35ac34d79e1be1d9aa  build/WholeSquarePairSecantGram.olean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean
+71598d7d72085297de0fa80ecff02b7af2d5ccf98d7ab01d8da3f6381b8bd692  build/AxialGapSearch.olean
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.norm_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.axes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.unequal_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.common_dvd_minor_times_step' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.common_dvd_diagonals' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.common_dvd_both_gaps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.common_remainder' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.physical_remainder' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.rectangle_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinRectangleBlocks.attained_remainder' depends on axioms: [propext]

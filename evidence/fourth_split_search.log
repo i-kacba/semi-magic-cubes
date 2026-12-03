@@ -1,0 +1,52 @@
+P=1621 m=10 z=1436 nbrs=160 triples=335 rows=60 grids=0 without zero=0 zero patterns=[]
+P=102001 m=20 z=90795 P^4/m^18=0.000413 P/m^3=12.8
+P=2902897 m=38 z=817607 P^4/m^18=0.0026 P/m^3=52.9
+P=1247737 m=28 z=155827 P^4/m^18=0.0217 P/m^3=56.8
+P=186733 m=18 z=88167 P^4/m^18=0.0309 P/m^3=32
+P=385939 m=21 z=143366 P^4/m^18=0.0352 P/m^3=41.7
+P=204793 m=14 z=29191 P^4/m^18=4.12 P/m^3=74.6
+P=222349 m=14 z=190517 P^4/m^18=5.73 P/m^3=81
+P=836833 m=16 z=828106 P^4/m^18=104 P/m^3=204
+P=443587 m=13 z=196517 P^4/m^18=344 P/m^3=202
+P=28771 m=7 z=23595 P^4/m^18=421 P/m^3=83.9
+P=1616803 m=17 z=1469936 P^4/m^18=486 P/m^3=329
+P=54721 m=8 z=11390 P^4/m^18=498 P/m^3=107
+1621: {7,13} -> (1436, 10)  {7,13,19} -> (1436, 2)
+P=102001 m=20 z=90795 nbrs=5098 triples=67081 rows=2946 grids=48 without zero=0 zero patterns=[((0, 1, 0, 1, 0, 0, 0, 0, 1), 12), ((0, 1, 0, 0, 0, 1, 1, 0, 0), 12), ((0, 0, 1, 1, 0, 0, 0, 1, 0), 12), ((0, 0, 1, 0, 1, 0, 1, 0, 0), 12)]
+P=186733 m=18 z=88167 nbrs=10372 triples=337931 rows=90394 grids=9640 without zero=0 zero patterns=[((0, 1, 0, 1, 0, 0, 0, 0, 1), 1974), ((0, 1, 0, 0, 0, 1, 1, 0, 0), 1974), ((0, 0, 1, 1, 0, 0, 0, 1, 0), 1974), ((0, 0, 1, 0, 1, 0, 1, 0, 0), 1974), ((0, 1, 0, 1, 0, 0, 0, 0, 0), 120), ((0, 1, 0, 0, 0, 0, 1, 0, 0), 120), ((0, 1, 0, 0, 0, 1, 0, 0, 0), 120), ((0, 1, 0, 0, 0, 0, 0, 0, 1), 120)]
+P=102001 m=20 Fermat points passing 3 tests=12 P/m^3=12.8
+# larger moduli (grid), recorded from the background run
+P=385939 m=21 z=143366 nbrs=18376 triples=774629 rows=161468 compatible=4696 (39.0s)
+385939 compatible 4696 nonzero 36 zero patterns [((0, 1, 0, 1, 0, 0, 0, 0, 1), 1032), ((0, 1, 0, 0, 0, 1, 1, 0, 0), 1032), ((0, 0, 1, 1, 0, 0, 0, 1, 0), 1032), ((0, 0, 1, 0, 1, 0, 1, 0, 0), 1032), ((0, 1, 0, 0, 0, 1, 0, 0, 0), 38), ((0, 1, 0, 0, 0, 0, 0, 0, 1), 38), ((0, 1, 0, 1, 0, 0, 0, 0, 0), 38), ((0, 1, 0, 0, 0, 0, 1, 0, 0), 38)]
+P=1247737 m=28 z=155827 nbrs=44560 triples=2540261 rows=204010 compatible=192 (207.4s)
+1247737 compatible 192 nonzero 0 zero patterns [((0, 1, 0, 1, 0, 0, 0, 0, 1), 48), ((0, 1, 0, 0, 0, 1, 1, 0, 0), 48), ((0, 0, 1, 1, 0, 0, 0, 1, 0), 48), ((0, 0, 1, 0, 1, 0, 1, 0, 0), 48)]
+P=2902897 m=38 z=817607 nbrs=76390 triples=4056017 rows=166570 compatible=340 (665.9s)
+2902897 compatible 340 nonzero 0 zero patterns [((0, 1, 0, 1, 0, 0, 0, 0, 1), 78), ((0, 1, 0, 0, 0, 1, 1, 0, 0), 78), ((0, 0, 1, 1, 0, 0, 0, 1, 0), 78), ((0, 0, 1, 0, 1, 0, 1, 0, 0), 78), ((0, 1, 0, 0, 0, 0, 0, 0, 1), 2), ((0, 1, 0, 0, 0, 1, 0, 0, 0), 2), ((0, 1, 0, 1, 0, 0, 0, 0, 0), 2), ((0, 1, 0, 0, 0, 0, 1, 0, 0), 2)]
+# zero-transversal branch at the larger moduli
+P=1247737 m=28 Fermat points passing 3 tests=36 P/m^3=56.8   (grids per zero pattern: 48)
+P=2902897 m=38 Fermat points passing 3 tests=66 P/m^3=52.9   (grids per zero pattern: 78)
+# mixed (F_1621; H = column pairs with 19 | row gap, V = row pairs with 19 | column gap)
+H/V=[] [(0, 1)] grids=16 without zero=0
+H/V=[] [(0, 2)] grids=16 without zero=0
+H/V=[] [(1, 2)] grids=16 without zero=0
+H/V=[] all grids=192 without zero=36
+H/V=[(0, 1)] [] grids=16 without zero=0
+H/V=[(0, 1)] [(0, 1)] grids=54 without zero=0
+H/V=[(0, 1)] [(0, 2)] grids=54 without zero=0
+H/V=[(0, 1)] [(1, 2)] grids=50 without zero=0
+H/V=[(0, 1)] all grids=2932 without zero=1572
+H/V=[(0, 2)] [] grids=16 without zero=0
+H/V=[(0, 2)] [(0, 1)] grids=54 without zero=0
+H/V=[(0, 2)] [(0, 2)] grids=54 without zero=0
+H/V=[(0, 2)] [(1, 2)] grids=50 without zero=0
+H/V=[(0, 2)] all grids=2932 without zero=1572
+H/V=[(1, 2)] [] grids=16 without zero=0
+H/V=[(1, 2)] [(0, 1)] grids=50 without zero=0
+H/V=[(1, 2)] [(0, 2)] grids=50 without zero=0
+H/V=[(1, 2)] [(1, 2)] grids=52 without zero=0
+H/V=[(1, 2)] all grids=2744 without zero=1572
+H/V=all [] grids=192 without zero=36
+H/V=all [(0, 1)] grids=2932 without zero=1572
+H/V=all [(0, 2)] grids=2932 without zero=1572
+H/V=all [(1, 2)] grids=2744 without zero=1572
+H/V=all all grids=24831852 without zero=23192676

@@ -1,0 +1,39 @@
+93f31d4fea5e564533b808e16be14ca510dd206ed7b652fcbf10df807d186571  src/WholeSquarePrimitiveTransversalCharts.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquarePrimitiveTransversalCharts
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.remaining_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.corner_scales_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.scale_product_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.full_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.coordinate_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.matched_cost_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.strict_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.identity_minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrimitiveTransversalCharts.finite_overlap_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+93f31d4fea5e564533b808e16be14ca510dd206ed7b652fcbf10df807d186571  src/WholeSquarePrimitiveTransversalCharts.lean
+fc4fe5761fb0fa2e75f86ec5c9fd481e0f38a90ec33240ddab66feabe38139dd  build/WholeSquarePrimitiveTransversalCharts.olean

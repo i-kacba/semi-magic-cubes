@@ -1,0 +1,15 @@
+|x|,|y|<=200: 38332 values of I, largest value sets [10, 10, 10, 10, 10, 10, 8, 8], 0 grids
+m with found rank >= 2 (lower bound): [(19, 2), (30, 2), (37, 2), (65, 2), (86, 2), (91, 2), (110, 2), (124, 2), (126, 2), (127, 2), (132, 2), (153, 2), (163, 2), (182, 2), (183, 2), (201, 2), (203, 2), (209, 2), (210, 2), (217, 2)]
+m=19 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=30 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=37 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=65 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=86 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=91 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=110 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=124 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=126 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=127 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=132 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+m=153 rank=2: 80 real parts, 0 gaps with >=3 starts, 0 grids
+total real-gap grids: 0

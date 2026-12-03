@@ -1,0 +1,34 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+dfec3d2eebe0ecafed7c7a16bb2cf70079c314909264e9ed1c28277c0e67d39e  WitnessNestedColumnSecants.lean
+5d88e6618afa539e50c06af58617d18b337adaed247bc4fbb54c03559863d12e  WitnessNestedColumnSecantsCertified.lean
+c60be43e07d11f790e797d0bea2e6bd15062c20476d754658910aa3ce9015239  WitnessNestedColumnSecants.py
+44bd1dcf8e09110a49bca1303ecedb6fb90260504eb18e029f952a508dd2e009  WitnessNestedColumnSecants.scan.jsonl
+c090e24be95ce82dc8bf3d08cff4826919cf1b6d9714a8a7b479391e31929bc9  WitnessTransposedSecants.compare.jsonl
+98c021195525d745a5017e2e24e9fb4b990be3e20a01c0ab9094564757734fc1  WitnessTransposedSecants.controls.jsonl
+49b8caa7b6524f185c3b148ea1a6d39a493b7f9aa48a3ef53ccd40cba0bbf6a2  WitnessTransposedSecants.kernel.log
+ce3bc716d52deb25ba658de4d07bb07ea2e4d8f2240f75a19ec4b5935b9ebea2  WitnessTransposedSecantsBelow.lean
+fbe78bc6f40c973c441799d12a23b2b03e2065e5fc10ca9a7be3dd94604d2e24  WitnessTransposedSecantsClasses.lean
+6cf5fe60f3b7ac5f71875ec59075bb6245c6d1ea8bdc5ca12dd69cfc9c07dee4  WitnessFixedColumnTranslate.py
+
+Lean kernel and #print axioms
+Checking WitnessNestedColumnSecants
+'OMA.WitnessNestedColumnSecants.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.positive_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.new_cube_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.no_rescaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.exact_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.exact_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessNestedColumnSecantsCertified
+'OMA.WitnessNestedColumnSecants.exact_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.no_complete_roundTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.example_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.example_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.example_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNestedColumnSecants.same_reduced_denominator_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,135 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+17a6669cdc0ed06b92024eac4a5728de9f65bc177a8ef28e9894a842aa6b07e2  src/WholeSquareArrangementConics.lean
+8696daec72567f66423f0ee498cc7d408b4d8937abac75d68a1e7b1da4a88e6d  src/WholeSquareArrangementLines.lean
+c32c12b6a6e63b7211f9eb61acd805625828b43556ed502b73546bf6f9ec6889  src/WholeSquareArrangementConicsData.lean
+Checking WholeSquareArrangementConics
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+F : Type u_1
+inst✝ : CommRing F
+m : ℕ
+x : Cell → F
+b : Box
+mask : ∀ (e : Cell), (if bit m e = true then ↑0 else 1) * x e = masked m x e
+h :
+  ↑(if bit m b.1 = true then 0 else 1) * x b.1 + ↑(if bit m b.2.2.2 = true then 0 else 1) * x b.2.2.2 -
+        ↑(if bit m b.2.1 = true then 0 else 1) * x b.2.1 -
+      ↑(if bit m b.2.2.1 = true then 0 else 1) * x b.2.2.1 =
+    0
+⊢ masked m x b.1 + masked m x b.2.2.2 - masked m x b.2.1 - masked m x b.2.2.1 -
+            ↑(if bit m b.1 = true then 0 else 1) * x b.1 -
+          ↑(if bit m b.2.2.2 = true then 0 else 1) * x b.2.2.2 +
+        ↑(if bit m b.2.1 = true then 0 else 1) * x b.2.1 +
+      ↑(if bit m b.2.2.1 = true then 0 else 1) * x b.2.2.1 =
+    0
+F : Type u_1
+inst✝ : CommRing F
+m : ℕ
+x : Cell → F
+b : Box
+mask : ∀ (e : Cell), (if bit m e = true then ↑0 else 1) * x e = masked m x e
+h : masked m x b.1 + masked m x b.2.2.2 = masked m x b.2.1 + masked m x b.2.2.1
+⊢ ↑(if bit m b.1 = true then 0 else 1) * x b.1 + ↑(if bit m b.2.2.2 = true then 0 else 1) * x b.2.2.2 -
+                ↑(if bit m b.2.1 = true then 0 else 1) * x b.2.1 -
+              ↑(if bit m b.2.2.1 = true then 0 else 1) * x b.2.2.1 +
+            masked m x b.2.1 +
+          masked m x b.2.2.1 -
+        masked m x b.1 -
+      masked m x b.2.2.2 =
+    0
+  mask
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [row, Vector.get_ofFn, Int.cast_mul, Int.cast_sub, Int.cast_add, mul_assoc, sub_mul, add_mul,
+    Finset.sum_add_distrib, Finset.sum_sub_distrib, delta_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+case true.false.true.true
+F : Type u_1
+inst✝ : AddZeroClass F
+m : ℕ
+hm : 0 < m ∧ m < 511
+x : Cell → F
+b' : Box
+nz : ∀ (e : Cell), ¬x e = x b'.2.1
+rect :
+  ∀ (a a_1 a_2 b : Cell),
+    (a, a_1, a_2, b) ∈ boxes →
+      ((if bit m a = true then x b'.2.1 else x a) + if bit m b = true then x b'.2.1 else x b) =
+        (if bit m a_1 = true then x b'.2.1 else x a_1) + if bit m a_2 = true then x b'.2.1 else x a_2
+hb' : b' ∈ boxes
+r : 0 = x b'.2.1
+nw : bit m b'.1 = true
+ne : bit m b'.2.1 = false
+sw : bit m b'.2.2.1 = true
+se : bit m b'.2.2.2 = true
+⊢ False
+
+case true.true.false.true
+F : Type u_1
+inst✝ : AddZeroClass F
+m : ℕ
+hm : 0 < m ∧ m < 511
+x : Cell → F
+b' : Box
+nz : ∀ (e : Cell), ¬x e = x b'.2.2.1
+rect :
+  ∀ (a a_1 a_2 b : Cell),
+    (a, a_1, a_2, b) ∈ boxes →
+      ((if bit m a = true then x b'.2.2.1 else x a) + if bit m b = true then x b'.2.2.1 else x b) =
+        (if bit m a_1 = true then x b'.2.2.1 else x a_1) + if bit m a_2 = true then x b'.2.2.1 else x a_2
+hb' : b' ∈ boxes
+r : 0 = x b'.2.2.1
+nw : bit m b'.1 = true
+ne : bit m b'.2.1 = true
+sw : bit m b'.2.2.1 = false
+se : bit m b'.2.2.2 = true
+⊢ False
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.holds_combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareArrangementConics.0.OMA.SemiMagicCubes.WholeSquareArrangementConics.witness_sound' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.all_checked' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.holds_row_iff' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.conflict_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.normalized_conic_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ normalized_conic_excluded]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.third_contact_chart' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.six_forms' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.low_genus_conic_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.branch_evaluations' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.conic_normal_form_excluded' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound,
+ normalized_conic_excluded]
+Traceback (most recent call last):
+    build(module)
+    ~~~~~^^^^^^^^
+    subprocess.run(["lean","-j","1","-s","65536","-R",str(base),"-o",str(output),str(source)],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   cwd=fc,env=env,check=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)

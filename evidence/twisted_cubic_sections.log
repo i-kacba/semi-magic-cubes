@@ -1,0 +1,193 @@
+pattern 131 mirror +1 flips (0, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 131 mirror +1 flips (0, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror +1 flips (0, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror +1 flips (0, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 131 mirror +1 flips (1, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 131 mirror +1 flips (1, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror +1 flips (1, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror +1 flips (1, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror +1 flips (0, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror +1 flips (0, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror +1 flips (0, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror +1 flips (0, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror +1 flips (1, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror +1 flips (1, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror +1 flips (1, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror +1 flips (1, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 300 mirror +1 flips (0, 0, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+pattern 300 mirror +1 flips (0, 0, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror +1 flips (0, 1, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror +1 flips (0, 1, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+pattern 300 mirror +1 flips (1, 0, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+pattern 300 mirror +1 flips (1, 0, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror +1 flips (1, 1, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror +1 flips (1, 1, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+pattern 131 mirror -1 flips (0, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 131 mirror -1 flips (0, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror -1 flips (0, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror -1 flips (0, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 131 mirror -1 flips (1, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 131 mirror -1 flips (1, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror -1 flips (1, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 131 mirror -1 flips (1, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (02) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror -1 flips (0, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror -1 flips (0, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror -1 flips (0, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror -1 flips (0, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror -1 flips (1, 0, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 223 mirror -1 flips (1, 0, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.124, sections 4, new 0, min rejected minor 0.0018
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror -1 flips (1, 1, 0) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.000604
+    (12) real roots 1, root separation 0.843, sections 4, new 0, min rejected minor 0.0213
+pattern 223 mirror -1 flips (1, 1, 1) rows-consistency 8.64e-78
+    (01) real roots 1, root separation 0.545, sections 4, new 0, min rejected minor 0.00441
+    (02) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.000414
+    (12) real roots 1, root separation 0.142, sections 4, new 0, min rejected minor 0.012
+pattern 300 mirror -1 flips (0, 0, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+pattern 300 mirror -1 flips (0, 0, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror -1 flips (0, 1, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror -1 flips (0, 1, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+pattern 300 mirror -1 flips (1, 0, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+pattern 300 mirror -1 flips (1, 0, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror -1 flips (1, 1, 0) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.588, sections 4, new 0, min rejected minor 0.0155
+    (12) real roots 1, root separation 0.0864, sections 4, new 0, min rejected minor 0.0189
+pattern 300 mirror -1 flips (1, 1, 1) rows-consistency 1.35e-79
+    (01) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (02) real roots 1, root separation 0.0987, sections 4, new 0, min rejected minor 0.0287
+    (12) real roots 1, root separation 0.38, sections 4, new 0, min rejected minor 0.328
+TOTAL new real sections: 0  smallest rejected minor: 0.00041359

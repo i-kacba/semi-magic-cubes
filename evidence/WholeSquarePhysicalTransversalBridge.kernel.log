@@ -1,0 +1,43 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquarePhysicalTransversalBridge
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalBridge.physical_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalBridge.lower_rect_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalBridge.mixed_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalBridge.mixed_norm_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalBridge.mixed_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalBridge.smaller_arm_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePhysicalTransversalScales
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalScales.scale_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalScales.corner_scale_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePhysicalTransversalCentre
+'_private.WholeSquarePhysicalTransversalCentre.0.OMA.SemiMagicCubes.WholeSquarePhysicalTransversalCentre.numerator_divisibilities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalCentre.power_on_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalCentre.centre_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhysicalTransversalCentre.centre_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+24cdde4b1fbc97d97cfd72050a3d52f5124a63eb22e6e29ead76f1b4ce258dc1  src/WholeSquarePhysicalTransversalBridge.lean
+56c293a163538456cb628b22b87a61b21ae9f059e30f07daff5e99157673bb17  src/WholeSquarePhysicalTransversalScales.lean
+fe61fd625bb96a48c7f909a787cd38fea3565012562466a03986171fcea4059f  src/WholeSquarePhysicalTransversalCentre.lean

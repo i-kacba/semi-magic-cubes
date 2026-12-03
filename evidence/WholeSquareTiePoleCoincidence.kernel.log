@@ -1,0 +1,14 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+764673b293838927d765cf5bf50289a68e02f9b1aadde5b613dc36373be1d0ed  src/WholeSquareTiePoleCoincidence.lean
+Checking WholeSquareTiePoleCoincidence
+'OMA.SemiMagicCubes.WholeSquareTiePoleCoincidence.nonreal_multiples' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTiePoleCoincidence.nonreal_multiples_mod_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTiePoleCoincidence.pole_relation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTiePoleCoincidence.coincident_poles' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTiePoleCoincidence.coincident_maps' depends on axioms: [propext]
+bb7981f3c9475fe0c28d5222c6a97d6ea47793a69a23205c06f9bd7d27f153f0  build/WholeSquareTiePoleCoincidence.olean

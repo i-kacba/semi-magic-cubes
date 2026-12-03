@@ -1,0 +1,8 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+'OMA.SemiMagicCubes.LocalCubeBases.translate_nonintegral_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.LocalCubeBases.field_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.LocalCubeBases.control_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.LocalCubeBases.control_root_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.LocalCubeBases.scale84_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

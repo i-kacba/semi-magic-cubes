@@ -1,0 +1,37 @@
+{"beat": 1796223871, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+b90772863e6fb560561f1a0a5b4330e3be1febf39f09fa3c76d0a44f6863e1a0  src/WholeSquareHeronLowGenus.lean
+Checking WholeSquareHeronLowGenus
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.three_pole_cubic_jet' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.minority_flex_cubic_jet' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.opposite_flex_cubic_jet' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.three_pole_cubic_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.rational_trace_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.three_torsion_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.six_torsion_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.differential_numerator' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.differential_frame' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.differential_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.primitive_branch_smooth' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.primitive_contact_digit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.all_origin_contact_budget' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.permutation_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.low_genus_cutoffs' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.sextic_residue_weight' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronLowGenus.simple_cell_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

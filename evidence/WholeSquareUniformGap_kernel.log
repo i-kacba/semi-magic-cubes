@@ -1,0 +1,33 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareUniformGap
+'OMA.SemiMagicCubes.WholeSquareUniformGap.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.one_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.det_sixth_lt_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.residual_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.product_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.minimum_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.fourth_power_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.reduced_numerator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.three_root_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.height_twelfth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.height_tenth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.varying_bases' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUniformGap.moving_support' depends on axioms: [propext, Quot.sound]
+The following secant computation is independent exact Python arithmetic.
+Primitive eight-cube secant control: cube-value additivity checked in nine cells, gcd of eight roots = 1.
+Six positive gaps: [1147627, 307173627, 306026000, 4118877, 235655784, 231536907] minimum: 1147627
+815^3 < 543202659 < 816^3; det = 12656781 + -6159 * x.
+484d04bb8acbf10d11028443d7b97df9428defa89748ec3398c5a98374835819  src/WholeSquareUniformGap.lean
+91510700fc7280d991ec8484df38b7434ffeb97dd4b58395c40e08d2220a0e00  build/WholeSquareUniformGap.olean
+8986ca74c56a6b7a44b068d975e3d7bbae132fc88e51384a642f1f392d0b2a0e  src/WholeSquareUniformGap.md
+652c3271ee673741bba6f23745fbb94cbee38ae01e6dcbe3c5e6b21eb68f2fc5  src/RootDeterminantPositive.lean
+647f9c13c33c302fbf0107b40d74ba8a16f8a1999b1e54cbb808882f10f4e65a  src/SixGapProduct.lean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean

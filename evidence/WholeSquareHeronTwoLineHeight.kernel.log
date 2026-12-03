@@ -1,0 +1,28 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+be4a1576358b7f69da19dc1c20c7942f4db54ce8c4fd85ef7f9991053457c955  src/WholeSquareHeronTwoLineHeight.lean
+381abc487163824dbf451d984d521f801397f663e9d362b9819172a396c80887  build/WholeSquareHeronTwoLineHeight.olean
+Checking WholeSquareHeronTwoLineHeight
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.opposite_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.cancel_twice_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.common_scale_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.projective_pair_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.oriented_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.adaptive_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTwoLineHeight.finite_iff_adaptive_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

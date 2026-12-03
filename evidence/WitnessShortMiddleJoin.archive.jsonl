@@ -1,0 +1,4 @@
+{"archive": "seed-grids.jsonl", "stats": {"records": 1674, "H": 0, "V": 0}}
+{"archive": "primitive-grids.jsonl", "stats": {"records": 4315, "H": 0, "V": 0}}
+{"near": {"label": 3270, "roots": [248, 11052, 2602869, 1140, 11056, 0, 167694, 167710, 2603101], "hole_value": 17634247548137291917, "floor": 2602869, "H": [[248, 11052], [1140, 11056], [167694, 167710]], "V": [[248, 167694], [11052, 167710], [2602869, 2603101]]}, "relative_error": "1466291008/20324788902091", "type_matches": {"H": false, "V": false}}
+{"archive": "gap-marks.jsonl", "stats": {"gaps": 19553, "triples": 21590}}

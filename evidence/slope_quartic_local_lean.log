@@ -1,0 +1,58 @@
+Lean 4.33.1 (819816b2e0a3)
+From .oma/formal-conjectures under lake env with the indexed dependencies on LEAN_PATH, for each module in the order below:
+  nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+
+3c97ae7eefbaffc3edd8f901add11bb0f3a58f80287521668715e416d77521ed  SlopeQuarticFibers.lean
+3317119d26ddff67c456e38fdeb7262195697ac234f5558362aad4660f95a76a  SlopeQuarticIntegral.lean
+dc697af7ca2b9c78ca4d8187e9dc500a2e0e232ba040b5c30a504a1599abcce4  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticIntegral.olean
+01f0ac35302276dcb51231e4668101322948b379262b4d753c575cb939493427  SlopeQuarticLocalClasses.lean
+50945e1a328c5b112697b02f336a8ffea3d76d6b07f6eb964d87c1c01d2807f7  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticLocalClasses.olean
+63c7e02017797059e12a79060015469ad94b393a990f5a8a65b82942e10ccba9  EdgeProductGluing.lean
+c9220f819bc32dc7440ae1ed12a0e5d3aa019f55a0c5a83975351927b13de4b6  SlopeQuarticInert.lean
+03e24c11d3ba0a58c9613d90f6783b5999aeacc4a0442f8c9489af86f5aa5e9a  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticInert.olean
+94ffff70e3c2dab3f8c5be28f1ace357d497448c3b24db5b60e7107e6a7533e3  SlopeQuarticControls.lean
+fe4fd37ce50a63614107a5b74a0e0b96a2b046a315fcaf4e36090b6fae232c5e  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticControls.olean
+d0e64f080b98cb4ae7e302b0f8ca541e45b53bfa0eab0a4217b6d3908c7ef6e0  DeterminantCredit.lean
+d80723a71a3dd8734962f68f2c5e91e7b2dc3b7db24ee2bb2c206913808b3bff  SlopeQuarticSpacing.lean
+7eb04f95ac453a9baf7e9cfbedbf9b817efee7136546c8df27aabccb2c97899f  /tmp/semi-magic-local-nine.mr24KJrr/SlopeQuarticSpacing.olean
+
+SlopeQuarticIntegral
+'OMA.SemiMagicCubes.SlopeQuarticIntegral.norm_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticIntegral.clear_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticIntegral.factors_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeQuarticLocalClasses
+'OMA.SemiMagicCubes.SlopeQuarticLocalClasses.projective_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticLocalClasses.rat_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticLocalClasses.slopes_double_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticLocalClasses.class_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeQuarticInert
+'OMA.SemiMagicCubes.SlopeQuarticInert.pair_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticInert.pole_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticInert.pole_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeQuarticControls
+'OMA.SemiMagicCubes.SlopeQuarticControls.scale133_at19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticControls.common_at5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticControls.two_at5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticControls.common_at25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticControls.marked_at25' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+SlopeQuarticSpacing
+'OMA.SemiMagicCubes.SlopeQuarticSpacing.support_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticSpacing.height_from_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticSpacing.span_square_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticSpacing.three_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticSpacing.product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticSpacing.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticSpacing.three_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

@@ -1,0 +1,24 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+cf71f84c7bb8668420b6939542129664a4721775c5cc11380c4b3a26a7ca69bd  src/WholeSquareCoreFiniteTangents.lean
+51a62f02b6e1bbb65a0c3b29345887d44f8e37eee09e0407d9a18712bc934da7  src/WholeSquareCoreRealApproximation.lean
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  src/CubeProgressions.lean
+Checking WholeSquareCoreFiniteTangents
+'OMA.SemiMagicCubes.WholeSquareCoreFiniteTangents.tangent_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreFiniteTangents.tangent_zero_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreFiniteTangents.phaseProduct_eq' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreFiniteTangents.full_phase_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreFiniteTangents.slope_ne_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreFiniteTangents.tangent_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreFiniteTangents.phase_weight_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+28634f79ef78662a1216dc58b5af0c19c52724356d5ecdf9b618f18674396cfc  build/WholeSquareCoreFiniteTangents.olean

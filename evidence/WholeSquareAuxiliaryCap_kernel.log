@@ -1,0 +1,44 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+3125ff35d0f01a58ece27eb76b18738c18e0ac2c0d3c9aaa091311960df74d0e  src/WholeSquareAuxiliaryCap.lean
+a95f20a321e11675effd65d4cfc6bc787fd48a83d1ba398220cb578afb27bd86  src/WholeSquareAuxiliaryCapLift.lean
+Checking WholeSquareAuxiliaryCap
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.pencil_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.deep_power_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.deep_power_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.model_pencils' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.pencil_not_both_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.entry_minor_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.additive_det_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.additive_square_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareAuxiliaryCapLift
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.distinct_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.values31_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.no_integer_lift31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.depth31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.nonconstant_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.deep_power_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.root_minor_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.distinct_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.normalized_pencil_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.fixed_pencil_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAuxiliaryCap.feature_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

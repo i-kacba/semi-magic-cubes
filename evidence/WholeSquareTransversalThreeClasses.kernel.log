@@ -1,0 +1,88 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+007d67d4e7ef8d3f0d870cac12524b52ffa767eb52480579784ebaaf6ee9da19  src/WholeSquareTransversalThreeClasses.lean
+Checking WholeSquareTransversalThreeClasses
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.all_choices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.shared_incidence' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.shared_roster' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.star_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.parity_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.two_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.other_anchor_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.fiber_radicands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.fiber_branch_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.repeat_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.repeated_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.maximal_pole_survives' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.transversal_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.split_product_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.fractional_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.all_mixed_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.axis_product_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.normalized_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.transversal_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.transversal_relative_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.empty_support_incompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.finite_relative_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.missing_cell_separated' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.repeated_level_orders' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.finite_from_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.actual_elliptic_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.actual_two_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.collision_gap_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.paired_gap_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.off_mark_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalThreeClasses.singleton_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

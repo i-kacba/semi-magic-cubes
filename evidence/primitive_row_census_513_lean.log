@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+From .oma/formal-conjectures, using lake env and the locally built imports on LEAN_PATH:
+  nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+
+e73d275ea676e0ff5d5b35d55072fbae8cc72ad3b0e0798ba1514a3afa31dc7f  PrimitiveRowCensus.lean
+c15991333fca3815ee22af8c45eec8cfa0c540216af59a2ac3bf0adfd00ae221  PrimitiveRowCensus513.lean
+53b9fbb43933b9b77861a7dc6287ca51050b9bfaa73d6e4a50cbb468c4c5dc65  /tmp/semi-magic-local-nine.mr24KJrr/PrimitiveRowCensus513.olean
+
+PrimitiveRowCensus513
+'OMA.SemiMagicCubes.PrimitiveRowCensus513.mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensus513.contents' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PrimitiveRowCensus513.same_class_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

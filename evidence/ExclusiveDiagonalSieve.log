@@ -1,0 +1,22 @@
+== ExclusiveDiagonalSieve and ExclusiveDiagonalSieveRow
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalSieve.lean 84c486d2c750bb8298d8e2871f5760276491a2c722e3044af5baed0014748b97
+sha256 ExclusiveDiagonalSieveRow.lean e1cf8cdd9057147527a37c3ca3119426466052a1bf290da0c9d9fe1e1c6b21da
+sha256 RowDifferenceLabelHeight.lean 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf
+sha256 RowLabelDenominators.lean 3cb886ef8884285de1b53a3ab95dda168f816b5df0690c1461bb0c3765529e12
+sha256 RowLabelDenominatorsLocal.lean e7337f33ddc7f359d9975c2cc16b993d555df720f803cf04f7dbc2805b270871
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieve.enumeration' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieve.mem_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m58.276s
+user	0m52.196s
+sys	0m28.752s
+exit 0
+   chain = parent's oleans: RowDifferenceLabelHeight and RowLabelDenominators* from /tmp/oma-supported-shapes.Jr4ljYyk, the rest from /tmp/semi-magic-local-nine.mr24KJrr, /tmp/semi-magic-height.lxpBzi1F, /tmp/semi-magic-axial.SLG7bA2O
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieveRow.three_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieveRow.row_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	5m16.454s
+user	0m12.701s
+sys	1m1.674s
+exit 0

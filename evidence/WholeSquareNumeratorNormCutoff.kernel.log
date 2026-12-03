@@ -1,0 +1,51 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f34365bbfe1e4beaa50af1d935145e66b481e02e5353e7ee3dc1476c834b5f17  src/WholeSquareNumeratorNormMedian.lean
+1fdc60178985e3c25910f22096ed5680cef38ff8449c239faedf2b318d0aab2b  src/WholeSquareNumeratorNormSaving.lean
+1439061bcfb026c110be30aea185b6d8c8e24627463de09663c6cbf49d16101b  src/WholeSquareNumeratorNormCutoff.lean
+3defb2b77536180dbd88156beda0a6a5c5453739a9dd4a9ca7010c0cbed840ca  src/WholeSquareOmittedGapNumerator.lean
+6579df7a70e0aac49d424d641cf1b76f9aeb309c2d9430fe08d609d8d90c4fe7  src/WholeSquareRootPairSieveNormBudget.lean
+Checking WholeSquareNumeratorNormSaving
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.packet_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.numerator_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.residual_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.actual_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.norm_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.whole_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareNumeratorNormCutoff
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.weighted_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.uniform_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.credit_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.step_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.gap_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.norm_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.full_step_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNumeratorNormMedian.full_norm_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

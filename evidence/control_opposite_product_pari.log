@@ -1,0 +1,63 @@
+== PARI/GP 2.19.1 via cypari2 , 2026-12-01T00:53Z
+== script (run with: gp -q < script.gp)
+   \\ Certificate for DescentImage (ControlOppositeProductLocal.lean).
+   \\ E : y^2 = x^3 - 607500 x + 1524217500, K = Q(phi), phi^3 = 60, theta = -45 phi - 75 phi^2.
+   E = ellinit([0, 0, 0, -607500, 1524217500]);
+   print("conductor           ", factor(ellglobalred(E)[1]));
+   print("torsion             ", elltors(E)[1]);
+   f = x^3 - 607500*x + 1524217500;
+   print("disc(f)             ", factor(poldisc(f)));
+   print("f(theta) in K       ", subst(f, x, Mod(-45*y - 75*y^2, y^3 - 60)));
+   K = bnfinit(y^3 - 60, 1);
+   print("class group         ", K.clgp.cyc, "   bnfcertify ", bnfcertify(K));
+   S = concat([idealprimedec(K, 2), idealprimedec(K, 3), idealprimedec(K, 5), idealprimedec(K, 47), idealprimedec(K, 53)]);
+   print("#S_K                ", #S);
+   U = bnfsunit(K, S);
+   gens = concat([[-1], K.fu, U[1]]);
+   gens = vector(#gens, i, Mod(lift(nfbasistoalg(K, gens[i])), y^3 - 60));
+   print("dim K(S,2)          ", #gens, "  (= r1 + r2 + #S_K, Cl[2] = 0)");
+   \\ norm parity vectors over (sign, 2, 3, 5, 47, 53)
+   nv(a) = my(n = norm(a)); concat([if (n < 0, 1, 0)], vector(5, j, valuation(n, [2, 3, 5, 47, 53][j]) % 2));
+   M = matrix(6, #gens, i, j, nv(gens[j])[i]);
+   Kr = matker(M * Mod(1, 2));
+   print("dim norm-square ker ", #Kr);
+   \\ the eight representatives of `classes`, basis 1, phi, phi^2
+   reps = [1, 4 - y, 36 + 60*y - 6*y^2, 126 + 51*y - 21*y^2, 9 + 15*y + 25*y^2, -1464 + 51*y + 85*y^2, 36 + 60*y + 6*y^2, -54 + 51*y - 9*y^2];
+   issq(a) = #nfroots(K, x^2 - lift(a)) > 0;
+   inKS2(a) = my(F = idealfactor(K, lift(a))); for (i = 1, #F~, my(pr = F[i, 1]); if (F[i, 2] % 2 && !setsearch(Set(apply(q -> q.p, S)), pr.p), return(0))); 1;
+   for (i = 1, 8, my(a = Mod(reps[i], y^3 - 60)); printf("class %d  %-28s in K(S,2): %d  norm %d square: %d\n", i - 1, Str(reps[i]), inKS2(a), norm(a), issquare(norm(a))));
+   ok = 1; for (i = 1, 8, for (j = i + 1, 8, if (issq(Mod(reps[i] * reps[j], y^3 - 60)), ok = 0)));
+   print("pairwise distinct mod squares: ", ok);
+   \\ cross-checks of the full 2-descent (not used by the Lean proof)
+   print("ellrank             ", ellrank(E));
+   print("ell2cover           ", ell2cover(E));
+   \\ residues at the degree-one primes used in Lean: phi -> 10 (mod 47), phi -> 43 (mod 53)
+   for (i = 1, 8, my(r = reps[i]); printf("class %d  (47) %2d  (53) %2d\n", i - 1, kronecker(lift(Mod(subst(r, y, 10), 47)), 47), kronecker(lift(Mod(subst(r, y, 43), 53)), 53)));
+== output
+conductor           [2, 4; 3, 5; 5, 2; 47, 1; 53, 1]
+torsion             1
+disc(f)             [-1, 1; 2, 4; 3, 13; 5, 8; 47, 2; 53, 2]
+f(theta) in K       Mod(0, y^3 - 60)
+class group         [3]   bnfcertify 1
+#S_K                7
+dim K(S,2)          9  (= r1 + r2 + #S_K, Cl[2] = 0)
+dim norm-square ker 3
+class 0  1                            in K(S,2): 1  norm 1 square: 1
+class 1  -y + 4                       in K(S,2): 1  norm 4 square: 1
+class 2  -6*y^2 + 60*y + 36           in K(S,2): 1  norm 14561856 square: 1
+class 3  -21*y^2 + 51*y + 126         in K(S,2): 1  norm 910116 square: 1
+class 4  25*y^2 + 15*y + 9            in K(S,2): 1  norm 55845729 square: 1
+class 5  85*y^2 + 51*y - 1464         in K(S,2): 1  norm 223382916 square: 1
+class 6  6*y^2 + 60*y + 36            in K(S,2): 1  norm 11451456 square: 1
+class 7  -9*y^2 + 51*y - 54           in K(S,2): 1  norm 715716 square: 1
+pairwise distinct mod squares: 1
+ellrank             [0, 0, 0, []]
+ell2cover           []
+class 0  (47)  1  (53)  1
+class 1  (47) -1  (53) -1
+class 2  (47)  1  (53) -1
+class 3  (47) -1  (53)  1
+class 4  (47)  1  (53) -1
+class 5  (47) -1  (53)  1
+class 6  (47)  1  (53)  1
+class 7  (47) -1  (53) -1

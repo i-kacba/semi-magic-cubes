@@ -1,0 +1,28 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+19d34e2a24b874ce8576e56b98a3ac845ff9916a83a25aa7e026eda131aaa49a  src/WholeSquareCenterLinearProduct.lean
+Checking WholeSquareCenterLinearProduct
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.phases_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.difference_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.archimedean_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.center_gap' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.unramified_max' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.primitive_norm_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.full_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.exact_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterLinearProduct.ridout_real_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

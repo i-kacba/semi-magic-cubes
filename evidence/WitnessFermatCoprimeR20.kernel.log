@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+'OMA.WitnessFermatCycle.coprime_gap_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.coprimeCheck0' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.coprimeCheck1' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.coprimeCheck2' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.coprimeCheck3' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.coprimeCheck4' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.coprimeCheck5' depends on axioms: [propext]
+'OMA.WitnessFermatCycle.coprime_pair_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.no_coprime_anchor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.anchored_coprime_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFermatCycle.anchored_at_most_one_split' depends on axioms: [propext, Classical.choice, Quot.sound]

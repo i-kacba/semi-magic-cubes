@@ -1,0 +1,12 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+d5fe30d9ae40c62ee2b01db0b07aa0d8e517e78f2e3d3a746a85985fbe232dfc  src/WholeSquareLineRemainder.lean
+Checking WholeSquareLineRemainder
+'OMA.SemiMagicCubes.WholeSquareLineRemainder.thin_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineRemainder.split_thin_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineRemainder.thin_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineRemainder.after_inert_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineRemainder.split_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineRemainder.sqrt_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

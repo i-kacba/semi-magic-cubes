@@ -1,0 +1,33 @@
+== CubeProgressions
+'OMA.SemiMagicCubes.CubeProgressions.descent_abscissae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.nine_distinct_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.one_plus_three_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.rational_cube_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.no_positive_rational_cube_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.no_positive_integer_cube_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.shared_value_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.disjoint_translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.translated_cells_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== PairwiseGapControl
+'OMA.SemiMagicCubes.PairwiseGapControl.cell_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PairwiseGapControl.cell_injective' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PairwiseGapControl.cell_diff_mem' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.PairwiseGapControl.pairwise_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PairwiseGapControl.pairwise_control2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PairwiseGapControl.noCubesInAP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PairwiseGapControl.no_cube_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PairwiseGapControl.no_cube_grid2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PairwiseGapControl.not_cubeDiff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PairwiseScaleControl
+'OMA.SemiMagicCubes.PairwiseScaleControl.cell3_apfree' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PairwiseScaleControl.differences_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PairwiseScaleControl.pairwise_control3' depends on axioms: [propext, Classical.choice, Quot.sound]
+== done

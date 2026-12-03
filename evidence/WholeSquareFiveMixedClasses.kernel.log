@@ -1,0 +1,9 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+847bc150e92f73d5db7778c994a94ff1af081d15ea3cedaef2ecabf1ac41bd05  src/WholeSquareFiveMixedClasses.lean
+Checking WholeSquareFiveMixedClasses
+'OMA.SemiMagicCubes.WholeSquareFiveMixedClasses.five_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFiveMixedClasses.finite_iff_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFiveMixedClasses.finite_five' depends on axioms: [propext, Classical.choice, Quot.sound]

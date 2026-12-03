@@ -1,0 +1,4 @@
+37 no disjoint lift [3, 11, 12, 13, 14, 15, 22, 23, 24, 25, 26, 34] no adjacent eight-cube lift [3, 12, 14, 15, 22, 23, 25, 34]
+reflection at 0 mod 13 has neither type of lift
+E_7 fivefold abscissa 116004/841
+elliptic lift example ((Fraction(1, 1), Fraction(17, 38), Fraction(65882, 40049)), (Fraction(1, 1), Fraction(17, 38), Fraction(65882, 40049)), (Fraction(2, 1), Fraction(73, 38), Fraction(90271, 40049))) distinct pair shapes (Fraction(17, 38), Fraction(131764, 40049), Fraction(2404693, 760931)) (Fraction(559997, 760931), Fraction(73, 38), Fraction(90271, 40049))

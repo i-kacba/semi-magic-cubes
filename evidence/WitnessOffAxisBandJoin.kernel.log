@@ -1,0 +1,22 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+eac71c2ef909e2e159b9c34a3037f6af5c38a8021902112759c127dccece5f5c  WitnessOffAxisBandJoin.lean
+95c6f4ffe5184aaa34c223242bf20d244db3f25e373d98c91d6f7cc95db210f4  WitnessOffAxisBandJoin.py
+
+b2bf67e990b0ed65d30c3a8b761930554fd0df1677b2a88d9fb3bc6eb2738e2c  WitnessOffAxisBandJoin.scan.jsonl
+
+Lean kernel and #print axioms
+'OMA.WitnessOffAxisBandJoin.bands_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.triples_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.scaled_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.no_paste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.control_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.control_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.control_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessOffAxisBandJoin.control_outside_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+

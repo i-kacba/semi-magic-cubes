@@ -1,0 +1,41 @@
+== ExclusiveDiagonalWeakTwo and ExclusiveDiagonalWeakTwoRow
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalWeakTwo.lean f05e5b953d50b74fe8d7b83bbc2d7ccecab8888c41c880ecd3db8962ee6a838e
+sha256 ExclusiveDiagonalWeakTwoRow.lean 4edbe7de9efe6a7863872da3a2f00f16d0cf99bc8dff4347f6fbd5d7c2c4c7b9
+sha256 ExclusiveDiagonalTranslation.lean 34c9ccf504794c4ca67f00d4db29f19834c838ecbf7fe7c75745b8dbedaf4c60
+sha256 ExclusiveDiagonalKummer.lean aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85
+sha256 ExclusiveDiagonalSieveRow.lean e1cf8cdd9057147527a37c3ca3119426466052a1bf290da0c9d9fe1e1c6b21da
+sha256 RowDifferenceLabelHeight.lean 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf
+sha256 exclusive_diagonal_weak_two.gp 92f1c8fe24e64c85c337a75758476f0663318ab58164271f6dcf4b1bab354a88
+-- step 1 (oleans of the dependency chain: mw/final, phi/deps, phi/final, exact/final, trans/final; see their logs)
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwo.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 829 MB
+real	0m7.002s
+user	0m5.248s
+sys	0m2.681s
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoRow.row_not_781_of_weak2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 488 MB
+real	0m4.525s
+user	0m3.404s
+sys	0m1.873s
+-- PARI exploration rerun:
+disc [-1, 1; 2, 2; 3, 1; 7, 2]  integral basis [1, 1/84*t^2 + 1/6*t + 1/3, -1/42*t^2 + 1/6*t + 1/3]
+class group [3]  fundamental unit [-1/84*t^2 - 1/6*t - 1/3]  torsion units 2
+p=2: [[3, 1]]
+p=3: [[2, 1], [1, 1]]
+p=5: [[1, 1], [1, 2]]
+p=7: [[3, 1]]
+x(G)-th square? 0  x(2G)-th square? 2  x(T)-th square? 2  x(3G)-th? 0
+ellrank [1, 1]
+roots for G: []~  2G: 2  T: 2  3G: 0  4G: 2
+u = [7/6, 1/3, -1/21]
+x_R = -7
+y_R = -21  on E? 1  N(z) vs y(P): -1099/8 -1099/8
+2R == P? 0  2R == -P? 1
+Res check: 0
+id1 W rem: 0
+id1 check: 0
+id2 W rem: 0
+id2 check: 0

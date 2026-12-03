@@ -1,0 +1,18 @@
+Checking ExclusiveDiagonal1406DualSplit
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualSplit.val19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualSplit.local19' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal1406DualClass
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.c1_equiv' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.c2_equiv' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.class3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.dual_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

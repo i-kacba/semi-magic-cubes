@@ -1,0 +1,18 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+59f266def461ef1540ff105678731da3c492b940f0b9abca6e03625564ceb2e7  src/WholeSquareSlopeSeparation.lean
+Checking WholeSquareSlopeSeparation
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareSlopeSeparation.exterior_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSlopeSeparation.cutoff_from_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSlopeSeparation.corner_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSlopeSeparation.content_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

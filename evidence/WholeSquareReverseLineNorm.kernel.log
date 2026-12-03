@@ -1,0 +1,11 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+32a1de19dd625e3da15411b005b2d5c19c46ff97da9d9bc5a84e75c9998dbd2f  src/WholeSquareReverseLineNorm.lean
+'OMA.SemiMagicCubes.WholeSquareReverseLineNorm.progression_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseLineNorm.line_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseLineNorm.quartic_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseLineNorm.crossed_norm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

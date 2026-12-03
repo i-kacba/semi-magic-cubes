@@ -1,0 +1,48 @@
+ccb7a354ae438562c26bdb25b8e61d2771127a5e87a979e896195f420b1d78ad  WholeSquareHeronOffsetField.lean
+1796227759
+{"beat": 1796227655, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+ccb7a354ae438562c26bdb25b8e61d2771127a5e87a979e896195f420b1d78ad  src/WholeSquareHeronOffsetField.lean
+72630d9853951a57efeabba1a5488fd302ec891d66c95710be6a5f32dd5ddd4a  src/WholeSquareHeronOffsetDescent.lean
+d8abe647841cdf14895e626c00c74522b90b5e45a6fa4b1e43062e357d91153d  src/WholeSquareHeronAbelOrbit.lean
+Checking WholeSquareHeronOffsetField
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.coordinate_fixingSubgroup_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.coordinate_field_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.ratio_from_equal_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.rational_sixth_power_in_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.quadratic_basis_of_third_cyclotomic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.rational_sixth_power_in_third_cyclotomic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.rational_class_ratio_from_equal_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.signed_sixth_free_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.six_dvd_ramification_mul_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.sixth_free_support_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.signed_sixth_free_discriminant_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronOffsetField.finite_discriminant_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ccb7a354ae438562c26bdb25b8e61d2771127a5e87a979e896195f420b1d78ad  src/WholeSquareHeronOffsetField.lean
+Exact local source matched before and after the forced build

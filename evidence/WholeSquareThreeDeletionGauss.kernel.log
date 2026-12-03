@@ -1,0 +1,40 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ff50682dabe217724aaf02642d4360827b02e3a15d1ee4a1cd32815e79832b41  src/WholeSquareThreeDeletionGauss.lean
+Checking WholeSquareThreeDeletionGauss
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ff50682dabe217724aaf02642d4360827b02e3a15d1ee4a1cd32815e79832b41  src/WholeSquareThreeDeletionGauss.lean
+Checking WholeSquareThreeDeletionGauss
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.elliptic_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.row_value_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.deletion_volume_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.elliptic_differential_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.volume_phase' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.regular_top_form_descends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.torsion_orders_detect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.marked_graph_differentials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.quotient_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareThreeDeletionGauss.chamber_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,47 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e3dba0d565275d946762e781032052eaa93491b8d224c49081eb5f7bedd8ead2  src/WholeSquareSharedWronskians.lean
+Checking WholeSquareSharedWronskians
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.circuit_fixed_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.singleton_charge' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.isolated_minor_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.subspace_capacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.subspace_saturation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.weighted_no_leading_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.rectangle_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.isolated_ray_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.marked_pencil_equality' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.all_translation_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.basis_multiplicity_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.three_minor_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.bezout_cubic_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.cartesian_cubic_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.cartesian_first_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.smooth_limit_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharedWronskians.smooth_limit_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

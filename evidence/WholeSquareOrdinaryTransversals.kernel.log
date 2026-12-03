@@ -1,0 +1,29 @@
+Toolchain: leanprover/lean4:v4.33.1
+Lean: arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release
+FormalConjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Exit status: 0 for both runs
+
+Source SHA-256:
+e42103319933dd5a56ea5b4d493f9a47e6410307b226cda5c09eb3c274c2e34a  WholeSquareOrdinaryTransversals.lean
+6771c7e46e7527e860c0472288830cd268edf0defc61117c388226268dc82e63  WholeSquareOrdinaryTransversalsLocal.lean
+306942353beededc4bae2be883facb3c3648163e605e123e80ecfb5860eccc61  WholeSquareOrdinaryTransversalUnits.lean
+
+Checking WholeSquareOrdinaryTransversals
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversals.cubes_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversals.pair_factor' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversals.parity_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversals.cross_product_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversals.agreement_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversals.one_common_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversals.strict_cross_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquareOrdinaryTransversalsLocal
+WholeSquareOrdinaryTransversalsLocal.lean:92:63: warning: Unused tactic linter: `push_cast` does nothing
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversalsLocal.avoids_ordinary_carriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquareOrdinaryTransversalUnits
+WholeSquareOrdinaryTransversalUnits.lean:106:33: warning: this tactic is never executed
+WholeSquareOrdinaryTransversalUnits.lean:106:33: warning: Unused tactic linter: `ring` does nothing
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversalUnits.finite_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryTransversalUnits.finite_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]

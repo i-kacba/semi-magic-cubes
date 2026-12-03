@@ -1,0 +1,35 @@
+index exclusion 2 29
+index exclusion 3 23
+index exclusion 5 179
+index exclusion 7 167
+modulus 6 expanded 23328 constraints 41 survivors by torsion [64, 62, 64]
+modulus 12 expanded 6080 constraints 45 survivors by torsion [152, 149, 160]
+modulus 36 expanded 112023 constraints 55 survivors by torsion [105, 433, 699]
+modulus 72 expanded 39584 constraints 58 survivors by torsion [866, 3080, 7192]
+modulus 216 expanded 2706534 constraints 60 survivors by torsion [8677, 15857, 34466]
+extension 1080 prime 179 base survivors 58116
+extension 1080 prime 269 base survivors 51447
+extension 1080 prime 359 base survivors 41123
+extension 1080 prime 89 base survivors 28255
+extension 1080 prime 719 base survivors 23627
+extension 1080 prime 239 base survivors 20251
+extension 1080 prime 809 base survivors 19195
+extension 1080 prime 1439 base survivors 18455
+extension 1080 prime 419 base survivors 18229
+extension 1080 prime 479 base survivors 17289
+extension 1080 prime 1259 base survivors 17181
+extension 1080 prime 599 base survivors 16988
+extension 1512 prime 1297 base survivors 16493
+extension 1512 prime 199 base survivors 13297
+extension 1512 prime 67 base survivors 8637
+extension 1512 prime 163 base survivors 6393
+extension 1512 prime 83 base survivors 3756
+extension 1512 prime 167 base survivors 2093
+extension 1512 prime 503 base survivors 1105
+extension 1512 prime 607 base survivors 938
+extension 1512 prime 251 base survivors 602
+extension 1512 prime 41 base survivors 499
+extension 1512 prime 541 base survivors 482
+extension 1512 prime 1033 base survivors 354
+extension 1512 prime 1259 base survivors 252
+final modulus and survivors (216, 252)

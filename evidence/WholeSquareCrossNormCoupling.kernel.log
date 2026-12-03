@@ -1,0 +1,130 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+1922c11e25dd7f59c62628ba770d948cdc6300093851663776744afaae0773f7  src/WholeSquareCrossNormCoupling.lean
+67bfb28becaf547a8425a4be5bb3a74a4f2c21b50174750041db509462fd70f5  src/WholeSquareCrossNormDepth.lean
+c6a2be91d9eb1718ec5bcff10a1582b186c8e30373619d881a84c1797d5da100  src/WholeSquareCrossNormRectangle.lean
+3acba35518d8e275b1b2c16b1c98cea5b71980f7708247f2752a6bc99b855a7c  src/WholeSquareCrossNormLine.lean
+11696cf8500491c44ed4e4cb2c830998fef18ce9578954ea37c71d4b034349d7  src/WholeSquareCrossNormHeight.lean
+49b55363aa20e84c0e57998dae6545502f472b2ed5a1bb532ee56c5b23ce09f9  src/WholeSquareCrossNormNumerator.lean
+510b74ff85ebbb73ddcd060dd3c94e82572eae85f38e957047809e5da7ee4699  src/WholeSquareCrossNormSparse.lean
+f34365bbfe1e4beaa50af1d935145e66b481e02e5353e7ee3dc1476c834b5f17  src/WholeSquareNumeratorNormMedian.lean
+1fdc60178985e3c25910f22096ed5680cef38ff8449c239faedf2b318d0aab2b  src/WholeSquareNumeratorNormSaving.lean
+1d990fdb27095cf6c8fff0ff6ff89e8ffe1e9e8e60cea6e62ba2590736707f27  src/WholeSquareRamifiedNumerator.lean
+Checking WholeSquareCrossNormHeight
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.cube_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.norm_step_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.all_norms_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.cross_norms_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.height_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCrossNormNumerator
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.weighted_whole_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.whole_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.uniform_crossed_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.uniform_crossed_weighted_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCrossNormSparse
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_residue_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_channels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.Relaxation.exponent_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCrossNormProofAudit
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.norm_identities' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.cube_identities' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.shared_channel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.unit_channels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.unit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.all_rectangle_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.simultaneous_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.perpendicular_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.projective_norm_minor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.three_minor_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.repeated_phase_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.one_repeated_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.line_surplus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.normalized_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.repeated_unit_Qval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.common_step_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormCoupling.reduced_line_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.cube_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.norm_step_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.all_norms_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.cross_norms_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.height_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.weighted_whole_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.whole_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.uniform_crossed_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormHeight.uniform_crossed_weighted_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_residue_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.sparse_channels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCrossNormSparse.Relaxation.exponent_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

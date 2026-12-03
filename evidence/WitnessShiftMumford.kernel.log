@@ -1,0 +1,31 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+b93bd1f71325caaa65e22f369dbf91ffd37f6f4c391cf5ac3a7d2bf060dc17d5  WitnessShiftMumford.lean
+b782ed905417dabed32c9ac56775058b5b7afbbeb9c853fbbfe609f432265297  WitnessShiftMumford.py
+d58fc2d8ab73564f2dab68766d0356d2aa0a8e8dfa70120b9aa2d2ee45b98d5b  WitnessShiftProductWords.lean
+906e67fc55806ab6f1bafff7929bf3227db35e375d28248d5f02df62e18c95ef  WitnessShiftProductWords.py
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessShiftMumford
+'OMA.WitnessShiftMumford.words_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftMumford.eval_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftMumford.selected_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftMumford.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftMumford.run_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftMumford.no_support_other_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftMumford.no_new_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessShiftProductWords
+'OMA.WitnessShiftProductWords.labels_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessShiftProductWords.scanned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftProductWords.no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftProductWords.common_class_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftProductWords.control_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessShiftProductWords.control_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+85dec39557c004dfa45e682726a68f157dbfaab33e5ea4837575d1fd951f4af1  WitnessShiftGenusTwoContacts.scan.jsonl
+2f21c315be812a118f3c4015d2bf327d637b143b0a39bf66e4c2a474ec6fa561  WitnessShiftMumford.scan.jsonl
+713f28cf98123b8be20a687a6fc689a9914638a9edd68c83be0083a6e37cda54  WitnessShiftProductWords.scan.jsonl
+

@@ -1,0 +1,55 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Integrated check (exit status 0)
+
+SHA-256 of sources and dependencies
+Local and remote source hashes match for the two new modules.
+5481e06053faaff5fea0ab2d8e2e76d96f2e089453a9a85d5e47231871854c2c  src/WholeSquarePhaseProductFormula.lean
+9bd75d2104f017a812e73f7bdd310a89cc0162565c4d3a8b897af346550aef42  src/WholeSquarePhaseProductRealControl.lean
+39605ba9372a1706200ec645864c1e1a8534efb9af6fefbcde1be6fa09f29b8d  src/WholeSquareRamifiedCofactorBudget.lean
+49c3c39bc553a0d1145ca5190f2679f179b85b2338c39ccc3ed88cf948200c91  src/WholeSquareRamifiedCofactorSteps.lean
+63043b7ff9b7a0a647e8da07050873f964562b0e2f41bd93e68df33346a1c585  src/WholeSquareRepeatedPhase.lean
+656605a94f08f0b433d85e43f32628789a5f7bc6b73433d5274443cf699daa62  src/RowUnitEquation.lean
+919c58a637773a746941f070e989b32e34e1ff4be2148cffdf0255720384037c  src/CubeRectangle.lean
+106a28da237476fa5c29aa7792ed04b1f4bf12bc3778ec54ecd7b171a4b2fa5c  src/WholeSquareLineContentHeight.lean
+647f9c13c33c302fbf0107b40d74ba8a16f8a1999b1e54cbb808882f10f4e65a  src/SixGapProduct.lean
+
+Kernel output
+Checking WholeSquarePhaseProductFormula
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.signed_phase_paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.separation_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.axial_separation_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.biaxial_separation_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.biaxial_separation_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.biaxial_gap_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.quotient_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductFormula.signed_phase_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePhaseProductRealControl
+'OMA.SemiMagicCubes.WholeSquarePhaseProductRealControl.whole_grid_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductRealControl.quotient_tends_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseProductRealControl.phase_quotient_tends_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

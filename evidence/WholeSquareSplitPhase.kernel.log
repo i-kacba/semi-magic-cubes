@@ -1,0 +1,32 @@
+a629eca014009c2b3d804ce3ad045ae18a04ca518ada101e83fb7d2d8ea6cd42  src/WholeSquareSplitPhase.lean
+464dd768eb33c2bcdff04fe8c049726f9fdb4794c2a8bdd2171a6dae1ecfa921  src/WholeSquareJointRectangleResidual.lean
+9924a61a1964e50f457f14f71b7824df3e249ce542c9badc697ee66a7cf6343c  build/WholeSquareJointRectangleResidual.olean
+49176ff631b7b22534e864d1683713d55b34a1162bb5715fcc053d9b4c2e6f4b  src/WholeSquareSplitCorner.lean
+84a19d345528398f406934303d0643970abfd99d732824000b3b52fdf2b55533  build/WholeSquareSplitCorner.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSplitPhase
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.norm_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.gap_power_dvd_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.distinct_has_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.gap_power_dvd_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.no_trivial_aggregate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.three_distinct_aggregate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.no_trivial_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.three_distinct_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.contents_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitPhase.rectangleFree_dvd_gapProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+1957a3cf6c31f982cf55206632a4aab5970662718ec0e8a526d7db912b0034f4  build/WholeSquareSplitPhase.olean

@@ -1,0 +1,7 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0d3c4164e5661ee06022b445287a655dc7847c1369356ca1ad547f19df2da82f  src/WholeSquareMixedCubicGrid.lean
+Checking WholeSquareMixedCubicGrid
+'OMA.SemiMagicCubes.WholeSquareMixedCubicGrid.six_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicGrid.marked_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicGrid.six_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

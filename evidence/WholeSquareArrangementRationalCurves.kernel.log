@@ -1,0 +1,53 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b38ffa9cc29dc951b69c515eeb42ec03ba6e4d8a0b73be0ef0d94b4d9d231b98  src/WholeSquareArrangementRationalCurves.lean
+1bdf58b44abccfa75e2805016e8873e19430acb49f9affb6f8e3c14866627cd9  src/WholeSquareArrangementConicsCertificate.lean
+Checking WholeSquareArrangementRationalCurves
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.factor_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.contact_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.fixed_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.permutation_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.pulled_contact' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.circuit_contact_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.degree_of_four_pole_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.three_mark_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.cubic_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.two_cubic_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.jet_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.additive_jet_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.pure_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.pure_difference_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.pure_difference_two_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementRationalCurves.slope_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

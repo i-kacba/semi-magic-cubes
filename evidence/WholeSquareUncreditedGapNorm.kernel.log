@@ -1,0 +1,44 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareUncreditedGapNorm
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.colAffine_eq_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.rowAffine_eq_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.bordered_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.normDet_times_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareUncreditedGapNormBudget
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.colAffine_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.affine_pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.affine_products_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.affine_bound_amgm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.joint_norm_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.joint_norm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.joint_norm_amgm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.N0_dvd_normDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUncreditedGapNorm.joint_N0_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d244539aa8588758cce64895b486648006285bdaae813c85505bf8fb64e41f1d  src/WholeSquareUncreditedGapNorm.lean
+6a301bef978b31f3bc88c15fa1ceb4bb90289ddd53271b283ea376d13b06f335  src/WholeSquareUncreditedGapNormBudget.lean

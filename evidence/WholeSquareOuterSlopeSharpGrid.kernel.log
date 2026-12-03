@@ -1,0 +1,43 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2cc7b918d266c78c3fe4b6d2cf00eab3275b80c222e9c20b9d9b3a294060db2e  src/WholeSquareOuterSlopeGrid.lean
+d891c8574c38b84b89bbf0ab1d6a8719524977da5e5c25519cd4a7d2a11894ae  src/WholeSquareOuterSlopeGridBound.lean
+0c95528dac5e126f22dabcfc9d081037d13ca4c8625e2eb48037cc5ab2737691  src/WholeSquareOuterSlopePrime.lean
+4466b3ffdd813d6a5a610c14bcd9165b61f2d7279c1f4096ae243f802d2a7ea3  src/WholeSquareOuterSlopeSharpGrid.lean
+Checking WholeSquareOuterSlopeGrid
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGrid.normalized_perimeter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareOuterSlopeGridBound
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGridBound.perimeter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGridBound.whole_grid_fallback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareOuterSlopePrime
+'OMA.SemiMagicCubes.WholeSquareOuterSlopePrime.span_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopePrime.sharp_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareOuterSlopeSharpGrid
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeSharpGrid.directional_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeSharpGrid.whole_grid_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeSharpGrid.whole_grid_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeSharpGrid.whole_grid_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeSharpGrid.global_height_of_uniform_n25' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

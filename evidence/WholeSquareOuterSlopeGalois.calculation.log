@@ -1,0 +1,15 @@
+Exit status: 0
+SHA-256 of the verifier (local and remote match)
+
+cd9e7a47829d77db39810f671d5c5cc4b75828855d68761ea746e61f8063f0a9  src/WholeSquareOuterSlopeGalois.py
+prime, slopes, residual Frobenius cycles: 23 [12, 14, 21, 16] [1, 1, 2, 5, 13]
+fixed T, corners (B,C,D), centre value: [(18, [10, 2, 4], 12), (13, [0, 13, 10], 2)]
+centre norm: 10
+prime, slopes, residual Frobenius cycles: 61 [43, 26, 37, 50] [1, 1, 20]
+fixed T, corners (B,C,D), centre value: [(28, [53, 17, 2], 18), (10, [6, 59, 8], 27)]
+centre norm: 10
+centre norm cubic character: 13
+prime, slopes, residual Frobenius cycles: 61 [5, 55, 53, 15] [1, 1, 6, 14]
+fixed T, corners (B,C,D), centre value: [(44, [35, 15, 40], 29), (23, [6, 35, 8], 27)]
+centre norm: 53
+centre norm cubic character: 1

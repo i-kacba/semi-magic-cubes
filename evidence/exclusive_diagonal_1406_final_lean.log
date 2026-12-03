@@ -1,0 +1,28 @@
+# file sha256: ExclusiveDiagonal1406Final.lean a578e32e91aa7e50a7403518d11da07d94e427c950ce2e6c91642ce02d4af2a1; ExclusiveDiagonal1406RowDual.lean f4bd9a13da6ff0643433c68456e9a2dc5388394e43dba89938feb07aec885211; ExclusiveDiagonal1406DualClass.lean 021242cea5e69cde9280c7ef5ec7d006ae13caf87ac5c59842c5a4bbb944061b; ExclusiveDiagonal3926TranslationFive.lean 6bef32c23d411bf10a06a881bf1d81f251ccc9e7f81cba2fe08354d24bd886e7
+Checking ExclusiveDiagonal1406Final
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Final.weak3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Final.finiteIndex1406' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Final.row_not_37_1_38' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Final.row_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+       35.53 real         2.98 user         7.22 sys
+          6104170496  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              246388  page reclaims
+              288592  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               59574  voluntary context switches
+              290184  involuntary context switches
+           521629692  instructions retired
+           215535594  cycles elapsed
+            11010528  peak memory footprint

@@ -1,0 +1,63 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+aa48b4ac21191daf51530b7b90ca90414c804bc4493ee4155e1ae59588296e94  src/WholeSquareSexticLogSeries.lean
+2948e1a4e01c47ba745764b79692805ca2effa32d950a66518f462a0f71cb754  src/WholeSquareSexticLogBranch.lean
+1059ac5b219140d63e37117b0886001738d4f63a9110fbc0a07f73b442dc756c  src/WholeSquareSexticLogRank.lean
+760ee2f4abb366b84ed6d4d59dbe9023d16e48bbf3bf2f01d95cb3e314559b36  src/WholeSquareSexticLogGrid.lean
+2170d8223647b12c71f90b83cec883f8f482ab5845be01fcbd2ba45faa3fc7a9  src/WholeSquareShiftDisk.lean
+22aab7a709c44fb49656f069649490a8c8ab6b2f6e221d214ab2589e836b6e43  src/WholeSquareSexticDenominatorAudit.lean
+1088ca33cff675f83cc778e349d694098ee45a7f462e6d10e892b7cacbb0221f  src/WholeSquareTransversalWidths.lean
+Checking WholeSquareSexticLogSeries
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareSexticLogSeries.mem_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogSeries.primitive_hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogSeries.normalized_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogSeries.direction_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogSeries.direction_eq_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticLogBranch
+'OMA.SemiMagicCubes.WholeSquareSexticLogBranch.plus_series_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogBranch.plus_root_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogBranch.reciprocal_hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogBranch.reciprocalCoeff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogBranch.reciprocalCoeff_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticLogRank
+'OMA.SemiMagicCubes.WholeSquareSexticLogRank.integral_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogRank.independent_mod_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogRank.rank_at_least_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticLogGrid
+'OMA.SemiMagicCubes.WholeSquareSexticLogGrid.overlap_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogGrid.overlap_one_of_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogGrid.transversal_shared_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticLogGrid.transversal_of_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

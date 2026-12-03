@@ -1,0 +1,17 @@
+$ /tmp/rqr-venv/bin/python -IB ratio_two_split.py rank 91 364 / census   (PARI, single thread, evidence only)
+91 9 - k^6 = [(2, 6), (23549, 1), (376787, 1)]
+91 k = [(7, 1), (13, 1)] conductor [(2, 1), (3, 3), (23549, 1), (376787, 1)] root number 1
+91 ellrank bounds [0, 0] points []
+364 9 - k^6 = [(17, 1), (59, 1), (817433, 1), (2836973, 1)]
+364 k = [(2, 2), (7, 1), (13, 1)] conductor [(3, 3), (17, 1), (59, 1), (817433, 1), (2836973, 1)] root number 1
+364 ellrank bounds [0, 2] points []
+
+$ python ratio_two_split.py census
+members (every prime of 9 - k^6 is 2 mod 3): 40 [1, 2, 7, 11, 13, 17, 23, 26, 28, 31, 35, 37, 41, 46, 62, 74, 80, 82, 86, 91, 97, 109, 151, 163, 173, 208, 224, 227, 257, 268, 271, 290, 293, 334, 343, 364, 373, 377, 382, 395]
+new beyond the inert and single-split lists: [91, 151, 268, 271, 364]
+old lists contained: True
+non-members with a split prime of 9 - k^6: 227
+largest member factor: 25947557 largest witness: 61162987
+
+$ /tmp/rqr-venv/bin/python -IB ratio_two_split.py lean   (summary line; the data blocks are in RatioTwoSplit.lean)
+-- members 40, witnesses 227, factor primes 97 (largest 25947557), witness primes 128 (largest 61162987)

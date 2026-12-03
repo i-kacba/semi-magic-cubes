@@ -1,0 +1,62 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+a8383388db021a3ef7811322653928bff5b21d50a79bf738a401934cb7c3b82d  WitnessDoubleArm.lean
+2da347b030801450f736985440ce59f81e313a59ec719d86af31201ac633e1f5  WitnessDoubleArmChecks.lean
+34cee5a36bec330c1b5f828c50170e08a4437c38b761bf82b369fbc8a1105318  WitnessDoubleArmChecks0.lean
+717345db09df76ac3640939441892d5f66b7c39a7039cf55635241bafc3fc348  WitnessDoubleArmChecks1.lean
+8d68e51f2289fe69086782b3324bf4235ebe4dcf85ba7fd55d10d0d195d18fe6  WitnessDoubleArmCertified.lean
+ede21ee0c1764bba63b5aa0b48b8655450592cff311776da6e9dc4774f9178bc  WitnessDoubleArmControl.lean
+214fb8d06db2c8cc349c9ded85c4df86e4e9674118db8576902bd9fd79e1ab81  WitnessDoubleArm.py
+66de92accc5ad3d41ffe616b78540414b6a55e3e77e0c985227c788eb3c3a36f  WitnessDoubleArm.scan.jsonl
+e882af99f04e3aa2fe5c4821edcb348aa0d9533d770f6badf9b556e6c9d84584  WitnessSearch.lean
+41abff41f6034aec79818b87a6d3d9c7ef7a16734b23343ceeb41df584ae3d40  WitnessReverseHole.lean
+53937999a307d26f97aa123ce8e33a1fef06637997c9e431739a924d2863fdb0  WitnessReverseHole.py
+fd0ac08466a579e0a2d958a7d0d7d4f83e68917ba8d12c4323abeb35e3a28c27  WitnessMixedDoubles.lean
+93acb18748eb56cb466bebd9122df6ca754b0863ef13a280b8bb5b5585747bea  WitnessMixedDoubles.py
+eae94054939b17256d41349699d25706705af7d437a93e33f8c61352eb71b2a1  WitnessMixedDoubles.scan.jsonl
+669e9bfa1bf64bd5ae3120e278fa144af7edb72d556e61546d13c536ca2fff9c  WitnessCubeClassJoin.groups.jsonl
+e861a81c138f60dcf8505bf98bd3bb4cf2ace6e55a99e99529b119907acf4248  WitnessCubeClassJoin.py
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+
+Lean kernel and #print axioms
+Checking WitnessDoubleArm
+'OMA.WitnessDoubleArm.chart_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.mix_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.trials_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.ninth_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.rational_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.numeratorPass_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.reject_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDoubleArmChecks
+Checking WitnessDoubleArmChecks0
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.WitnessDoubleArm.checked0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDoubleArmChecks1
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.WitnessDoubleArm.checked1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDoubleArmCertified
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.WitnessDoubleArm.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.chart_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.not_old_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.six_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDoubleArmControl
+'OMA.WitnessDoubleArm.Control.source_in_R47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.Control.in_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.Control.sample_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.Control.exact_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.Control.sample_sieve_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.Control.sample_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDoubleArm.Control.sample_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

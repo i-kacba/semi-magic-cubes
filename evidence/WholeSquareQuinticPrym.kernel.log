@@ -1,0 +1,97 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+7b9c941e7090acfa9292aa133dbbdd3180e50df264587bd42901088aa1a5dbf5  src/WholeSquareQuinticPrym.lean
+90db30474ce5a378c3f4ce8c1ef6578e14a6ea2d038ee55cf183ff09ae4ddde9  src/WholeSquareQuinticDescent.lean
+a10aa91a0427858b825927ca45df4a2bd062e745a5bfcb83ee113d5f9bff8589  src/WholeSquareQuinticJacobian.lean
+def3a5a1cc789bee671d2edcf79327841f43a344ea0a222851615175ce797a47  src/WholeSquareTieFibreTrace.lean
+13df92207a975a275fa07a8906ebcce2104327641ff6370ce3883e26dd305b57  src/WholeSquareInversionShape.lean
+4f7486a4fe5b22b7528c3b13316afeaf86668765e5c128e8fcbfba9a9f929bb5  src/WholeSquareComplementSexticMarks.lean
+Checking WholeSquareQuinticPrym
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.relative_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.product_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.private_cubic_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.no_relative_inertia' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.deck_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.pencil_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.relative_fixed_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.precise_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.genera_from_ramification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.normalized_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.rectangle_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.plus_minus_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.hesse_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.hesse_flexes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.hesse_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.tangent_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.tangent_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.plus_not_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.minus_tangent_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.minus_not_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.physical_nontorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.minus_physical_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.independent_axes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.conjugate_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.multiple_independent' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.fifth_weight_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.full_lift_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.primitive_triple_class' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.content_dvd_determinant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.surviving_content' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.diagonal_evaluation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.physical_difference_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.difference_group_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.last_character_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.subcritical_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticJacobian.private_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticJacobian.residual_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieFibreTrace.character_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticDescent.rooted_full_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInversionShape.reciprocal_sextics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareComplementSexticMarks.velu_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.new_prym_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.rank_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuinticPrym.relative_thresholds' depends on axioms: [propext, Quot.sound]

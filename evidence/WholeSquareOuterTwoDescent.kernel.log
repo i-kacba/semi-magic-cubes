@@ -1,0 +1,42 @@
+{"beat": 1796213360, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+12dec01f3694294f35742f08e6edbef842bc074ed9ea3f006cb327b4d1388c53  src/WholeSquareOuterTwoDescent.lean
+Checking WholeSquareOuterTwoDescent
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.line_square' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.kummer_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.triple_kummer_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.root_width_square_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.kummer_half_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.triple_half_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.norm_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.joint_square_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.joint_halves_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.even_coeffs_of_odd_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.half_mem_iff_even_coeffs' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.marked_width_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.width_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.corner_increment' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.center_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterTwoDescent.corner_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

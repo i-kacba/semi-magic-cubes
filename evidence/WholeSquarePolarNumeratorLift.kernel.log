@@ -1,0 +1,22 @@
+af9c4de93fdf2695c8a0b189c4f71f1cd7f9fde5f7855722995b2d82d40db485  src/WholeSquarePolarNumeratorLift.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquarePolarNumeratorLift
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorLift.near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorLift.value_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorLift.lift_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorLift.both_phase_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarNumeratorLift.same_axis_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3e8899a81f343e47ce58b40639319b59a15c23378df93c141049a5d9636104b2  src/WholeSquarePolarNumeratorLift.lean
+9171671da02869b61ce7e301ddb59ee98a4df04b8e9e9a3416f0bfe553933f54  build/WholeSquarePolarNumeratorLift.olean

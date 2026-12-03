@@ -1,0 +1,98 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6ab72a27b23677717fb4eaf17befcfb10f1495f3c1e88d4379db1a8f055b55a0  src/WholeSquarePrymCharacters.lean
+7042fef9edbdc46ccb5d6ecf6d349d291a0d8e88266b392c8584bc2dcf029447  src/WholeSquarePrymCount.lean
+c116ffea62bc94d873ac00905ac1d1b5fb5a66eb11f3bbc9fd1dba4518d4e1c3  src/WholeSquarePrymCounts.lean
+4ac684201b75f6c0970abedcc6c318e1c7a7d92e5d41039da63e860cf9abcf42  src/WholeSquarePrymFamily.lean
+4736e908507911f0d0037604daba3428e103e2bc780b04a0a4fa3ae8b8eefe6e  src/WholeSquarePrymGraph.lean
+4fd5a0b330d528f3666db4bb36b3924808ad3e9f0dc631f24869fa4dc8101a6e  src/WholeSquarePrymInterpolated.lean
+30172564df26bbfaae4b22f4ed30d2642c0cf84ba9faa273b39eddfbcaedb662  src/WholeSquarePrymPacked.lean
+1b1b9c5b267e30126a9980c20759a49441adcb3f809db3e09a93afe12067257f  src/WholeSquarePrymSpectrum.lean
+a2c88a7962cd60a53b57fa0e9056051cec560f56a1be2a5e055ba860aa0233b2  src/WholeSquarePrymSplitting.lean
+f0391d6354d16da9fe66693a5c731dcc543a1931aa7dfe8cc168a244bed8f787  src/WholeSquarePrymFrobenius.py
+Checking WholeSquarePrymCount
+'OMA.SemiMagicCubes.WholeSquarePrymCount.phase_constants' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquarePrymCount.small_tables' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquarePrymCount.field_constants' does not depend on any axioms
+Checking WholeSquarePrymPacked
+'OMA.SemiMagicCubes.WholeSquarePrymPacked.one_lane' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePrymPacked.digit_sum_mod' depends on axioms: [propext]
+Checking WholeSquarePrymCounts
+'OMA.SemiMagicCubes.WholeSquarePrymCount.traces_two' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquarePrymCount.packed_two' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePrymCount.trace_four_first' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePrymCount.trace_four_second' depends on axioms: [propext]
+Checking WholeSquarePrymSpectrum
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.geometric_branch_separation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.good_slope_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.trace_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.trace_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.powers_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.quadratic_data' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.newton_data' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquarePrymSpectrum.square_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquarePrymCharacters
+'OMA.SemiMagicCubes.WholeSquarePrymCharacters.product_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymCharacters.pair_and_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymCharacters.nine_cell_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymCharacters.projector_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymCharacters.projector_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymCharacters.relative_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymCharacters.no_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePrymSplitting
+'OMA.SemiMagicCubes.WholeSquarePrymSplitting.quadratic_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSplitting.complement_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSplitting.projected_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSplitting.collision_linear' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSplitting.transverse_fiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSplitting.pole_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymSplitting.toric_rank' does not depend on any axioms
+Checking WholeSquarePrymFamily
+'OMA.SemiMagicCubes.WholeSquarePrymFamily.additive' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymFamily.gaps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymFamily.real_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymFamily.large_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymFamily.pole_ordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymFamily.tame_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymFamily.reduction_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquarePrymInterpolated
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.weighted_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.positive_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.common_window_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.node_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.all_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.fixed_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.every_pair_hits' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquarePrymInterpolated.congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquarePrymGraph
+'OMA.SemiMagicCubes.WholeSquarePrymGraph.finite_intersection_relation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePrymGraph.hyperelliptic_cycle' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquarePrymGraph.centre_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymGraph.equal_or_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePrymGraph.graph_fibers' does not depend on any axioms
+11 (2, 4) 4 [0, -32, 0, -516] [1, 0, 16, 0, 257, 0, 1936, 0, 14641]
+11 (2, 8) 4 [0, -32, 0, -228] [1, 0, 16, 0, 185, 0, 1936, 0, 14641]

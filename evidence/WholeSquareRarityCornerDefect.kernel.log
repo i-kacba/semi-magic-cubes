@@ -1,0 +1,47 @@
+{"beat": 1796219667, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+af7d9f2f967ed8832ac17c28319d3100dc75daf8c381a3aabd48014d34049224  src/WholeSquareRarityCornerDefect.lean
+Checking WholeSquareRarityCornerDefect
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.pivot_defect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.every_cell_affected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.other_deletion_forces_exact' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.cube_error_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.subunit_at_small_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.perturbed_pell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.subtract_same_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.same_corner_pell_link' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.perturbed_two_gap_contrast' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.square_pell_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.resonance_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.no_double_resonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.resonance_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.perturbed_cusp_onset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.perturbed_cusp_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.far_axis_under_defect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCornerDefect.unique_large_interval_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

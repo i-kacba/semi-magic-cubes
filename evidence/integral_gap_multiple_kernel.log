@@ -1,0 +1,10 @@
+53e41b9318087c5b2366326669a07861e86f547d25328739916f46e70a77f71c  src/IntegralGapMultiple.lean
+d2d024d1b24cf29f7bc3719315d12a45beb00801d0954a53b11c8431e9b7a17a  build/IntegralGapMultiple.olean
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking IntegralGapMultiple
+'OMA.SemiMagicCubes.IntegralGapMultiple.remainder_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.IntegralGapMultiple.small_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.IntegralGapMultiple.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.IntegralGapMultiple.odd_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.IntegralGapMultiple.row_72_73' depends on axioms: [propext, Classical.choice, Quot.sound]

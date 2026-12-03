@@ -1,0 +1,38 @@
+Exit status: 0
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+735a497c6ce69eebf64c07598a1d8b604e99462fafb208bfce9660b441f5fdae  src/WholeSquareBiaxialLinearIndex.lean
+Checking WholeSquareBiaxialLinearIndex
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.edge_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.edge_factor_scaled' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.axis_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.biaxial_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.content_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.residual_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.primitive_axis_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.six_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.joint_content' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.joint_norm_depth' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.both_orientations' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.orientations_bijective' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.split_unique_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.fourier_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.fourier_gap_packets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBiaxialLinearIndex.lift_phase_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

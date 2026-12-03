@@ -1,0 +1,22 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/ExclusiveDiagonalHeight.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 8cf8136020c621390f409a7c134efe1c9297d2340d842d3329836fb6bab14224; imports: ExclusiveDiagonalHeightArith.lean sha256 72ca149d4b582689dfa6b619caa721c4d7cb5145ee2b1ff0b41d3e112146afb7; ExclusiveDiagonalHeightDescent.lean sha256 b44c8fe162e069cee4a4c2c535bb1f4df192b38428bf4e1d35f791bf2e4e2d2e; ExclusiveDiagonalReduction.lean sha256 311b0ec4845bc69c7e228a3e0ec5e9ef0a57e3356cceac3229d7e5fdfec415fb; import closures built from this folder into an independent scratch olean directory, all 50 dependency oleans newer than their sources; run under a 4 GiB cgroup cap without swap)
+../semi-magic-cubes/ExclusiveDiagonalHeight.lean:124:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+../semi-magic-cubes/ExclusiveDiagonalHeight.lean:224:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../semi-magic-cubes/ExclusiveDiagonalHeight.lean:224:51: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../semi-magic-cubes/ExclusiveDiagonalHeight.lean:313:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../semi-magic-cubes/ExclusiveDiagonalHeight.lean:315:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.hx_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.trans_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.triple_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.triple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.heightDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=11
+# cgroup_memory_peak_MB=1864

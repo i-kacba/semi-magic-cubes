@@ -1,0 +1,37 @@
+
+bbf86d24e0dae42477a9c974b4e652aa2610ddd8a9cfd987e7cb9697f5bfe2e3  src/WholeSquareTransverseNorm.lean
+95fde9c36c6c97b302e3e4a84ca56b7541d42d34f473a1ba68e7facf9aaeeff8  src/WholeSquareTransverseNormProfile.lean
+7886d6874d9172080745189cb2c9a1de7ed5474edf260cf3b7792287ba3df531  src/WholeSquareJointLogBudget.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTransverseNorm
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.step_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.transverse_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.transverse_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.joint_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.selected_joint_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.selected_split_joint_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTransverseNormProfile
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.profile_survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.profile_saturates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransverseNorm.profile_still_exceeds_seven_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+949e235633012245989a8214b19df33823bb3e141c05378a7ca75f3c4758434c  build/WholeSquareTransverseNorm.olean
+dc4b4c25bb864c70bffd117b75bbe18b855ab75c2d6a2d58fda8767cb1b87dc7  build/WholeSquareTransverseNormProfile.olean

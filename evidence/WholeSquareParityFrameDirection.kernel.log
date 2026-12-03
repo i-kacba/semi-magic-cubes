@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareParityFrameDirection
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.flex_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.Projection.ofSigned_point' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.FlexChart.translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareParityFrameDirection.0.OMA.SemiMagicCubes.WholeSquareParityFrameDirection.orbit_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareParityFrameDirection.0.OMA.SemiMagicCubes.WholeSquareParityFrameDirection.codeDiv_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.no_physical_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.divisor_equations_of_functions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.no_physical_direction_of_functions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.grid_frame_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDirection.no_physical_grid_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+57f358958592bf91c399a4886e214cc1f16e085b60980ac791c9b0038cbc62f1  src/WholeSquareParityFrameDirection.lean

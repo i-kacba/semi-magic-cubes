@@ -1,0 +1,118 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+a95caee77e22e1732570755fbd77fd49e250d11d1e07a69db842f62970b30e00  src/WholeSquareIntegralTwist.lean
+90c9af0d7450f9744785298a45d6616277419e8cfd1fc6407157ee1df6013270  src/WholeSquareIntegralTwistContent.lean
+5c2fea6a9cef43651836f43ad70a387e3a636302517df8233966e3c6040e3c33  src/WholeSquareIntegralTwistEight.lean
+23dac600dde1bdd14c8dde0458159eb30426fa70058e6e4de3070c84c97a5f21  src/WholeSquareIntegralTwistLocal.lean
+e6868e25c4b04a2738b26175a86c709012b0a45197ea599db16edca7c46b84a9  src/WholeSquareIntegralTwistNinth.lean
+abbd54b15e68bea785e88fa77370e0e623773f580706b87105a242166af01137  src/WholeSquareIntegralTwistPoint.lean
+1dfb98a599319fbf6878796d58ebaba297ae148ba26c644567bb1f21c667461c  src/WholeSquareIntegralTwistProfile.lean
+c6eaf98454a43661f527bc70c6e6012c59002ac52cdad88d44f0b4adfb9eb6c6  src/WholeSquareIntegralTwistSupport.lean
+Checking WholeSquareIntegralTwist
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.product_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.denominator_prime_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.integral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.integral_actual_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.eight_roles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.small_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.rectangle_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.strip_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.forced_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwist.four_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareIntegralTwistSupport
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistSupport.reduced_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistSupport.three_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareIntegralTwistProfile
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistSupport.marked_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistSupport.integral_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistSupport.profile_not_sparse' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistSupport.sparse_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistSupport.controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareIntegralTwistLocal
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistLocal.cubeFree_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistLocal.twists_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistLocal.grid_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistLocal.shared_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistLocal.common_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistLocal.local_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareIntegralTwistContent
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.dvd_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.strip_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.contents_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.cube_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.content_dvd_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.content_times_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.opposite_dvd_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistContent.exact_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareIntegralTwistEight
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistEight.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistEight.signed_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistEight.models_exist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistEight.no_eight_cell_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareIntegralTwistPoint
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistPoint.fullData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistPoint.fullModel' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistPoint.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistPoint.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareIntegralTwistNinth
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistNinth.common_cube_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistNinth.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistNinth.neighbor_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistNinth.corner_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistNinth.pair_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralTwistNinth.joint_root_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ALL_INTEGRAL_TWIST_MODULES_VERIFIED

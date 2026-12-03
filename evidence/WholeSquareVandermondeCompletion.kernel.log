@@ -1,0 +1,61 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d4d15ee051e178d4a22f58bba24b089a484317f0d03ec3293a45699688996200  src/WholeSquareVandermondeCompletion.lean
+Checking WholeSquareVandermondeCompletion
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.locus_finite_from_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.locus_zero_finite_from_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.ratio_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.exceptional_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.eligible_exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.finite_exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.finite_with_exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.ratio_numerator_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.common_sign_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.dyadic_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.cube_mod9_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.one_factor_of_product_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.finite_ratios_of_one_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.finite_ratios_of_product_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.mordell_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.finite_with_one_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.equal_rows_same_sign' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.equal_columns_opposite_sign' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareVandermondeCompletion.ratio_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

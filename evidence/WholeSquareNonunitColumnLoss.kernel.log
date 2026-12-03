@@ -1,0 +1,38 @@
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Source SHA-256: e09b0630d85f389d27383443e700411fe41acedb9e5229a1f7bda99d84c775a7
+Exit status: 0
+
+Checking WholeSquareNonunitColumnLoss
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.additive_values' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.gap_factorization' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.axialGaps_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.gap_min_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.realizes_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.first_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.zero_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.unit_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.corner_gcd_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.gap_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.minor_leading_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.minor_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareNonunitColumnLoss.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

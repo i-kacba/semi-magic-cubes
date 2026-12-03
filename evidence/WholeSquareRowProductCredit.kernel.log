@@ -1,0 +1,23 @@
+018b0b4f857f49f1bdfe8a2e05b44d7e8f6174feee14984ea5fdc91a84106f0e  src/WholeSquareRowProductCredit.lean
+06e6c24f3875e7effbef4ffc0f91a536491536420400328e839a279da1ff0acd  src/WholeSquareRowProduct.lean
+eb0e20fbdf2728143cc7788e6fd61e3eaec67efb7a7b60dd71cb89b25c3fea2b  src/WholeSquareCubicCofactor.lean
+489362aaae921a7da5b2eebc705a64934446a68b9b3dd76b2ed13ff360bbcab4  build/WholeSquareCubicCofactor.olean
+a629eca014009c2b3d804ce3ad045ae18a04ca518ada101e83fb7d2d8ea6cd42  src/WholeSquareSplitPhase.lean
+1957a3cf6c31f982cf55206632a4aab5970662718ec0e8a526d7db912b0034f4  build/WholeSquareSplitPhase.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRowProductCredit
+'OMA.SemiMagicCubes.WholeSquareRowProduct.row_product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.gap_power_dvd_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.full_power_dvd_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.cofactor_val_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.selected_cofactor_dvd_J' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.selected_cofactor_dvd_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+b1b34a1f733cbf3af294b4f2d5030199a40f6e23943cdc4949d80162b48803f1  build/WholeSquareRowProductCredit.olean

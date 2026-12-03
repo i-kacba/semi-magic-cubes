@@ -1,0 +1,27 @@
+
+06e6c24f3875e7effbef4ffc0f91a536491536420400328e839a279da1ff0acd  src/WholeSquareRowProduct.lean
+cbda49cfa31582c43af62101fd0ce4bac4aaaa02c02108be2cb5bf5b12ce4bae  src/WholeSquareRowProductHeight.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRowProductHeight
+'OMA.SemiMagicCubes.WholeSquareRowProduct.real_secant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.real_secant_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.real_cubic_cap_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.J_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.horizontal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.lower_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.upper_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.horizontal_height_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.lower_row_height_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+8b4ac20bd32b2ed28e98a0425c7b037ac6ba15eaa1c34f0877c466994e83b86a  build/WholeSquareRowProduct.olean
+e412f595c34c0d0348a1c86b2d6c4c2ec507801d88e31547bbebd945d5f0ef1c  build/WholeSquareRowProductHeight.olean

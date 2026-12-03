@@ -1,0 +1,47 @@
+Exit status: 0
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+102fb678336f950931261e4c543e2d3e3527540db84ca5869d35d6c383462d86  src/WholeSquareRarityMaskedCensusCore.lean
+4aec00b1511f9db1168821e5ac328c1e6f24b6bbf2b277de508ed7e7fa2ce05c  src/WholeSquareRarityMaskedCensusRanges.lean
+a0a4435e4fc209504665c010900eab3eba0dfe0a075ae0e39debe74eeb215300  src/WholeSquareRarityMaskedCensusFace.lean
+5b110d2b21a9d3b7ec46eb6470140e21b82e73e53ee668b8e856bdcf1a5e3d58  src/WholeSquareRarityMaskedCensusData.lean
+2a6b55537c5e3446deeae1e2214d8866a9b2ba29321795442622ae2da05316a6  src/WholeSquareRarityMaskedCensusSmall.lean
+0159741bd579e42bcf2f147bda4487f8c0b1f6c6327a52709f3986a44ba1c9e9  src/WholeSquareRarityMaskedCensus.lean
+Checking WholeSquareRarityMaskedCensusData
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.exact_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ numeric_row._native.native_decide.ax_1_1]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.exact_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ numeric_column._native.native_decide.ax_1_1]
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.exact_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ numeric_interior._native.native_decide.ax_1_1]
+Checking WholeSquareRarityMaskedCensusSmall
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.small_exact_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.small_exact_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareRarityMaskedCensus.small_exact_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Structural declarations checked in preceding builds at the same source hashes.
+The listed structural audits used only subsets of [propext, Classical.choice, Quot.sound].
+Core: core_scope, core_no_duplicates, root_cube, apart_spec, spaced_spec.
+Ranges: first_spec, cut_spec, pieces_exact.
+Face: pairCuts_spec, sectorCuts_spec, face_count_exact.
+Census: hit_exact, left_complete, right_complete, arm_scope, core_count_exact, count_exact, count_append, tally_perm.

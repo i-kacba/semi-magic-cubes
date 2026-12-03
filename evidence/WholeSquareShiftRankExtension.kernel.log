@@ -1,0 +1,74 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+5850968dcb78facce33a4cca7c556924b9ad64ff99912cb6646059439c8f4640  src/WholeSquareShiftRankExtension.lean
+Checking WholeSquareShiftRankExtension
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.row_span_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.distinct_extension' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.extend_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.six_band_extensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.carrier_extension_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.raw_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.shift_defect_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.reduced_shift_implies_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.long_short_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.full_gap_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.cofactor_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.template_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.template_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.marked_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.marked_depth_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.local_cube_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.private_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.no_shared_good_support_in_ratio_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.eight_support_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.eight_good_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.eight_private_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.eight_bad_pivot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.eight_missing_residues' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.eight_real_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftRankExtension.eight_every_completion_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

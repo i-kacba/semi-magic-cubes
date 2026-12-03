@@ -1,0 +1,34 @@
+e056cee0b1207e922fbd404b33bbc928c5e6df66845f49fd6014b197e0782974  src/WholeSquareTwoShiftEffectivity.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTwoShiftEffectivity
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.den_lcm_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.difference_of_shifts' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.grid_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.scale_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.height_of_overlap_and_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.height_of_two_start_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.height_of_fixed_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.local_both_shifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoShiftEffectivity.reconstruct_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+e056cee0b1207e922fbd404b33bbc928c5e6df66845f49fd6014b197e0782974  src/WholeSquareTwoShiftEffectivity.lean
+4451121a7d81754d5dbb8eed1811bac8e8d88d5783223cd1bf420e8d1cff61f6  build/WholeSquareTwoShiftEffectivity.olean

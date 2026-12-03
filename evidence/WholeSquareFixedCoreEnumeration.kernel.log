@@ -1,0 +1,65 @@
+$ under slot: lean -j 1 -s 65536 -R <scratch>/src -o <scratch>/build/WholeSquareFixedCoreEnumeration.olean <scratch>/src/WholeSquareFixedCoreEnumeration.lean
+$ imports: existing pinned olean files
+$ smoke: ((parameters 2 2).card, (generate (fun _ _ => (1:ℕ)) 3).card)
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+baf45167873365380570383d763f5f18cb28eb694f71df9d80850ccca6b6bd63  src/WholeSquareFixedCoreEnumeration.lean
+2dd58ead6eefbf397343817916bcd4433c9996dd40d986d1adec925691fa43a3  src/WholeSquareRelativeContentHeight.lean
+5c57eae3f32716b7086b710a09ea3c8ac7a6e1d4a03f361026201446ab15aefb  src/WholeSquareFixedCoreFibre.lean
+f81d594c525f58b2af00abce90fe51dbdbc5be16ca0ab9a3502e3d5a1ef1ff4e  src/WholeSquarePlaneFibreEffectivity.lean
+2b63ea7fe73545285dcfc674036b2c6cd2dbae3475d276db0ebfc8d321519ba5  build/WholeSquareRelativeContentHeight.olean
+49a3b6824e87bf8b5de7252a6c9ce65c56065873f822e78f2ab4ead992c50f26  build/WholeSquareFixedCoreFibre.olean
+6fb713ec9ef659899677f92bca1f18079c1380b7ba9af034a897b0f725b1451c  build/WholeSquarePlaneFibreEffectivity.olean
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.mem_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.parameter_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.positive_root_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.content_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.normalize_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.checked_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.mem_attempt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.row_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.column_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.pair_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.fixedCore_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.boundedCores_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.generate_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.row_generator_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.core_table_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreEnumeration.emitted_root_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+(4, 0)
+$ result: exit 0; nonempty .olean; identical verified source hashes in local checkout

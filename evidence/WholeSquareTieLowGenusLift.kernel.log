@@ -1,0 +1,45 @@
+Exit status 0
+Audited declarations: 16
+Parent lease True age seconds 378
+3328fc7de696a4d46bf5bf5ea142e4ce3e5de14ae2306650fc539d1a74261231  src/WholeSquareTieLowGenusLift.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieLowGenusLift
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.axis_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.full_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.row_cube_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.zero_rectangle' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.mixed_phase_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.single_row_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.single_column_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.no_mixed_fixed_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.two_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.independent_axis_branch_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.rational_degree_nine_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.two_axis_low_genus_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.mixed_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.inversion_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.wronskian_genus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieLowGenusLift.pure_branch_wronskian_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

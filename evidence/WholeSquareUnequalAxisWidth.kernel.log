@@ -1,0 +1,22 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+409a0a185d779fe2581a8ce8bf75079d91d3b5b9a62c538da049ee01a5ea956e  src/WholeSquareUnequalAxisWidth.lean
+Checking WholeSquareUnequalAxisWidth
+'OMA.SemiMagicCubes.WholeSquareUnequalAxisWidth.third_iff_other_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnequalAxisWidth.exists_unit_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnequalAxisWidth.scaled_pair_small_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnequalAxisWidth.width_of_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnequalAxisWidth.coprime_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnequalAxisWidth.axes_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnequalAxisWidth.axes_width' depends on axioms: [propext, Classical.choice, Quot.sound]

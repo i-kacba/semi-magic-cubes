@@ -1,0 +1,55 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+e1ebdb17f5fb0317795b503c1f33ac5170e58d74a201b7e4f0189b711848b469  WitnessTieProfiles.lean
+e2131cb56938cfb411f5c68eca5d05afabbaa71d43c3f860a8eb91096e7a2605  WitnessTieProfiles.py
+62856306c3df7504f99e5ba67a1c3aaaccb4cf2b438245a5fbc15055f5a366c2  WitnessTieProfiles.scan.jsonl
+fd0ac08466a579e0a2d958a7d0d7d4f83e68917ba8d12c4323abeb35e3a28c27  WitnessMixedDoubles.lean
+cc89d0455e536424ed1933cf799e9c8ec0ce57076ff649cd6f8207abb396dd06  WitnessMixedDoublesControl.lean
+a9d23d98c1111ef2aceefc4cc1652363eeefb9efbc40b15b55fb0ecfc5d71752  WitnessMixedDoublesRank.lean
+93acb18748eb56cb466bebd9122df6ca754b0863ef13a280b8bb5b5585747bea  WitnessMixedDoubles.py
+eae94054939b17256d41349699d25706705af7d437a93e33f8c61352eb71b2a1  WitnessMixedDoubles.scan.jsonl
+d917b669bb65a00b158b9c18b60cb3d45138b30b122c9e904ad08cbf9e992aab  WitnessCubeClassJoin.lean
+9aa0b0aeea617af664a465d1d949a7cbc94838c4b1f819b56abc07ce5ac2d30b  WitnessCubeClassJoinCertified.lean
+8735e7a05d67aa7c78c57c05e576ba2d8c59edbe6d523c6e9050bcbee0cd1d33  WitnessCubeClassJoinScope.lean
+669e9bfa1bf64bd5ae3120e278fa144af7edb72d556e61546d13c536ca2fff9c  WitnessCubeClassJoin.groups.jsonl
+e861a81c138f60dcf8505bf98bd3bb4cf2ace6e55a99e99529b119907acf4248  WitnessCubeClassJoin.py
+5b7aacef3561960e6be81a62fe004833a0ef7a2074a9f900e0e0b855f1f547e8  WitnessCubeClassJoinEmit.py
+46155dd332267e0ebee639e52ca9b1ac5ce80370ab845a94fedffbccde0bd279  WitnessAnchoredOrbit.py
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+5e22eebfe748298d38e0552d929b3145698da94600b856d7df6021720f6712d8  WitnessCoupledStepRatios.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+2ea23b32e82b91531a088987b1036810306a73c64950277df320ba34d148cbea  modular_sieve.py
+
+Lean kernel and #print axioms
+Checking WitnessTieProfiles
+'OMA.WitnessTieProfiles.normalized_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTieProfiles.third_cube_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTieProfiles.reciprocal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTieProfiles.small_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTieProfiles.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTieProfiles.bounded_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMixedDoubles
+'OMA.WitnessMixedDoubles.scope_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.mix_enumerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.fresh_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.selected_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMixedDoublesRank
+'OMA.WitnessMixedDoubles.Rank.doubled_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Rank.mordell_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Rank.nonsquare_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Rank.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessMixedDoublesControl
+'OMA.WitnessMixedDoubles.Control.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Control.mixed_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Control.new_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Control.outside_previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Control.exact_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Control.eight_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Control.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessMixedDoubles.Control.positive_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]

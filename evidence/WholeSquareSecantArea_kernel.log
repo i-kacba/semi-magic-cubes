@@ -1,0 +1,14 @@
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSecantArea
+'OMA.SemiMagicCubes.WholeSquareSecantArea.secant_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantArea.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantArea.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantArea.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+4af00f468fcfc0a06b9dfb3666ac83bab98e6ec10d5053732e0814bde89b9191  src/WholeSquareSecantArea.lean
+9c6800798e97b012e9a1a863213cb7438d17c3639bbe4cd67ece605c0b9f5fa3  build/WholeSquareSecantArea.olean
+919c58a637773a746941f070e989b32e34e1ff4be2148cffdf0255720384037c  src/CubeRectangle.lean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean

@@ -1,0 +1,12 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+78a5cb4eb6ef6209fdcb5fe5321a53595cdcc7e3b067ba66e1d20489cb86f0bb  src/WholeSquareMixedDivisors.lean
+Checking WholeSquareMixedDivisors
+'OMA.SemiMagicCubes.WholeSquareMixedDivisors.all_minors_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedDivisors.combined_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedDivisors.nine_divisor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedDivisors.normalized_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

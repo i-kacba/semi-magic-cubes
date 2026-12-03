@@ -1,0 +1,42 @@
+4b7244bd9178a0a5ca4f9107dc2453b3c78f900355d5c26f5a8775486192e438  src/WholeSquareReverseRowHeight.lean
+72bf7735fba135b7c3651ea52436df2ff641a37ea8e6f9f69bb75aedf3f39468  src/WholeSquareReverseRowConjugate.lean
+c89331b8f9a95b4c86ffd7f344e2f042cf938c2cac4f9389bd4fa9f2b4345116  src/WholeSquareReverseRowConjugateControl.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareReverseRowConjugate
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.product_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.conjugate_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareReverseRowConjugateControl
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.conjugate_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.fixed_endpoints_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.square_root_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.three_line_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.conjugate_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.polar_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.polar_involution' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.parallel_conjugate_gluing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

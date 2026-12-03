@@ -1,0 +1,29 @@
+Lean: 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+formal-conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256: df25dcca3bcbc69016f9a1fd041a3f87f58d5a526115c7cf556b163472ad799c
+Exit status: 0
+
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.isogeny_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.isogeny_valuation_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.isogeny_pole_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.isogeny_depth_tradeoff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.isogeny_scale_local' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.isogeny_scale_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.invisible_scale_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.transversal_scale_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronSubpowerScale.raw_log_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

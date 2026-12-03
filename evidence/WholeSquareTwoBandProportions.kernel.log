@@ -1,0 +1,40 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+e524edb713c94589217396164a0a3ba49622c6d9c2b706959d04002626df72a0  src/WholeSquareTwoBandProportions.lean
+e393ced92493c7c66d34e437cedbc45606bb5e2542384118f4f264b4a6d15c7d  src/WholeSquareBandNumerator.lean
+6e30296f8f720a7b6a37db6ef438a55cf7aaf6b6c2e3cc96775adf5678fb7763  src/WholeSquarePlaneCanonicalShape.lean
+d72a21d5e51fad2a60a04f18a0e2ae60563de1c75d9c5846a425b176a353b29c  src/WholeSquareRectangleDefectLedger.lean
+e541e2a2c3d52ae25ac296e6b6604096e10a02ef046185f05f0e7bb490685573  src/WholeSquareRectangleDefectOverlap.lean
+Checking WholeSquareBandNumerator
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.integer_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.band_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.one_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.column_one_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoBandProportions.row_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoBandProportions.finite_hits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwoBandProportions.absolute_gap_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.integer_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.band_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.one_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBandNumerator.column_one_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.canonical_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.plane_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.plane_cell_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePlaneCanonicalShape.plane_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

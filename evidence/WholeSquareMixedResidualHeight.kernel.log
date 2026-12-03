@@ -1,0 +1,31 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+562be7f49e99f6e32ddde8f879931882bcdf49d6ab871ccc60ddc4cd52f8d8ce  src/WholeSquareMixedResidualHeight.lean
+Checking WholeSquareMixedResidualHeight
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.minor_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.residual_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.height_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.minimum_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.residual_fifth_power_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.critical_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.height_of_residual_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.fifth_power_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedResidualHeight.finite_of_uniform_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

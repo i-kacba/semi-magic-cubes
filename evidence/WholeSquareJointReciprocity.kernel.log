@@ -1,0 +1,95 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+5b481e57d197a6cfeefec26c2f9c5a407a18828555e65fdffa5615f60796c22b  src/WholeSquareJointReciprocity.lean
+cac3763fcafc48f1ae209330be0c9651baeab59c514229b31b956bc745a993c7  src/WholeSquareJointReciprocityArithmetic.lean
+5e6a7994adaf17fc6e55696ea575906433be7ab8f77370234d076e9afec2353f  src/WholeSquareJointReciprocityMatching.lean
+d39bbc9403787ddea305b2684fff6be104a4166dbb7d8e2bb96f04373ace73af  src/WholeSquareJointReciprocityPadic.lean
+02e6fbce80c3aab3a00c373aa89b712a26bf7be83a990fed68a5cab96af43141  src/WholeSquareJointReciprocityPrimitive.lean
+a72f0eb941ae4cca9762cbdf4f30bd3b9ff0767c4841ddf626e455a73ff2faad  src/WholeSquareJointReciprocityReduction.lean
+e9e176bf167ecfbd56a8d9c350453c64145df004fa541847aa51e88745d745be  src/WholeSquareJointReciprocityTower.lean
+Checking WholeSquareJointReciprocity
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.pointed_formal_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.formal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.eisenstein_slots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.control_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.control_good_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.control_no_positive_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareJointReciprocityMatching
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.horizontal_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.vertical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.opposite_pairs_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.sharp_seventeen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareJointReciprocityPadic
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.padic_power_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.padic_all_normalized_polynomials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareJointReciprocityPrimitive
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.prescribed_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.primitive_adelic_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareJointReciprocityReduction
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.inert_cubing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.inert_curve_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.inert_multiple_y_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.rational_multiple_y_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.gap_coordinates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.divisible_marks_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareJointReciprocityArithmetic
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.reduce_integer_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.collision_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.four_multiples_prime_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.rootVandermonde_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareJointReciprocityTower
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.compact_finite_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.three_not_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.three_adic_no_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.three_adic_prime_to_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointReciprocity.three_adic_tower_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,60 @@
+{"beat": 1796225974, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+f28df20590fbd64ee428170549a2285ab148eb1933288faac99d3d077f33c578  src/WholeSquareHeronBoundaryDegree.lean
+Checking WholeSquareHeronBoundaryDegree
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.sparse_heron_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.permutation_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.permutation_spread' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.permutation_contact_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.critical_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.critical_cell_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.mixed_charge' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.diagonal_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.crossed_flex_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.distinct_split_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.private_diagonal_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.uniform_degree_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.model_at_two' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.reduction_two_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.doubling_y_at_two' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.cm_units_at_two' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.doubling_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.first_torsion_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.torsion_valuation_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.high_two_inertia' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.small_two_frobenius' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.genus_four_intersections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.pair_torsion_cap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.numerical_root_degrees' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.numerical_relation_bound' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronBoundaryDegree.torsion_representative' depends on axioms: [propext]

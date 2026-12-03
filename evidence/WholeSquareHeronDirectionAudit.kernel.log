@@ -1,0 +1,16 @@
+{"beat": 1796227655, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a59f438e5116bb53d64ffa0fded709deca5ee41045d73d946f8df26862dcb498  src/WholeSquareHeronDirectionAudit.lean
+Checking WholeSquareHeronDirectionAudit
+'OMA.SemiMagicCubes.WholeSquareHeronDirectionAudit.normalized_two_torsion_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDirectionAudit.equal_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronDirectionAudit.smaller_level_invisible' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronDirectionAudit.paired_level_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

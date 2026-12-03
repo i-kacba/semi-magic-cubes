@@ -1,0 +1,54 @@
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTieTranslation
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.matches_of_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.linear_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.diagonal_coefficient_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.off_diagonal_coefficient_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.translation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.translation_resultant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.separator_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ec9d59f590ba33d18ae7b59c960f34b1325d87b6601f8f688e15bd926346db5f  src/WholeSquareTieTranslation.lean
+Checking WholeSquareTieTranslationPrimitive
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.primitive_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.common_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.primitive_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.unique_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.corner_scale_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.transverse_scale_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.bounded_cube_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+7cba599af080fc7cf01daa6d0971317e1c77e4d14bb6dc12026a3fe2c16d3bb7  src/WholeSquareTieTranslationPrimitive.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTieTranslationHeight
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.ratio_scale_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.corner_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.transverse_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.height_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieTranslation.finite_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+8b8c21beeecce3fc88ad85525c738053d632ac205fa876ef0e76f8e488328f14  src/WholeSquareTieTranslationHeight.lean

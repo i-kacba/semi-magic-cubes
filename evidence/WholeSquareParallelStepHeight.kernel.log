@@ -1,0 +1,21 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+b3d09ad195b32a0bb2825d4797d117c4d5abee41797b720267854b0432798a99  src/WholeSquareParallelStepHeight.lean
+Checking WholeSquareParallelStepHeight
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.dvd_content_iff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.rectangle_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.complementary_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.best_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.outer_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.affine_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelStepHeight.normalized_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,36 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ada4f4d1fe8a24a02bce38f0db454b1a71cd1a4f6bfa8bb533a756a13aac3bb6  src/WholeSquareAxialDoubleSplit.lean
+3dd5d19ca143b4b439629d7178736a6644250f546dace272a7dfd44c3415cf00  build/WholeSquareAxialDoubleSplit.olean
+Checking WholeSquareAxialDoubleSplit
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.double_norms' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.large_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.norm_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.norm_not_inert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.split_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.primitive_double_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.double_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.reduced_rep_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.physical_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.split_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.exact_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.exceptional_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.shared_endpoint' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialDoubleSplit.seven_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

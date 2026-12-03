@@ -1,0 +1,7 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+d53184fa899c6825a9b0f2b03d7dc5911df058f2b43405e9f94c0e23901490cd  src/WholeSquarePartialPencil.lean
+Checking WholeSquarePartialPencil
+'OMA.SemiMagicCubes.WholeSquarePartialPencil.column' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePartialPencil.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePartialPencil.column_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+height 200 projective line representatives [((68, 3), (-9, -8, 1)), ((68, 1), (-2, -1, 1))]
+shared normalized marks across the two projective lines [(Fraction(-1, 1), Fraction(-8, 1)), (Fraction(-1, 1), Fraction(8, 1))]

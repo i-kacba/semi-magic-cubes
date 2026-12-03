@@ -1,0 +1,22 @@
+h, cubic carrier: 721 721
+  DEBUGLEVEL_ell = 2
+  LIM1 = 2
+  LIM3 = 4
+  LIMTRIV = 2
+  MAXPROB = 20
+  LIMBIGPRIME = 30
+certified cubic field y^3 - 721
+ elliptic curve: Y^2 = x^3 + Mod(4678569, y^3 - 721)*x^2 + Mod(-316707531602112, y^3 - 721)*x + Mod(5359740370052401234944, y^3 - 721)
+  translation: working with Y^2 = Mod(1, y^3 - 721)*x^3 + Mod(3*y + 4678569, y^3 - 721)*x^2 + Mod(3*y^2 + 9357138*y - 316707531602112, y^3 - 721)*x + Mod(4678569*y^2 - 316707531602112*y + 5359740370052401235665, y^3 - 721)
+Timed out at 25 s.
+h, cubic carrier: 35208 163
+  DEBUGLEVEL_ell = 2
+  LIM1 = 2
+  LIM3 = 4
+  LIMTRIV = 2
+  MAXPROB = 20
+  LIMBIGPRIME = 30
+certified cubic field y^3 - 163
+ elliptic curve: Y^2 = x^3 + Mod(8608356, y^3 - 163)*x^2 + Mod(-449635476528, y^3 - 163)*x + Mod(5871390012000016, y^3 - 163)
+  translation: working with Y^2 = Mod(1, y^3 - 163)*x^3 + Mod(3*y + 8608356, y^3 - 163)*x^2 + Mod(3*y^2 + 17216712*y - 449635476528, y^3 - 163)*x + Mod(8608356*y^2 - 449635476528*y + 5871390012000179, y^3 - 163)
+Timed out at 25 s.

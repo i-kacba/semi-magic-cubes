@@ -1,0 +1,24 @@
+{"grid": [0, 3, 231, 60, 63, 291, 130, 133, 361], "q_max": 30000, "p_max": 30000, "tested": 1094287095, "survivors": 1, "hits": [{"tau": "0/1", "values": [0, 3, 231], "positive_class": false, "distinct": true, "has_zero": true}], "seconds": 220.3}
+{"grid": [0, 1, 14, 45, 46, 59, 105, 106, 119], "q_max": 30000, "p_max": 30000, "tested": 1094287095, "survivors": 1, "hits": [{"tau": "0/1", "values": [0, 1, 14], "positive_class": false, "distinct": true, "has_zero": true}], "seconds": 203.7}
+{"lift_grid": "0,3,231,60,63,291,130,133,361", "height": 20000}
+{"m/n": "20/1", "offset": 0, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "5/19", "offset": 3, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "20/77", "offset": 0, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "70/3", "offset": 60, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "35/114", "offset": 63, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "10/33", "offset": 60, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "130/3", "offset": 0, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "65/114", "offset": 3, "points": 12, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "130/231", "offset": 0, "points": 20, "positive_X": 0, "rectangles": 0, "taus": []}
+{"lift_grid": "0,1,14,45,46,59,105,106,119", "height": 20000}
+{"m/n": "45/1", "offset": 0, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "45/13", "offset": 1, "points": 8, "positive_X": 4, "rectangles": 0, "taus": []}
+{"m/n": "45/14", "offset": 0, "points": 12, "positive_X": 4, "rectangles": 0, "taus": []}
+{"m/n": "60/1", "offset": 45, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "60/13", "offset": 46, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "30/7", "offset": 45, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "105/1", "offset": 0, "points": 4, "positive_X": 0, "rectangles": 0, "taus": []}
+{"m/n": "105/13", "offset": 1, "points": 16, "positive_X": 8, "rectangles": 0, "taus": []}
+{"m/n": "15/2", "offset": 0, "points": 8, "positive_X": 4, "rectangles": 0, "taus": []}
+{"lift_sanity_grid": "0,728,800,999,1727,1799,2000,2728,2800", "height": 50000}
+{"m/n": "999/728", "offset": 0, "points": 8, "positive_X": 4, "rectangles": 8, "taus": [{"t": "-216/91", "tau": "-1728", "nine_cubes": false}, {"t": "1/728", "tau": "1", "nine_cubes": false}, {"t": "-216/91", "tau": "-1728", "nine_cubes": false}, {"t": "1/728", "tau": "1", "nine_cubes": false}, {"t": "-216/91", "tau": "-1728", "nine_cubes": false}, {"t": "1/728", "tau": "1", "nine_cubes": false}, {"t": "-216/91", "tau": "-1728", "nine_cubes": false}, {"t": "1/728", "tau": "1", "nine_cubes": false}]}

@@ -1,0 +1,46 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+046eede8f9a2b58670d52cbcf4f3f967dc9a17c46506855371bed052d2e1ec12  WitnessTransposedSecants.lean
+ea77fd4023aa60aff17fab55b2a8871168c877b941150f603fea610c518f9a39  WitnessTransposedSecantsAbove.lean
+ce3bc716d52deb25ba658de4d07bb07ea2e4d8f2240f75a19ec4b5935b9ebea2  WitnessTransposedSecantsBelow.lean
+fbe78bc6f40c973c441799d12a23b2b03e2065e5fc10ca9a7be3dd94604d2e24  WitnessTransposedSecantsClasses.lean
+90cdafa3fe4d33394e05271ef16afd8ffe295a6368d7dad9b9e6c7ae77096a98  WitnessTransposedSecantsEvidence.lean
+4cb81f9d50316d34ff4fef415bd00218853ff673a5b00109f80c0b21cf32ac5f  WitnessTransposedSecantsPairings.lean
+bf2ae91e2b85408bc00599b3829db5c9f654a18c00c7f336699c7a50aa9cacd7  WitnessTransposedSecants.py
+c090e24be95ce82dc8bf3d08cff4826919cf1b6d9714a8a7b479391e31929bc9  WitnessTransposedSecants.compare.jsonl
+98c021195525d745a5017e2e24e9fb4b990be3e20a01c0ab9094564757734fc1  WitnessTransposedSecants.controls.jsonl
+6cf5fe60f3b7ac5f71875ec59075bb6245c6d1ea8bdc5ca12dd69cfc9c07dee4  WitnessFixedColumnTranslate.py
+a9e774b784532ebf54dadf20f281d2643db3906e595640b03701a56d6b42deb4  WitnessFixedColumnTranslate.data.json
+b15da04c17f50443b37477a7eae501f4fb7aad67ea912294f70f2ba4070ebd10  WitnessFixedColumnTranslate.kernel.log
+8ecb1d3d83879ab610261f7d95136af6aa9462f8649f7588c0dc861f0b504004  WitnessVaryingTrades.py
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+
+Lean kernel and #print axioms
+Checking WitnessTransposedSecants
+'OMA.WitnessTransposedSecants.mem_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.mem_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.on_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.six_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTransposedSecantsPairings
+'OMA.WitnessTransposedSecants.pair02_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.pair12_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTransposedSecantsClasses
+'OMA.WitnessTransposedSecants.positive_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.pair_cube_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.no_common_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.offset_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTransposedSecantsEvidence
+'OMA.WitnessTransposedSecants.support_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.control_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTransposedSecantsBelow
+'OMA.WitnessTransposedSecants.below_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.below_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.below_support_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTransposedSecantsAbove
+'OMA.WitnessTransposedSecants.above_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.above_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTransposedSecants.above_support_false' depends on axioms: [propext, Classical.choice, Quot.sound]

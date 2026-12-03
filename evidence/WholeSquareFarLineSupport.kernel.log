@@ -1,0 +1,13 @@
+Toolchain: leanprover/lean4:v4.33.1
+FormalConjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256: 48a1f6502d923f9b97b1a628bd68b5d87e28aa923ecc64acf0b6191314e70575
+Exit status: 0
+
+Checking WholeSquareFarLineSupport
+'OMA.SemiMagicCubes.WholeSquareFarLineSupport.split_line_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarLineSupport.isolated_allocation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

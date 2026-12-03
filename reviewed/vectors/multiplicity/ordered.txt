@@ -1,0 +1,17 @@
+(1, 2, 0, 0, 1, 2) line [1]
+(1, 2, 0, 0, 2, 1) line [1]
+(1, 2, 0, 1, 0, 2) line [1]
+(1, 2, 0, 1, 2, 0) line [1]
+(1, 2, 0, 2, 0, 1) line [1]
+(1, 2, 0, 2, 1, 0) line [1]
+(2, 1, 0, 0, 1, 2) line [1]
+(2, 1, 0, 0, 2, 1) line [1]
+(2, 1, 0, 1, 0, 2) line [1]
+(2, 1, 0, 1, 2, 0) line [1]
+(2, 1, 0, 2, 0, 1) line [1]
+(2, 1, 0, 2, 1, 0) line [1]
+Histogram ((type, nonzero contributions), frequency):
+(('line', (1,)), 12)
+(('other cell', ()), 54)
+(('other ordered', ()), 15)
+Irregularity: 12

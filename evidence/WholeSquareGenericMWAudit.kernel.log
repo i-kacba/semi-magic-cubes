@@ -1,0 +1,16 @@
+0c1a2519d583e295e796b95cd06ce46927b10b0386459bdd96d60b4c4f9e005b  src/WholeSquareGenericMWAudit.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareGenericMWAudit
+'OMA.SemiMagicCubes.WholeSquareGenericMWAudit.six_annihilated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenericMWAudit.kernel_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenericMWAudit.kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenericMWAudit.control_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareGenericMWAudit.control_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenericMWAudit.control_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGenericMWAudit.no_square_minus_three_D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

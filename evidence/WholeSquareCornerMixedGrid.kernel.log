@@ -1,0 +1,80 @@
+5eada0da0ab8fdf5d33972ae5f04a147eb75862a574a8b4e7b3568aa32a912dd  src/WholeSquareCornerMixedClass.lean
+a38178011441b2c264b4e64859062135cb8b805f29d61e936936b83f8969681f  src/WholeSquareCornerMixedGrid.lean
+7c589a8f647040dca5a11f96874c129be6290faed737a4caf8692bd5493eadd2  src/WholeSquareCornerMixedLocal.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCornerMixedLocal
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [separation, toAdd_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.SemiMagicCubes.WholeSquareCornerMixedLocal.local_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedLocal.independent_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCornerMixedGrid
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.raw_mixed_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.physical_class_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.signed_product_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.raw_class_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.finite_shared_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.finite_cross_of_left_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.finite_fourth_shared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.finite_fourth_shared_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedGrid.finite_shared_sublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+$ Class module kernel output from the earlier pass at the identical source hash shown above
+Checking WholeSquareCornerMixedClass
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.class_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.class_mul_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.side_start_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.finite_shared_completions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.finite_disjoint_of_left_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.cross_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.mixed_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.mixed_bad_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.bad_factor_at_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.exterior_units_at_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCornerMixedClass.common_numerator_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

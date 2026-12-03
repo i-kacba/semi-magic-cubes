@@ -1,0 +1,13 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+5c8f90cff2898765e04d104fceab9222433b56f34d73f17b809f84c36cb4f192  src/WholeSquareCubicMixedHeight.lean
+Checking WholeSquareCubicMixedHeight
+'OMA.SemiMagicCubes.WholeSquareCubicMixedHeight.deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicMixedHeight.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicMixedHeight.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicMixedHeight.height_of_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicMixedHeight.height_of_power_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

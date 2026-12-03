@@ -1,0 +1,27 @@
+External PARI inverse-map replay; these seven lines are outside the Lean certificate.
+$ set -eu
+/tmp/rqr-venv/bin/python -B - <<'PY'
+from itertools import product
+from pathlib import Path
+import json
+from scale133_genus_two_verify import Place,pari
+expected={(0,0),(1,0),(0,1)}
+print('PARI',pari.version())
+for m,p in ((128,16927),(256,16927),(512,16927),(1024,49297),(2048,49297),(4096,49297),(8192,49297)):
+    assert all(json.loads(Path(s).read_text())['ok'] for s in ('../beat.json','lease-beat.json'))
+    candidates={(i+a*m//2,j+b*m//2) for i,j in expected for a,b in product(range(2),repeat=2)}
+    place=Place(p,m)
+    actual={v for v in candidates if place.bases(*v)}
+    print(m,p,len(candidates),sorted(actual),flush=True)
+    assert actual==expected
+    place.finish()
+PY
+PARI (2, 19, 1)
+128 16927 12 [(0, 0), (0, 1), (1, 0)]
+256 16927 12 [(0, 0), (0, 1), (1, 0)]
+512 16927 12 [(0, 0), (0, 1), (1, 0)]
+1024 49297 12 [(0, 0), (0, 1), (1, 0)]
+2048 49297 12 [(0, 0), (0, 1), (1, 0)]
+4096 49297 12 [(0, 0), (0, 1), (1, 0)]
+8192 49297 12 [(0, 0), (0, 1), (1, 0)]
+exit 0

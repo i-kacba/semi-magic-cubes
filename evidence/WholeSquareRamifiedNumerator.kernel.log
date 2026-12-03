@@ -1,0 +1,35 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+
+faece73d67e6827b7e992d47ab75e432ef09f5dcbe8587a62cbbc4985384de11  src/WholeSquareRamifiedNumeratorEdges.lean
+Checking WholeSquareRamifiedNumeratorEdges
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.edge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.minor_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.det_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.pair_det_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.mixed_gap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+b62c5ae5b763cb289b5dc2a67d3cba7bfe6440e2309e26d62eaea223eacf9350  src/WholeSquareRamifiedNumeratorDigits.lean
+Checking WholeSquareRamifiedNumeratorDigits
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.normalized_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+091e6e1c2b680d525e061078eaef94ebf937abfba3e84e295c4839316a9c2277  src/WholeSquareRamifiedNumeratorLayouts.lean
+Checking WholeSquareRamifiedNumeratorLayouts
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.units_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.single_row_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.four_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.five_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+cab4f7b57c2e7754354f0c1e1eb417aca7066088f6e9aa60f0300a7f58622677  src/WholeSquareRamifiedNumeratorDouble.lean
+Checking WholeSquareRamifiedNumeratorDouble
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.double_column_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+1d990fdb27095cf6c8fff0ff6ff89e8ffe1e9e8e60cea6e62ba2590736707f27  src/WholeSquareRamifiedNumerator.lean
+Checking WholeSquareRamifiedNumerator
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.full_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.valuation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.numerator_dvd_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.numerator_split_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.split_step_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRamifiedNumerator.split_quartic_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

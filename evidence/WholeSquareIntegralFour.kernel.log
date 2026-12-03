@@ -1,0 +1,24 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+e0f18072cd09a8e55ee9c1d9e8a100a7f154e6644b876b19cf987f98aa99f8b7  src/WholeSquareIntegralFour.lean
+Checking WholeSquareIntegralFour
+One linter notice at 93:26 for a one-goal tactic sequence.
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.RamifiedResidue.unit_cubes_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.RamifiedResidue.unit_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.source_function_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.dual_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.dual_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.first_branch_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.three_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.integral_branch_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.factor37' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.good_reductions' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.affine_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.grid_sum_ne_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.pole_branch_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.integral_two_torsion_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.concrete_bad_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.general_dual_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIntegralFour.torsion_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

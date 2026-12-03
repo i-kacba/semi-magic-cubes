@@ -1,0 +1,17 @@
+BEGIN LEAN AUDIT
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+158d92b1665694ef0a048046b34c1c72b958dcfa312092abeb314e24807e8707  src/WholeSquareRaritySumReplication.lean
+279e97f7edb73bdf2cf23346a087bc0de973cb593e8e93d28e023cd2b8eb1441  src/WholeSquareRaritySumReplicationData.lean
+Checking WholeSquareRaritySumReplication
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.residue_test_37' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.residue_test_67' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.opposite_zero_iff' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.primitivePair_scale' depends on axioms: [propext, Quot.sound]
+Checking WholeSquareRaritySumReplicationData
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.reference_coverage' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.reference_counts' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.band_coverage' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRaritySumReplication.band_counts' depends on axioms: [propext]

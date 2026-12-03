@@ -1,0 +1,27 @@
+f6dff71e1732488ec3b7cad4ec6067ff694c2a5d9144739c9e3b3a0cee75aee8  src/WholeSquareTransversalSupport.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTransversalSupport
+'OMA.SemiMagicCubes.WholeSquareTransversalSupport.denominator_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSupport.integral_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSupport.residual_denominator_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSupport.singleton_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSupport.ordered_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSupport.companion_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f6dff71e1732488ec3b7cad4ec6067ff694c2a5d9144739c9e3b3a0cee75aee8  src/WholeSquareTransversalSupport.lean
+2e93e7988a32d317d8adc46287554b1409a1ee2cb177b586d04f850fde61ff84  build/WholeSquareTransversalSupport.olean

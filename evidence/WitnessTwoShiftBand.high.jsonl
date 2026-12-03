@@ -1,0 +1,4 @@
+{"secant": ["8859/386", "4387/386"]}
+{"d": 385, "all_pairs": 2, "primitive": [], "hits": []}
+{"d": 386, "all_pairs": 3, "primitive": [[4387, 8859, 358356953054115]], "hits": []}
+{"d": 387, "all_pairs": 2, "primitive": [], "hits": []}

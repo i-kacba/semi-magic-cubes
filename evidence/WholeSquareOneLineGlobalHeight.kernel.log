@@ -1,0 +1,24 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareOneLineGlobalHeight
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.width_cube_dvd_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.width_lt_normalized_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.content_cube_dvd_gap_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.height_of_other_gap_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.content_lt_height_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.split_lt_height_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneLineHeight.height_lt_three_line_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+5ff4c36f586da790711f6638480cbd8d90803d99d0f25aa64c5af64941d78334  src/WholeSquareOneLineGlobalHeight.lean

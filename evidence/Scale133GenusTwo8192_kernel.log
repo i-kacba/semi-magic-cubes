@@ -1,0 +1,697 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+1748d02ad6ab98851bfcacfd6a2d0eff1b1c3f127e83c2d11720ff1e37121b70  Scale133GenusTwo8192Atlas.lean
+afde6e25a73aaee90a2ca3b8e7fab4d96551dbc370ca387ea4e24249c0330364  Scale133GenusTwo8192Rows.lean
+c3c3421df964f602f8a87bdff3876a419ea51e02f8831a2e5f53ea83d78e0af1  Scale133GenusTwo8192Split.lean
+ffc48b0f4642a54ac138dc49b70d332677fd3fc1ea1b288436be811cc5ed2f46  Scale133GenusTwo8192Bridge.lean
+0f3564ce8456eee168a01d79b6f584f19c3d0aacdd5b1aaf5efad47bfb777a4f  Scale133GenusTwo8192P16927Data.lean
+3161553a931fbc2e34092ee556b9ce46038c73b16ecfdda7acd7ffc44a080bb7  Scale133GenusTwo8192P16927Tiles.lean
+8672016b56f9fbb60c6d5d84b5cc366d5fb3f2bd6c47977fbc5f61aa0916b6e5  Scale133GenusTwo8192P16927CoverPart0.lean
+73713edc23119d22cc92715cb73a348a2a261df7ff44b5644c6fffa382ad5d05  Scale133GenusTwo8192P16927CoverPart1.lean
+c6b3fbb1f3d8c159c06c9222448cca4fb1d8dfd283aa0406d4545c42ff743b4c  Scale133GenusTwo8192P16927CoverPart2.lean
+648a53b61b41436d5471d2d7f6a0664e822f74f06f2f604bfae4d9e579ad4553  Scale133GenusTwo8192P16927CoverPart3.lean
+07721a74e64188de338dd2ec42712b67e7c6bebd27896ee9a88a56934c7e1248  Scale133GenusTwo8192P16927CoverPart4.lean
+43d766ab44dc8167db353353d457b56c868532c3b304f7bd27b66c4c305ab599  Scale133GenusTwo8192P16927CoverPart5.lean
+db611487d8259265d2613d4a6a5c89973bb863304e84fac7f11943f8e6b6c03f  Scale133GenusTwo8192P16927CoverPart6.lean
+da3c9ae789f35a29181d4a58a49d9e62ef8a6e0876b93df8f1f8cbbb9fbae807  Scale133GenusTwo8192P16927CoverPart7.lean
+b4d00adfbcbb600ab730955381a1cfeb3a7de42db6913d3055b4657dfbcc88fa  Scale133GenusTwo8192P16927CoverPart8.lean
+3fed551eea5a0766e2a52294acb58ca98a5082bcd41efb8ba3f61433639c6b1b  Scale133GenusTwo8192P16927CoverPart9.lean
+eb587bc46a092463296291b67f1db63ed07e17ae106248bac5622f44b3e49af8  Scale133GenusTwo8192P16927CoverPart10.lean
+3649348af1bdbdd2aabfc44533a3b39927158ffc2a9a3291a675c7b854f3d8ac  Scale133GenusTwo8192P16927CoverPart11.lean
+361cafbb01178e8bcfb04085013f4a71de496cd5fc8e8098cea710c3d6ca9da7  Scale133GenusTwo8192P16927Cover.lean
+2f9ea1e391edd4e30019429d7afc4f49a6630611c8681643eec2d00a8800de6d  Scale133GenusTwo8192P16927CubesPart0.lean
+f659d051e1583103dfc0f3b2a2865a06d31ba5333fce5a6c21e02fe5e15f8fae  Scale133GenusTwo8192P16927CubesPart1.lean
+d3f9f5b6ba646ee1eefdf488cf7730050069c7b35d0da1ed17384fe3ca517ac5  Scale133GenusTwo8192P16927CubesPart2.lean
+8f84de1b71f1de452bd70f545fafd19fc9323fd494a2a4bdf773645d5300a5d8  Scale133GenusTwo8192P16927CubesPart3.lean
+af4d0d6471f61e3da5d97755711bc06beac18a68f90aa8ff1c86e3e2709a7ee8  Scale133GenusTwo8192P16927CubesPart4.lean
+f2e36d33ed957919bfda5f69f429b21f8a5499f2a2f737c3f51cb014a9432cb7  Scale133GenusTwo8192P16927Cubes.lean
+063ab2f4e29c2128996080b59cde2cebb56c83d16f5061a6aed076eff5f312a6  Scale133GenusTwo8192P16927RowsPart0.lean
+03f67f04f0152f54f277f608d191e8e723c54d561db086844ce7e8e17c99eb5c  Scale133GenusTwo8192P16927RowsPart1.lean
+eb841001d33d09b7ebe28f58704545cf067082308d9e0c831024cb567ee842d2  Scale133GenusTwo8192P16927RowsPart2.lean
+fc9b02808b718310267b1c6affaf2d39a1c25c236821c7270dd4299b01f3a248  Scale133GenusTwo8192P16927RowsPart3.lean
+5c6c6638ae3751d88db9136ce498492791b4ffe5e1196ba72d17cab415fd5031  Scale133GenusTwo8192P16927RowsPart4.lean
+3352ae4c43ab81c3d409d794d8fd80f27932b4489b044f27b546e18a220986ba  Scale133GenusTwo8192P16927RowsPart5.lean
+74cd263cfa419ea5e9470ae0bf6184a1a333454d3dfc8e09ebcbc97e8ed9499b  Scale133GenusTwo8192P16927RowsPart6.lean
+d2ccd9beff3ae16484c25db11029d2d5f18a6509aa1ec226468f82d622043dbb  Scale133GenusTwo8192P16927RowsPart7.lean
+2efdda2b47ac34b29ef3294ed5f644e77d8a048cac629ea3742c81d7e78cb62c  Scale133GenusTwo8192P16927RowsPart8.lean
+76b5f906690074940c2b7b144e46abba6442d0f9fdc3a6023637daac5a50921b  Scale133GenusTwo8192P16927RowsPart9.lean
+c95fc64df3661230ed4b992727c9d092fdfed889f51be7b4e1a6b1d412db2629  Scale133GenusTwo8192P16927RowsPart10.lean
+08d96919aa8dc1f2ed1026b6c0ca5e80305926e324fd86990a79b4f5939e719e  Scale133GenusTwo8192P16927RowsPart11.lean
+8703b0d6acc67a6e42890dffaa284887bdf0e348c04918d9b9496b876f05163b  Scale133GenusTwo8192P16927RowsPart12.lean
+8ea050371f830e349c296e59e37a2680987797d699c13b7c5428f29bf26ba5c0  Scale133GenusTwo8192P16927RowsPart13.lean
+54884a128efd29e90ca43259df26e627e8368256c83bc33343a1855ca55694cd  Scale133GenusTwo8192P16927Rows.lean
+45529dce4c6a2da76c53cb3559f506c5d3f4c8ddbd19191b766d43c58cd685a4  Scale133GenusTwo8192P16927Grid.lean
+50b485dea33fb0a8d30b530a159659080c04783839d61d2c26cf57e7e8839d77  Scale133GenusTwo8192P16927.lean
+de4b26bf478c5ba7eac590e9744e495c07e93e2426648b268ad7491d8215987e  Scale133GenusTwo8192At512.lean
+e63501f207d3492eaa3bb0670b0650456c9c05788a65f11f90907846cdec5f19  Scale133GenusTwo8192P49297Data.lean
+7fdd0cf29af0e9225ce886a0dab24f1c5eb7e9baac574e67212d30fb75dd36cb  Scale133GenusTwo8192P49297Tiles.lean
+a90b43e0184157358d138b0c65a09c960a9215049a2ad433f8c6684b29427371  Scale133GenusTwo8192P49297CoverPart0.lean
+1a535012d0899081e77b0d95a219e58d2efa12b45418f47b648c12a74d06be1d  Scale133GenusTwo8192P49297CoverPart1.lean
+87482e5e5f5077472179c64aa8d54556d3348e4bee7844b9a9f487866b6956ef  Scale133GenusTwo8192P49297CoverPart2.lean
+93fbb371abf48beba7e49a77c7bb25091f7fe7d49db7a5f9735bdca98fe057d7  Scale133GenusTwo8192P49297CoverPart3.lean
+1e666636c725610b6991a02bf57452bdc01376936950f2194104e40aea954f71  Scale133GenusTwo8192P49297CoverPart4.lean
+9d053d88f7f7cfd65e46be230018e750c49df9d82dd5db58b1d77a2a6d4c4854  Scale133GenusTwo8192P49297CoverPart5.lean
+477706631670866075a47cddb64f32ace0ea722ef3d9cf8d5fbb9c55b28537d0  Scale133GenusTwo8192P49297CoverPart6.lean
+1e7dd743efbbcbf72d7db13af6c8daca099f2b4bce9460d563bb7ee1b2ec51e6  Scale133GenusTwo8192P49297Cover.lean
+23b54248ce2de1d4b72241107b2b8f6b809f5b5af8d8b71b4e0fd02a832f2f47  Scale133GenusTwo8192P49297CubesPart0.lean
+499649a1f8f85b4dbc3577569a31b53545d557a90a4cab1e571fca3ce85c9998  Scale133GenusTwo8192P49297CubesPart1.lean
+ceaf57ecfffdd1ec03e0eec08963094655748a6f43ac809ef08bb1f3b9af2d50  Scale133GenusTwo8192P49297CubesPart2.lean
+4657e5e748d5d084ae3b085bfb728424938837e1b408afb852d4b5d7f16f8acd  Scale133GenusTwo8192P49297CubesPart3.lean
+d6d65b4de927442289998e4e8e871cbe164a5c3518699403737d4f5b1dea92ec  Scale133GenusTwo8192P49297Cubes.lean
+fa27f9da164006287dbacf4c9e27f3c0b649063c369479959a0a1026c1ae7519  Scale133GenusTwo8192P49297RowsPart0.lean
+26b9fbb4fc763fe5f2ac68246b86a00e40932bd8be45222c8df63ac01c8d7ce1  Scale133GenusTwo8192P49297RowsPart1.lean
+0464bfd948f0be8af5610daad26cb75c8cefe963c1affb89e94a28192b48baa6  Scale133GenusTwo8192P49297RowsPart2.lean
+8eaf29829aedb91a1739b09dc4244abed3ac73e301bdb833c805e669e632a999  Scale133GenusTwo8192P49297RowsPart3.lean
+0e3afb7e761faeaba71b733397febe513e63efb7b4934e2f660a8204db3db55e  Scale133GenusTwo8192P49297RowsPart4.lean
+6397ba11758ffebaca7e71410c563c679045c5831f430b191f1dafdde2c76704  Scale133GenusTwo8192P49297RowsPart5.lean
+8797acf90a3e4ac769c38d682b25a8a45431ba259c8f3c0bb1b357661616c7df  Scale133GenusTwo8192P49297RowsPart6.lean
+96ca2a2395e612cded4a2c7d1b082d9b4890ce80d49cf6f3e88aa68a48fc2414  Scale133GenusTwo8192P49297RowsPart7.lean
+931bf8bc19da7b0dc8df87650076b11e4dd1a02117a1c1fe04cfcf5e5d2d62b2  Scale133GenusTwo8192P49297RowsPart8.lean
+211b530b2bc63482ddb17df66123e668954c4ebe65834cb3d3ee8b647a739a67  Scale133GenusTwo8192P49297Rows.lean
+7d69a191af6b3d429dab26b4e42890f30a7d071a3936483bc1e97a002fa109fa  Scale133GenusTwo8192P49297GridPart0.lean
+5818459449ebf7ccfc1dec84b08469a8811027736f3b0d8b5185f6e05c20d4eb  Scale133GenusTwo8192P49297GridPart1.lean
+84694fbea6fe0575cdbd67be3a5cfb5c659477789070968ed9b724424169e731  Scale133GenusTwo8192P49297Grid.lean
+f70de9afadb6e8b3ca48c39cba9e477afa5d433e61a6c2a0c7428c6bdb6cdd0b  Scale133GenusTwo8192P49297.lean
+5d3731df3ecccf7fd5bf4d96f2a43fc53ad7e038208457b060bc9e7cee96d063  Scale133GenusTwo8192Result.lean
+d27bbbe4a471826e0bb51212b48778720051127aea8509dbe9d93a07c8101992  Scale133GenusTwo8192Height.lean
+23cfd72a33b27c9d9fd59bcf126899457c02436b153375b4c2fd3fcb5366da65  Scale133GenusTwo8192Saturation.lean
+9de82501c94de5a6a17a659273874e196505380a3677b51258e0b5e8b572cbaf  Scale133GenusTwo8192Intermediate.lean
+3528255bc98829306d6b4e89b32c3c6711fc364c037decf4a32fa7938d9d7d1c  Scale133GenusTwo8192P16927Saturation.lean
+0365e319980d6c3becf5fbaff9b7cef559839b1505bc673f590eb4ee7aab181a  Scale133GenusTwo8192P49297Saturation.lean
+d5c6c2bca664c76d890ddb1f418b303f2f46a64b9582ded8527c3e9084fdca8d  Scale133GenusTwo8192LocalLevels.lean
+4731a042d875f797cdebceade54695773d092fd03087013212a58f4a2605e4a4  Scale133GenusTwo8192P1999Data.lean
+d12fea3ffaae24a64122cd249a4288230a19d358bc1c522eb3ed08f34ffa1921  Scale133GenusTwo8192P1999Tiles.lean
+7ad28fba5f43936e25f46d446cb0fe1ad7e81af8b06ff8215b551e6070f52902  Scale133GenusTwo8192P1999Cover.lean
+106c66b1e3552e7792abe4fb595cc75c003d15faa056eac120030fb704b8f918  Scale133GenusTwo8192P1999Cubes.lean
+58dd3ba6e9619ac5016bc8499a40312766671700ee237d292fb7762a3b4a1613  Scale133GenusTwo8192P1999Rows.lean
+4e8f9cc1ee60b9658f1156b541465a086b320b56169c1e0819fd774282eaa530  Scale133GenusTwo8192P1999Grid.lean
+632181d91f885dafd23009a897c08f00987d695a128f7bedc585cd0e5e3bfdbc  Scale133GenusTwo8192P1999.lean
+5ad9200209637ab6ed21742b8d6d97be3d8849ea0fca2dc53ca781e0614ba567  Scale133GenusTwo8192P4789Data.lean
+790f9b66324cee16ba10e410b4b9d50eb3741815e06f2942d2b12a4302ae75c8  Scale133GenusTwo8192P4789Tiles.lean
+93a4a985ba305ebb122ac6668963e01bb30145bf2b3eece3b38b284c0edb80d6  Scale133GenusTwo8192P4789Cover.lean
+21ebedb21563af964706404f783bd996016f4ca34d0e76049a57791422ef222d  Scale133GenusTwo8192P4789Cubes.lean
+7585042e78d73b40e550e10d03d549ddcc0fc1628b19d7e5db123ae26d5bdadd  Scale133GenusTwo8192P4789Rows.lean
+11a547abccbf7d8d7386c0559e49a18993324147d0d7fcca246c16506cbd431b  Scale133GenusTwo8192P4789Grid.lean
+48a59b00344101b474b9d2b367c5d40d87a9c624517bd43669c1f9f764379a86  Scale133GenusTwo8192P4789.lean
+ca6276b8e2e6df26d97a341d7eb533ab2f3f0cd4d75909e1d51d546430f96719  Scale133GenusTwo8192P7393Data.lean
+b3fbd3b6cf7c4350f125e1a3621495cef476186800905250d17b04d67b571b91  Scale133GenusTwo8192P7393Tiles.lean
+9e6dbe78058c5a90f30e2072e636b1895ad4449bea3ac51d3ebb6088c5d879f1  Scale133GenusTwo8192P7393Cover.lean
+4f15a2c36c41584bcc02f7aa2e4ef936c5172c91409c04ebfd7dae762333ba84  Scale133GenusTwo8192P7393Cubes.lean
+ace1169c935a19110d7e5e9f338235dc9ade9c1ed88375e50f51bb0db63d6a41  Scale133GenusTwo8192P7393Rows.lean
+af02cc28d62cb2c21ea6414e64dc76c9f545e9899910a623c9b670b6e61ba5d0  Scale133GenusTwo8192P7393Grid.lean
+7414fd4db438ebd4f7df495c147a31a704730a803d4741475b5a4e631f18f82f  Scale133GenusTwo8192P7393.lean
+a44dbf816c36a76660e7634d05025c0822fb5644c5e6cb1297cb6e8ee3c8a8a2  Scale133GenusTwo8192Extra.lean
+9f7bca91be283951d40e8822d5549bae1bfc30654d2abeff34365d30ba1e5a87  Scale133GenusTwo8192Factors.lean
+72120d19ba56e4e13187aafb96aa0fddd6b4312cdfbafd915516097525e26eb7  Scale133GenusTwo8192Residual.lean
+6a4a3196ab95a463f4133b3c146112a64593648f2a22faf691c55a21152c1f70  Scale133GenusTwo8192Numerators.lean
+c5c801c3a7bf9403b1ac861faa058a17c9ea361064f222765dfe5bce5fbb37dc  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Atlas.olean
+6580b004a61ea7c176c2652229a9b781d2cf8d345d60ce4310ba80243737fdc4  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Rows.olean
+ef7737558cfd4203390081787b3f396913fe6897234abf3beaf3e9d0466251fd  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Split.olean
+783bdfb2bb2e103ac1eee406acb57bb27c29f6557c1bdf514e7a0bb6d5005f7f  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Bridge.olean
+f6864a2573bbb45a73b98dbe7a141fad6f26a2ed67bdc33375a112d9851dc758  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927Data.olean
+2b8255899dd1e65bb938b76c172cbff6c2e8c3ad8a53e798073c6d74f8b5931c  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927Tiles.olean
+fc871794079492ad5d675ef758376e01605b25d464dbcdd4e6f9ce5b61138451  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart0.olean
+d41fb01594cb360b6269ebe701714f54345afd5228ded44c824a8b30ba80a600  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart1.olean
+54fb33343cb8691f2df891cd05f0ba12a2c57220b00013d5580a97d86374bf65  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart2.olean
+79e52f4a6699664a3720fa9188612162a243b608435fd337fc934a495bd7be7e  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart3.olean
+de2cbf89a61e0cd3061c0cef5e7ef3354cc1f30e847995ab215479f684c166d0  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart4.olean
+c426c29ef1ad59dc4a6b1f17a95d91334bee9e40c76d7d8a8e904f98e20deb51  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart5.olean
+655afaa74114e6db2188ce4df91e07589cb15b2512a6da8ad3d954dec35844a5  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart6.olean
+ae1cf63ff236aef0b296f7b7b1f49854afa368bc2792284eae9935abcf5b99a2  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart7.olean
+7e60726563e43bcf686f2ba1aa85f4f1a46c385c6824d055cbfdc2af65656cec  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart8.olean
+ff02aaa6bd90dde8c43123dfd255583b6bc0ec510ce07baf7144ea7c234475eb  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart9.olean
+e84827fbcc66364e54e69d8bdb4215f1b28a09db08dc35c704e9567ea2ce0073  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart10.olean
+6da826fa6cc2bdb72a12d76e022ac29343f6e1efb5f37a96f8ceeee407aeb5ef  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CoverPart11.olean
+a1ba21407b713b852944af3240e427405a6ebf47408eea3ef660c02545094963  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927Cover.olean
+2813c7ae2dc7fea93bff22adfdfa34fecb141f0defff1e15d816ee8ca02dd5a9  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CubesPart0.olean
+cd85818816bedd8bd162eb07d2e80b094064a837fb8f7c5b8c13b84b5aaa7378  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CubesPart1.olean
+8eb35934683c933112ab57e793075e8578077703117bb86fa8a890280b3dffce  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CubesPart2.olean
+3aaa56d6e6ccd12c3b7b37437f544f80ad30aee8b9047e152ac9049d93fbf18d  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CubesPart3.olean
+6083014071396f128ec03e9a6d4b6d2bae6617e57f40f7c0925b6bbbebce2157  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927CubesPart4.olean
+a634e705d6300b530f3f704b04ca5de0d48724d0b6d26b6a00ccbf1368dafc3d  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927Cubes.olean
+49b43291f0db28b11abedb634ae39d37b2522f934913d5ffe449249cfdf2b230  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart0.olean
+95547565664dbe5e2d099b2f9f4d28412995f00be00adf6bfa7bcb3164a0dffb  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart1.olean
+fd15db7ab7c244d2f7998cde2c09acd2f667fb549264c7d40219c041ed72efa8  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart2.olean
+2e8e909b7f458b9f143c95dc643d110451ce27e3fea4c0230eb20d2cb10f4364  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart3.olean
+d2321d67ae7ae674b0f8464f8171d5bca613283e0d58c62445444f5374f6c2b7  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart4.olean
+0b0d481e43e614c1fddfac9925949041aea0dcaa93baaea469a8b4910fa810ec  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart5.olean
+c8a83aabdf5302da643f95acdcb3327a335ba10536c878d1fcac9054043cd19c  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart6.olean
+b215d69fbb5bc77172b444053090167793efe263a917668d0e4d4b434ce8904b  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart7.olean
+723ef79c9a5d4561874901d090aef54b46b9691b382ea6b715cde5268b6d3f63  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart8.olean
+d67fa97ae0d050344eecd397234a7224e9b11b8963ba6c843df9d245857d9f03  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart9.olean
+38b6fd937a257bf0f66ed506c998c7bfbf911eca6ff24cf44f428320d1503351  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart10.olean
+0ef61cfa9db6c5f964675a43f5dff1cd2af1467133a1bc2ff5d0fd80fde48fb9  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart11.olean
+d012625e580d8d11073fb0ddd3812bb162af752232464e39b1df0d376f385a61  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart12.olean
+98a677492f6d0a3db10ad72369fed017b7c5878387e1382c8a09947e9d16e798  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927RowsPart13.olean
+b129fcc784688ee6e3a7a54286c4fc26876d57164b95c4a1191a21a96cbc4bfb  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927Rows.olean
+89c9f1339bba5572e30add4350da441f2cc300094f19f4abeb10afecc1f81179  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927Grid.olean
+5b47087014e4a0588aa4ea251c7f7255831b5db99ca633255c95c329e53dfc3d  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927.olean
+f2e7afa49aa7efb3e4e50548e0f0963bb02dc245c2be6a23a6676df8ba45c7ac  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192At512.olean
+35b0b7d29ab6bf754d70eb6e5d1b0d9258f2469290ffdb50488d56337904b39e  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297Data.olean
+327131a8964250015b59d738349a6b93db0c6ba0a2f4c02c1b3ba5bab070d5e3  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297Tiles.olean
+b0bc2acd3b4b12696f1d604d16b7576a148b49cbfa3c6be9f7fab8a6a619d76d  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CoverPart0.olean
+17f87b58285e7ea4cc3cb7a6b81cc95a79447da1515222ed4c3068b8bf1a00ba  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CoverPart1.olean
+3c8552d89df23209229c0b29ab547620194bcb6249d7ebbce83e6045457c9c36  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CoverPart2.olean
+deb6c323803b3d10ccf68fba83d5fbb2d1746b54e7f7317c8d05e96ae006d919  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CoverPart3.olean
+482eedc1c6c5f96f0ed2a42d073615da8d0a50815654cc345a4f42232dd41e09  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CoverPart4.olean
+3ebb724552e5e7e3a98433f92f5b7489466c0152d3061199e78ceff57019e95e  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CoverPart5.olean
+4a2d5b94de23c44c7350ae8ade59eb6791e3c9e3a09a3a0391571140014f9356  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CoverPart6.olean
+0dfdb653bf63540a3e135af13ff30e3ef133b09e688c701144228519a5a8cafc  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297Cover.olean
+044da3bc9ebd543dbca1f1410c0d7f906078dce93231d1ea5e6fcfa9a612cb61  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CubesPart0.olean
+58b58d218b716471df492b81ff05f6e1c2ba956a18bb196a72180326f7563e37  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CubesPart1.olean
+f7c46b06f8668b13bd2e3cdbdb64b9a82e10563b041b1d49bd3ad295ca2f306c  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CubesPart2.olean
+d92e94cfe26b58a7e8cd1f9f481d1c00a059d77e3dad99d85ea9077029dcd660  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297CubesPart3.olean
+da63e210104dfcefdd4fc4e541330feb2e6857b5be565f0349be11560dca35c3  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297Cubes.olean
+493dd78eb43cf4129f37baf3d57b5aa11ccaae0bf404795a034bc654b74beb7a  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart0.olean
+016a18a55ded38bc2b1f222042d1fd739f828752b3faf152711333c9eae5d251  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart1.olean
+ae0e6d074b78d273be3a74b6e98ac85f0b30fcd7c7092b3ebc5bc37e9ea89fd7  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart2.olean
+ff25a7a14d52df26c9c24f9312228d8a80e277bddcf7b1693e662a38614bd3a1  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart3.olean
+e674884ebf3ef48a9176705db2a9c1a892f17090aa7c60bf867846349ffc2ff4  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart4.olean
+e46f2d4a8daf3688b7b9ff2c9c41b18bf0ab770bd4a4ed8700e25f2a44543e2f  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart5.olean
+3cacd11c5d2c5475100b2ad919d19702932bd4b6965effca8d39c3046b99ffd6  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart6.olean
+19f7f9100aba326846dc6f31c9b0670ab268373f108948bb7cfa5fb8745ff5f3  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart7.olean
+13a937a862f02768d13a4a3d8822a9b2cc8f0e158fd45426442fed9ceebdfc8f  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297RowsPart8.olean
+bc453e3ed6c1161c228013e021b765ff5ef7ce25fede5e82b42cf2fbdcb1e112  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297Rows.olean
+7efc86c277683a5de5654cc18711af1ebb0842bb7fdc95518193dc1ec2d46a90  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297GridPart0.olean
+d0f8b4de4c6a0909b9925f4905a2e1c2588f5c20fb3a030aa64e89e30805170f  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297GridPart1.olean
+f8fcefb3c7e3f1e7e2650065bf9a6c156d58feebfe827addf0e45473444cab6c  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297Grid.olean
+5d78dd141985f330c3bfd60558c9bc3d678d339792a4eccc615a6023f785ed98  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297.olean
+b002d65d99d8cde4e05f3c6e8dcdb5060a9e952d93a63d7c1bdb33b97dea902e  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Result.olean
+5fa4fb3109f914e4276b0ae3c697be225d0bc55e166ae713d6c59c69ea71391b  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Height.olean
+1e99e2bf9892e4aa79825980d538a2d799253a171b6c70e0d1584cdd0940b429  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Saturation.olean
+451f2ecea6a819642b7f2bc6b45d8669aa82c951d52bdc4bf9fd0854bea07e52  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Intermediate.olean
+fa0d5ae65916a8e28be506aea7a8a8ed9960255d46366a10dfcb4351313102de  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P16927Saturation.olean
+3fa5ec33816bfa520e4ba02444433839026592f629ec4bc2c80ca479e0c3d736  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P49297Saturation.olean
+e665fa52fdb9a895de3c919cefd818c383ceb11e9533c88c5981b6a03f579aa5  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192LocalLevels.olean
+f291e8ceeae1942e3e9844dd2fe0e1a967fd165f5f2044c3447a0fd4732feaa3  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P1999Data.olean
+e7cb4ad7fff7c607e099d64d372af9a5e5e66eff76c682136af322f97d4fc1c2  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P1999Tiles.olean
+cb213946bf89506192e8cc2a7e847ef9b3c36df27b11372306893dc0ebc56c5c  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P1999Cover.olean
+49630625ad2de63d818ec4549abcd2feabc9b77e198efa611d0215035b52bc30  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P1999Cubes.olean
+7387bf8892f9bdebf39761a29feeb75d3e4367e3796f49051fe0bb58304e1642  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P1999Rows.olean
+0ceb719ca28fc733ba082353ef998803afee9d08e6c3010d38ef7dc46957ee1c  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P1999Grid.olean
+f20c367864b39b8a2c8149f5f1f6a28e3e07ba714c076f55f28756fe252ada3f  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P1999.olean
+c18420ff98b5f0e2b16bbf7e4e68fc3aa167c9a60342761e5a3abe455dafe887  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P4789Data.olean
+339e4291d30a19961e5743007b6acc1df518e280ca962b5de2abdc66e4df7ece  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P4789Tiles.olean
+2cfd45dac42f0c9a3728f6705f76d1fddfee82a9cbd60ede2eba909947e00b61  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P4789Cover.olean
+57747f208f6d19b63b0d21ee53b66f0a7559b2538a3e9f4080a315bd42881478  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P4789Cubes.olean
+d6d129d86dc02e47411024ed45df8c76fb7c7b166cc177613d95013f5c650613  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P4789Rows.olean
+283fbd65bf92475c6984eaee761e4dfb47cc3d2f906438d28fbb9815b7036000  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P4789Grid.olean
+7602289c8e2a517b1b9281f1ebe963bd6c908169d1620a0923a6f8d513b86ec8  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P4789.olean
+cc1b8a862055cfc0800165fe5f179770dedf8e0d8e128c1839a35163537022ea  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P7393Data.olean
+ada33cfe8c65fa7b5e7bb1b6c7e9f12678e109e297bffe0516c8559755819069  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P7393Tiles.olean
+41630b1f3fe2c3634f6b79c85388dfe7f6f797bd31fafa2c184e5266ffd7265a  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P7393Cover.olean
+4d38c62b91cecb3a33d153f7de7e68d66dee7f445eaada683a7537a38805a950  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P7393Cubes.olean
+366cf505b63fa38d52e7745e893d2de9e3792a0d423f10b264f3a78d2dbb35c5  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P7393Rows.olean
+36b30d9a41235b911cf46d399e225a21a4400a4536a135e40fc63967f06a7176  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P7393Grid.olean
+c3686d9ac5f216ea81aefe44cbcf96bfbf29362ed80d14d5726e5720b1324954  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192P7393.olean
+a4a1a416be84003c5529d6c459b41a8bae8e22911bba61b48d3d08c2e4654328  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Extra.olean
+b8152872a27a237f94e79bed3ca86600adf86575130344e19b1c345606cb18b9  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Factors.olean
+f23bffd93b2614340e47dc47cf12152bf91f12ecae9dca8c3eaa4b35d9cd7817  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Residual.olean
+200b6aecd7e4b839aa494e190a5f04c8a3527d93f53db6d5aae1b8518d1effae  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwo8192Numerators.olean
+
+Exact sequential command, with the module name substituted per entry
+set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+python - Scale133GenusTwo8192Atlas <<'WATCH'
+import json,os,signal,subprocess,sys,time
+from pathlib import Path
+name=sys.argv[1]; root=Path('../semi-magic-cubes'); flags=(root/'../beat.json',root/'lease-beat.json')
+def stopped(): return not all(json.loads(p.read_text()).get('ok') for p in flags) or any(p.exists() for p in [root/'STOP',root/'../STOP'])
+if stopped(): raise SystemExit('STOP')
+cmd=['nice','-n','15','lean','-j','1','-M','8192','-s','65536','-R',str(root),'-o','/tmp/oma-supported-shapes.Jr4ljYyk/'+name+'.olean',str(root/(name+'.lean'))]
+p=subprocess.Popen(cmd,start_new_session=True); start=time.monotonic(); peak=0
+try:
+ while p.poll() is None:
+  stats={l.split(':')[0]:int(l.split()[1]) for l in Path('/proc/'+str(p.pid)+'/status').read_text().splitlines() if l.startswith(('VmRSS:','VmSwap:'))}
+  peak=max(peak,sum(stats.values()))
+  if stopped(): raise RuntimeError('STOP')
+  if sum(stats.values())>7100*1024: raise RuntimeError('RSS + swap exceeded 7100 MiB')
+  if time.monotonic()-start>1200: raise RuntimeError('time limit 1200s')
+  time.sleep(1)
+ print('exit',p.returncode,'seconds',round(time.monotonic()-start,1),'peak RSS+swap MiB',peak//1024,flush=True)
+ sys.exit(p.returncode)
+finally:
+ if p.poll() is None: os.killpg(p.pid,signal.SIGTERM); p.wait()
+WATCH
+LEAN
+
+$ Scale133GenusTwo8192Atlas
+'OMA.SemiMagicCubes.Scale133Local.High.raw_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Atlas.annihilates' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 5.0 peak RSS+swap MiB 3269
+
+$ Scale133GenusTwo8192Rows
+'OMA.SemiMagicCubes.Scale133Local.High.Place.field_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.label_of_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.lift_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 6.0 peak RSS+swap MiB 3260
+
+$ Scale133GenusTwo8192Split
+'OMA.SemiMagicCubes.Scale133Local.High.block_extend' depends on axioms: [propext]
+exit 0 seconds 4.0 peak RSS+swap MiB 3215
+
+$ Scale133GenusTwo8192Bridge
+'OMA.SemiMagicCubes.Scale133Local.High.reduce_rep' depends on axioms: [propext]
+'OMA.SemiMagicCubes.Scale133Local.High.at_of_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.all_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.lockO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.lockA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.lockB' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 6808
+
+$ Scale133GenusTwo8192P16927Data
+exit 0 seconds 5.0 peak RSS+swap MiB 3244
+
+$ Scale133GenusTwo8192P16927Tiles
+'OMA.SemiMagicCubes.Scale133Local.High.small16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.large16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 15.0 peak RSS+swap MiB 3354
+
+$ Scale133GenusTwo8192P16927CoverPart0
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3250
+
+$ Scale133GenusTwo8192P16927CoverPart1
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3253
+
+$ Scale133GenusTwo8192P16927CoverPart2
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 10.0 peak RSS+swap MiB 3254
+
+$ Scale133GenusTwo8192P16927CoverPart3
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 7.0 peak RSS+swap MiB 3246
+
+$ Scale133GenusTwo8192P16927CoverPart4
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3257
+
+$ Scale133GenusTwo8192P16927CoverPart5
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 6.0 peak RSS+swap MiB 3257
+
+$ Scale133GenusTwo8192P16927CoverPart6
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part6' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 10.0 peak RSS+swap MiB 3253
+
+$ Scale133GenusTwo8192P16927CoverPart7
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part7' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3241
+
+$ Scale133GenusTwo8192P16927CoverPart8
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part8' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3250
+
+$ Scale133GenusTwo8192P16927CoverPart9
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part9' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3247
+
+$ Scale133GenusTwo8192P16927CoverPart10
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part10' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 11.0 peak RSS+swap MiB 3245
+
+$ Scale133GenusTwo8192P16927CoverPart11
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927Part11' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3072
+
+$ Scale133GenusTwo8192P16927Cover
+'OMA.SemiMagicCubes.Scale133Local.High.cover16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 2914
+
+$ Scale133GenusTwo8192P16927CubesPart0
+'OMA.SemiMagicCubes.Scale133Local.High.cubes16927Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3265
+
+$ Scale133GenusTwo8192P16927CubesPart1
+'OMA.SemiMagicCubes.Scale133Local.High.cubes16927Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3266
+
+$ Scale133GenusTwo8192P16927CubesPart2
+'OMA.SemiMagicCubes.Scale133Local.High.cubes16927Part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 7.0 peak RSS+swap MiB 3270
+
+$ Scale133GenusTwo8192P16927CubesPart3
+'OMA.SemiMagicCubes.Scale133Local.High.cubes16927Part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3264
+
+$ Scale133GenusTwo8192P16927CubesPart4
+'OMA.SemiMagicCubes.Scale133Local.High.cubes16927Part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 5.0 peak RSS+swap MiB 3231
+
+$ Scale133GenusTwo8192P16927Cubes
+'OMA.SemiMagicCubes.Scale133Local.High.cubes16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3231
+
+$ Scale133GenusTwo8192P16927RowsPart0
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 11.0 peak RSS+swap MiB 3271
+
+$ Scale133GenusTwo8192P16927RowsPart1
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3279
+
+$ Scale133GenusTwo8192P16927RowsPart2
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 11.0 peak RSS+swap MiB 3283
+
+$ Scale133GenusTwo8192P16927RowsPart3
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 13.0 peak RSS+swap MiB 3291
+
+$ Scale133GenusTwo8192P16927RowsPart4
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3288
+
+$ Scale133GenusTwo8192P16927RowsPart5
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3287
+
+$ Scale133GenusTwo8192P16927RowsPart6
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part6' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 7.0 peak RSS+swap MiB 3270
+
+$ Scale133GenusTwo8192P16927RowsPart7
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part7' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3283
+
+$ Scale133GenusTwo8192P16927RowsPart8
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part8' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3282
+
+$ Scale133GenusTwo8192P16927RowsPart9
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part9' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3273
+
+$ Scale133GenusTwo8192P16927RowsPart10
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part10' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 10.0 peak RSS+swap MiB 3296
+
+$ Scale133GenusTwo8192P16927RowsPart11
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part11' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3274
+
+$ Scale133GenusTwo8192P16927RowsPart12
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part12' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3282
+
+$ Scale133GenusTwo8192P16927RowsPart13
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927Part13' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3280
+
+$ Scale133GenusTwo8192P16927Rows
+'OMA.SemiMagicCubes.Scale133Local.High.rows16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 2922
+
+$ Scale133GenusTwo8192P16927Grid
+'OMA.SemiMagicCubes.Scale133Local.High.grid16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 3.0 peak RSS+swap MiB 3278
+
+$ Scale133GenusTwo8192P16927
+'OMA.SemiMagicCubes.Scale133Local.High.valid16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 3.0 peak RSS+swap MiB 3296
+
+$ Scale133GenusTwo8192At512
+'OMA.SemiMagicCubes.Scale133Local.High.row_classes512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.marked512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.common512_of_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.common512_from_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 6930
+
+$ Scale133GenusTwo8192P49297Data
+exit 0 seconds 7.0 peak RSS+swap MiB 3312
+
+$ Scale133GenusTwo8192P49297Tiles
+'OMA.SemiMagicCubes.Scale133Local.High.small49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.large49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 18.0 peak RSS+swap MiB 3352
+
+$ Scale133GenusTwo8192P49297CoverPart0
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 31.0 peak RSS+swap MiB 3273
+
+$ Scale133GenusTwo8192P49297CoverPart1
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 30.0 peak RSS+swap MiB 3281
+
+$ Scale133GenusTwo8192P49297CoverPart2
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297Part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 34.0 peak RSS+swap MiB 3258
+
+$ Scale133GenusTwo8192P49297CoverPart3
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297Part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 44.0 peak RSS+swap MiB 3260
+
+$ Scale133GenusTwo8192P49297CoverPart4
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297Part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 53.1 peak RSS+swap MiB 3138
+
+$ Scale133GenusTwo8192P49297CoverPart5
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297Part5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 68.1 peak RSS+swap MiB 3126
+
+$ Scale133GenusTwo8192P49297CoverPart6
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297Part6' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3242
+
+$ Scale133GenusTwo8192P49297Cover
+'OMA.SemiMagicCubes.Scale133Local.High.cover49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 2882
+
+$ Scale133GenusTwo8192P49297CubesPart0
+'OMA.SemiMagicCubes.Scale133Local.High.cubes49297Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 21.0 peak RSS+swap MiB 3279
+
+$ Scale133GenusTwo8192P49297CubesPart1
+'OMA.SemiMagicCubes.Scale133Local.High.cubes49297Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 27.0 peak RSS+swap MiB 3282
+
+$ Scale133GenusTwo8192P49297CubesPart2
+'OMA.SemiMagicCubes.Scale133Local.High.cubes49297Part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 24.0 peak RSS+swap MiB 3256
+
+$ Scale133GenusTwo8192P49297CubesPart3
+'OMA.SemiMagicCubes.Scale133Local.High.cubes49297Part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3263
+
+$ Scale133GenusTwo8192P49297Cubes
+'OMA.SemiMagicCubes.Scale133Local.High.cubes49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3185
+
+$ Scale133GenusTwo8192P49297RowsPart0
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 27.0 peak RSS+swap MiB 3270
+
+$ Scale133GenusTwo8192P49297RowsPart1
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 31.0 peak RSS+swap MiB 3265
+
+$ Scale133GenusTwo8192P49297RowsPart2
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 30.0 peak RSS+swap MiB 3200
+
+$ Scale133GenusTwo8192P49297RowsPart3
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 25.0 peak RSS+swap MiB 3159
+
+$ Scale133GenusTwo8192P49297RowsPart4
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 23.0 peak RSS+swap MiB 3182
+
+$ Scale133GenusTwo8192P49297RowsPart5
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 19.0 peak RSS+swap MiB 3176
+
+$ Scale133GenusTwo8192P49297RowsPart6
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part6' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 18.0 peak RSS+swap MiB 3187
+
+$ Scale133GenusTwo8192P49297RowsPart7
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part7' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 19.0 peak RSS+swap MiB 3185
+
+$ Scale133GenusTwo8192P49297RowsPart8
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297Part8' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 6.0 peak RSS+swap MiB 3145
+
+$ Scale133GenusTwo8192P49297Rows
+'OMA.SemiMagicCubes.Scale133Local.High.rows49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3070
+
+$ Scale133GenusTwo8192P49297GridPart0
+'OMA.SemiMagicCubes.Scale133Local.High.grid49297Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 14.0 peak RSS+swap MiB 3272
+
+$ Scale133GenusTwo8192P49297GridPart1
+'OMA.SemiMagicCubes.Scale133Local.High.grid49297Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 11.0 peak RSS+swap MiB 3277
+
+$ Scale133GenusTwo8192P49297Grid
+'OMA.SemiMagicCubes.Scale133Local.High.grid49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 3.0 peak RSS+swap MiB 2905
+
+$ Scale133GenusTwo8192P49297
+'OMA.SemiMagicCubes.Scale133Local.High.valid49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 7.0 peak RSS+swap MiB 3467
+
+$ Scale133GenusTwo8192Result
+'OMA.SemiMagicCubes.Scale133Local.High.row_classes8192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.marked8192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.common8192_from_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.all_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 11.0 peak RSS+swap MiB 6639
+
+$ Scale133GenusTwo8192Height
+'OMA.SemiMagicCubes.Scale133Local.High.two_locks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.height_of_locks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.height8192' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 6694
+
+$ Scale133GenusTwo8192Saturation
+'OMA.SemiMagicCubes.Scale133Local.High.Atlas.tile_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.corrections' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 5.0 peak RSS+swap MiB 3196
+
+$ Scale133GenusTwo8192Intermediate
+'OMA.SemiMagicCubes.Scale133Local.High.Place.local_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.Place.classes_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 5.0 peak RSS+swap MiB 3192
+
+$ Scale133GenusTwo8192P16927Saturation
+'OMA.SemiMagicCubes.Scale133Local.High.axis16927_false_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.axis16927_false_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.axis16927_true_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.axis16927_true_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.saturated16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 34.0 peak RSS+swap MiB 3325
+
+$ Scale133GenusTwo8192P49297Saturation
+'OMA.SemiMagicCubes.Scale133Local.High.axis49297_false_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.axis49297_false_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.axis49297_true_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.axis49297_true_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.saturated49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 59.0 peak RSS+swap MiB 3498
+
+$ Scale133GenusTwo8192LocalLevels
+'OMA.SemiMagicCubes.Scale133Local.High.marked_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.local_levels16927' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.local_levels49297' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 7.0 peak RSS+swap MiB 6196
+
+$ Scale133GenusTwo8192P1999Data
+exit 0 seconds 5.0 peak RSS+swap MiB 3101
+
+$ Scale133GenusTwo8192P1999Tiles
+'OMA.SemiMagicCubes.Scale133Local.High.small1999' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.large1999' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 3241
+
+$ Scale133GenusTwo8192P1999Cover
+'OMA.SemiMagicCubes.Scale133Local.High.cover1999' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3199
+
+$ Scale133GenusTwo8192P1999Cubes
+'OMA.SemiMagicCubes.Scale133Local.High.cubes1999' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 6.0 peak RSS+swap MiB 3208
+
+$ Scale133GenusTwo8192P1999Rows
+'OMA.SemiMagicCubes.Scale133Local.High.rows1999' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 15.0 peak RSS+swap MiB 3288
+
+$ Scale133GenusTwo8192P1999Grid
+'OMA.SemiMagicCubes.Scale133Local.High.grid1999' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 2812
+
+$ Scale133GenusTwo8192P1999
+'OMA.SemiMagicCubes.Scale133Local.High.valid1999' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3191
+
+$ Scale133GenusTwo8192P4789Data
+exit 0 seconds 5.0 peak RSS+swap MiB 3189
+
+$ Scale133GenusTwo8192P4789Tiles
+'OMA.SemiMagicCubes.Scale133Local.High.small4789' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.large4789' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 9.0 peak RSS+swap MiB 3297
+
+$ Scale133GenusTwo8192P4789Cover
+'OMA.SemiMagicCubes.Scale133Local.High.cover4789' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 18.0 peak RSS+swap MiB 3201
+
+$ Scale133GenusTwo8192P4789Cubes
+'OMA.SemiMagicCubes.Scale133Local.High.cubes4789' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 10.0 peak RSS+swap MiB 3214
+
+$ Scale133GenusTwo8192P4789Rows
+'OMA.SemiMagicCubes.Scale133Local.High.rows4789' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 43.0 peak RSS+swap MiB 3172
+
+$ Scale133GenusTwo8192P4789Grid
+'OMA.SemiMagicCubes.Scale133Local.High.grid4789' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 2975
+
+$ Scale133GenusTwo8192P4789
+'OMA.SemiMagicCubes.Scale133Local.High.valid4789' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 4.0 peak RSS+swap MiB 3050
+
+$ Scale133GenusTwo8192P7393Data
+exit 0 seconds 3.0 peak RSS+swap MiB 3122
+
+$ Scale133GenusTwo8192P7393Tiles
+'OMA.SemiMagicCubes.Scale133Local.High.small7393' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.large7393' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 10.0 peak RSS+swap MiB 3253
+
+$ Scale133GenusTwo8192P7393Cover
+'OMA.SemiMagicCubes.Scale133Local.High.cover7393' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 22.0 peak RSS+swap MiB 3159
+
+$ Scale133GenusTwo8192P7393Cubes
+'OMA.SemiMagicCubes.Scale133Local.High.cubes7393' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 11.0 peak RSS+swap MiB 3165
+
+$ Scale133GenusTwo8192P7393Rows
+'OMA.SemiMagicCubes.Scale133Local.High.rows7393' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 48.0 peak RSS+swap MiB 3243
+
+$ Scale133GenusTwo8192P7393Grid
+'OMA.SemiMagicCubes.Scale133Local.High.grid7393' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 3.0 peak RSS+swap MiB 3084
+
+$ Scale133GenusTwo8192P7393
+'OMA.SemiMagicCubes.Scale133Local.High.valid7393' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 3.0 peak RSS+swap MiB 3133
+
+$ Scale133GenusTwo8192Extra
+'OMA.SemiMagicCubes.Scale133Local.High.certified_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.height_verified_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.gained_locks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.expanded_from_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.gained_products' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Local.High.height_after_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 6.0 peak RSS+swap MiB 6220
+
+$ Scale133GenusTwo8192Factors
+'OMA.SemiMagicCubes.Scale133Local.High.remaining_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.remaining_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 15.0 peak RSS+swap MiB 3673
+
+$ Scale133GenusTwo8192Residual
+'OMA.SemiMagicCubes.Scale133Local.High.residual_products' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Local.High.remaining_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.remaining_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.height_after_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 6185
+
+$ Scale133GenusTwo8192Numerators
+'OMA.SemiMagicCubes.Scale133Local.High.compatible_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.numerator_common_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.High.primitive_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 seconds 8.0 peak RSS+swap MiB 6229

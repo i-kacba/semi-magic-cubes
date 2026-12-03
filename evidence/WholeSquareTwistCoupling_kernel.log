@@ -1,0 +1,125 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTwistCoupling
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.three_pairs_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.strip_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.unequal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.tag_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.tag_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.retains_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.mixed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.mixed_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.mixed_retains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.four_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCoupling.local_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareTwistCouplingControl
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.eight' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.primitive_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.noncube_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.local_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.gap_vals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.tag_vals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingControl.independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistCouplingEscape
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingEscape.tag_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingEscape.private_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingEscape.full_completions_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingEscape.fixed_raw_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingEscape.rat_cube_of_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingEscape.supported_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingEscape.many_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistCouplingBounds
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.finite_keys_of_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.finite_iff_raw_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.absolute_gap_iff_raw_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.finite_common_keys' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.finite_key_fiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.key_of_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.fixed_raw_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.different_on_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingBounds.finite_paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistCouplingProducts
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.height_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.fixed_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.supported_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.finite_distinct_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.support_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.finite_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.axis_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.two_keys' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.corner_fiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingProducts.mixed_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistCouplingAnomalous
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingAnomalous.incompatible_threshold' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingAnomalous.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingAnomalous.move_row' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistCouplingAnomalous.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

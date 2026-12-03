@@ -1,0 +1,71 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a9a5cf87c418b2bdc7a75192da6e74431fdf126af35fe34573487d5f7bacad8f  src/WholeSquareAdjugateShape.lean
+2b9f21ceb564b0a4afe23abe2020debdcf63ffaa875fdff9c8bf2af73cbc306b  src/WholeSquareAdjugateCofactorBudget.lean
+Checking WholeSquareAdjugateShape
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.quad_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.cube_fact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.term_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.affine_secant_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.mixed_rectangle_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.nodes' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.gaps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.roots' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.steps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.minors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.mixed' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.affine' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.stepCap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.admissible' depends on axioms: [propext, Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.vertex_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.snap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.snap_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.snap_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.snap_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.snap_mean_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.snap_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.cast_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateShape.0.OMA.SemiMagicCubes.WholeSquareAdjugateShape.cast_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.snap_vertex_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.arithmetic_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.margin_of_envelopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateShape.height_of_five_family_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

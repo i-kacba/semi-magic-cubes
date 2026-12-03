@@ -1,0 +1,36 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareParityFrameCosetChecks
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.no_three_kernel_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.same_level_orbit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.frameAt_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.normalized_frame_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.frame_ordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.frame_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.physical_frame_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.unqualified_frame_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.ordinate01_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.ordinate01_plus_flex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.orbit_sizes' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.no_physical_orbit' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareParityFrameCosetChecks.s3_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+b63531383464f0851f4be238ca598ac43392b65c8ce209a12ebc454956b8def9  src/WholeSquareParityFrameCosetChecks.lean

@@ -1,0 +1,51 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+346ff6182067261183607d0d0b17a06fbc7d6bc4590f165fdb50222ef24f6ed8  src/WholeSquareAxialRealLogTranslation.lean
+Checking WholeSquareAxialRealLogTranslation
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.add_ordinatePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.translatedY_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.integrated_translation_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.realLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.realLog_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.lift_eq_fermat_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.realLog_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.tail_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogTranslation.tail_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6c18ff0b89370cf30b0eced7998eb29632643998615d94ad4a0aad83a13ac0ea  src/WholeSquareAxialRealLogGrid.lean
+Checking WholeSquareAxialRealLogGrid
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogGrid.mark_relation_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogGrid.rationalInclusion_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogGrid.rational_mark_relation_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogGrid.tail_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogGrid.common_actual_rational_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialRealLogGrid.on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

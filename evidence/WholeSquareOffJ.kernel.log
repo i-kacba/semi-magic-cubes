@@ -1,0 +1,39 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+'OMA.SemiMagicCubes.OffJ.macaulay_rank_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.mons1_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.mons2_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.mons3_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.mons4_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.exponent_covers' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.monomials_nodup' depends on axioms: [propext]
+'OMA.SemiMagicCubes.OffJ.pivot_rows_nodup' depends on axioms: [propext]
+'OMA.SemiMagicCubes.OffJ.field_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.root_chart' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.line_chart' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.point_order' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.log_indices' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.tangent_pivot_invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.root_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.ordered_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.pivot_coefficients' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.OffJ.residual_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+ba4c0dac64ef092dc4db2da6a56301cc99cf9cb7db27a7d39010779d5dabeaa6  WholeSquareOffJChart.lean
+ab0dbf7aab85ecacd14a43e0009a97ff71f8973610db775e2b7957db3342cfae  WholeSquareOffJJetCheck0.lean
+77e8e0862e1410d51d69c8dc4d093b6ebb118ab640f7dbb8caec48e118b2763b  WholeSquareOffJJetCheck1.lean
+7875f7bd3babcbabad8365a2c778d69c91070b6650aff72738568e9c6601acc1  WholeSquareOffJJetCheck2.lean
+c485c3b50de5a3747631dc9fa75d9ed4ba3cc975a94281a4a3b53e6c26b25a1a  WholeSquareOffJJetCheck3.lean
+01577269c09324d289384a7eae57237ca6002ba776c718f13b987ff682d378bc  WholeSquareOffJJetCheck4.lean
+b3f87520b99f8d2030eabccd89827d3afb497a6167a8a014b1bb45960e08d57c  WholeSquareOffJJetCheck5.lean
+d7e4e1d4d25dcbe9187e5e7dbf2e776dc7befd317e6cf3c8972e8c02414820dd  WholeSquareOffJJetCheck6.lean
+97ac0b77e81a03a0d5ad2352c5fbca7bee6533d8bb15cb6470e82956508a70af  WholeSquareOffJJetData.lean
+2467ea75213d2a3bcd7822170db0c093998e7ac0cc339bcaaeec0fba26b16fe4  WholeSquareOffJJetEquations.lean
+5167b400479f40034ffaffb0bfb327e5036f60b7314e9b4dd2ebe62697631761  WholeSquareOffJJets.lean
+02c8808c9d2598c7c30bcd8d8a318b57c02dd46642873352780d64a61a33b147  WholeSquareOffJRank.lean
+20b6b6bf38b5ec68365f32148b83a1e322d69d0bda04d1bf279ad4b266c3738c  WholeSquareOffJRankA.lean
+7266a45b58bc51e509cdcdffbb9cb699a1c23a97eb4eac95d0fa3d19f5c4c9fe  WholeSquareOffJRankB.lean
+27d252043c587c93f08ab1b69864590613adb9799a5e6b3a17f558cfd329d101  WholeSquareOffJRankC.lean
+82f7eaafb42408829c603b94cefc40cebc686cf87b5a64a9a7348abd4dcbd6ba  WholeSquareOffJRankData.lean
+48357828dd629fdbfb900c51f7773a7ecbb782f810105fbb5447a1eaef007d32  WholeSquareOffJRankSetup.lean
+470a1f443398473ae73d38934841929e0138de7d060af5ffad45c8649b520fb7  WholeSquareOffJTangentData.lean

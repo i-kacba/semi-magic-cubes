@@ -1,0 +1,6 @@
+exact: D_0 = k1 D_1 over Q(theta)
+flips (0, 0): radius bound 5.06e-73, disk gap >= 0.142, splittings rejected 28 of 32, smallest certified |minor| 3.35
+flips (0, 1): radius bound 9.66e-74, disk gap >= 0.843, splittings rejected 28 of 32, smallest certified |minor| 6.12
+flips (1, 0): radius bound 9.66e-74, disk gap >= 0.843, splittings rejected 28 of 32, smallest certified |minor| 6.12
+flips (1, 1): radius bound 5.06e-73, disk gap >= 0.142, splittings rejected 28 of 32, smallest certified |minor| 3.35
+certificate complete: in every case the four known real sections are the only real sections

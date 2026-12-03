@@ -1,0 +1,21 @@
+# atoms=46 kinds=('single', 'all')  (sum of the nine heights normalised to 9)
+all-equal                F_min = 2.0226e+01   max |Gram residual| = 0.502   max floor excess = 0.749
+      largest masses: [('single(0, 0)(0, 0)', 0.749), ('single(0, 1)(0, 0)', 0.749), ('single(1, 0)(0, 0)', 0.749), ('single(0, 2)(0, 0)', 0.749), ('single(1, 2)(0, 0)', 0.749), ('single(2, 0)(0, 0)', 0.749), ('single(1, 1)(0, 0)', 0.749), ('single(2, 1)(0, 0)', 0.749)]
+row-Mercedes             F_min = 3.7059e+00   max |Gram residual| = 0.176   max floor excess = 0.353
+      largest masses: [('single(2, 1)(1, 2)', 0.706), ('single(2, 2)(1, 2)', 0.706), ('single(2, 0)(1, 2)', 0.706), ('single(0, 0)(1, 2)', 0.706), ('single(0, 2)(1, 2)', 0.706), ('single(0, 1)(1, 2)', 0.706), ('single(1, 1)(1, 2)', 0.706), ('single(1, 0)(1, 2)', 0.706)]
+T-row (e, e+f, e-f)      F_min = 1.7731e-01   max |Gram residual| = 0.099   max floor excess = 0.148
+      largest masses: [('single(1, 0)(0, 0)', 0.403), ('single(2, 0)(0, 0)', 0.403), ('single(1, 2)(0, 0)', 0.403), ('single(1, 1)(0, 0)', 0.403), ('single(2, 2)(0, 0)', 0.403), ('single(2, 1)(0, 0)', 0.403), ('single(1, 0)(0, 1)', 0.394), ('single(1, 1)(0, 1)', 0.394)]
+T-corner                 F_min = 2.0294e+00   max |Gram residual| = 0.596   max floor excess = 0.431
+      largest masses: [('single(0, 1)(1, 0)', 0.9), ('single(0, 2)(0, 0)', 0.633), ('single(1, 0)(0, 0)', 0.633), ('single(2, 0)(0, 0)', 0.633), ('single(2, 1)(0, 0)', 0.612), ('single(1, 2)(0, 0)', 0.599), ('single(1, 2)(1, 0)', 0.543), ('single(2, 1)(1, 0)', 0.538)]
+row-constant random 0    F_min = 8.1527e+00   max |Gram residual| = 0.746   max floor excess = 0.682
+      largest masses: [('single(1, 1)(1, 2)', 0.835), ('single(1, 2)(1, 2)', 0.835), ('single(1, 0)(1, 2)', 0.835), ('single(0, 0)(1, 2)', 0.484), ('single(0, 2)(1, 2)', 0.484), ('single(0, 1)(1, 2)', 0.484), ('single(2, 1)(1, 2)', 0.458), ('single(2, 0)(1, 2)', 0.458)]
+row-constant random 1    F_min = 1.7933e+01   max |Gram residual| = 0.992   max floor excess = 0.508
+      largest masses: [('single(0, 0)(1, 2)', 0.645), ('single(0, 1)(1, 2)', 0.645), ('single(0, 2)(1, 2)', 0.645), ('single(2, 0)(1, 2)', 0.581), ('single(2, 1)(1, 2)', 0.581), ('single(2, 2)(1, 2)', 0.581), ('single(1, 1)(0, 1)', 0.481), ('single(1, 2)(0, 1)', 0.481)]
+row-constant random 2    F_min = 1.9533e+01   max |Gram residual| = 1.316   max floor excess = 0.595
+      largest masses: [('single(0, 0)(0, 0)', 0.65), ('single(0, 1)(0, 0)', 0.65), ('single(0, 2)(0, 0)', 0.65), ('single(1, 0)(1, 2)', 0.582), ('single(1, 1)(1, 2)', 0.582), ('single(1, 2)(1, 2)', 0.582), ('single(2, 1)(1, 2)', 0.546), ('single(2, 0)(1, 2)', 0.546)]
+generic random 0         F_min = 1.1356e+01   max |Gram residual| = 1.641   max floor excess = 0.907
+      largest masses: [('single(0, 1)(1, 0)', 1.117), ('single(0, 2)(1, 0)', 0.951), ('single(1, 1)(0, 1)', 0.941), ('single(0, 0)(0, 1)', 0.787), ('single(2, 1)(0, 1)', 0.549), ('single(2, 2)(0, 1)', 0.519), ('single(2, 0)(0, 0)', 0.494), ('single(0, 0)(0, 0)', 0.449)]
+generic random 1         F_min = 6.0529e+00   max |Gram residual| = 1.144   max floor excess = 0.707
+      largest masses: [('single(2, 1)(0, 1)', 1.264), ('single(0, 0)(1, 0)', 0.994), ('single(2, 0)(0, 1)', 0.762), ('single(2, 2)(0, 1)', 0.587), ('single(1, 0)(0, 1)', 0.509), ('single(0, 1)(1, 0)', 0.431), ('single(1, 0)(0, 0)', 0.404), ('single(0, 2)(1, 0)', 0.373)]
+generic random 2         F_min = 1.9652e+01   max |Gram residual| = 2.864   max floor excess = 0.950
+      largest masses: [('single(2, 1)(1, 0)', 0.876), ('single(2, 0)(0, 1)', 0.643), ('single(1, 0)(1, 0)', 0.586), ('single(2, 2)(1, 0)', 0.388), ('single(2, 2)(0, 0)', 0.361), ('single(2, 1)(0, 0)', 0.34), ('single(0, 2)(1, 1)', 0.31), ('single(0, 2)(1, 2)', 0.31)]

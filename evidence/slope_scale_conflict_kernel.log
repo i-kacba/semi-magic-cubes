@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Pinned lake env, PREPEND the following lookup directories in order:
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeScaleConflict.olean ../semi-magic-cubes/SlopeScaleConflict.lean
+'OMA.SemiMagicCubes.SlopeScaleConflict.prime_dvd_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleConflict.rows_108_247' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleConflict.no_common_108_247' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleConflict.rows_97_585' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeScaleConflict.no_common_97_585' depends on axioms: [propext, Classical.choice, Quot.sound]
+9d42cf5287b4cb52c34b168164124e4dc9331a4871783f7fe398ed0eb56305f6  ../semi-magic-cubes/SlopeScaleConflict.lean
+a574d791e711bdf77cdf329e33e3c5debd7afb0bc61cff26db9ee31d9312691b  ../semi-magic-cubes/SlopeThreeParts.lean
+827bdeba4faca7592a9d7a025c7eedc94910df01de9c6d534ecbaa0cdebd6d8b  /tmp/semi-magic-local-nine.mr24KJrr/SlopeScaleConflict.olean
+ef2d4fc123070cfe7fa7db66ec0a8b74638241709bc51fcb17d5eefe482a06ad  /tmp/semi-magic-local-nine.mr24KJrr/SlopeThreeParts.olean
+exit 0

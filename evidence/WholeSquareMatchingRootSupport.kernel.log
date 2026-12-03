@@ -1,0 +1,217 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d321ba6d5f9a82b70e411872d35db77592b6fd31e5a9b5a3837ed5df8561325e  src/WholeSquareMatchingRootSupport.lean
+Checking WholeSquareMatchingRootSupport
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.ninth_nonrational_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.line_permutations' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.mul_grid_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.supported_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.finite_matching_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.eight' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.strict' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.unit_and_gaps' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.not_cube_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.ninth_nonintegral_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.physical_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.affine_matching' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.physical_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.cube_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.base_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.reduced_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.reduced_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.split_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.clean_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.band_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.shared_order' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.missing_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.unit_line_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.one_prime_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.prime_orientations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.incompatible_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.diagonal_grid' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.depth_increment' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.eight_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.unramified_unit_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.split_end_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.all_odd_ramifies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.eight_odd_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.sf_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.sf_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.sf_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.orientation_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.swapped_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.staggered_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.simultaneous_odd_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.completed_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.finite_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.infinitely_many_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.ninth_nonrational_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.line_permutations' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.mul_grid_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.supported_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.finite_matching_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.eight' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.strict' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.unit_and_gaps' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.not_cube_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.Example.ninth_nonintegral_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.physical_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.affine_matching' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.physical_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.cube_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.base_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.reduced_gap' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.reduced_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.split_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.clean_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.band_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.shared_order' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.missing_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.unit_line_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.one_prime_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.prime_orientations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.incompatible_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.diagonal_grid' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.depth_increment' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.eight_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.unramified_unit_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.split_end_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.all_odd_ramifies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.eight_odd_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.sf_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.sf_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.sf_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.orientation_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.swapped_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.staggered_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.simultaneous_odd_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.completed_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.finite_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchingRootSupport.infinitely_many_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,34 @@
+Exit status 0
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d83ae3d8dd957a078fa38edab15cf12682af7f3f2607a7185c122aed6e1d65f6  src/WholeSquareInterceptReciprocity.lean
+Checking WholeSquareInterceptReciprocity
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.eisenstein_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.reduction_cube' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.phi36_difference' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.difference_at_opposite' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.eighteen_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.shared_phase' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.norm_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.simple_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.opposite_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.phase_difference_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.paired_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.paired_sum_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.cube_digit_separation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterceptReciprocity.away_support_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

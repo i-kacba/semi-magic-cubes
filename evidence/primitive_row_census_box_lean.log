@@ -1,0 +1,19 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/PrimitiveRowCensusBox.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 a6ab0dd06983367b619cef83eb7ebc0b8d966da9de43c6a9f4f1a21c8357f81d; local imports: PrimitiveRowCensus.lean sha256 e73d275ea676e0ff5d5b35d55072fbae8cc72ad3b0e0798ba1514a3afa31dc7f; their own import closures built in README order from this folder; run under a 3 GiB cgroup cap without swap)
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.CTree.all_get' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.enum_sound' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.nonCube_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.no_triple_of_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.enum40' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.buckets40' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.no_census_triple_40' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.no_bounded_solution_40' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.PrimitiveRowCensusBox.control_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=23
+# cgroup_memory_peak_MB=2258

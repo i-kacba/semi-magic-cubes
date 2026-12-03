@@ -1,0 +1,13 @@
+d86b1ef15d20b132a67e99a3053637972f8474b52fa700ca6d82e9133adf6902  src/WholeSquareWeightedSpan.lean
+00fa223413b66ad5dc51327406458f9bf9255d1be44d3f06a6d74f2db8158f2f  src/WholeSquareMixedHeight.lean
+c94f8e1a3d616d415d8651053997d5d6c67e8d8edb87466b243f2f80361b3278  src/WholeSquareMixedDistortion.lean
+86c9701444c41df751cb1a64acd95b17fd2650e0275846c485016ccd47329b41  src/WholeSquareMixedMinor.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareWeightedSpan
+'OMA.SemiMagicCubes.WholeSquareWeightedSpan.minor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWeightedSpan.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+b0afff0723fd5bddf34762bbdc7f34ae2d18385de135da388fa8ccc977c893dc  build/WholeSquareWeightedSpan.olean

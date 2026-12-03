@@ -1,0 +1,4 @@
+(7,1,8)  README (7,1,1): y^2 = x^3 + 784; generators on curve: True; PARI rank bounds [1, 1]; torsion [3] gens [[0, 28]]; regulator of stated points 0.894276; index in the 200-saturation 1.000000
+(1,151,26): y^2 = x^3 + 246615616; generators on curve: True; PARI rank bounds [2, 2]; torsion [3] gens [[0, 15704]]; regulator of stated points 20.460516; index in the 200-saturation 1.000000
+(37,1,38): y^2 = x^3 + 31629376; generators on curve: True; PARI rank bounds [2, 2]; torsion [3] gens [[0, 5624]]; regulator of stated points 12.270377; index in the 200-saturation 1.000000
+(4921,1,8) README (4921,1,1): y^2 = x^3 + 387459856; generators on curve: True; PARI rank bounds [3, 3]; torsion [3] gens [[0, 19684]]; regulator of stated points 36.737563; index in the 200-saturation 1.000000

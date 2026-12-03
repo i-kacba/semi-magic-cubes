@@ -1,0 +1,11 @@
+# lake env lean -R ../semi-magic-cubes  ../semi-magic-cubes/ExclusiveDiagonal3926Row.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 d4ee4450247e2a1a0fbfd67162a0d8ce018e41d0e20e37002987f8a04c6feb68; imports: ExclusiveDiagonal3926Sieve.lean sha256 82abe8e48be7a2d19f985fe269998fb0b320cf53a4ef249862f394a583ccd3b7; RowDifferenceLabelHeight.lean sha256 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf; import closure built from this folder into an independent scratch olean directory: 36 stale: [] dependency oleans, stale list shown; niced, run alone under a 4 GiB cgroup cap without swap)
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Row.R_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Row.not_1_151_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Row.row_not_1_151_26' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Row.row_not_1_151_26_of_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0 seconds=10
+# cgroup_memory_peak_MB=842

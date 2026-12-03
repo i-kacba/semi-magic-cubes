@@ -1,0 +1,15 @@
+Lean 4.33.1 (819816b2e0a3), checked oleans and axiom reports for each listed module.
+From .oma/formal-conjectures with the indexed dependencies on LEAN_PATH, for each module:
+  lake env lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+ecf83c06da3e8635b20da3cf9e0bc208a4304cdd61daa668361d03e3bbac7dac  RowSlopeSquare.lean
+0c91457af88ef41d8499cf0ad22fa0e74cf6fdc00a21413ae464a41eb5b72a51  ThirdRowExclusivePatterns.lean
+841602d86991989c2be9dac79c26c897364e48b537ab502902ac90f58a3bcdeb  ThirdRowSmallPartsCertificate.lean
+3431160e1c252e44707108f5e6486a144c4f0e6be2af4edaf2b1969046994c36  ThirdRowSmallPartsSieve.lean
+fc6059ca43da054d52016bbea2135aedb7342e809b5358f2f509df3acdab2e7b  ThirdRowSmallParts.lean
+'OMA.SemiMagicCubes.ThirdRowSmallParts.all_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSmallParts.all_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSmallParts.all_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSmallParts.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSmallParts.two_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSmallParts.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSmallParts.third_base_height' depends on axioms: [propext, Classical.choice, Quot.sound]

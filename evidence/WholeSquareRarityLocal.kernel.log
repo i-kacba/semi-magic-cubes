@@ -1,0 +1,51 @@
+Lean, formal-conjectures revision, mathlib revision, and Lean source SHA256 follow.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+0c0b53941cecfe5f2f288687ca6b3acd30f43e00493e91b3342003bce529e86e  src/WholeSquareRarityLocal.lean
+Checking WholeSquareRarityLocal
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.closure_coordinates' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.critical_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.inert_bounds_of_rescue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.finite_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.finite_dependence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.zero_cube_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.divide_cube_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.moments_in_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.closure_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.cubeMultiplicity_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.modular_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.inert_cube_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.unit_cube_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.row_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.block_coordinates' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.scaling_exponents' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.cubeFibreCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.cross_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.additive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.physical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.card_rootData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.weightedCount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.primitive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.root_primitive_iff' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.cube_digit' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.cube_digit_three' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.cube_scale' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.cube_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityLocal.inert_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+166 math expressions extracted
+
+pdflatex rendered every extracted expression successfully.

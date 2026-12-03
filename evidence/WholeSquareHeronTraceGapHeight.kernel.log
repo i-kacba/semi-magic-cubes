@@ -1,0 +1,28 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+5e6271cb6df0402e21be779ab5a633c6d9e07fb29ed7d2a3bcd03c014551eb8e  src/WholeSquareHeronTraceGapHeight.lean
+b5c28e777c11df1c99df5e52fff8c31d6577beb2ce94b68c029a3bff7b7f16be  build/WholeSquareHeronTraceGapHeight.olean
+Checking WholeSquareHeronTraceGapHeight
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.finite_iff_one_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.twice_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.weighted_height_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.gap_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.exists_nonzero_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.nonzero_gap_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.root_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTraceGapHeight.root_sqrt_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

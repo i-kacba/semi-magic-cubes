@@ -1,0 +1,41 @@
+# Pinned Lean 4.33.1 / formal-conjectures 9097e2f9; import chain ResearchClaims RectangleQuotient ShapeTranslate FourOffsetCurve FourOffsetSieve FourOffsetColeman
+# FourOffsetCurve.lean sha256 3d62f689…, FourOffsetSieve.lean sha256 63404016…, FourOffsetColeman.lean sha256 86884ec1…
+# every file: exit 0, no warnings, no sorry or native_decide
+
+## FourOffsetSieve.lean (exit 0, 20 axiom reports)
+'OMA.SemiMagicCubes.FourOffsetSieve.E7_three_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.E89_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.R89_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.E7_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.E89_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.T89_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.red_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.xy_T7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.T7_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.three_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.zmultiples_T7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.sieve_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.red_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.C7_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.omega7_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.extra_disk_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.no_extra_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.E_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetSieve.phi1_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## FourOffsetColeman.lean (exit 0, 14 axiom reports)
+'OMA.SemiMagicCubes.FourOffsetColeman.strassmann_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.tiny_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.affine_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.inf_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.centre_of_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.known4_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.lead_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.known_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.no_infinite_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.known_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.hC_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.control_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.omega_coeffs' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.FourOffsetColeman.differential_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]

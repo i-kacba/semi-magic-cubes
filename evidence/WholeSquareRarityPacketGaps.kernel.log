@@ -1,0 +1,26 @@
+Exit status: 0. Per-module execution limit: 35 seconds.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+393b59341ca8318b58d9ca6f0fa87bfd90a87ec0d43661a607eac3cfe84785e7  src/WholeSquareRarityPacketGaps.lean
+Checking WholeSquareRarityPacketGaps
+
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.crossed_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.both_small_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.integer_pair_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.additive_rectangle_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.zero_gap_cross_class' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.opposite_alignment' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.fixed_slice_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityPacketGaps.physical_gap_gt_height_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

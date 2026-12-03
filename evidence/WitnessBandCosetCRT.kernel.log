@@ -1,0 +1,26 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+040ea9ddfdf001e56642eeb4963693f8217511b4af65aedf4a324b15b6490c97  WitnessBandCosetCRT.py
+3c6125684083fa60d71d528f1f2da3d67a2bf7303654a889eae48c422926e92e  WitnessBandCosetCRT.lean
+3de6e90ae62adc273d9a4da3a446ad48d95f102fbd6eb29bab58d0bb67f65bf9  WitnessBandCosetCRTBridge.lean
+3825b8aef352590afacecc339f3ee460fd1e9e80945e636e3d6ab59d666687b0  WitnessBandCosetJoin.lean
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessBandCosetCRT
+'OMA.WitnessBandCosetCRT.place_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetCRT.support_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetCRT.run_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetCRT.final_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetCRT.excludes_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessBandCosetCRTBridge
+'OMA.WitnessBandCosetCRT.word_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetCRT.completion_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessBandCosetCRT.coset_no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+6f96f4d61befa8178b358967d838df36ad7e38d5f6078705d1ef775976c0fbc0  WitnessBandCosetJoin.scan.jsonl
+744f47a157305e332bafa57bbf7ef73751647b2bf4c3b851d4ee1e38fd30cea2  WitnessBandCosetCRT.scan.jsonl
+
+

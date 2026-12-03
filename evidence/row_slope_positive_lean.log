@@ -1,0 +1,8 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+From .oma/formal-conjectures with the indexed dependencies on LEAN_PATH: lake env lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/RowSlopePositive.olean" ../semi-magic-cubes/RowSlopePositive.lean
+ecf83c06da3e8635b20da3cf9e0bc208a4304cdd61daa668361d03e3bbac7dac  RowSlopeSquare.lean
+c47c823d9a43fc35c4222107f83f598884f753a73fde8684d024e1de74a51571  RowSlopePositive.lean
+'OMA.SemiMagicCubes.RowSlopeSquare.root_slope_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowSlopeSquare.slope_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowSlopeSquare.row_iff_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowSlopeSquare.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

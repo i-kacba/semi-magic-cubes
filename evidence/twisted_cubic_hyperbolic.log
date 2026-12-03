@@ -1,0 +1,184 @@
+pattern 100: dim -1
+pattern 101: dim -1
+pattern 103: dim 1
+  component 1, dim 1
+x3^2+3*y3^2-2*y3+3,
+2*y2*y3^2-2*y2*y3+2*y2-x3*y3-y3^2+y3,
+y2*x3-y2*y3+y2+2*y3,
+x2+2*y2*x3+y2-x3+3*y3,
+2*y1*y3^2-2*y1*y3+2*y1-x3*y3+y3^2-y3,
+y1*x3+y1*y3-y1+2*y3,
+2*y1*y2+2*y1*y3-2*y1+x2+y2-x3+y3,
+x1+y1*x3*y3-2*y1*x3+x2-y2*x3*y3+2*y2*x3+x3*y3-2*x3
+  component 2, dim 1
+x3^2+3*y3^2-2*y3+3,
+2*y2*y3^2-2*y2*y3+2*y2+x3*y3-y3^2+y3,
+y2*x3+y2*y3-y2-2*y3,
+x2+2*y2*x3-y2-x3-3*y3,
+2*y1*y3^2-2*y1*y3+2*y1+x3*y3+y3^2-y3,
+y1*x3-y1*y3+y1-2*y3,
+2*y1*y2+2*y1*y3-2*y1-x2+y2+x3+y3,
+x1+y1*x3*y3-2*y1*x3+x2-y2*x3*y3+2*y2*x3+x3*y3-2*x3
+pattern 120: dim 2
+  component 1, dim 2
+y2^2*y3^2-y2^2*y3+y2^2+y2*y3^2+y2*y3+y3^2,
+x2*y3-x2+y2*x3+x3,
+x2*y2+2*x2*y3-x2-y2^2*x3*y3-y2*x3*y3-x3*y3+x3,
+2*x2^2+x2*y2^2*x3*y3^2-x2*y2^2*x3*y3+x2*y2^2*x3+x2*y2*x3*y3^2-x2*y2*x3*y3+x2*x3*y3^2-4*x2*x3+2*x3^2,
+y1*y3^3-y1+y2*y3^3+y2+y3^3+y3,
+2*y1*x3*y3^2+2*y1*x3*y3+2*y1*x3-x2*y2^2*y3^3+x2*y2^2*y3^2-x2*y2^2*y3+x2*y2*y3^3-3*x2*y2*y3^2+2*x2*y2*y3-x2*y3^3+2*x2*y3-4*x2+2*y2*x3*y3^2-2*y2*x3*y3+2*y2*x3+4*x3,
+y1*y2+y1*y3^2+y2*y3^2+y3^2,
+4*y1*x2+2*y1*x3*y3^2-2*y1*x3*y3-2*y1*x3+x2*y2^2*y3^2-x2*y2^2*y3+x2*y2^2-x2*y2*y3^2+3*x2*y2*y3-2*x2*y2+x2*y3^2-2*x2+2*y2*x3*y3^2-2*y2*x3*y3+2*y2*x3+2*x3*y3^2+2*x3,
+y1^2*y3^2+y1^2*y3+y1^2+y1*y2*y3^2+y1*y3^2-y2*y3,
+2*x1-y1*x2*y3^2+y1*x2*y3+y1*x2-x2*y2*y3^2+x2*y2*y3-x2*y2-x2*y3^2+x2*y3-2*x2
+pattern 121: dim -1
+pattern 123: dim 0
+  component 1, dim 0
+3*y3^2+y3-1,
+x3^2+3*y3,
+y2+1,
+x2-2*x3,
+3*y1+x3^2+2,
+x1-x3
+pattern 130: dim 0
+  component 1, dim 0
+3*y3^2+4*y3-3,
+x3,
+2*y2-3*y3+3,
+2*x2^2-21*y3+9,
+2*y1+3*y3-3,
+x1+x2
+pattern 131: dim 0
+  component 1, dim 0
+3*y3^2-y3-1,
+x3^2-3*y3,
+y2-1,
+x2-2*x3,
+3*y1-x3^2-2,
+x1-x3
+pattern 133: dim -1
+pattern 200: dim -1
+pattern 201: dim 2
+  component 1, dim 2
+y2^2*y3^2+y2^2*y3+y2^2+y2*y3^2-y2*y3+y3^2,
+x2*y3+x2-y2*x3-x3,
+x2*y2-2*x2*y3-x2+y2^2*x3*y3+y2*x3*y3+x3*y3+x3,
+2*x2^2+x2*y2^2*x3*y3^2+x2*y2^2*x3*y3+x2*y2^2*x3+x2*y2*x3*y3^2+x2*y2*x3*y3+x2*x3*y3^2-4*x2*x3+2*x3^2,
+y1*y3^3+y1+y2*y3^3-y2+y3^3+y3,
+2*y1*x3*y3^2-2*y1*x3*y3+2*y1*x3+x2*y2^2*y3^3+x2*y2^2*y3^2+x2*y2^2*y3-x2*y2*y3^3-3*x2*y2*y3^2-2*x2*y2*y3+x2*y3^3-2*x2*y3-4*x2+2*y2*x3*y3^2+2*y2*x3*y3+2*y2*x3+4*x3,
+y1*y2+y1*y3^2+y2*y3^2+y3^2,
+4*y1*x2+2*y1*x3*y3^2+2*y1*x3*y3-2*y1*x3+x2*y2^2*y3^2+x2*y2^2*y3+x2*y2^2-x2*y2*y3^2-3*x2*y2*y3-2*x2*y2+x2*y3^2-2*x2+2*y2*x3*y3^2+2*y2*x3*y3+2*y2*x3+2*x3*y3^2+2*x3,
+y1^2*y3^2-y1^2*y3+y1^2+y1*y2*y3^2+y1*y3^2+y2*y3,
+2*x1-y1*x2*y3^2-y1*x2*y3+y1*x2-x2*y2*y3^2-x2*y2*y3-x2*y2-x2*y3^2-x2*y3-2*x2
+pattern 203: dim 0
+  component 1, dim 0
+3*y3^2+4*y3-3,
+x3,
+2*y2+3*y3-3,
+2*x2^2-21*y3+9,
+2*y1-3*y3+3,
+x1+x2
+pattern 220: dim -1
+pattern 221: dim -1
+pattern 223: dim 0
+  component 1, dim 0
+3*y3^2-y3-1,
+x3^2-3*y3,
+3*y2-x3^2-2,
+x2-x3,
+y1-1,
+x1-2*x3
+pattern 230: dim 1
+  component 1, dim 1
+x3^2+3*y3^2-2*y3+3,
+2*y2*y3^2-2*y2*y3+2*y2+x3*y3+y3^2-y3,
+y2*x3-y2*y3+y2-2*y3,
+x2-2*y2*x3-y2-x3+3*y3,
+2*y1*y3^2-2*y1*y3+2*y1+x3*y3-y3^2+y3,
+y1*x3+y1*y3-y1-2*y3,
+2*y1*y2-2*y1*y3+2*y1+x2-y2-x3+y3,
+x1-y1*x3*y3+2*y1*x3+x2+y2*x3*y3-2*y2*x3+x3*y3-2*x3
+  component 2, dim 1
+x3^2+3*y3^2-2*y3+3,
+2*y2*y3^2-2*y2*y3+2*y2-x3*y3+y3^2-y3,
+y2*x3+y2*y3-y2+2*y3,
+x2-2*y2*x3+y2-x3-3*y3,
+2*y1*y3^2-2*y1*y3+2*y1-x3*y3-y3^2+y3,
+y1*x3-y1*y3+y1+2*y3,
+2*y1*y2-2*y1*y3+2*y1-x2-y2+x3+y3,
+x1-y1*x3*y3+2*y1*x3+x2+y2*x3*y3-2*y2*x3+x3*y3-2*x3
+pattern 231: dim 0
+  component 1, dim 0
+3*y3^2+y3-1,
+x3^2+3*y3,
+3*y2+x3^2+2,
+x2-x3,
+y1+1,
+x1-2*x3
+pattern 233: dim -1
+pattern 300: dim 0
+  component 1, dim 0
+3*y3^2+4*y3-3,
+x3,
+2*y2+3*y3-3,
+2*x2^2-21*y3+9,
+2*y1+3*y3-3,
+x1+x2
+pattern 301: dim 0
+  component 1, dim 0
+3*y3^2-y3-1,
+x3^2-3*y3,
+y2+1,
+x2-2*x3,
+3*y1-x3^2-2,
+x1-x3
+pattern 303: dim -1
+pattern 320: dim 0
+  component 1, dim 0
+3*y3^2-y3-1,
+x3^2-3*y3,
+3*y2-x3^2-2,
+x2-x3,
+y1+1,
+x1-2*x3
+pattern 321: dim 1
+  component 1, dim 1
+x3^2+3*y3^2+2*y3+3,
+2*y2*y3^2+2*y2*y3+2*y2+x3*y3-y3^2-y3,
+y2*x3+y2*y3+y2-2*y3,
+x2+2*y2*x3+y2-x3-3*y3,
+2*y1*y3^2+2*y1*y3+2*y1-x3*y3-y3^2-y3,
+y1*x3-y1*y3-y1+2*y3,
+2*y1*y2-2*y1*y3-2*y1-x2-y2+x3+y3,
+x1+y1*x3*y3+2*y1*x3+x2+y2*x3*y3+2*y2*x3-x3*y3-2*x3
+  component 2, dim 1
+x3^2+3*y3^2+2*y3+3,
+2*y2*y3^2+2*y2*y3+2*y2-x3*y3-y3^2-y3,
+y2*x3-y2*y3-y2+2*y3,
+x2+2*y2*x3-y2-x3+3*y3,
+2*y1*y3^2+2*y1*y3+2*y1+x3*y3-y3^2-y3,
+y1*x3+y1*y3+y1-2*y3,
+2*y1*y2-2*y1*y3-2*y1+x2-y2-x3+y3,
+x1+y1*x3*y3+2*y1*x3+x2+y2*x3*y3+2*y2*x3-x3*y3-2*x3
+pattern 323: dim -1
+pattern 330: dim -1
+pattern 331: dim -1
+pattern 333: dim 1
+  component 1, dim 1
+x3^2+3*y3^2-2*y3+3,
+2*y2*y3^2-2*y2*y3+2*y2+x3*y3+y3^2-y3,
+y2*x3-y2*y3+y2-2*y3,
+x2-2*y2*x3-y2-x3+3*y3,
+2*y1*y3^2-2*y1*y3+2*y1-x3*y3+y3^2-y3,
+y1*x3+y1*y3-y1+2*y3,
+2*y1*y2-2*y1*y3+2*y1-x2+y2+x3-y3,
+x1+y1*x3*y3-2*y1*x3+x2+y2*x3*y3-2*y2*x3+x3*y3-2*x3
+  component 2, dim 1
+x3^2+3*y3^2-2*y3+3,
+2*y2*y3^2-2*y2*y3+2*y2-x3*y3+y3^2-y3,
+y2*x3+y2*y3-y2+2*y3,
+x2-2*y2*x3+y2-x3-3*y3,
+2*y1*y3^2-2*y1*y3+2*y1+x3*y3+y3^2-y3,
+y1*x3-y1*y3+y1-2*y3,
+2*y1*y2-2*y1*y3+2*y1+x2+y2-x3-y3,
+x1+y1*x3*y3-2*y1*x3+x2+y2*x3*y3-2*y2*x3+x3*y3-2*x3

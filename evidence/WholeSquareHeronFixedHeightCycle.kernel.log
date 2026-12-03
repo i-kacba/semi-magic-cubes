@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6fa4b5df79f791e02c56063cd7675065a2f5c4942404da8fea953ef4b5c69e0a  src/WholeSquareHeronFixedHeightCycle.lean
+Checking WholeSquareHeronFixedHeightCycle
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.subset_product_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.inverse_positions_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.projective_root_monomial_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.projective_root_sum_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.projective_cubic_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.inverse_corner_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.finite_inverse_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.model_root_abscissa_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.two_row_log_root_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.fixed_mask_log_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.fixed_forest_log_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.fixed_large_ordinate_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedHeightCycle.large_canonical_height_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

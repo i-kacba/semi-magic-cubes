@@ -1,0 +1,11 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3f0b8496e20ed2dfe4ac082674a926b9558a941f4dc88910412a57a2a7cd33ba  src/WholeSquareOuterSlopeSigned.lean
+Checking WholeSquareOuterSlopeSigned
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeSigned.signed_horizontal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeSigned.signed_vertical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

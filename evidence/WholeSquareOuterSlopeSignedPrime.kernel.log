@@ -1,0 +1,20 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2dec10a8b2cf6fddb5270471dc740748694a1b7cd9f699dbaf2695d3e624c699  src/WholeSquareOuterSlopeGrid.lean
+31bc6d06e0b8a95f6a8531071ab7dc923abf792478d69e79f34c0885806b5aee  src/WholeSquareOuterSlopePrime.lean
+Checking WholeSquareOuterSlopeGrid
+'OMA.SemiMagicCubes.WholeSquareOuterSlopeGrid.normalized_perimeter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareOuterSlopePrime
+'OMA.SemiMagicCubes.WholeSquareOuterSlopePrime.signed_span_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopePrime.signed_sharp_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopePrime.span_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterSlopePrime.sharp_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

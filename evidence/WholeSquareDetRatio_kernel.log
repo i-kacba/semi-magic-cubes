@@ -1,0 +1,34 @@
+Lean: 4.33.1 (slot toolchain)
+Final build exit status: 0
+Source SHA-256 (matches local):
+1c8fc7c604d6d3d07e2408c911d3563416cfcfa7535fd376cfcad73f3f066893  src/WholeSquareDetRatio.lean
+8cf6b8e82f7b75e488d20a87e1d51661975f1ab7d89f18363b75db9251884a9a  src/WholeSquareDetRatioConfluent.lean
+d261b069f8f869b84948bc0f46b6525ede4229f2017ecc0727ce5f01a0278916  src/WholeSquareDetRatioRolle.lean
+
+Kernel output from successful module checks. The final build reused checked dependencies.
+Checking WholeSquareDetRatioRolle
+'OMA.SemiMagicCubes.WholeSquareDetRatio.confluence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquareDetRatioConfluent
+'OMA.SemiMagicCubes.WholeSquareDetRatio.adjacent_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDetRatio.derivative_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDetRatio.confluent_pencil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareDetRatio
+'OMA.SemiMagicCubes.WholeSquareDetRatio.determinant_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDetRatio.shifted_zero_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDetRatio.grid_ratio_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDetRatio.grid_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDetRatio.pencil_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

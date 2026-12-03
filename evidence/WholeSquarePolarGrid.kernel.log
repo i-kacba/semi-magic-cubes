@@ -1,0 +1,82 @@
+These are the successful checks of the three exact source revisions. The displayed
+warnings belong to the successful grid check.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+7396bf44e07eefa502f8a8889cb58ece5857aa4e073aca6523a4d13c6b34c481  src/WholeSquarePolarChart.lean
+3950f1f048eb05a34afe3c032c55ed9310f57a7542318827584e1c11369d0af8  src/WholeSquarePolarGrid.lean
+4b6cde147f44f202a539dfb39459e78655cc5de3b86d6b4754dd39da6b534c26  src/WholeSquarePolarFar.lean
+
+Checking WholeSquarePolarChart
+'OMA.SemiMagicCubes.WholeSquarePolarChart.normalized_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarChart.chart_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquarePolarGrid
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inverseLine, Matrix.cons_val_one, Matrix.cons_val_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inverseLine, Matrix.cons_val_zero, Matrix.cons_val_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inverseLine, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'_private.WholeSquarePolarGrid.0.OMA.SemiMagicCubes.WholeSquarePolarGrid.cube_substitution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquarePolarGrid.0.OMA.SemiMagicCubes.WholeSquarePolarGrid.norm_vand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquarePolarGrid.0.OMA.SemiMagicCubes.WholeSquarePolarGrid.norm_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquarePolarGrid.0.OMA.SemiMagicCubes.WholeSquarePolarGrid.mixed_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarGrid.crossing_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WholeSquarePolarFar
+'OMA.SemiMagicCubes.WholeSquarePolarFar.inverse_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.far_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.real_far_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.crossing_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.crossing_far_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.all_line_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.all_line_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.residual_contents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.identity_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePolarFar.product_iff_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

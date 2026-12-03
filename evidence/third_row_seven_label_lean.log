@@ -1,0 +1,53 @@
+# Each module: lean -j 1 -R ../semi-magic-cubes -o $out/<module>.olean ../semi-magic-cubes/<module>.lean, one process at a time.
+# ELAPSED is wall time on a loaded shared machine; PEAK_ANON_KB is RssAnon+VmSwap of the lean process.
+== ThirdRowSevenLabelChart
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.chart_of_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.chart_of_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED 262s EXIT 0 PEAK_ANON_KB 522432
+== ThirdRowSevenLabelMasks
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.extra_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED 71s EXIT 0 PEAK_ANON_KB 672784
+== ThirdRowSevenLabelWheel
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.testBit_classRes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.no_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED 32s EXIT 0 PEAK_ANON_KB 459416
+== ThirdRowSevenLabelSieve3A
+ELAPSED 196s EXIT 0 PEAK_ANON_KB 2260884
+== ThirdRowSevenLabelSieve3B
+ELAPSED 53s EXIT 0 PEAK_ANON_KB 1976548
+== ThirdRowSevenLabelSieve3C
+ELAPSED 80s EXIT 0 PEAK_ANON_KB 2105120
+== ThirdRowSevenLabelSieve3
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.all_3' depends on axioms: [propext, Quot.sound]
+ELAPSED 173s EXIT 0 PEAK_ANON_KB 2161592
+== ThirdRowSevenLabelSieve0A
+ELAPSED 111s EXIT 0 PEAK_ANON_KB 2004156
+== ThirdRowSevenLabelSieve0B
+ELAPSED 29s EXIT 0 PEAK_ANON_KB 2037360
+== ThirdRowSevenLabelSieve0C
+ELAPSED 45s EXIT 0 PEAK_ANON_KB 2146768
+== ThirdRowSevenLabelSieve0
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.all_0' depends on axioms: [propext, Quot.sound]
+ELAPSED 178s EXIT 0 PEAK_ANON_KB 2216616
+== ThirdRowSevenLabelSieve1A
+ELAPSED 377s EXIT 0 PEAK_ANON_KB 2082632
+== ThirdRowSevenLabelSieve1B
+ELAPSED 56s EXIT 0 PEAK_ANON_KB 2098112
+== ThirdRowSevenLabelSieve1C
+ELAPSED 45s EXIT 0 PEAK_ANON_KB 2193168
+== ThirdRowSevenLabelSieve1
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.all_1' depends on axioms: [propext, Quot.sound]
+ELAPSED 42s EXIT 0 PEAK_ANON_KB 2304284
+== ThirdRowSevenLabelSieve2A
+ELAPSED 27s EXIT 0 PEAK_ANON_KB 1851052
+== ThirdRowSevenLabelSieve2B
+ELAPSED 79s EXIT 0 PEAK_ANON_KB 2348716
+== ThirdRowSevenLabelSieve2C
+ELAPSED 106s EXIT 0 PEAK_ANON_KB 1836892
+== ThirdRowSevenLabelSieve2
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.all_2' depends on axioms: [propext, Quot.sound]
+ELAPSED 53s EXIT 0 PEAK_ANON_KB 2019868
+== ThirdRowSevenLabel
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.label_den_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowSevenLabel.rootDen_ne_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED 204s EXIT 0 PEAK_ANON_KB 624228

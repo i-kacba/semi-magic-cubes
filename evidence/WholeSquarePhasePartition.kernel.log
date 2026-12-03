@@ -1,0 +1,54 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+Checking WholeSquarePhasePartition
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.gap_eq_nl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.n_eq_gap_div_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.gap_eq_nsc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.gap_eq_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.vertical_eq_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.vertical_eq_factors_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquarePhasePartitionLocal
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.single_gap_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.single_gap_depth_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.ratio_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.pair_base_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.row_product_dvd_iff_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.pair_split_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquarePhasePartitionTotal
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.F_dvd_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.F_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.quotient_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.aggregate_supports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.quotient_depth_of_F_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.quotient_depth_mul_of_F_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.P_S_dvd_of_F_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.F_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.quotient_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.P_S_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhasePartition.selected_cofactor_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

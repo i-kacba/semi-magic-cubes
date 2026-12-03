@@ -1,0 +1,89 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release), checked oleans and kernel axiom reports
+sequential, from .oma/formal-conjectures: LEAN_PATH=/tmp/plane-cubic-olean.3HVNFe nice -n 19 lake env lean -j 1 -M 10240 -s 65536 -R ../semi-magic-cubes -o /tmp/plane-cubic-olean.3HVNFe/M.olean ../semi-magic-cubes/M.lean, 2026-12-01T04:27Z
+5eea0e2e4c2ff1a02f09a23c92cb9c52eb79fdc5427df30158ecb330635e3e91  ConicSectionLines.lean
+4ab1177f9570a6385d2a7f447fa19fbed58115dfd312f0e159f864e0c95ad561  ConicGridRigidity.lean
+b48fdec9d0c7f140683804902c491b748b267af65aedbd8a763ccd9252fddca7  ConicSectionPlane.lean
+efe8c10fa669631e17dd6d635798f76944e72162e872a78fa86209c8f4580664  PlaneCubicLabels.lean
+0505677f448ea65d6e09275aa0b0e3cc365b2d2e618b3cc165a84ddcc3b94233  PlaneCubic.lean
+== ConicSectionLines  exit 0  olean sha256 98f992963c31418a80b2ddd071613b7a07f5c37ed422c4e50a00e294bce7a1e2
+'OMA.SemiMagicCubes.ConicSection.lineOn_iff_onSurface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.threeLines_of_onSurface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.line_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.no_rankTwo_line_through_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ConicGridRigidity  exit 0  olean sha256 5337f56e9470a93c8c7067e24337f360eb7538de98e7cdcdc679215a538b6cb3
+'OMA.SemiMagicCubes.ConicGridRigidity.cubic_factor_across' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.cubic_factor_within' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.norm_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.cubic_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.collinear_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.matched_of_planeSection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.latin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.triangle_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicGridRigidity.no_conic_of_planeSections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== ConicSectionPlane  exit 0  olean sha256 72e2272a8cc67476a7d3080d3e117a3e43d7f124fef1fa4f4eee342924288297
+'OMA.SemiMagicCubes.ConicSection.plane_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.exists_cubeF_ne_of_rank3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.residual_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.dual_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.planeSection_of_rank3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.not_rank2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ConicSection.intersection_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PlaneCubicLabels  exit 0  olean sha256 6598a5afc0702d82e3c2fbca6df8c4ac446e5e86eebf17b2943887ec71873780
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_000' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_001' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_002' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_010' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_011' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_012' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_020' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_021' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_022' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_100' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_101' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_102' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_110' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_111' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_112' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_120' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_121' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_122' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_200' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_201' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_202' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_210' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_211' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_212' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_220' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_221' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_222' depends on axioms: [propext]
+'OMA.SemiMagicCubes.PlaneCubicLabels.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubicLabels.ok_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubicLabels.labels_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PlaneCubic  exit 0  olean sha256 d0139242d968fddf62eccfaa5787fa32d1fcb77cf800ad67122936f027f3a556
+'OMA.SemiMagicCubes.PlaneCubic.rk_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.allEq_or_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.sig_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.e3comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.e3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.caseI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.outside_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.some_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.tri_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Data.false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.Bg_comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.data_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.no_plane_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.PlaneCubic.no_plane_cubic_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- sorry / native_decide / admit occurrences in PlaneCubic*.lean: 0

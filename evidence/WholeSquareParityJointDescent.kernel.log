@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+b199035364eb81ebc74cafdf398fc6dc103122ba38861a04a38bc0c670abdc15  src/WholeSquareParityMordell.lean
+e4bcdfd436e6bc2202f5838b15fd8eb1d3ae209f417732a73238304cb638d19b  src/WholeSquareParityJointDescent.lean
+Checking WholeSquareParityJointDescent
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.mark_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.marked_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.common_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.tie_forces_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.mark_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.grid_mark_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.valuation_of_neutral_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityJointDescent.common_valuation_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

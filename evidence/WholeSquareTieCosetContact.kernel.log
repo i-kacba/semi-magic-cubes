@@ -1,0 +1,67 @@
+Exit status 0
+Audited declarations: 26
+Parent lease True age seconds 300
+15f659ad4c975e8ef9407d52065d9e0f4745b514b297ae95a56bbf8891b3206f  src/WholeSquareTieCosetContact.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieCosetContact
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.cyclic_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.profile_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.contact_gives_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.collinear_ordinate_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.diagonal_pencil_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.product_contact_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.product_derivative_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.opposite_pair_radicals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.double_ordinate_factors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.double_product_numerators' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.double_product_not_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.cm_contact_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.nonreal_contact_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.phase_line_coefficients' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.distinct_contact_roots_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.viete_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.unequal_order_contact' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.product_branch_lower_bound' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.zero_normal_genus_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.zero_normal_projection_degree' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.six_fixed_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.five_good_branch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.three_profile_branch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.genus_four_projection_degree' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.swapped_profile_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieCosetContact.diagonal_genus_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

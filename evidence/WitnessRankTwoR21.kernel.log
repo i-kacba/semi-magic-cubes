@@ -1,0 +1,16 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+'OMA.WitnessRankTwo.bases_on_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.mem_coefficients' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessRankTwo.row_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.known_intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.corner_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.only_old_cube_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.leftRows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.rightRows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.row_index' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessRankTwo.keysDisjoint_ok' depends on axioms: [propext]
+'OMA.WitnessRankTwo.shared_box12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.no_complete_box12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.difference_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessRankTwo.gap_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]

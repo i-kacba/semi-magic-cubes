@@ -1,0 +1,126 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+35afb69434988fc3b917b97c45c47c81d0705cdf47d3c32be33ce25e84fbc532  src/WholeSquareCanonicalPrimitive.lean
+7758b9ded9403e0b9e5bcea0347818691ebd004e1e18584ae6c02e468401f9ac  src/WholeSquareCanonicalFibres.lean
+9637bbdf00deb23744c66acdc6069e15bf22aa1bc51c3dbd171055394da311cd  src/WholeSquareCanonicalBoundaryForms.lean
+fe4150df91b0feb081303ce8ef78879de9a6e335c4c12a65b1818f9a2847bb3f  src/WholeSquareCanonicalAxialCutoff.lean
+50c24711eacf85c40712f832d18a52106d8e4d4be5a985bc16b21a3542346dcf  src/WholeSquareCanonicalCyclic.lean
+ee90b9931fe427038a772704a302657cb0b7dbbf61c7e1524d94bd2cf834b0d8  src/WholeSquareCanonicalAbelianIntegral.lean
+'OMA.SemiMagicCubes.WholeSquareCanonicalPrimitive.primitive_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<stdin>:7:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.SemiMagicCubes.WholeSquareCanonicalPrimitive.transversal_times_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalPrimitive.transversal_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalPrimitive.canonical_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalPrimitive.effective_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalPrimitive.ratio_from_transversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.computed_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.primitive_height_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.primitive_critical_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.ordered_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.rectangle_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.rectangle_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.rect_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.finite_two_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.critical_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.multiplicative_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.mobius_row_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.wr_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.wr_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.quotient_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.rectangle_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.tensor_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.boundary_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.genus_four' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalBoundaryForms.transversal_fibre_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAxialCutoff.clear_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAxialCutoff.effective_four_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.AxialSearch.rectangle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.AxialSearch.transpose_grid' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareProjectiveUniform.normalize_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveUniform.normalize_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalCyclic.inversion_rectangles_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalCyclic.one_cycle_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalCyclic.either_cycle_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.grid_to_fixed_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.finite_fixed_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.balanced_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.grid_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.corner_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.exterior_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.branch_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.integral_section_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

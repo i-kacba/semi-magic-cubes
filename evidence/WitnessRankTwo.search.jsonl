@@ -1,0 +1,8 @@
+{"anchor": 618, "bound": 12, "positive": 206}
+{"anchor": 619, "bound": 12, "positive": 210}
+{"shared": "675", "coeffs": [[-1, 0], [0, -1]], "result": {"roots": ["72", "678", "619", "178", "618", "675", "115", "165"], "corner": "543202659"}}
+{"shared": "678", "coeffs": [[0, -1], [-1, 0]], "result": "repeated root"}
+{"anchor": 618, "bound": 24, "positive": 804}
+{"anchor": 619, "bound": 24, "positive": 806}
+{"shared": "675", "coeffs": [[-1, 0], [0, -1]], "result": {"roots": ["72", "678", "619", "178", "618", "675", "115", "165"], "corner": "543202659"}}
+{"shared": "678", "coeffs": [[0, -1], [-1, 0]], "result": "repeated root"}

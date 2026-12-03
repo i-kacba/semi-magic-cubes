@@ -1,0 +1,23 @@
+== ExclusiveDiagonalMW and ExclusiveDiagonalMWRow
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalMW.lean 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57
+sha256 ExclusiveDiagonalMWRow.lean 9cc4228ee5ac1c83e7fa4caba284c73dd2ec818e6326c29218ba21034e65b235
+sha256 ExclusiveDiagonalSieveRow.lean e1cf8cdd9057147527a37c3ca3119426466052a1bf290da0c9d9fe1e1c6b21da
+sha256 RowDifferenceLabelHeight.lean 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf
+'OMA.SemiMagicCubes.ExclusiveDiagonalMW.coords_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalMW.sieve781' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalMW.not_781' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalMW.gen_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalMW.not_781_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m24.161s
+user	0m30.577s
+sys	0m3.380s
+exit 0
+   (eds/chain: the parent's olean chain for RowDifferenceLabelHeight; eds/final: ExclusiveDiagonalSieve and ExclusiveDiagonalSieveRow)
+'OMA.SemiMagicCubes.ExclusiveDiagonalMWRow.row_not_781' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.148s
+user	0m4.381s
+sys	0m3.039s
+exit 0

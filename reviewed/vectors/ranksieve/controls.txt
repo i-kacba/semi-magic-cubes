@@ -1,0 +1,20 @@
+('data rows', 'negative D') 125
+('data rows', 'positive D') 275
+('descent dimensions, Z/R/torsion', 3, 2, 0) 400
+('raw integrality of 2R, 2Rprime, R+Rprime, R-Rprime', False, False, False, False) 195
+('raw integrality of 2R, 2Rprime, R+Rprime, R-Rprime', False, False, False, True) 205
+('torsion-corrected rank floor', 5) 400
+distinct rational R 400
+cubic control: real bound H^3 >= 72|D| and six distinct H verified
+cubic Z 13 6 3 [1, 2, 1, 1, 2, 1, 0, 1, 0]
+cubic Z 19 7 7 [1, 1, 1, 1, 1, 1, 1, 1, 1]
+cubic Z 193 61 84 [2, 2, 2, 2, 2, 2, 2, 2, 2]
+cubic Z 271 99 242 [2, 1, 0, 1, 0, 2, 0, 2, 1]
+cubic Z 331 40 299 [2, 1, 0, 2, 1, 0, 2, 1, 0]
+cubic R 19 9 7 10 [1, 0, 2, 1, 2, 2]
+cubic R 193 80 84 57 [1, 0, 0, 0, 0, 1]
+cubic R 271 48 242 26 [2, 0, 0, 0, 2, 1]
+cubic R 331 128 299 84 [0, 0, 0, 2, 2, 1]
+cubic R 367 32 283 207 [0, 2, 0, 0, 2, 0]
+cubic Z descent-rank 4 R descent-rank 5
+cubic-control elliptic rank lower bound from both descents: 9

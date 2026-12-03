@@ -1,0 +1,57 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+b5d1d9b8f5300daefe5d4aa18bb33257f3bd5fe05a0be60ee43b7f704f743608  WitnessTwoShiftBand.lean
+208e68e9e60cbb32fa62a3ce5591d1a8e81d7d7b87e16fb9a67768afb0eb1d2b  WitnessTwoShiftBandControl.lean
+a5339cd93e40c88f9931b9f2ab8cf940a5d353df44290591407517ecca87e614  WitnessTwoShiftBandHigh.lean
+6f5f444d938b5eb21e4174e3985c8b5c5c9d72a50db386f80e5c287d7b650316  WitnessTwoShiftBandLow.lean
+884c03f1ffce283f6a0881c2cb0495b8d050d603f63fac0c9325d928b956c5c6  WitnessTwoShiftBandLowFirst.lean
+60ac8a7ddbfc946a86ea4ab4751c8dce86af794eeef6ef7bc48b924071bba38e  WitnessTwoShiftBand.py
+a7374dda266b8461ccf123de2f045bc1b90cbd81f183fc5abe30205f2d79c44b  WitnessTwoShiftBandHigh.py
+cf5f6ec1e10162aea3129bb4ad098178c62f1495813d354e92e7710d96f1a41b  WitnessTwoShiftBand.scan.jsonl
+dc3dcac69d98ad686675ef3fb752ef4f11b67bca57f8bd887ba82ece7e9a7745  WitnessTwoShiftBand.high.jsonl
+b3a0efb9a5a156abab35f337e419e8bca7966a373e4954a432a83cb4b79ccbe3  complete.py
+2f34e17e4ff4957a1ab66b9006d343a5d0143ec027a525f814a6731ffa0805d9  seeds-20000.txt
+581d8dffbae181ed8b21c0c7611cdf88cd3dce07dae1e55302e5e01a7051c96c  WitnessGapJoin.lean
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+046eede8f9a2b58670d52cbcf4f3f967dc9a17c46506855371bed052d2e1ec12  WitnessTransposedSecants.lean
+8ecb1d3d83879ab610261f7d95136af6aa9462f8649f7588c0dc861f0b504004  WitnessVaryingTrades.py
+
+Lean kernel and #print axioms
+Checking WitnessTwoShiftBand
+'OMA.WitnessTwoShiftBand.firstRoot_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.reps_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.mem_block' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessTwoShiftBand.reject_in_block' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessTwoShiftBand.common_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.numerator_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.primitive_of_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.no_rational_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTwoShiftBandLowFirst
+'OMA.WitnessTwoShiftBand.low0' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.low1' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.low2' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.low3' depends on axioms: [propext]
+Checking WitnessTwoShiftBandLow
+'OMA.WitnessTwoShiftBand.low4' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.low5' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.low6' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.low_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTwoShiftBandControl
+'OMA.WitnessTwoShiftBand.row_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.secant_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.control_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.control_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.control_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.gap_prime_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessTwoShiftBandHigh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessTwoShiftBand.high385' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.high386' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.high387' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.control_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwoShiftBand.high_checked' depends on axioms: [propext]
+'OMA.WitnessTwoShiftBand.no_completion_in_bands' depends on axioms: [propext, Classical.choice, Quot.sound]

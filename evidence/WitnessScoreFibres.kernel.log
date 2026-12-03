@@ -1,0 +1,54 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+408e201e4c2687079d1da81894e5c42132e59ad090b2a9f7242c179ddce3ea31  WitnessScoreFibres.lean
+4512b46e2f8b70b2073db024511654c2d530d7a5ffbfa03327edd81ccb1ee148  WitnessScoreFibresBase.lean
+9898f798cd9119b6c08822f7f21f1d4fda2c493a642b7367cb50ce753367bd24  WitnessScoreFibresMarked.lean
+44edf740c328d1689ca9cc19e514d211a29645abe98809e9075b1ae8c87d0fb5  WitnessScoreFibresCatalogue.lean
+3e5d5527adef19906e2922ffdbc03e1008d322e5e07b3c08998f07b3ae667460  WitnessScoreFibres.py
+a180ce739eebe4e86536be1655b45258475d324809c843a1e4083ae7ba691234  WitnessScoreFibres.scan.jsonl
+885cb02097effa48aa18b976eab38d5890110efdbedce4f215d0e8fa1c1d6d6b  WholeSquareRectangleTorus.lean
+581a7cc0a9fb256f03813652cf5dee6432f898bbbb257e13ed14ba5148334b9f  WitnessReverseHoleControl.lean
+173fddbb2c2c8c34a672d5db41e696414669d9b60c713dee5a5626c486488ec0  WitnessReverseHole.scan.jsonl
+41abff41f6034aec79818b87a6d3d9c7ef7a16734b23343ceeb41df584ae3d40  WitnessReverseHole.lean
+53937999a307d26f97aa123ce8e33a1fef06637997c9e431739a924d2863fdb0  WitnessReverseHole.py
+9aa0b0aeea617af664a465d1d949a7cbc94838c4b1f819b56abc07ce5ac2d30b  WitnessCubeClassJoinCertified.lean
+669e9bfa1bf64bd5ae3120e278fa144af7edb72d556e61546d13c536ca2fff9c  WitnessCubeClassJoin.groups.jsonl
+e861a81c138f60dcf8505bf98bd3bb4cf2ace6e55a99e99529b119907acf4248  WitnessCubeClassJoin.py
+fd0ac08466a579e0a2d958a7d0d7d4f83e68917ba8d12c4323abeb35e3a28c27  WitnessMixedDoubles.lean
+93acb18748eb56cb466bebd9122df6ca754b0863ef13a280b8bb5b5585747bea  WitnessMixedDoubles.py
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+2ea23b32e82b91531a088987b1036810306a73c64950277df320ba34d148cbea  modular_sieve.py
+
+Lean kernel and #print axioms
+Checking WitnessScoreFibres
+'OMA.WitnessScoreFibres.score_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.assigned_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.shape_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.base_complements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.failure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.all_lifts_use_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessScoreFibresBase
+'OMA.WitnessScoreFibres.orbit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.base_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.positive_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.bounded_in_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.base_free_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.no_base_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessScoreFibresMarked
+'OMA.WitnessScoreFibres.Marked.fresh_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.Marked.on_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.Marked.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.Marked.no_marked_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessScoreFibresCatalogue
+'OMA.WitnessScoreFibres.old_axis_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.new_axis_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.catalogue_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.no_catalogue_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.row_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessScoreFibres.column_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

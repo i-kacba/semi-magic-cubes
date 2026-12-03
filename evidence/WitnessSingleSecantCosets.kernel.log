@@ -1,0 +1,34 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+f8e4c1af89a6da0cfc23b4500456aa908bd701d8beee906a2a0fdc9e7517e2de  WitnessSingleSecantCosetsGeometry.lean
+fc008142c45ef940ee48f4fb22726f11ee08119e21c7b8a1517cda43f8c38d1e  WitnessSingleSecantCosets.lean
+d92019c071fc879d741a7d07299069ba2f18ac5b8a32454b408fa2a3c6eb9983  WitnessSingleSecantCosetsRank.lean
+836bd367ca037d4a01df3ccf34ebbb05c7b6b8aa72f9b4d79a9b63ea0a979495  WitnessSingleSecantCosets.py
+de27057c745f7f8803d05f16d060473482fe1ad528378c3f27a1af0754301b29  witness_fixed_sum.eight_cube.jsonl
+6ea338b2a4285a965e6a7a183e511dcc8375539649332276c38c9219ae96acb4  WitnessOuterTwistPoints.scan.jsonl
+7dd94ec4b108d41c91d7f32aa71099daacd3cd426b14eb4d1e30ba1696bb79aa  WitnessSingleSecantCosets.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessSingleSecantCosetsGeometry
+'OMA.WitnessSingleSecantCosets.axis_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.avoids_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.single_secant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.six_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessSingleSecantCosets
+'OMA.WitnessSingleSecantCosets.strip_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.strip_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.donor_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.word_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.calc_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.witness_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.control_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessSingleSecantCosetsRank
+'OMA.WitnessSingleSecantCosets.relation_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessSingleSecantCosets.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

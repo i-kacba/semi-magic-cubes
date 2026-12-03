@@ -1,0 +1,26 @@
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+84d6a3166b6c1aa07effe61a4989a4a963b3c9dabc9d4daa8fa40abc59231b36  src/WholeSquareRarityMovingEuler.lean
+52a28b6250d440de1ce9eac2c1c3001c76766fbc7348675d06985a7651af62e7  src/WholeSquareEulerCubicSurface.lean
+b5aeb2d8e1e6a552562f158df0d6d9ef3ce8bd04a8b19dd490b6553057a37431  src/WitnessTripleContact.lean
+Checking WholeSquareRarityMovingEuler
+'OMA.SemiMagicCubes.WholeSquareRarityMovingEuler.affine_secants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMovingEuler.root_sections_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMovingEuler.isotropic_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMovingEuler.isotropic_complement' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMovingEuler.finite_chart' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMovingEuler.divisor_bookkeeping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityMovingEuler.curve_sum_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

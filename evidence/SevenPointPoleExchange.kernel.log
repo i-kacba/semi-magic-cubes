@@ -1,0 +1,29 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a44e34b510c4418403cf5e29b50a35b4ff753faa8fbff2e615fbdad9071ce00e  src/SevenPointPoleExchange.lean
+d427fe813aa9ee0c9b62a57b097ff2a331f59e412c6e919e36cc76dfb896d519  build/SevenPointPoleExchange.olean
+Checking SevenPointPoleExchange
+'OMA.SemiMagicCubes.SevenPointPoleExchange.exch_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.exch_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.exch_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.exch_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.moved_pole_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.diff_cubes_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.pole_exchange_no_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.fixed_pole_no_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.moved_pole_same_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.moved_pole_opposite_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.structure_count' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.original_unobstructed' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SevenPointPoleExchange.structures_obstructed' depends on axioms: [propext]

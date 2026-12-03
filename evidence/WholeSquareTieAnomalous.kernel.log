@@ -1,0 +1,39 @@
+Exit status 0
+Parent lease True age seconds 135
+93892f3db3b9ef8816e453c7099e3aee006b01a19033a0b93d194e70f03da569  src/WholeSquareTieAnomalous.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareTieAnomalous
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.index_four_shapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.graph_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.index_five_excludes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.vertical_at_rank_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.two_overlaps_insufficient' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.eisenstein_no_residue_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.private_places_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.generic_degrees' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.real_cm_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.fixed_quotient_three_torsion' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.ordinate_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.axial_ordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.axial_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.centre_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.translate_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.split_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieAnomalous.ordinate_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

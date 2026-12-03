@@ -1,0 +1,40 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f0fc288d0a48d7729c2d6287177ef0d5c2340d1dbb8493423f3bd22d28d6bbff  src/WholeSquareRungeGapCharts.lean
+Checking WholeSquareRungeGapCharts
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.phase_orbit_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.step_pole_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.square_class_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.comparable_square_class_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.independent_step_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.commonDen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.comparable_cell_chart_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.comparable_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.comparable_gap_chart_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.gap_boundary_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.real_gap_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.all_phases_meet' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRungeGapCharts.repeated_corner_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

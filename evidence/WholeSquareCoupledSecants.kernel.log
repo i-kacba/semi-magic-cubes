@@ -1,0 +1,53 @@
+Final build exit status: 0
+Source SHA-256 (matches local):
+f299b65553c05c1f223678eedcafe47b833569bca0d9a28439b75f27735902d6  src/WholeSquareCoupledSecants.lean
+873ee878aebe69aea2f2f8e5bcad987dc75068dbe2fbd2192fc8a84f1771ae01  src/WholeSquareCoupledSecantsHeight.lean
+958d527f17c53dc97c5c535d37eb58be8ce0db2f705cee446faeef62c51352ca  src/WholeSquareCoupledSecantsControl.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCoupledSecants
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.row_area_sum' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.row_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.col_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.mixed_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.area_step_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.opposite_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.rectangle_mixed_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.outer_mixed_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.relative_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareCoupledSecantsHeight
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.outer_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.height_of_three_secants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.height_of_two_outer_secants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.two_normalized_span_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCoupledSecantsControl
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_secants' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_mixed' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_steps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_spans' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_fails_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoupledSecants.control_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

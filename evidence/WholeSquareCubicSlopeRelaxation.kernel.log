@@ -1,0 +1,24 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCubicSlopeRelaxation
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.relaxed_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.relaxed_contents' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.relaxed_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.relaxed_reduced_widths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicSlopeDet.relaxed_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+4b3b5a6012eac32d4fd4b4d6162457a6f50c4c549c37bc9db3d03e418247fbd2  src/WholeSquareCubicSlopeRelaxation.lean

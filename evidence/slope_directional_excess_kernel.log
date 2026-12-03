@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Pinned lake env, PREPEND the following lookup directories in order:
+Build exited 0: nice -n 10 stdbuf -oL lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeDirectionalExcess.olean ../semi-magic-cubes/SlopeDirectionalExcess.lean
+9ee9e290595c3f8b147bd7c3ba7a269b1bbbe290bbcb123997b7342b6acfc5b7  ../semi-magic-cubes/SlopeDirectionalExcess.lean
+a574d791e711bdf77cdf329e33e3c5debd7afb0bc61cff26db9ee31d9312691b  ../semi-magic-cubes/SlopeThreeParts.lean
+a565098a9ba00fe8a0dbfc2329df5fb7365d696ccbb6979fbbdfbde5421c4b54  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDirectionalExcess.olean
+ef2d4fc123070cfe7fa7db66ec0a8b74638241709bc51fcb17d5eefe482a06ad  /tmp/semi-magic-local-nine.mr24KJrr/SlopeThreeParts.olean
+Reload the compiled module and inspect each axiom dependency:
+<stdin>:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.SemiMagicCubes.SlopeDirectionalExcess.oriented_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDirectionalExcess.row_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDirectionalExcess.scale_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDirectionalExcess.rows_938_1791' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDirectionalExcess.residues_938_1791' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeDirectionalExcess.no_common_938_1791' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

@@ -1,0 +1,40 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e92f14692b4d987971280f0b94beaaa012eed5d6061456289bd8032104b0e72a  src/WholeSquareOrdinaryStepCover.lean
+Checking WholeSquareOrdinaryStepCover
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.branch_phase_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.unbranched_phase_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.connecting_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.infinity_branch_count' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.translation_genus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.pivot_square_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.real_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.degree_iteration' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.seed_coefficients_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.denominator_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.denominator_at_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.quartic_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.normalized_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOrdinaryStepCover.menu_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

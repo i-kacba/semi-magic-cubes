@@ -1,0 +1,11 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareOuterNormSlope
+'OMA.SemiMagicCubes.WholeSquareOuterNormSlope.outer_norm_residual' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterNormSlope.outer_norm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterNormSlope.affine_weight' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterNormSlope.affine_resultant_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterNormSlope.weight_resultants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOuterNormSlope.residue_resultant_iff' depends on axioms: [propext, Quot.sound]
+8f784fb514e17cc4eaa61824f821a253249096ad24f34a830bcb0e7fb83ef041  src/WholeSquareOuterNormSlope.lean

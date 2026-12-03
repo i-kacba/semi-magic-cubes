@@ -1,0 +1,6 @@
+'OMA.SemiMagicCubes.SevenAdic.cube_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenAdic.fourth_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenAdic.grid_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SevenAdic.controls_valid' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SevenAdic.controls_cover' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SevenAdic.seven_adic_controls' depends on axioms: [propext, Classical.choice, Quot.sound]

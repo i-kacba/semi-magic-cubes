@@ -1,0 +1,72 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ecd7c5de9528822613f2394277cf1bb38e4852e6cefbdd4fdebf67a736fc1dd9  src/WholeSquareReciprocalColumnTorsor.lean
+Checking WholeSquareReciprocalColumnTorsor
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.cube_of_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.residual_arm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.vertical_orders_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.residual_orders_on_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.row_constant_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.plane_fermat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.column_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.surface_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.third_fibre_matrix' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.first_two_fibre_matrices' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.complement_second_difference' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.graph_primitive' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.distinct_scale_zeros' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.first_branch_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.surface_degree' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.cube_of_square_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.twist_tag' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.fermat_quotient' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.column_pole_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.column_vandermonde' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.rational_column_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.two_column_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.projected_class_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.character_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReciprocalColumnTorsor.rank_bounds_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneAxisJointMarks.column_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneAxisJointMarks.column_read_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareOneAxisJointMarks.rebase_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSixReadTies.physical_no_half' depends on axioms: [propext, Classical.choice, Quot.sound]

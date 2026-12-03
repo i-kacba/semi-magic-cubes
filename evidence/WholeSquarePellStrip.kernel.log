@@ -1,0 +1,26 @@
+ace6b2ab613b6d485e3430159dd91ff06fb71ee7204fd6943e3340cf80da5248  src/WholeSquarePellStrip.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3ce352da43e30301d22f3a3d410f35667539ecea65d115a0b20b4e108b71be0e  src/WholeSquarePellRectangle.lean
+1e008470666a29e4b63549a1245b24fbbfbea5b8daa819305dfccad48f924b6d  build/WholeSquarePellRectangle.olean
+641a4673af219aaa9c05534223d00ffb552cddb2fd5e8af42adc47644e68867d  src/WitnessQuotientSection.lean
+Checking WholeSquarePellStrip
+'OMA.SemiMagicCubes.WholeSquarePellStrip.rectangle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.horizontal_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.vertical_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.integral_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.pellStrip_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.pellStrip_inert_common_divisor_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.arbitrarily_large_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.no_quartic_gap_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+1063a9dfb39f19601d0850080e7276e46e6c032f26bae097d466e0e802aa751c  build/WholeSquarePellStrip.olean
+232bd2a3ee8d846e06a7363b7e2ba7a401672e1e1969387454aed72238154ea4  build/WitnessQuotientSection.olean

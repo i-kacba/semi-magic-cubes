@@ -1,0 +1,4 @@
+Checking WholeSquareShapeQuotientTestSync
+'OMA.SemiMagicCubes.WholeSquareShapeQuotientTest.synchronized_sextic_or_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+456808bb0d49a8c4c8f7e81b2dd7611861e42c9f1662f2081f8da7bf5faaf42e  src/WholeSquareTieIndexSieve.cpp
+signed_box=19100 eligible_indices=12733 primes=1000033,100000081,200000083
+p=1000033 poles=0 infinities=0
+p=100000081 poles=0 infinities=0
+p=200000083 poles=0 infinities=0
+surface=0 degenerate=0 pairs=1001922,0,0 triples=1031303,0,0
+surface=1 degenerate=0 pairs=1000275,0,0 triples=1029710,0,0
+surface=2 degenerate=0 pairs=2005012,0,0 triples=2064449,0,0
+
+real	0m3.477s
+user	0m3.135s
+sys	0m0.025s

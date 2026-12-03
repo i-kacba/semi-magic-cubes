@@ -1,0 +1,40 @@
+Successful kernel checks by module. The core passed before the control runs.
+Source SHA-256 (matches local):
+f03815790c02bd21c61fb62b9ba9244d949a513317fbf45a45d89401bcd67078  src/WholeSquareSecantClosure.lean
+7c53c9519827464d799427913022d33bf853606c8b1f19b0733ef63e2197b047  src/WholeSquareSecantClosureControl.lean
+bf2042582e31b141c959453975d05a93fa18c8ef55cb396fb6dd8fe650ceda7a  src/WholeSquareSecantClosureEight.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareSecantClosure
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.translated_cube_equation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.adjacency_iff_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSecantClosureControl
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_diagonal_cubes' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_common_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_scale_limits' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_outer_areas' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_missing_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.table_normalized_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSecantClosureEight
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.eight_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.eight_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.eight_cube_equations' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.eight_missing_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.eight_step_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSecantClosure.eight_unbounded_areas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

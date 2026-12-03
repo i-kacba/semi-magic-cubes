@@ -1,0 +1,21 @@
+\\ Exact replay for the rank-one cubic shift and the two eight-cell arms.
+E=ellinit([0,0,0,0,9]); B=[3,6]; T=[0,3];
+print("PARI ",version());
+print("rank bounds and independent points ",ellrank(E));
+print("torsion ",elltors(E));
+print("B+T and B-T ",[elladd(E,B,T),ellsub(E,B,T)]);
+print("bad-prime initial multiples ",[ellmul(E,B,2),ellmul(E,B,3)]);
+print("height anchor ",ellmul(E,B,4));
+indices=vector(10,i,3*i-17);
+V=vector(10,i,(ellmul(E,B,indices[i])[2]-3)/3);
+qroots=vector(10,i,sqrtnint(numerator(abs(V[i])),3)/sqrtnint(denominator(V[i]),3)*sign(V[i]));
+if(vector(10,i,qroots[i]^3)!=V,error("cube-root readings"));
+print("signed indices ",indices);
+print("rational readings ",qroots);
+print("positive multiples modulo 173 ",vector(14,i,lift(ellmul(ellinit([0,0,0,0,Mod(9,173)]),[Mod(3,173),Mod(6,173)],i))));
+print("cube readings modulo 173 ",vector(10,i,lift(Mod(V[i],173))));
+exact=sum(i=1,10,sum(j=1,10,sum(k=1,10,indices[i]!=1 && indices[j]!=1 && V[i]*V[j]==V[k])));
+modular=sum(i=1,10,sum(j=1,10,sum(k=1,10,indices[i]!=1 && indices[j]!=1 && Mod(V[i]*V[j]-V[k],173)==0)));
+print("nonboundary triples, exact / mod 173 ",[exact,modular]);
+if(exact || modular,error("sieve failure"));
+forstep(C=728,999,271, v=if(C==728,9,10); W=ellinit([0,0,0,0,-432*C^2]); P=[12*C/(v-1),36*C*(v+1)/(v-1)]; print("arm ",[C,P,ellmul(W,P,2)]));

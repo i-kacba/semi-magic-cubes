@@ -1,0 +1,32 @@
+Lean 4.33.1 (819816b2e0a3), checked against the pinned formal-conjectures environment.
+From .oma/formal-conjectures, for each module in the listed order with its imports on LEAN_PATH:
+  lake env lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/$module.olean" ../semi-magic-cubes/$module.lean
+The numerical certificate was compiled with -M 4200.
+9072ceca31dedddae9e142e851b566822c81e0a15b311d02863fee4de7984f23  FourthLabelHeight.lean
+6fc3f04479f04fac322735cbcb6641f571dfce8802032c91ef3262f8bfd02606  ThirdRowOnePart97.lean
+3ae3d2c5767cac315e3d31dffa2cbc1303c4fef5ce08026a5969513ee1e1719b  ExclusiveDiagonalSignatureRow.lean
+b38eade33050bc921a22f041d61c9af8ef61f6d2886a54e42086672a1044a5ce  ThirdRowProductData.lean
+84d0644608bea49d3fe7fb6464cd9f448767b022bcb28db72139ab751b92b8c4  ThirdRowProductSieve.lean
+b8b74a2c4b83d3a3241621b25e93d12c71bfbf595684fee5166592ce4eda7145  ThirdRowProductCertificate.lean
+ed5658b9ca689dd5e3aeb6260b68e107fa51dd7c3dbe1f3fc55f9a3ff519fc06  ThirdRowProductHeight.lean
+$ ThirdRowProductData
+exit 0
+$ ThirdRowProductSieve
+'OMA.SemiMagicCubes.ThirdRowProduct.mem_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowProduct.product_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ ThirdRowProductCertificate
+'_private.ThirdRowProductCertificate.0.OMA.SemiMagicCubes.ThirdRowProduct.c0' depends on axioms: [propext, Quot.sound]
+'_private.ThirdRowProductCertificate.0.OMA.SemiMagicCubes.ThirdRowProduct.c1' depends on axioms: [propext, Quot.sound]
+'_private.ThirdRowProductCertificate.0.OMA.SemiMagicCubes.ThirdRowProduct.c2' depends on axioms: [propext, Quot.sound]
+'_private.ThirdRowProductCertificate.0.OMA.SemiMagicCubes.ThirdRowProduct.c3' depends on axioms: [propext, Quot.sound]
+'_private.ThirdRowProductCertificate.0.OMA.SemiMagicCubes.ThirdRowProduct.c4' depends on axioms: [propext, Quot.sound]
+'_private.ThirdRowProductCertificate.0.OMA.SemiMagicCubes.ThirdRowProduct.c5' depends on axioms: [propext, Quot.sound]
+'_private.ThirdRowProductCertificate.0.OMA.SemiMagicCubes.ThirdRowProduct.c6' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowProduct.clear_seven' depends on axioms: [propext, Quot.sound]
+exit 0
+$ ThirdRowProductHeight
+'OMA.SemiMagicCubes.ThirdRowProduct.candidate_counts' does not depend on any axioms
+'OMA.SemiMagicCubes.ThirdRowProduct.product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ThirdRowProduct.third_base_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

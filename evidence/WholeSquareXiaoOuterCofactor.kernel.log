@@ -1,0 +1,26 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+4099b5f5b3c17e1157a19e6f9bd94507d582ed389db2352931ceb0a55756034e  src/WholeSquareXiaoOuterCofactor.lean
+Checking WholeSquareXiaoOuterCofactor
+'OMA.SemiMagicCubes.WholeSquareXiaoOuterCofactor.axialBudget_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoOuterCofactor.cubic_budget_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoOuterCofactor.outerProduct_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoOuterCofactor.outer_cofactor_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoOuterCofactor.cofactor_cap_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoOuterCofactor.separated_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareXiaoOuterCofactor.local_marked_minor_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

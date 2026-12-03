@@ -1,0 +1,43 @@
+Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Source SHA-256
+779bdcc66bddfccf6130e52ba7008247c8782e0437e8ec8c1bdd1052c7fe5061  RowThreeSplitFinitenessAlgebra.lean
+6c2abc786fdd3412e963992548ea2a43cb57c89180e3bb7cfccfad8200dbd0d5  RowThreeSplitFiniteness.lean
+1adcef7ff694321fcf0cdfd9b4e2062f86196475bf6068410ff73ce53aa8404e  RowThreeSplitFinitenessKnown.lean
+ea703a38f4396fd3909739829d11dd19a01fd32791aa87183e32af213d8447ff  RowThreeSplitFinitenessHeight.lean
+
+Replay from .oma/formal-conjectures in Bash with local dependency oleans:
+set -eu
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+lean --version
+for module in RowThreeSplitFinitenessAlgebra RowThreeSplitFiniteness RowThreeSplitFinitenessKnown RowThreeSplitFinitenessHeight; do
+  lean -j 1 -R ../semi-magic-cubes -o "/tmp/oma-supported-shapes.Jr4ljYyk/$module.olean" "../semi-magic-cubes/$module.lean"
+done
+LEAN
+Output from the individual kernel checks:
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.projectiveCode_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.intersections_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.intersection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.positive_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.projective_line_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.start_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.start_eq_of_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.finite_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.known_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.base_of_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.root_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.slopeHeight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.uniform_start_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.effective_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RowThreeSplitFiniteness.start_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+index prime exclusions {2: 23, 3: 17, 5: 149, 7: 61, 11: 263, 13: 271, 17: 1019, 19: 199, 23: 1103, 29: 521, 31: 367}
+211 moduli 5 5 5 survivors 135
+5 moduli 30 10 30 survivors 4860
+73 moduli 90 90 90 survivors 102060
+11 moduli 180 90 90 survivors 105300
+157 moduli 180 180 180 survivors 135540
+397 moduli 180 180 180 survivors 43470
+241 moduli 180 180 180 survivors 17082
+17 moduli 180 180 180 survivors 9345
+109 moduli 180 180 180 survivors 9345
+127 moduli 180 180 180 survivors 2515
+307 moduli 180 180 180 survivors 412
+421 moduli 1260 1260 1260 survivors 52129
+23 moduli 2520 2520 1260 survivors 140266
+29 moduli 2520 2520 1260 survivors 57176
+331 moduli 2520 2520 1260 survivors 8876
+433 moduli 2520 2520 1260 survivors 0
+final survivors 0

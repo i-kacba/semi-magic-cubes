@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fa64c1651ae381be1a729c2a9703ac88ebc40d35c2332cc02469b46cc6309c95  src/Fixed3367CoefficientCore.lean
+5261fece763ed6c26369d08d315830188556a4b7f21722c24ae38eae5b1cc3e6  src/Fixed3367CoefficientReplay.lean
+Checking Fixed3367CoefficientReplay
+'OMA.SemiMagicCubes.Fixed3367Coefficient.localTablesAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Coefficient.first_zero_kernel_mod18' does not depend on any axioms
+'OMA.SemiMagicCubes.Fixed3367Coefficient.reflected_zero_kernel_mod18' does not depend on any axioms
+'OMA.SemiMagicCubes.Fixed3367Coefficient.first_survivors_mod18' does not depend on any axioms
+'OMA.SemiMagicCubes.Fixed3367Coefficient.reflected_survivors_mod18' does not depend on any axioms
+'OMA.SemiMagicCubes.Fixed3367Coefficient.first_survivors_mod6' does not depend on any axioms
+'OMA.SemiMagicCubes.Fixed3367Coefficient.pole_in_all_tables' does not depend on any axioms
+'OMA.SemiMagicCubes.Fixed3367Coefficient.first_mod6_pole_at_223' does not depend on any axioms
+'OMA.SemiMagicCubes.Fixed3367Coefficient.finite_coefficient_coverage' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Coefficient.pole_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Fixed3367Coefficient.joint_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

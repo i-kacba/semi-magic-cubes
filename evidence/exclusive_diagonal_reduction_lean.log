@@ -1,0 +1,32 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/ExclusiveDiagonalReduction.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 311b0ec4845bc69c7e228a3e0ec5e9ef0a57e3356cceac3229d7e5fdfec415fb; imports: ExclusiveDiagonalMW.lean sha256 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57; import closures built from this folder into an independent scratch olean directory; run under a 3G cgroup cap without swap)
+../semi-magic-cubes/ExclusiveDiagonalReduction.lean:175:22: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../semi-magic-cubes/ExclusiveDiagonalReduction.lean:252:12: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../semi-magic-cubes/ExclusiveDiagonalReduction.lean:262:0: warning: automatically included section variable(s) unused in theorem `OMA.SemiMagicCubes.ExclusiveDiagonalReduction.some_eq`:
+  hℓ
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hℓ in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.redHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.reductionHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReduction.red163' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=6
+# cgroup_memory_peak_MB=921

@@ -1,0 +1,88 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+ede0c05e4a595fcf6bff51c596bc8cd02916ea6b82364f761a6d5849a09f2fbe  src/WitnessCrossDiagonal.lean
+4d26a7d37265f336fc01a0acdb57b28fa83fa210165aaf0327fa5f540495a4f2  src/WitnessCrossDiagonalScope.lean
+f4e67e6c4bba54c8cc021ac252340a0ddbd90bee24317c945135f7b5ca192087  src/WitnessCrossDiagonalCertified.lean
+7daa4e235e077730667088349c5ca43b17b37fc4522c7fb8bab007f1454348e0  src/WitnessCrossDiagonal.py
+2699f78961e200399cfb12a88c7cddf2abeef477424dfd03aef86e6c40f38160  src/WitnessCrossDiagonalEmit.py
+e45975609d9aee1adf2b0131b5106b7a454f16a1b2996ae3cd425200cb0e194c  src/WitnessCrossDiagonalFresh0.lean
+bec2a90b4fd0533b3577dad0138806536e59e756b928f8aac6c5b37429b4a5ba  src/WitnessCrossDiagonalFresh1.lean
+baca6aa83a98bcc9c5b494f784de58e832ec2c989c1f167cf17e374fb6f827c8  src/WitnessCrossDiagonalFresh2.lean
+4fa5cf9673583bc5a1393dd6d1287142cbac4cf1776d503c5a41beafdc6feb47  src/WitnessCrossDiagonalFresh3.lean
+81da39e1746365bc5ac19bd3102bd9a93a853b1b27da1ddb1771a348a3a06265  src/WitnessCrossDiagonalP1930.lean
+6f2648da69801f6378201db1d591f06f2148d1cfe13a7fc87a4db97629568d3c  src/WitnessCrossDiagonalP1931.lean
+283aa31a946c9114e47311a8309f1cfa2d9f8172de796f4ecb959bbc26ec2b1f  src/WitnessCrossDiagonalP1932.lean
+f5277ccd4ae078c5768798a88d83d9aacd58dfd934517ad87b30237ce8f6f963  src/WitnessCrossDiagonalP1933.lean
+33bf442a4a0b2ded4a089c0ce6bc881eea2c52bccd1c39c68422785e50e05ee3  src/WitnessCrossDiagonalR120.lean
+74e4db74ecf1d465c42c6a8d63d82137df448c50a5ed1f892f599fd6c4397186  src/WitnessCrossDiagonalR121.lean
+c51082fc60c8a7d484e15be31bd722ce356b219c98832e54ca85db277d33d21e  src/WitnessCrossDiagonalR122.lean
+b85f2f59f51c052a78868fc41bf373ba4045d687df289fc8fc49630327187df1  src/WitnessCrossDiagonalR123.lean
+Checking WitnessCrossDiagonal
+'OMA.WitnessCrossDiagonal.mem_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.reflected_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.word_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.on_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.six_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.scaledCube_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.possible_of_one_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:45:58Z WitnessCrossDiagonalFresh0
+
+2026-12-01T14:47:29Z WitnessCrossDiagonalFresh0
+Checking WitnessCrossDiagonalScope
+'OMA.WitnessCrossDiagonal.block_coverage' depends on axioms: [propext]
+'OMA.WitnessCrossDiagonal.block_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.valid_cross_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.no_possible_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossDiagonalFresh0
+'OMA.WitnessCrossDiagonal.fresh0_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:47:38Z WitnessCrossDiagonalFresh1
+Checking WitnessCrossDiagonalFresh1
+'OMA.WitnessCrossDiagonal.fresh1_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:47:42Z WitnessCrossDiagonalFresh2
+Checking WitnessCrossDiagonalFresh2
+'OMA.WitnessCrossDiagonal.fresh2_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:47:46Z WitnessCrossDiagonalFresh3
+Checking WitnessCrossDiagonalFresh3
+'OMA.WitnessCrossDiagonal.fresh3_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:47:51Z WitnessCrossDiagonalP1930
+Checking WitnessCrossDiagonalP1930
+'OMA.WitnessCrossDiagonal.p1930_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:47:56Z WitnessCrossDiagonalP1931
+Checking WitnessCrossDiagonalP1931
+'OMA.WitnessCrossDiagonal.p1931_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:48:01Z WitnessCrossDiagonalP1932
+Checking WitnessCrossDiagonalP1932
+'OMA.WitnessCrossDiagonal.p1932_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:48:05Z WitnessCrossDiagonalP1933
+Checking WitnessCrossDiagonalP1933
+'OMA.WitnessCrossDiagonal.p1933_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:48:10Z WitnessCrossDiagonalR120
+Checking WitnessCrossDiagonalR120
+'OMA.WitnessCrossDiagonal.r120_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:48:14Z WitnessCrossDiagonalR121
+Checking WitnessCrossDiagonalR121
+'OMA.WitnessCrossDiagonal.r121_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:48:19Z WitnessCrossDiagonalR122
+Checking WitnessCrossDiagonalR122
+'OMA.WitnessCrossDiagonal.r122_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:48:23Z WitnessCrossDiagonalR123
+Checking WitnessCrossDiagonalR123
+'OMA.WitnessCrossDiagonal.r123_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCrossDiagonalCertified
+'OMA.WitnessCrossDiagonal.inputs_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.checked_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.cross_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.no_open_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCrossDiagonal.no_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

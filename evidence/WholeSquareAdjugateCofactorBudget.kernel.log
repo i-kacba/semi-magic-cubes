@@ -1,0 +1,142 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2b9f21ceb564b0a4afe23abe2020debdcf63ffaa875fdff9c8bf2af73cbc306b  src/WholeSquareAdjugateCofactorBudget.lean
+3b26e08f065ed70f9ab1b73f859cd44d011492b66790d9ee4e73337d9e86bbea  src/WholeSquareFaceNormCofactor.lean
+18ecc7cbb348053004ed31d526b46c3c1a8884327a4d418f2a9d2bbcfa489ad1  src/WholeSquareDeterminantLattices.lean
+f6f51906779e62456e6812b48e4f93cad488b465cb072ebe72d1da908ae172c5  src/WholeSquareRectangleCofactorCover.lean
+Checking WholeSquareAdjugateCofactorBudget
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.cof_is_adjugate_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.cof_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.recover_cof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.monomialGcd' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.monomial_gcd_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.monomial_gcd_product_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.reducedDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.exact_reduced_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.reduced_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.next_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.prev_prev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.next_prev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.prev_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.row_overlap_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.unit_row_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.unit_col_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.transversalGcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.transversal_gcd_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.unused_coprime_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.full_ratio_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.replaceFirst' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.first_row_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.detSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.mixedSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.off_gap_det_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.off_gap_mixed_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.affineProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.pair_zero' depends on axioms: [propext]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.pair_one' depends on axioms: [propext]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.pair_two' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.affine_product_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.affine_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.double_line_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.row_affine_parallel' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.proportional_pair_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.equal_pair_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.two_steps_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.affine_product_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.doubleColumns' does not depend on any axioms
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.stripe' does not depend on any axioms
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.point' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.commonDepth' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.consistentDJ' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.local_depths' depends on axioms: [propext]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareAdjugateCofactorBudget.0.OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.minEntries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.all_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.transversal_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.total_determinant_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.affine_overload' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.missing_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAdjugateCofactorBudget.Profile.five_families_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

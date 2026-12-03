@@ -1,0 +1,19 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b82eac025657c88f6ffb5733c80eea03bdf921ba308f86f28327eba8dd80d1b2  src/WholeSquareAxialMarkContent.lean
+1d1042ab2e484e9c1ed6e84ac79bbe61b681d873275f5dbf5ae7cddc42f91f6f  build/WholeSquareAxialMarkContent.olean
+Checking WholeSquareAxialMarkContent
+'OMA.SemiMagicCubes.WholeSquareAxialMarkContent.grid_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialMarkContent.grid_double_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialMarkContent.multiple_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialMarkContent.double_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialMarkContent.double_gap_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,64 @@
+The two Git revisions are formal-conjectures and mathlib, respectively.
+
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+c4c958441d76e516ec745249d2e46783a978447fd90f03bf7975c6a9ea04b48f  src/WholeSquareQTwoDescentBase.lean
+8d8891577c73806db4a41d48f5569af4afc8837c218f75dabcad366366835ba3  build/WholeSquareQTwoDescentBase.olean
+c8530c22f190c2623569d58fa6a9485eba4ffb184e7c57b04effb0dfcb294cb8  src/WholeSquareQTwoDescentRational.lean
+984e0a17e0bf6a21d01a3b0aa9d7dc361d50a2fc473871b433619bb030b094c1  build/WholeSquareQTwoDescentRational.olean
+68162941564194b85141d984c353a5aa5733b4d5308f391d1e95da778e82e017  src/WholeSquareNineRankSample.lean
+deb6e25753200e31ffda89ee9f508fa6323587ed76e8581e0e451991fb8ab923  build/WholeSquareNineRankSample.olean
+ba42aec849ec0c8dd99422ec0f1804d6545895e2bcc3190a006d57d0298b015e  src/WholeSquareProductShapeLocalGrid.lean
+310e63817a741a366b1ffc0e2e18923f4a96196d5ef8da900654aab5ae78f7d6  build/WholeSquareProductShapeLocalGrid.olean
+ed7a942e9441a12e4f1ca613deb22af330700d7cf952d42e4b57c0f8a7fd1880  src/WholeSquareMarkedGridDescentBase.lean
+efe2aa8183c5cd18ddf21c8d23308d11b4119fc607b041222c03719294d8a066  build/WholeSquareMarkedGridDescentBase.olean
+6000c89e8da0407389ec5663076f7fd7a13f2b516e2df737b8259ea700e446d7  src/WholeSquareMarkedGridDescentRational.lean
+d6d609b6cfc39b570e0db23c28e06f3f6ac5c20f4a397ca3d7b5cb12bda71a5c  build/WholeSquareMarkedGridDescentRational.olean
+b5ad4c5471cdf2035bd2b3e2d6edb03ba245171f8bf0d9fc738f5d995fd3b06b  src/WholeSquareMarkedGridDescentEisenstein.lean
+492f23e94b995d993bc36b777cabf5f84bc265525bff9de4ac245de40e7f98f3  build/WholeSquareMarkedGridDescentEisenstein.olean
+
+Axiom output from the three successfully compiled dependency modules.
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.rotation_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.norm_not_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.parity_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.nine_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.tate_of_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.tate_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.lift_tate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.eisenstein_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Polynomial maps and final composition output.
+c92feb4f48c68db83878a2bca7498ba73149383bde1112baf2cf148670570aa9  src/WholeSquareMarkedGridDescentMaps.lean
+Checking WholeSquareMarkedGridDescentMaps
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.dual_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.tate_of_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.rotate_to_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.trip_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ca2ec05ce210bc428e65f82a0a41e154940de0786ef753de648c9ff85280b560  build/WholeSquareMarkedGridDescentMaps.olean
+320f5f766adcec0de2d68b7ecda0333f2741880542a558556286e4d1a219e1be  src/WholeSquareMarkedGridDescent.lean
+Checking WholeSquareMarkedGridDescent
+'_private.WholeSquareMarkedGridDescent.0.OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.descent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.hesse_coordinate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.plus_only_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedGridDescent.local_global_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+19749e6fbcc4edc79ed6f3249b88892a823c2193f70806ced8bc39be6f64c822  build/WholeSquareMarkedGridDescent.olean

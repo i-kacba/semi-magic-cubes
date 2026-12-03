@@ -1,0 +1,44 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+355630003cbe43488730645924d074567795478e8e74425253208ae93f55d47a  src/WholeSquareFixedSixGapClass.lean
+Checking WholeSquareFixedSixGapClass
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.seed_six_gaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.normalized_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.inverse_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.common_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.fixed_twist_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.fixed_finite_iff_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.fixed_finite_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.one_arm_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.unramified_sum_not_cube' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.branch_charge' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.strip_cover_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.both_projections_genus' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.quotient_volume' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.missing_at_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.coupled_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.ninth_branch_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedSixGapClass.ninth_joint_fibre_genus' depends on axioms: [propext, Quot.sound]

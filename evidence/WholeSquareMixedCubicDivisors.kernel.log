@@ -1,0 +1,51 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareMixedCubicTorsion
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.projective_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.projective_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.rational_three_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.rational_two_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.variable_change_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.cube_descends_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.geometric_rat_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.geometric_rat_two_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicTorsion.no_cubic_divisor_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMixedCubicDivisorGrid
+'OMA.SemiMagicCubes.WholeSquareMixedCubicDivisorGrid.ratio_pairing_of_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicDivisorGrid.ordinate_pairing_of_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicDivisorGrid.star_pairing_of_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicDivisorGrid.finite_five_from_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicDivisorGrid.finite_four_from_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicDivisorGrid.finite_stars_from_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+274b5fd130d87e071188d1fb3f97dec19a37357a5fc8095947a5c7a38aa23670  src/WholeSquareMixedCubicDivisors.lean
+df8808673f1b4673287d5c4139b7911b104378edc16b71601c77f6e82d2c7668  src/WholeSquareMixedCubicTorsion.lean
+bc098c0dc4b485e3a50af29d9439a1c6a0bb1695577fe4be39c5dabc393f015e  src/WholeSquareMixedCubicDivisorGrid.lean

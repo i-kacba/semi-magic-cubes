@@ -1,0 +1,54 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+1652ba18dc99b13db98a0ee74180505b32fe1a7bdb57c70013ada30b0d92133b  src/SlopeQuarticReverseJointArithmetic.lean
+Checking SlopeQuarticReverseJointArithmetic
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.complement_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.diagonal_numerator' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.gcd_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.complement_num_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.axis_product_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.axis_complement_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.axis_gram_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.pencil_vandermonde' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.complement_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.den_lower_of_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.mixed_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.marked_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.grid_marked_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.den_le_num' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.denominator_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.six_denominator_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.small_den_of_numerator_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.row_raw_complement_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.six_raw_complement_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticReverseJointArithmetic.finite_of_numerator_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

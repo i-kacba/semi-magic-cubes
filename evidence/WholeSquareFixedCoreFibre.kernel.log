@@ -1,0 +1,44 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+5c57eae3f32716b7086b710a09ea3c8ac7a6e1d4a03f361026201446ab15aefb  src/WholeSquareFixedCoreFibre.lean
+f96fd226f1ff67d70cbeec1e22a11f8c08026e3e0f0d424be6945de3292b40c4  src/WholeSquareProfileContentInverse.lean
+6123afb4565acc74bf7d312b28325c430b4bc3701b00da0d1ebb7cc959248f2f  src/WholeSquarePhysicalScale.lean
+ab4b774323485d05220d550fd75fa09e87fc0778bf7a0568614af5008ef6c4a2  src/RowUnitFiniteness.lean
+Checking WholeSquareFixedCoreFibre
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_bound_to_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.profile_bound_to_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_eq_iff_supported_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.scaled_additive_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_column_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.parameter_determines_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_row_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_cubic_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_parameter_chamber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.coupling_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.branch_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.profile_eq_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFixedCoreFibre.core_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+49a3b6824e87bf8b5de7252a6c9ce65c56065873f822e78f2ab4ead992c50f26  build/WholeSquareFixedCoreFibre.olean

@@ -1,0 +1,87 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d0073925a605861a54c40804e4728f41470d31c7759c7050a26751a9050509b2  src/WholeSquareCofactorCenterMasks.lean
+62c22157510ca2dcd72af34d6ca5ca627163b2f0bb7ef6a9ed63430c273d481a  src/WholeSquareCofactorCenterMaskBudget.lean
+Checking WholeSquareCofactorCenterMasks
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.common_dvd_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.dense_mask_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.joined_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.stable_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.dense_phase_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.dense_large_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.joined_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.joined_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMasks.dense_mask_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCofactorCenterMaskBudget
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.weighted_product_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.weighted_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.exceptional_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.exceptional_split_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.unit_band_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.unit_band_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.dense_unit_split_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.determinant_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.unit_band_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.unit_band_residual_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMaskBudget.unit_band_residual_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+9257162f8fd387ee77580b6ef2fd0845f7b6d739e8d8f83f692caff669435798  src/WholeSquareCofactorCenterMoment.lean
+Checking WholeSquareCofactorCenterMoment
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMoment.conjugate_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMoment.phase_defect_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMoment.defect_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMoment.all_centers_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterMoment.sharp_depth_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

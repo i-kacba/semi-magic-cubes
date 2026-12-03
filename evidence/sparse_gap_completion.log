@@ -1,0 +1,12 @@
+# Numerical exploration only (not a proof): python3 -B sparse_gap_completion.py --scan L
+limit 10000000: 38224 pairs, 42 gaps with three, at most 4 pairs per gap
+  gap 1147627, starts (72, 165, 618): perpendicular test fails; third column z0 in [51, 72, 115, 675], survivors []
+  gap 4118877, starts (72, 115, 675): perpendicular test fails; third column z0 in [72, 165, 618], survivors []
+  gap 9181016, starts (144, 330, 1236): perpendicular test fails; third column z0 in [102, 144, 230, 1350], survivors []
+limit 30000000: 80503 pairs, 71 gaps with three, at most 4 pairs per gap
+  gap 1147627, starts (72, 165, 618): perpendicular test fails; third column z0 in [51, 72, 115, 675], survivors []
+  gap 4118877, starts (72, 115, 675): perpendicular test fails; third column z0 in [72, 165, 618], survivors []
+  gap 9181016, starts (144, 330, 1236): perpendicular test fails; third column z0 in [102, 144, 230, 1350], survivors []
+  gap 22910797, starts (62, 243, 2763): perpendicular test fails; third column z0 in [62, 285, 309], survivors []
+  gap 24451784, starts (238, 444, 756): perpendicular test fails; third column z0 in [238, 336], survivors []
+  gap 27820611, starts (221, 468, 654): perpendicular test fails; third column z0 in [221, 338], survivors []

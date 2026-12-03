@@ -1,0 +1,12 @@
+# lake env lean ../semi-magic-cubes/WitnessQuotientSection.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 641a4673af219aaa9c05534223d00ffb552cddb2fd5e8af42adc47644e68867d)
+'OMA.WitnessQuotientSection.section_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.corner_ninth_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_nine_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.chord_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.sign_choices_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.sign_choices_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=397

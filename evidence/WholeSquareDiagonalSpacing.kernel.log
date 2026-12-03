@@ -1,0 +1,11 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+d876b78b86d4da1e403c5f91549f4b99ec967a92045362896d36b2b907c0a07b  src/WholeSquareDiagonalSpacing.lean
+Checking WholeSquareDiagonalSpacing
+'OMA.SemiMagicCubes.WholeSquareDiagonalSpacing.far_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDiagonalSpacing.split_disparity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDiagonalSpacing.disparity_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

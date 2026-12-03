@@ -1,0 +1,14 @@
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Height.finiteIndex_of_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Height.triple_bound3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Height.heightDescent3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926Height.finiteIndex_of_weak3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0 seconds=8
+# cgroup_memory_peak_MB=834

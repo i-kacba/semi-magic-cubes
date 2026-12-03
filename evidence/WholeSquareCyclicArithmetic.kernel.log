@@ -1,0 +1,65 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+WholeSquareCyclicContent
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.strip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.content_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.prime_power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.same_axis_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.transverse_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.product_eq_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+86892bd76ee831457b2565c4bef095d841f989a5c8656888c057243dd27fcd27  src/WholeSquareCyclicContent.lean
+
+WholeSquareCyclicGrowth
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.cube_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.cycle_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.differences_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+be50d6671ff4d8558ce40d68ae540efc5f43b80952a085cb687ca5dd9e3c12c3  src/WholeSquareCyclicGrowth.lean
+
+WholeSquareCyclicGapBridge
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.face_cube_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.differences_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.normalized_cycle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTransversalSum.Height.height_fortieth' depends on axioms: [propext, Classical.choice, Quot.sound]
+4d487ac6cf5938d045225717e726c7b3b70b7983ead4f4c621d7b00fc141d0cf  src/WholeSquareCyclicGapBridge.lean
+
+
+WholeSquareCyclicWeighted
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.integral_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.transProd_factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.gap_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.weighted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.factored_gapProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.axis_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+c06c821d6e7cbc1435013d7ad4037f86a0404548b012d4db67db9130c82979bd  src/WholeSquareCyclicWeighted.lean
+
+
+WholeSquareCyclicArithmetic
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.all_grid_cycle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicGrowth.smaller_axis_cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.AxialSearch.rectangle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormCofactor.cof_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.computed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+77d8e904d4e879cc06577b39a2532cf21c26ee266a8e70d183fe7c3f15b3dd9e  src/WholeSquareCyclicArithmetic.lean
+
+WholeSquareCyclicTest
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.residual_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.normalized_content_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.weighted_test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.reconstruction_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.product_balance' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCyclicContent.cycle_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+d54d7e5fc9ab1ed0540bdc6a07b9b5334125579a3fbeef2832157f8b9c2c74be  src/WholeSquareCyclicTest.lean
+
+WholeSquareCyclicControl
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.control_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.content_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.unbounded_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.all_minor_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.linear_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.weights_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.base_weights_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.weighted_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclicControl.no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fermatLastTheoremThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+c5b80b071abf423e5905aaf18c3fd5523f0e44e1a2d2ce1951efb6acf0ed8e1b  src/WholeSquareCyclicControl.lean

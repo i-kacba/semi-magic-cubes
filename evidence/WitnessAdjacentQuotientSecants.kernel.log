@@ -1,0 +1,29 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+4744a642f20afd62daa4362c945bbdacba2e4d2683218ad2a6444e0547429b42  WitnessQuotientDivision.py
+b63d6091c93f195b9e28895b66462db45d0734880ff426a1b29e1e0623f3d9f8  WitnessQuotientDivision.lean
+c439c3fc46fb530a08ec2d4620352e36eeac6f4056f87cb67fc2f3d75bce4b18  WitnessAdjacentQuotientSecants.py
+fa940a7d3ad90d8152c458cd6c55013a14abe3f122c1adf8659fd79fcd2ba437  WitnessAdjacentQuotientSecants.lean
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessQuotientDivision
+'OMA.WitnessQuotientDivision.directions_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientDivision.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientDivision.no_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessAdjacentQuotientSecants
+'OMA.WitnessAdjacentQuotientSecants.centered_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentQuotientSecants.fibre_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessAdjacentQuotientSecants.slope_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessAdjacentQuotientSecants.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentQuotientSecants.only_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentQuotientSecants.no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAdjacentQuotientSecants.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2d739d39dc453c7d8a6eecda50f54cf80506405b141ac6a8fa44ed57609b50a1  witness_search_quotient_lift.box12.jsonl
+ff213aaaa440428ba2b54aad6db22169118ec56bea580ded4516d4ec2512d4bd  WitnessQuotientDivision.scan.jsonl
+b4d310ce6195c1c43ed4ad2f204f4ce37901b1c06d29a45d470c7906ae8768a9  WitnessAdjacentQuotientSecants.scan.jsonl
+
+

@@ -1,0 +1,40 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+207c94c1ad94ca27941af08d42fba40acfaf231f645f9d1753a82708fe638e18  src/ExclusiveDiagonal1406Dual.lean
+49cc07e98aa2c5e4e34edc29f9b824de183ad7170de3dbe57854c4562086b09a  src/ExclusiveDiagonal1406DualLocal.lean
+37a12b626c6bcfc6da60f32c7e07165133f06393fbe18727bffb9ce1d3d2105e  src/ExclusiveDiagonal1406DualSplit.lean
+021242cea5e69cde9280c7ef5ec7d006ae13caf87ac5c59842c5a4bbb944061b  src/ExclusiveDiagonal1406DualClass.lean
+
+ExclusiveDiagonal1406Dual-01.log
+Checking ExclusiveDiagonal1406Dual
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.ev_form6' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.znorm_form6' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.prod_eq11248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.nineteen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.p37_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.support11248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.cube_part11248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.pair_form11248' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExclusiveDiagonal1406DualLocal-02.log
+Checking ExclusiveDiagonal1406DualLocal
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualLocal.local2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExclusiveDiagonal1406DualClass-01.log
+Checking ExclusiveDiagonal1406DualSplit
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualSplit.val19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualSplit.local19' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal1406DualClass
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.c1_equiv' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.c2_equiv' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.class3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualClass.dual_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

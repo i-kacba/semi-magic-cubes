@@ -1,0 +1,6 @@
+{'pairwise unequal row/column abscissae': 400, 'controls with a defect below v_p(D)=8': 98, 'distinct such primes per control': 103, 'rational transversals': 800, 'rational zero-trace tests': 2000, 'eight-cube controls': 400, 'individual split valuation defects': 1071}
+{'rational cell cubics checked': 2000, 'negative D': 125, 'cube-residue controls modulo 9': 265, 'cube-residue controls modulo 7': 332, 'cube-residue controls modulo 13': 355, 'positive D': 275} complete scalene transversals: 800
+repeated-cell control D=-98415: all nine zero, only two u per row
+repeated-cell control D=1951982367166955520: all nine zero, only two u per row
+local phase checks (two changing root phases, six transversals each): {(0, 0): 0, (1, 0): 4, (0, 1): 2, (1, 1): 6}
+wild controls: opposite traces fail at e=8 and lift at e=13

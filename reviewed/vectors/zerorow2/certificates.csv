@@ -1,0 +1,16 @@
+d,direction,fermat_rank,class_status,direction_status,one_line_primes,paired_primes,rank_two_prime
+-182,1,1,EXCLUDED,excluded,,1483 74257,
+-157,1,1,EXCLUDED,excluded,13,1483,
+-109,1,1,EXCLUDED,excluded,67,67,
+-107,1,1,EXCLUDED,excluded,,2179,
+-23,1,1,EXCLUDED,excluded,,151,
+33,1,1,EXCLUDED,excluded,,907,
+68,1,0,OPEN,excluded in input,,,
+68,2,1,OPEN,paired zero-mark case excluded,,463,
+68,3,0,OPEN,excluded in input,,,
+68,4,2,OPEN,open,,,19
+96,1,1,EXCLUDED,excluded,,1123,
+173,1,1,EXCLUDED,excluded,43 67,367,
+181,1,2,OPEN,open,,,7
+182,1,1,EXCLUDED,excluded,19 31 61,367,
+199,1,2,OPEN,open,,,7

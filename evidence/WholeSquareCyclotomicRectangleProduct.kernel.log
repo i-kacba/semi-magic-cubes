@@ -1,0 +1,43 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+84446529b9952de367457c77fd7474909ca29bd228eab907fc17b8a1eeb20d97  src/WholeSquareCyclotomicRectangleProduct.lean
+Checking WholeSquareCyclotomicRectangleProduct
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.base_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.common_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.finite_iff_cyclotomic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.homogeneous_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.variable_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.finite_adaptive_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.finite_iff_adaptive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.integer_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicRectangleProduct.integer_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

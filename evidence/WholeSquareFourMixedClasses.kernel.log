@@ -1,0 +1,13 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9e8a66fcd3b32b909f8177dd993e98931bf9564d3f21edefc6790c10b9fa901f  src/WholeSquareMixedCubicStarsCover.lean
+f05ccb12f369fc7971b20344037be69921626b058485bb7e8e19801f230ae9ab  src/WholeSquareFourMixedClasses.lean
+Checking WholeSquareMixedCubicStarsCover
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.arms_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.two_fixed_arms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedCubicStars.finite_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareFourMixedClasses
+'OMA.SemiMagicCubes.WholeSquareFourMixedClasses.finite_four_off_ties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

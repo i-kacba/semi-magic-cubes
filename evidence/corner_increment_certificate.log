@@ -1,0 +1,6 @@
+mask64 = 144680414395695635
+mask63 = 288872697407275667
+mask65 = 20863489977805260307
+cuts [1, 18, 29, 39, 48, 57, 65, 77, 101], scan steps 188871
+273 rectangles with alpha <= beta <= 100; 75 have both axial gaps >= 10000000 and need gapExcluded
+largest: (792, 829, 870, 901)

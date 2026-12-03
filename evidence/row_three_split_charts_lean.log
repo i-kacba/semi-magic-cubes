@@ -1,0 +1,4 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+RowThreeSplitCharts.lean sha256 211ae725c4dd69c738d174978852f57e3bc780fc7805a26d22e8fa96e5e2c29e
+RowThreeSplitReduction.lean sha256 2ff2e770a61bffec9f8815204de5c68ae32892a5ca0bfd8aba1e3cf81db4d177
+'OMA.SemiMagicCubes.RowThreeSplitReduction.row_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

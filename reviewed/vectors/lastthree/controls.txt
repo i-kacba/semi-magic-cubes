@@ -1,0 +1,1 @@
+{'independent exhaustive support': 3613, 'regular': 8293, 'common projections': 4185, 'pairs': 400, 'one pole': 77}

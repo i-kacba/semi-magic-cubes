@@ -1,0 +1,37 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+6b164b592b9f6d96495d4817ffe3f4b7b0259e48417d9f719e1641d801938670  src/WholeSquareQuarticCofactor.lean
+e4613f87d1b3e8e8361619154bd4e65c15f848b6364d6b8173294b82d5ec4150  src/WholeSquareQuarticCarrier.lean
+Checking WholeSquareQuarticCarrier
+'OMA.SemiMagicCubes.WholeSquareQuarticCarrier.height_at_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCarrier.numerical_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCarrier.no_short_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCarrier.marker_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCarrier.marker_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCarrier.width_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.WholeSquareQuarticCofactor.0.OMA.SemiMagicCubes.WholeSquareQuarticCofactor.pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareQuarticCofactor.0.OMA.SemiMagicCubes.WholeSquareQuarticCofactor.axis_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCofactor.gap_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCofactor.det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCofactor.determinant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCofactor.weighted_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCofactor.quartic_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCofactor.cubic_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticCofactor.cubic_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

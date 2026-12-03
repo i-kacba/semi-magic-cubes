@@ -1,0 +1,95 @@
+# ExclusiveDiagonalTwoIdeal* kernel builds (2026-12-01)
+# One niced job at a time (nice -n 19), run from .oma/formal-conjectures with the pinned
+# toolchain event-tooling/lean-4.33.1-linux/bin; before each job: no STOP at
+# .oma/semi-magic-cubes/STOP, .oma/STOP, repo STOP, and parent lease-beat.json ok.
+# Imported dependency: ExclusiveDiagonalWeakTwoTranslation (olean two2/final, sha256 2f4c0d23e015066c620d9f15e30047a036e4db195f4c0eb37918f4f76e10da6d),
+# and its chain from the oleans in mw/final, phi/deps, phi/final, exact/final, trans/final, two/final
+# (built in ExclusiveDiagonalWeakTwoTranslation.log and the logs it cites). Dependency sources now:
+# sha256 58de78f577d376b273a1e46dbd291336193c9f3d293e74450be49d981161eeec  ExclusiveDiagonalWeakTwoTranslation.lean
+# sha256 f05e5b953d50b74fe8d7b83bbc2d7ccecab8888c41c880ecd3db8962ee6a838e  ExclusiveDiagonalWeakTwo.lean
+# sha256 34c9ccf504794c4ca67f00d4db29f19834c838ecbf7fe7c75745b8dbedaf4c60  ExclusiveDiagonalTranslation.lean
+# sha256 61d4e907e302a9df1ea5b75123a796f6bd1671b8566fcbe3b1d3c5592f238cfb  ExclusiveDiagonalExactness.lean
+# sha256 e81302bc2d802756c1e0308ee24cc080c5103ee42ccc3f1d5359fe1076b5f9c3  ExclusiveDiagonalSelmer.lean
+# sha256 d605f4886cf481e1b1498eae845a2e4ff97916e6f3886507bc14063ecc4579d7  ExclusiveDiagonalPhi.lean
+# sha256 aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85  ExclusiveDiagonalKummer.lean
+# sha256 b476226645d1456bdf5d837cf07903cf8043954deefd9aa11cef092e0e379922  ExclusiveDiagonalTorsion.lean
+# sha256 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57  ExclusiveDiagonalMW.lean
+# sha256 f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445  RectangleQuotientRankFactorization.lean
+# sha256 af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff  RectangleQuotientRankDual.lean
+
+== ExclusiveDiagonalTwoIdeal
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 61a5c94133082e751600bdaea8dda2f0320e0881fcee63e6c0a388e280f69c08  ExclusiveDiagonalTwoIdeal.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.numberField_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.finrank_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.norm_sub_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.dval_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.eq_one_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.theta_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.curve_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.dval_valuation_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.mem_42_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.liesOver_iff_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.dval_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.dval_even_of_not_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.principal_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.exponent_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.exponent_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.exponent_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.dval_exponent_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.dval_ideal_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdeal.dval_sUnit_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+real 14.581s; user 7.056s; sys 6.808s
+exit 0
+
+== ExclusiveDiagonalTwoIdealNonsquare
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 7cf14e6bc555744ae2cfbe9729588666d3e8278071f60ef1707ce26277a8016b  ExclusiveDiagonalTwoIdealNonsquare.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.cubeRoot5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.residue_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.two_not_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.residue_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.dval_G_not_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.G_not_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+real 78.956s; user 7.369s; sys 26.382s
+exit 0
+
+== ExclusiveDiagonalTwoIdealReal
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 727c3547cf81e1f6f5713909ca5ae5d88375c0ee72a89629dd739df4e940051a  ExclusiveDiagonalTwoIdealReal.lean
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealReal.r_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealReal.r_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealReal.σ_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealReal.σ_ι' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealReal.dval_real_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealReal.real_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 8.926s; user 4.696s; sys 4.402s
+exit 0

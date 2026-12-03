@@ -1,0 +1,17 @@
+# lake env lean ../semi-magic-cubes/WitnessFixedRatio.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 7d9a172da175279b5f56c49b227740e0c1f1785a54a2f84253235e5f3c7c3ca3)
+'OMA.WitnessFixedRatio.normN_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.partner_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.partner_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.shift_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.shift_eq_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.partner_not_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.span_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.span_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.diag_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.diag_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.gap_point_not_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.tangential_not_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.holder_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessFixedRatio.chord_not_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=35

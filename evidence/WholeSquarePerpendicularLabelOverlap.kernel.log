@@ -1,0 +1,53 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Both modules checked. SHA-256 below matches the local files.
+
+Checking WholeSquarePerpendicularLabelOverlap
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.boundary_product_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.crossed_rectangle_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquarePerpendicularLabelOverlap.0.OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.clear_missing_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.missing_slope_not_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.cube_root_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f273442d96584517ecb8bc68d7ded8e32f1cdd533a71c38e343da6c86978b1a7  src/WholeSquarePerpendicularLabelOverlap.lean
+cd5efd5e59e775af77f4be675de3fc8cc689f7cbb0ba01ac6d0a010798df80f7  src/WholeSquarePerpendicularLabelOverlapControl.lean
+b5aeb2d8e1e6a552562f158df0d6d9ef3ce8bd04a8b19dd490b6553057a37431  src/WitnessTripleContact.lean
+Checking WholeSquarePerpendicularLabelOverlapControl
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.scaled_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.left_content_dvd' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.top_content_dvd' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.crossed_height_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.progression_no_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.ninth_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.ninth_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabelOverlapControl.ninth_coprime_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

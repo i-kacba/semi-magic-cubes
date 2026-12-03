@@ -1,0 +1,25 @@
+== ExclusiveDiagonalWeakTwoTranslation
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalWeakTwoTranslation.lean 58de78f577d376b273a1e46dbd291336193c9f3d293e74450be49d981161eeec
+sha256 ExclusiveDiagonalWeakTwo.lean f05e5b953d50b74fe8d7b83bbc2d7ccecab8888c41c880ecd3db8962ee6a838e
+sha256 ExclusiveDiagonalTranslation.lean 34c9ccf504794c4ca67f00d4db29f19834c838ecbf7fe7c75745b8dbedaf4c60
+sha256 ExclusiveDiagonalKummer.lean aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85
+sha256 ExclusiveDiagonalTorsion.lean b476226645d1456bdf5d837cf07903cf8043954deefd9aa11cef092e0e379922
+sha256 ExclusiveDiagonalMW.lean 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57
+-- (dependency oleans: mw/final, phi/deps, phi/final, exact/final, trans/final, two/final; see their logs)
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.dval_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.exact_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.weak2_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.not_781_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 524 MB
+real	0m7.099s
+user	0m8.397s
+sys	0m2.457s

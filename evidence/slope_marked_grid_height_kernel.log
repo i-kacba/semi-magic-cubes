@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Working directory: .oma/formal-conjectures
+Pinned lake env, PREPEND the following lookup directories in order:
+nice -n 10 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/semi-magic-local-nine.mr24KJrr/SlopeMarkedGridHeight.olean ../semi-magic-cubes/SlopeMarkedGridHeight.lean
+'OMA.SemiMagicCubes.SlopeMarkedGridHeight.recognized_grid_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SlopeMarkedGridHeight.recognized_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+c06ae8929589244b1b82066fd44633d801328424c370b57a93ee49a0d09a3c12  ../semi-magic-cubes/SlopeMarkedGridHeight.lean
+b0741dfc9211d16a79f864e407d8a97ce248e78a48140840bfb54f50b3ed4731  ../semi-magic-cubes/SlopeDenominatorTrillion.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  ../semi-magic-cubes/ResearchClaims.lean
+00098f07dcc4aa508342104e4480e4621700ef884dbd87ded5f40a3b7d0beac8  /tmp/semi-magic-local-nine.mr24KJrr/SlopeMarkedGridHeight.olean
+17a17ef2ce5f0cfd180f8a80c3ec1cc184b8aa4769d265dc9e2f1110cc3f6643  /tmp/semi-magic-local-nine.mr24KJrr/SlopeDenominatorTrillion.olean
+exit 0

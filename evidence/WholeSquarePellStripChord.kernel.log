@@ -1,0 +1,27 @@
+9e8050e9b1153c04f726aea9a205eaaf40a77cea4625569bcfb54e3d855a2e87  src/WholeSquarePellStripChord.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3ce352da43e30301d22f3a3d410f35667539ecea65d115a0b20b4e108b71be0e  src/WholeSquarePellRectangle.lean
+1e008470666a29e4b63549a1245b24fbbfbea5b8daa819305dfccad48f924b6d  build/WholeSquarePellRectangle.olean
+641a4673af219aaa9c05534223d00ffb552cddb2fd5e8af42adc47644e68867d  src/WitnessQuotientSection.lean
+Checking WitnessQuotientSection
+'OMA.WitnessQuotientSection.section_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.corner_ninth_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.lift_nine_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.chord_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.sign_choices_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessQuotientSection.sign_choices_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquarePellStripChord
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquarePellStrip.chord_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.span_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellStrip.third_rational_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+74ce2cea99fd9bbec51f3b57aa8fb1d776fcb762dc90ec479c541db80fda5cd7  build/WholeSquarePellStripChord.olean
+232bd2a3ee8d846e06a7363b7e2ba7a401672e1e1969387454aed72238154ea4  build/WitnessQuotientSection.olean

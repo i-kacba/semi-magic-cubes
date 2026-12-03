@@ -1,0 +1,57 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+8a18627cd5a85882218a75c9d95ed0a215fee5e2fe5c098943ef5b0495aa2be0  src/WholeSquareCanonicalRigidity.lean
+Checking WholeSquareCanonicalRigidity
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.support_in_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.quadrics_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.generator_at_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.generator_at_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.common_neighbor_survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.rook_path_survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.products_recover_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.additive_support_at_least_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.at_most_three_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.nonexceptional_canonical_degree' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.canonical_volume_arithmetic' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.rectangle_separates_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.rectangle_connects_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.common_absolute_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.height_of_signed_permutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.halving_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.correspondence_degree_arithmetic' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.halving_no_rational_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalRigidity.bounded_change_height_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

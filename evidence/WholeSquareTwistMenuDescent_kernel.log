@@ -1,0 +1,144 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareTwistMenuDescent
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.signed_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.gap_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.edge_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.cyclic_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.cross_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.factor_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescent.same_private_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentHesse
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.smooth_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.height_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.excludes_positive_rescaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.product_eq' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.gap_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.chord_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.polar' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.horizontal_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.hesse_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.sync_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHesse.mixed_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentSupport
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.rotated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.some_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.double_collision' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.division_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.common_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.one_axis' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentSupport.integral_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentHeight
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHeight.grid_parameter_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHeight.rational_root_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHeight.real_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHeight.measure_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentHeight.factor_measure_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentLeading
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.common_local_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.hensel_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.picked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.primitive_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.proportional_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.all_common_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.unit_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.edge_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.transversal_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.after_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentLeading.simple_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTwistMenuDescentDisks
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentDisks.twin_divides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentDisks.rank_from_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentDisks.mark_permutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentDisks.branch_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentDisks.occupied_le_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTwistMenuDescentDisks.rank_from_two_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

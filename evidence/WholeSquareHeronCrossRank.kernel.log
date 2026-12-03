@@ -1,0 +1,20 @@
+9ab06402853e895abef5347de9d46e6f335d5d7d3d6772409c910089409b648d  WholeSquareHeronCrossRank.lean
+1796231601
+{"beat": 1796231443, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+9ab06402853e895abef5347de9d46e6f335d5d7d3d6772409c910089409b648d  src/WholeSquareHeronCrossRank.lean
+29931d2da97dbf7cbb98b104c578d4b875a71e8efd2123a7bb4f8d67af383531  src/WholeSquareHeronCrossBoundary.lean
+Checking WholeSquareHeronCrossRank
+'OMA.SemiMagicCubes.WholeSquareHeronCrossRank.residue_pivots_le_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossRank.all_omissions_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCrossRank.no_three_arm_system_of_rank_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9ab06402853e895abef5347de9d46e6f335d5d7d3d6772409c910089409b648d  src/WholeSquareHeronCrossRank.lean
+Exact local source matched before and after the forced build

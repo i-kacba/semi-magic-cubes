@@ -1,0 +1,41 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareProjectiveTransversalBudget
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalBudget.exterior_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalBudget.exterior_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalBudget.projective_section_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalBudget.grid_to_projective_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareProjectiveTransversalFiniteness
+'OMA.SemiMagicCubes.WholeSquareCanonicalFibres.ordered_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.branch_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCanonicalAbelianIntegral.finite_fixed_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveUniform.normalize_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalFiniteness.content_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProjectiveTransversalFiniteness.0.OMA.SemiMagicCubes.WholeSquareProjectiveTransversalFiniteness.inversion_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareProjectiveTransversalFiniteness.0.OMA.SemiMagicCubes.WholeSquareProjectiveTransversalFiniteness.fixed_chart_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveTransversalFiniteness.finite_bounded_projective_nonidentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+da4f41d6ddad7213cde99c78596c3dce98c4991817124535f3926e6e1949975b  src/WholeSquareProjectiveTransversalBudget.lean
+1d5383fdba938eeb80095414c38e49ff1c0e51ab89c4a6726356fff4db269856  src/WholeSquareProjectiveTransversalFiniteness.lean

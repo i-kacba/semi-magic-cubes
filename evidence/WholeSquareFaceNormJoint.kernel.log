@@ -1,0 +1,13 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareFaceNormJoint
+'OMA.SemiMagicCubes.WholeSquareFaceNormCofactor.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormCofactor.coupled_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormJoint.pivot_dvd' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormJoint.omitted_times_gapBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormJoint.cancelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormJoint.gap_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormJoint.normCommon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFaceNormJoint.minorCommon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+586bdcdbba6c3055890c5aa4ee6b2f95ad072129b3ac235776a5aeb0fd7046fd  src/WholeSquareFaceNormJoint.lean

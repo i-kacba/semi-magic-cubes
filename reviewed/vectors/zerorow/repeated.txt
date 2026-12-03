@@ -1,0 +1,4 @@
+repeated-cell control D=-98415: all nine zero, only two u per row
+repeated-cell control D=1951982367166955520: all nine zero, only two u per row
+t 1 six lines through a rational flex
+t -3/2 six lines through a rational flex

@@ -1,0 +1,32 @@
+First-party enumeration and modular left-inverse audit:
+Degree 0: 1/1; cube-value shapes first seen: 1
+Degree 1: 9/9; cube-value shapes first seen: 7
+Degree 2: 45/45; cube-value shapes first seen: 25
+Degree 3: 161/161; cube-value shapes first seen: 36
+Final Lean and source identity check:
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+f9f789a160f66f0b2075d829b6b3cdfb74cef5a2965687b8713db9b18408137c  src/WholeSquareCubicCarrier.lean
+588eb7f6d472f8849e6046b8500a9ca7da44f1921d64df4bbe5b828a0fbeb8ae  src/WholeSquareCubicCarrierControls.lean
+5a0d4307a58dbbb841dbf30bd150f935437e4ac717a869dcd04d7a421ba30ee5  src/WholeSquareCubicCarrierData.lean
+50672ebe7b6abdcb1b40e7d1303d86c76860779970a0acb4e9810e2c722f4e5f  src/WholeSquareCubicCarrierLift.lean
+03d3fb9fc32cf54d0bcae8ebb82f8c5c8376e69235fd39920dd96a1cacb6785d  src/WholeSquareCubicCarrier.py
+Checking WholeSquareCubicCarrier
+'OMA.SemiMagicCubes.WholeSquareCubicCarrier.normal_monomial_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCarrier.seeds_are_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCarrier.homogeneous_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCarrier.normal_eval_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCubicCarrierLift
+'OMA.SemiMagicCubes.WholeSquareCubicCarrier.row_control_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCarrier.control_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCubicCarrier.lift_units' depends on axioms: [propext, Classical.choice, Quot.sound]

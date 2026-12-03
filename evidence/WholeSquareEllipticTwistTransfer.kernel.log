@@ -1,0 +1,30 @@
+10fc4361b6700a7687a1ad69e83c0b21e359f564a337d6c5008873b49e89b88f  src/WholeSquareEllipticTwistTransfer.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareEllipticTwistTransfer
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.shifted_ordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.shifted_numerator_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.ramification_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.relative_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.relative_model_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.chart_relative_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.finite_adjacent_relative_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEllipticTwistTransfer.finite_fourth_adjacent_twist_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

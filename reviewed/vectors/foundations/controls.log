@@ -1,0 +1,4 @@
+Eisenstein S,B,C,D,d: [-1000, -796176, -185193000, -106875777024, -8031]
+Eisenstein counts [trivial,same,opposite] [0, 0, 0]
+Eisenstein kernel size, Cl quadratic, certificate: [9, [60], 1]
+Q(sqrt(2)) S,B, C=(first line product)^3: [0, 0, 1]

@@ -1,0 +1,24 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+69f2866e2ca9b3175fc539680cb0cab2e0b34b971fdf591bfa11c739bf458fe2  src/WholeSquareAxialSecantCount.lean
+0b78c9c40bddf744ca8f203c931a48f0b1a1b943718b0f507229740404b6d313  build/WholeSquareAxialSecantCount.olean
+86c9701444c41df751cb1a64acd95b17fd2650e0275846c485016ccd47329b41  src/WholeSquareMixedMinor.lean
+35f6b77c1b5b2c5467ad5244199a829579cf1ee9f192aac1153ceae8f267050b  build/WholeSquareMixedMinor.olean
+6d6d0e44ba652b7302de50514ac0df9c428e652932dd1ee76389602b59f12b3e  src/WholeSquareAxialSecantLattice.lean
+08e83726ec039f2e5a2b9e8b7ce77499ab91886fd239c3547dc24976f7f15429  build/WholeSquareAxialSecantLattice.olean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean
+71598d7d72085297de0fa80ecff02b7af2d5ccf98d7ab01d8da3f6381b8bd692  build/AxialGapSearch.olean
+919c58a637773a746941f070e989b32e34e1ff4be2148cffdf0255720384037c  src/CubeRectangle.lean
+8d078196f36f76b3d787116438b2e1ae80cde4eaeaab136184820ed645c714bb  build/CubeRectangle.olean
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.residual_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.signed_on_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.row_exclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.one_per_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantCount.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]

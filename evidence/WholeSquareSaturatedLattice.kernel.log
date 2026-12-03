@@ -1,0 +1,31 @@
+{"beat": 1796123822, "ok": true}
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+aba6a8df882194eb507efd234855e9a44b5a52ad80cda421c1ee09679fc8b3c1  src/WholeSquareSaturatedLattice.lean
+74fa854698186181e7a9b025ae7bc075115b82a1aca1c7cc5cce70fafd645163  src/WholeSquareSaturatedLatticeBasis.lean
+cc36284707fd8b0512a320d8034edb2180d270d2d759887f7d99451781c7af58  src/WholeSquareSaturatedLatticeCertificate.lean
+d747fa95d0c505c86b6dec9292edc26321373a4eb902b4b2f0ebc1f78d1ae2a3  src/WholeSquareSaturatedLatticeFinite.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+<stdin>:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMA.SemiMagicCubes.WholeSquareSaturatedLattice.saturated_exact (n : OMA.SemiMagicCubes.WholeSquareMixedLattice.Table)
+  (hn : ∀ (i j : Fin 3), 0 < n i j) :
+  fixed n OMA.SemiMagicCubes.WholeSquareMixedLattice.Q =
+    OMA.SemiMagicCubes.WholeSquareMixedDivisors.combined (saturated n)
+'OMA.SemiMagicCubes.WholeSquareSaturatedLattice.cof_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSaturatedLattice.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSaturatedLattice.weighted_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<stdin>:6:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.SemiMagicCubes.WholeSquareSaturatedLattice.admissible_saturated_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSaturatedLattice.finite_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSaturatedLattice.saturated_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

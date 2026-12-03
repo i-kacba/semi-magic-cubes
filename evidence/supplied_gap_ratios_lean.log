@@ -1,0 +1,356 @@
+Clean sequential build from empty oleans, pinned Lean 4.33.1 (819816b2e0a3), every module exit 0.
+Order: RectangleQuotientRankDual RectangleQuotientRankFactorization RectangleQuotientRank RectangleQuotientRankDescent ResearchClaims RectangleQuotient ShapeTranslate SuppliedShapeExclusion RectangleQuotientRankScale RectangleQuotientRankTermination RectangleGapRatio SuppliedSecondDescentAlpha SuppliedSecondDescentDual SuppliedSecondDescentFactorization SuppliedSecondDescent RatioThreeExclusion RatioThreeTripling RatioThreeDescent SuppliedFirstCurve SuppliedFirstDescent SuppliedShapeTriples CubeProgressions TripleUniversal RectangleProperSubsets SuppliedGapRatios
+
+af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff  RectangleQuotientRankDual.lean
+f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445  RectangleQuotientRankFactorization.lean
+1ddfc114b45823f679bc0c0f02aabf3d485b9845db4805e2662fbba522ccf090  RectangleQuotientRank.lean
+5cd834789f3ef20c8041c961cf6ecadee7df950de9491011f4a15e13e4decdf3  RectangleQuotientRankDescent.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  ResearchClaims.lean
+86bf6557aa4bbb62adb19d8fbd04d8f6e46fcabc1582573a0f9680629dd6f165  RectangleQuotient.lean
+eea734e2e143ee348fb8bfd6efcf3b8c1eadf373b72743041229d88841c4da09  ShapeTranslate.lean
+9f93d14666ee966ea9865eb3b185609dd6b7ec63b81810a75826e28fe46a7db5  SuppliedShapeExclusion.lean
+773bf53c98cf98520201d57ec14f7513eff0730944bfa98a8ba10ca0cd5e0edb  RectangleQuotientRankScale.lean
+a437fd869d41c2a7a95467eb9cd3582a0ff40837bcbea5830353ea0d565f14ee  RectangleQuotientRankTermination.lean
+f2c7da917ede2ed6d2c133c4349f4d50b82021bcdcebad98a43f627e8767470d  RectangleGapRatio.lean
+2fd0f158eae287beb7f2eeacb24d86b4355730a08c3927b035c1a30d46d6481f  SuppliedSecondDescentAlpha.lean
+f42024426234812b4ce73be8183816951ada7a483554aa6f1db5f85556abcf12  SuppliedSecondDescentDual.lean
+249fd36da6f3bf9750aa0536b12cc4eaa0f26e055272014b24ce88926a1b01be  SuppliedSecondDescentFactorization.lean
+c4eed9cd873290d1efee38a3f8973d32dddffecc02bfb4bc0c2819ba07f96295  SuppliedSecondDescent.lean
+ff1bfe46ad9fd27bf4e162f142a3bd7416b4486f344da1f61bc49d6b6de28760  RatioThreeExclusion.lean
+fc28f1d2f342c28ba64ad548fc5daeabf9d6ecef3779fe1a1ad6850057b07cc1  RatioThreeTripling.lean
+a9d5857451b9245834c95edcb60b2cb60775bf351e2a0ca1a99866a4212fc4f0  RatioThreeDescent.lean
+79e2314a0aba439ef7ec62d83c10cf839837ba4af51747560aab78af6a74538a  SuppliedFirstCurve.lean
+f45b3a9d76dd8d3c8661707c88d04050e6377568288b528cedd7025c941af273  SuppliedFirstDescent.lean
+e88867138d05dfb7f937ddf7b512b94e28d8c8dcd74b6ae069f08a1d3f49c85f  SuppliedShapeTriples.lean
+3eb8b6905e1d8fb65b0da2627392da36a86c9e789410d1af4bc095b1e88594ed  CubeProgressions.lean
+e8f86911839fb434a02c9a0a4be757bbcf328dbab9c28fc8c1b5be4400bbb6b5  TripleUniversal.lean
+686be37912d291ce534be25aa2413b301d85907e1208c44f46f406a76da7befe  RectangleProperSubsets.lean
+ebc61247e6eedaad1086c1fa167c137f8ce5b028ba227cf3a849efb610c4ff5b  SuppliedGapRatios.lean
+
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+== RectangleQuotientRankDual
+'OMA.SemiMagicCubes.RectangleQuotientRankDual.norm_L1' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankDual.dual_local_nodal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankDual.dual_local_67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankDual.classify_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankDual.dual_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankDual.dualDescent_of_dualClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RectangleQuotientRankFactorization
+../semi-magic-cubes/RectangleQuotientRankFactorization.lean:114:0: warning: automatically included section variable(s) unused in theorem `OMA.SemiMagicCubes.RectangleQuotientRankFactorization.isUnit_of_znorm`:
+  [NumberField K]
+  [IsCyclotomicExtension {3} ℚ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [IsCyclotomicExtension {3} ℚ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../semi-magic-cubes/RectangleQuotientRankFactorization.lean:190:0: warning: automatically included section variable(s) unused in theorem `OMA.SemiMagicCubes.RectangleQuotientRankFactorization.kappa_eq`:
+  [NumberField K]
+  [IsCyclotomicExtension {3} ℚ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [IsCyclotomicExtension {3} ℚ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../semi-magic-cubes/RectangleQuotientRankFactorization.lean:198:0: warning: automatically included section variable(s) unused in theorem `OMA.SemiMagicCubes.RectangleQuotientRankFactorization.bad_dvd`:
+  [NumberField K]
+  [IsCyclotomicExtension {3} ℚ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [IsCyclotomicExtension {3} ℚ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../semi-magic-cubes/RectangleQuotientRankFactorization.lean:346:0: warning: automatically included section variable(s) unused in theorem `OMA.SemiMagicCubes.RectangleQuotientRankFactorization.common_prime_dvd`:
+  [IsCyclotomicExtension {3} ℚ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCyclotomicExtension {3} ℚ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../semi-magic-cubes/RectangleQuotientRankFactorization.lean:473:0: warning: automatically included section variable(s) unused in theorem `OMA.SemiMagicCubes.RectangleQuotientRankFactorization.ev_eRep`:
+  [NumberField K]
+  [IsCyclotomicExtension {3} ℚ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [IsCyclotomicExtension {3} ℚ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../semi-magic-cubes/RectangleQuotientRankFactorization.lean:488:0: warning: automatically included section variable(s) unused in theorem `OMA.SemiMagicCubes.RectangleQuotientRankFactorization.split_pow`:
+  [NumberField K]
+  [IsCyclotomicExtension {3} ℚ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [IsCyclotomicExtension {3} ℚ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'OMA.SemiMagicCubes.RectangleQuotientRankFactorization.common_prime_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankFactorization.cube_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankFactorization.dualClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankFactorization.dualDescent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RectangleQuotientRank
+'OMA.SemiMagicCubes.RectangleQuotientRank.x_eq_zero_of_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRank.not_pos_of_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRank.points_of_hesse' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RectangleQuotientRankDescent
+'OMA.SemiMagicCubes.RectangleQuotientRankDescent.D1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankDescent.E_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ResearchClaims
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_missing_cell' depends on axioms: [propext, Quot.sound]
+== RectangleQuotient
+'OMA.SemiMagicCubes.RectangleQuotient.from_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.rectangle_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.rectangle_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.grid_ratio_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotient.eight_ratio_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ShapeTranslate
+'OMA.SemiMagicCubes.ShapeTranslate.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.abscissa_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.marked_abscissa_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.rectangle_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.base_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.base_of_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.recover_grid_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.first_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.first_last_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_points_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.second_points_do_not_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ShapeTranslate.first_points_do_not_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SuppliedShapeExclusion
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.offset_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.mark_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.second_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.first_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.second_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.first_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.second_excluded_of_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeExclusion.first_excluded_of_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RectangleQuotientRankScale
+'OMA.SemiMagicCubes.RectangleQuotientRankScale.not_positivePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankScale.eight_scale_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankScale.eight_not_realizable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RectangleQuotientRankTermination
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.three_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.trip_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.descent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.hesseOnlyPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.x_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.not_positivePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.eight_scale_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RectangleQuotientRankTermination.eight_not_realizable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RectangleGapRatio
+'OMA.SemiMagicCubes.RectangleGapRatio.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleGapRatio.excluded_64477_67' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SuppliedSecondDescentAlpha
+'OMA.SemiMagicCubes.SuppliedSecondDescentAlpha.local_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentAlpha.local_nodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentAlpha.int_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentAlpha.alpha_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SuppliedSecondDescentDual
+'OMA.SemiMagicCubes.SuppliedSecondDescentDual.dual_local_nodal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentDual.dual_local_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentDual.classify_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentDual.dual_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentDual.dualDescent_of_dualClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== SuppliedSecondDescentFactorization
+'OMA.SemiMagicCubes.SuppliedSecondDescentFactorization.common_prime_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentFactorization.cube_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentFactorization.dualClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescentFactorization.dualDescent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== SuppliedSecondDescent
+'OMA.SemiMagicCubes.SuppliedSecondDescent.E_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.trip_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.descent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.hesseOnlyPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.x_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.not_positivePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.no_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedSecondDescent.second_not_realizable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RatioThreeExclusion
+'OMA.SemiMagicCubes.RatioThreeExclusion.positivePoint_three_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.minimal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.minimal_model_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.quotient_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.four_cubes_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.cubic_to_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_four_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_ratio_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_ratio_three'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.general_rectangle_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.general_factor_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.three_dvd_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.fourier_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.fourier_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.fourier_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.primitive_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeExclusion.grid_ratio_three_of_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RatioThreeTripling
+'OMA.SemiMagicCubes.RatioThreeTripling.triple_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.triple_zero_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.big_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.no_valuation_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.small_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.affine_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.formal_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.three_torsion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.deep_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.den_of_three_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.divisible_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.torsion_of_weak3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.weak3_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.not_positivePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeTripling.grid_ratio_three_of_weak3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== RatioThreeDescent
+'OMA.SemiMagicCubes.RatioThreeDescent.composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.triple_of_trivial_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.class54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.local3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.delta_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.rat_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.delta_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.add_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.third_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.weak3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.rational_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.no_positivePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RatioThreeDescent.grid_ratio_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SuppliedFirstCurve
+'OMA.SemiMagicCubes.SuppliedFirstCurve.divisible_eq_zero_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.torsion_of_weak3_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.triple_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.tripling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.three_torsion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.add_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.delta_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.unit6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstCurve.delta_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SuppliedFirstDescent
+'OMA.SemiMagicCubes.SuppliedFirstDescent.composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.triple_of_trivial_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.class45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.local5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.delta_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.third_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.weak3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.rational_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.no_positivePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.first_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SuppliedShapeTriples
+'OMA.SemiMagicCubes.SuppliedShapeTriples.second_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeTriples.first_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeTriples.control_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeTriples.lowest_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeTriples.point_800130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedShapeTriples.double_800130' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CubeProgressions
+'OMA.SemiMagicCubes.CubeProgressions.descent_abscissae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.nine_distinct_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.one_plus_three_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.rational_cube_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.no_positive_rational_cube_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.no_positive_integer_cube_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.shared_value_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.disjoint_translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.CubeProgressions.translated_cells_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+== TripleUniversal
+'OMA.SemiMagicCubes.TripleUniversal.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TripleUniversal.lowest_base_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TripleUniversal.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RectangleProperSubsets
+../semi-magic-cubes/RectangleProperSubsets.lean:69:96: warning: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [corners, add_assoc, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../semi-magic-cubes/RectangleProperSubsets.lean:69:105: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [corners, add_assoc, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.SemiMagicCubes.RectangleProperSubsets.proper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RectangleProperSubsets.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SuppliedGapRatios
+'OMA.SemiMagicCubes.SuppliedSecondDescent.second_not_realizable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.SuppliedFirstDescent.first_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedGapRatios.excluded_19_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedGapRatios.excluded_1_45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedGapRatios.minimal_0_1_45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SuppliedGapRatios.minimal_3_60_228' depends on axioms: [propext, Classical.choice, Quot.sound]
+== done

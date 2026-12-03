@@ -1,0 +1,21 @@
+2026-12-02 06:47:18 UTC
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2dd58ead6eefbf397343817916bcd4433c9996dd40d986d1adec925691fa43a3  src/WholeSquareRelativeContentHeight.lean
+f96fd226f1ff67d70cbeec1e22a11f8c08026e3e0f0d424be6945de3292b40c4  src/WholeSquareProfileContentInverse.lean
+e4547d04efec94ea4a77db218ce2d20967feffb58737419bbb58a7b8729df237  build/WholeSquareProfileContentInverse.olean
+2b63ea7fe73545285dcfc674036b2c6cd2dbae3475d276db0ebfc8d321519ba5  build/WholeSquareRelativeContentHeight.olean
+Checking WholeSquareRelativeContentHeight
+'OMA.SemiMagicCubes.WholeSquareRelativeContentHeight.perpendicular_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRelativeContentHeight.height_from_row_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRelativeContentHeight.height_from_col_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRelativeContentHeight.root_box_of_one_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

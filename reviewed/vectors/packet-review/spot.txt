@@ -1,0 +1,14 @@
+d=-180 G=[84, 768] hhat=1.20785 enclosure=[1.174,1.246] ellrank=[1, 1, 0] tors=1
+d=-112 G=[16, 48] hhat=0.17289 enclosure=[0.157,0.227] ellrank=[1, 1, 0] tors=1
+d=-60 G=[16, 56] hhat=0.64164 enclosure=[0.617,0.688] ellrank=[1, 1, 0] tors=1
+d=-18 G=[9, 21] hhat=0.94246 enclosure=[0.914,0.986] ellrank=[1, 1, 0] tors=1
+d=3 G=[1, 7] hhat=0.88290 enclosure=[0.839,0.910] ellrank=[1, 1, 0] tors=1
+d=5 G=[4, 12] hhat=0.07682 enclosure=[0.049,0.118] ellrank=[1, 1, 0] tors=1
+d=8 G=[-4, 8] hhat=0.37729 enclosure=[0.336,0.406] ellrank=[1, 1, 0] tors=1
+d=13 G=[-4, 12] hhat=0.17659 enclosure=[0.136,0.205] ellrank=[1, 1, 0] tors=1
+d=32 G=[4, 24] hhat=0.32662 enclosure=[0.287,0.357] ellrank=[1, 1, 0] tors=2
+d=49 G=[-7, 21] hhat=0.44714 enclosure=[0.417,0.487] ellrank=[1, 1, 0] tors=3
+d=112 G=[8, 48] hhat=0.20731 enclosure=[0.174,0.243] ellrank=[1, 1, 0] tors=1
+d=169 G=[273, 4511] hhat=1.96545 enclosure=[1.936,2.011] ellrank=[1, 1, 0] tors=3
+d=170 G=[735998081/5202961, 19976692542319/11867954041] hhat=10.23877 enclosure=[10.181,10.279] ellrank=[1, 1, 0] tors=1
+d=183 G=[2474209/101124, 4263125201/32157432] hhat=7.54824 enclosure=[7.494,7.584] ellrank=[1, 1, 0] tors=1

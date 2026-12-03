@@ -1,0 +1,40 @@
+Exit status: 0. Per-module execution limit: 35 seconds.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+4d030adebbefa03436796f625e970928821a71fe9f0c2a8ebb143ec585d1e01e  src/WholeSquareLineDefectProfiles.lean
+Checking WholeSquareLineDefectProfiles
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.chart_of_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.split_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.packet_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.six_pattern_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.permutation_depth_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.circulation_error_depth' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.half_gap_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.circulation_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.two_cube_complements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.three_cube_complements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.three_units_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDefectProfiles.real_gap_near_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

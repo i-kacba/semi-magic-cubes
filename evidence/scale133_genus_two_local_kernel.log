@@ -1,0 +1,267 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f95d0142ac504ca0ba7db3b667bdf9c95a899fd63447be95fadf91640d766f60  Scale133GenusTwoLocalGroup.lean
+56b42d6264a6ce64c7a43614f824400f154800ecd59df12879a78f115c44419d  Scale133GenusTwoLocalRows.lean
+a007d64cfb1f994804950e27eff4ddb67d968fc08c20d3e431a283dc4bea9312  Scale133GenusTwoLocal571.lean
+2e2d4bb868f244bb1a46828d5acf499a5dee60ebde3282990994e8498beecd08  Scale133GenusTwoLocal1213.lean
+47621fa7edeab5a3bad1faf98f783a60766b859f83840ea6e26e7866ba34ce99  Scale133GenusTwoLocal1321.lean
+311195a9930fe8f62d649712f294797c5a330963745878541420917297733998  Scale133GenusTwoLocal1741.lean
+8d60921ba75ed10dec9a6177ab375b196b1fd0dd97506ffc8fce5c2cc701f2da  Scale133GenusTwoLocal3517Data.lean
+abe0076074a138de70b410add1b0aba527a035faf34d542b2e55018ae05a179a  Scale133GenusTwoLocal3517Cover.lean
+272097cc36b26e1f5e88938a016841823e899657d2e2a89fee982d466573bdf8  Scale133GenusTwoLocal3517Walk.lean
+f7da455d12edb6d4d9f6510468560e7caa85eecf6b1e396298157d10cd31af39  Scale133GenusTwoLocal3517Shift.lean
+ca35b2ca98fdd11e2255de7cabfd7b2d616d70988784d6b1c8d2f682a2114bf2  Scale133GenusTwoLocal3517Rows.lean
+7d64d048e55d1290972e36e4d9690388e8402ac59a89432c97c00dfb4d939bd6  Scale133GenusTwoLocal3517.lean
+e5b227e6cd48dbf0a3c91aab3b4760b4138305d38927780b6081fc025e74c65b  Scale133GenusTwoLocalSieve.lean
+b1fdbd78664e20a66a057f51e21ccc9ef427da2285e84c33926daac7cd5c0b0b  Scale133GenusTwoLocalGlobal.lean
+2710b63eaa9863fcff66fe7892b4e011bf361e5223ee6d6d3758c86a5b943660  Scale133GenusTwoLocalParity.lean
+933e0d0dc46f603c747f701de956fa5fa068f47b2a6bdf8a07814142e3733d87  Scale133GenusTwoLocalHigher.lean
+dbdcd95fc2efe87cd869e3004dcfcdbbd60345885c87ef2ece1d6b853e60b5d6  Scale133GenusTwoLocalLift.lean
+ab91116dc31c606ca30f4aa2fb9ac635f9ae76f8ef118d16db288d4dac391b51  Scale133GenusTwoLocalHeight.lean
+02182b45a52cdc13e5eb65a7f40eb14408c31d1054adf65efdb1fb5031b9f91d  Scale133GenusTwoLocalResult.lean
+86479dc4fd8d00e156644aefc362c0301c2e7f61b2b3119f5a7f06332e9402d8  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalGroup.olean
+feaa78dbce47cf26a8474e7972d3469e27729aad5a65e81fc27db307dea26e91  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalRows.olean
+80047106a22f32a511da520820ef37689f672821276805dd3f08c1ff91f9dc84  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal571.olean
+f76c0fb61dddbfe33ef9613a7e6dae9b16acbc7ebd7adabcf55e6a67deac38de  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal1213.olean
+b4cebd840448ed5812b9edceb602f326b513c912225b895f00440db9d114a3fd  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal1321.olean
+683a76ad32ab8615987e6d9f533d31ee878997646b288792ef44e590fb2752b2  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal1741.olean
+8f5b035c6d1781a143c87861f7a588c844b185551c0b925cda7ff54638bffdd0  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Data.olean
+b577cfdd9f8d0f2f3d2919e23c9bb5faacb33230e32af8545c4614b6672d49a8  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Cover.olean
+38d7e41028c1ca414507749832c75b4e4424a8fdcfbd647aad58f61fd6ac95d6  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Walk.olean
+66f01d2728eb44a9493ad392e8a80b454213fe67899cc7cbf91ee63d88cfe617  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Shift.olean
+1d9772175f4f469832bcea8d4b9cb2a021c1873105d796425afe1bbb18275efd  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Rows.olean
+0b2644262d8059d66e1d7aea3362c6532f43104b6ad8cef8f01f84be0b6cce43  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517.olean
+4799d182ff144599019e2e97731d9718b6ef5b6fb83b5649889f247d5b6fffde  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalSieve.olean
+095d07bcc9b6d6d2c68a23d6e563833017a362de9f247e8d995b578a572447a6  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalGlobal.olean
+4ac1f52c9d0167f978449f66b462a47194f782e26bf1f2c955c68ab91e3fda27  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalParity.olean
+af523ea6974a31a09480b56586acbdde2dc49b8fe2eacb0e03eb286befbefeae  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalHigher.olean
+8255d5e29cec5218eba8593eca33b6d6a34137d1424d792fc0d1dc003bf723fc  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalLift.olean
+d0e022787f23872ede6fa1fa1e96028fd61c5d36826c96135c4ca7562f5af47a  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalHeight.olean
+6c794a1896fa30e1684700d2262b9f6a4f845e1c4b324356cbf6926babc3abf6  /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalResult.olean
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalGroup.olean ../semi-magic-cubes/Scale133GenusTwoLocalGroup.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.raw_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.Table.character' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalRows.olean ../semi-magic-cubes/Scale133GenusTwoLocalRows.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.Sieve.nat_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.Sieve.localRep_of_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.Sieve.tags_of_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.Sieve.allowed_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal571.olean ../semi-magic-cubes/Scale133GenusTwoLocal571.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.valid571' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal1213.olean ../semi-magic-cubes/Scale133GenusTwoLocal1213.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.valid1213' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal1321.olean ../semi-magic-cubes/Scale133GenusTwoLocal1321.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.valid1321' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal1741.olean ../semi-magic-cubes/Scale133GenusTwoLocal1741.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.valid1741' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Data.olean ../semi-magic-cubes/Scale133GenusTwoLocal3517Data.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.every_extend' depends on axioms: [propext]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Cover.olean ../semi-magic-cubes/Scale133GenusTwoLocal3517Cover.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.checked3517_squareTest_3517' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.checked3517_coverTest_3517' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Walk.olean ../semi-magic-cubes/Scale133GenusTwoLocal3517Walk.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.checked3517_walkTest_3455' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Shift.olean ../semi-magic-cubes/Scale133GenusTwoLocal3517Shift.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.checked3517_shiftTest_3456' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517Rows.olean ../semi-magic-cubes/Scale133GenusTwoLocal3517Rows.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.checked3517_cubeTest_3517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.checked3517_rowTest_3517' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocal3517.olean ../semi-magic-cubes/Scale133GenusTwoLocal3517.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.valid3517' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalSieve.olean ../semi-magic-cubes/Scale133GenusTwoLocalSieve.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.two_prime_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.single_masks_allow_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.three_prime_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.never_sum_at571' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.zero_character_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.affine_units1321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.row_classes64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.row_branch_congruences' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalGlobal.olean ../semi-magic-cubes/Scale133GenusTwoLocalGlobal.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.local_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.lift_span' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.common_from_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.product_splits' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Local.height_with_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.compatible_zero_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalParity.olean ../semi-magic-cubes/Scale133GenusTwoLocalParity.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.coefficients_of_rep1321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.parity1321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.marked_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.span_of_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalHigher.olean ../semi-magic-cubes/Scale133GenusTwoLocalHigher.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.Table.character128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.Sieve.passWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.Sieve.tags128' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalLift.olean ../semi-magic-cubes/Scale133GenusTwoLocalLift.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.shifted3517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.shifted1213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.rows3517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.rows1213' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalHeight.olean ../semi-magic-cubes/Scale133GenusTwoLocalHeight.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.separations_of_unknown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.third_row_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.unknown_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ set -eu
+python -c 'import json;from pathlib import Path;assert all(json.loads(Path(s).read_text())["ok"] for s in ("../beat.json","lease-beat.json"))'
+cd ../formal-conjectures
+export PATH="$(realpath ../../../event-tooling/lean-4.33.1-linux/bin):$PATH"
+lake env bash -e <<'LEAN'
+timeout 1200 lean -j 1 -s 65536 -R ../semi-magic-cubes -o /tmp/oma-supported-shapes.Jr4ljYyk/Scale133GenusTwoLocalResult.olean ../semi-magic-cubes/Scale133GenusTwoLocalResult.lean
+LEAN
+'OMA.SemiMagicCubes.Scale133Local.row_classes128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.branchA1213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.weakening128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.common128_from_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.single_odd3517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.marked_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.row_congruences128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.Scale133Local.residual_products' does not depend on any axioms
+'OMA.SemiMagicCubes.Scale133Local.height128' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

@@ -1,0 +1,9 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareGapUpperEight
+'OMA.SemiMagicCubes.WholeSquareGapUpperEight.integer_completion_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGapUpperEight.no_eight_cube_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+20172ddd019b4dc8c0d872b37ca16caedaa114bbf4230ecbdc91457b8cb29a10  src/WholeSquareGapUpperEight.lean

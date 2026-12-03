@@ -1,0 +1,14 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+20ff68a4d820ed475b3a22c5140faf4a36fae950defada12c1df2d38ca7063aa  src/WholeSquareProjectiveCellFactors.lean
+Checking WholeSquareProjectiveCellFactors
+'OMA.SemiMagicCubes.WholeSquareProjectiveCellFactors.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveCellFactors.exact_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveCellFactors.coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveCellFactors.finite_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

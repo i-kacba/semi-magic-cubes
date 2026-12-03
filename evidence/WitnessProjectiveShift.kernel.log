@@ -1,0 +1,52 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+ffbabab18708a45026a81b5f9d8f75c8fb72041ba55a72c333b1c38ff4609983  WitnessProjectiveShift.lean
+2d407d7c41dc5ce238390ae10299a7a9f8db29ba1009cf46f791f837021bbb93  WitnessProjectiveShiftCertified.lean
+af3d4f1f774ebeed3f6551286884f6e6499ad8584b9df5efcdb1629d02244c4f  WitnessProjectiveShiftControl.lean
+340c8ac1049b511796af37b8362044620eef6e3ee0caaf5ba770b1787b7d8a59  WitnessProjectiveShift.py
+5c1e91c0f7cee47d5b82f9e279475da7d656c1de2f2f10c68d86d6a4ff389fdb  WitnessProjectiveShift.scan.jsonl
+387c60acb4030b985bd6be03acac1464c6f8deb83e18be2124d18d900c3401fc  WitnessMovedArmControl.lean
+7dd6e3ff8d29beb890369f203f620dbef9180caba558d320740eefde51a9ad5b  WitnessMovedArm.py
+d5d359aa28dd8c98f2fc503d98ccf506ed0ddad858a6568e4b32c741488e4572  WitnessMovedArm.scan.jsonl
+66de92accc5ad3d41ffe616b78540414b6a55e3e77e0c985227c788eb3c3a36f  WitnessDoubleArm.scan.jsonl
+fd0ac08466a579e0a2d958a7d0d7d4f83e68917ba8d12c4323abeb35e3a28c27  WitnessMixedDoubles.lean
+93acb18748eb56cb466bebd9122df6ca754b0863ef13a280b8bb5b5585747bea  WitnessMixedDoubles.py
+669e9bfa1bf64bd5ae3120e278fa144af7edb72d556e61546d13c536ca2fff9c  WitnessCubeClassJoin.groups.jsonl
+e861a81c138f60dcf8505bf98bd3bb4cf2ace6e55a99e99529b119907acf4248  WitnessCubeClassJoin.py
+
+Lean kernel and #print axioms
+Checking WitnessProjectiveShift
+'OMA.WitnessProjectiveShift.line_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.line_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.secant_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.chords_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.projection_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.lift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.fresh_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.fresh_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.reject_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessProjectiveShiftCertified
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cases, controlCases, catalogueCases]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.WitnessProjectiveShift.input_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.marks_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.direction_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.no_duplicate_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.checked_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.checked_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.no_physical_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessProjectiveShiftControl
+'OMA.WitnessProjectiveShift.Control.catalogue_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.Control.second_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.Control.exact_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessProjectiveShift.Control.positive_unliftable' depends on axioms: [propext, Classical.choice, Quot.sound]

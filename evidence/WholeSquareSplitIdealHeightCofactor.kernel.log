@@ -1,0 +1,18 @@
+11b4abf52691fc9175fcea5b2845bcec13ff0fee095f3cca62b4c9a49ff09231  src/WholeSquareSplitIdealHeightCofactor.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSplitIdealHeightCofactor
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.split_cofactor_orientation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.split_cofactor_norm_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitIdealHeight.split_cutoff_of_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+11b4abf52691fc9175fcea5b2845bcec13ff0fee095f3cca62b4c9a49ff09231  src/WholeSquareSplitIdealHeightCofactor.lean
+dec7fed596465514fd267bfce3610115cf750060a6d6c592d985c9edca5fd1d4  build/WholeSquareSplitIdealHeightCofactor.olean

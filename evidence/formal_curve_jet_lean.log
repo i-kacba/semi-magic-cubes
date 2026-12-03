@@ -1,0 +1,12 @@
+Lean 4.33.1 (819816b2e0a3), exit 0
+From .oma/formal-conjectures with the indexed dependencies on LEAN_PATH: lake env lean -j 1 -s 65536 -R ../semi-magic-cubes -o "$out/FormalCurveJet.olean" ../semi-magic-cubes/FormalCurveJet.lean
+7bc64aeebd53ca1665d1802410f71ce60e7023a3b182530dc9ee81a23204760e  AdditiveGrid.lean
+9e00ab5d9dac53cb9b4aceae0236b7ed96e555a5003ca7c0c681b5ff2a5644a5  TangentGridRigidity.lean
+7135c7078712400c871780c3a3f2eee617177fbe220e6e02855a3a72df30d461  FormalCurveJet.lean
+'OMA.SemiMagicCubes.TangentGridRigidity.semimagic_series_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.formal_curve_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.TangentGridRigidity.formal_curve_coefficients_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

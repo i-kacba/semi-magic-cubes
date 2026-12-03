@@ -1,0 +1,13 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fc1597771cb2413a00c881c136412acc331c40a7de8b973d8a04ec651bdf074f  src/LineProductInterlacing.lean
+f614ddbd5571fed6cf66fa573742e418fbaf1a77bddfb1299d1efd4ab250ef28  build/LineProductInterlacing.olean
+Checking LineProductInterlacing
+'OMA.SemiMagicCubes.LineProductInterlacing.cubic_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.LineProductInterlacing.interlace_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.LineProductInterlacing.interlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.LineProductInterlacing.same_roots_of_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.LineProductInterlacing.order_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

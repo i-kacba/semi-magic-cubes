@@ -1,0 +1,28 @@
+6976c5a8b14a5e38a35605cb93aef8a291c1355805c7b205251a5936a5950a47  src/WholeSquareInterpolationWidth.lean
+7288b94f93da7be1ede7d0b2c59c85d72df5e3757861fbc52f211484ebb5bde7  src/WholeSquareInterpolationWidthGrid.lean
+f78328a47f56354df86bac4a9ed8a818b85b5e18db47ae00a2a76adc0c26139e  src/WholeSquareInterpolationArithmetic.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareInterpolationWidth
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.center_second_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareInterpolationWidthGrid
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.row_bias_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareInterpolationArithmetic
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.bias_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.bias_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.bias_clears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.bias_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.row_denominator_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.corner_balance' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.corner_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInterpolationRank.biaxial_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

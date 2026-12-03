@@ -1,0 +1,15 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+59c58e1219cc61e883128655c35ade6191f83839bc091e1a35db213c8b95d3b1  src/WholeSquareRepeatedInvariant.lean
+Checking WholeSquareRepeatedInvariant
+'OMA.SemiMagicCubes.WholeSquareRepeatedInvariant.eval_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedInvariant.low_degree_secant_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedInvariant.exponent_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedInvariant.eval_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRepeatedInvariant.vertical_product_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

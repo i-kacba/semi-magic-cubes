@@ -1,0 +1,33 @@
+3ce352da43e30301d22f3a3d410f35667539ecea65d115a0b20b4e108b71be0e  src/WholeSquarePellRectangle.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+3abf399a0097bd0083d9198a4d4453bc6ff21f4d2e5fe80698f979441d4f8e99  src/RationalGapDenominator.lean
+dbd9f47c7a4fb426992716e7ab59d49f107431a88af3a53a3d967075b9f2a919  build/RationalGapDenominator.olean
+Checking WholeSquarePellRectangle
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.growth_and_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.cube_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.mixed_difference' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.horizontal_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.inert_divisor_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.inert_common_divisor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.unbounded_with_q_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePellRectangle.no_local_quadratic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+1e008470666a29e4b63549a1245b24fbbfbea5b8daa819305dfccad48f924b6d  build/WholeSquarePellRectangle.olean

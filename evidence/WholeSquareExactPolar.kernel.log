@@ -1,0 +1,13 @@
+c9a5fb02bfd8523b2aef37ec95e9191aac553f82ab43495a2a8b30436f308efd  src/WholeSquareExactPolar.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareExactPolar
+'OMA.SemiMagicCubes.WholeSquareExactPolar.raw_twice' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareExactPolar.polarEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareExactPolar.second_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareExactPolar.content_from_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareExactPolar.inverse_steps_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareExactPolar.mem_polarTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareExactPolar.mem_lineTable' depends on axioms: [propext, Classical.choice, Quot.sound]

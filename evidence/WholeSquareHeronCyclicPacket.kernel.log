@@ -1,0 +1,30 @@
+6d835a5385dd45ad620564b58a427b25e940c663237fa0ccd9d4729d454bd0fa  src/WholeSquareHeronCyclicPacket.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareHeronCyclicPacket
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.rectangle_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.normalized_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.reciprocal_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.reciprocal_signed_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.packet_multiplier_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.finite_open_intersections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.finite_class_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.cutoff_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCyclicPacket.surviving_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

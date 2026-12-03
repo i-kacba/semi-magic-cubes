@@ -1,0 +1,16 @@
+5705947c368b0574ffd5c9e44f3f18747794f2a959d1d769ec839f4d626aabf1  src/WholeSquareRowProductCreditCutoff.lean
+018b0b4f857f49f1bdfe8a2e05b44d7e8f6174feee14984ea5fdc91a84106f0e  src/WholeSquareRowProductCredit.lean
+b1b34a1f733cbf3af294b4f2d5030199a40f6e23943cdc4949d80162b48803f1  build/WholeSquareRowProductCredit.olean
+eb0e20fbdf2728143cc7788e6fd61e3eaec67efb7a7b60dd71cb89b25c3fea2b  src/WholeSquareCubicCofactor.lean
+489362aaae921a7da5b2eebc705a64934446a68b9b3dd76b2ed13ff360bbcab4  build/WholeSquareCubicCofactor.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareRowProductCreditCutoff
+'OMA.SemiMagicCubes.WholeSquareRowProduct.cofactor_dvd_J_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRowProduct.cutoff_of_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+554c3ddadd11972cffb712a3877528afbac4163c132cee8de27ce8f45af126f0  build/WholeSquareRowProductCreditCutoff.olean

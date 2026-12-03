@@ -1,0 +1,21 @@
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCyclotomicMark
+'OMA.SemiMagicCubes.WholeSquareCyclotomicMark.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicMark.three_torsion_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicMark.nontorsion_of_y_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicMark.class_congr_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicMark.mark_nontorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicMark.grid_nontorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+40a5eafd785b587f6fae069ca31309a269b086d280245f7df0f096d88696cff3  src/WholeSquareCyclotomicMark.lean

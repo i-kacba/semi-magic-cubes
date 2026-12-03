@@ -1,0 +1,24 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+0ea9f71b836f4c28e009b6045ce2f6041432d9c301f846de063d1a9b22afa243  src/WholeSquareMarkedHecke.lean
+Checking WholeSquareMarkedHecke
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.scalar_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.paraunitary_pairing' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.block_coordinates' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.marked_fixed_only' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.same_genus_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.reflection_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.rectangle_cube_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.pole_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.sextic_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.inertia_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.ellipse_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.eight_but_not_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedHecke.second_pole_loses_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,87 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+bc6636cd803b573c3403cf614451e5cb8b6e79b5c243433810c7cab6ce593d7b  src/WholeSquareDeterminantPaid.lean
+2a481e9962233c4ed53253112dd66be576bd4cae166a31b0b87e8aca1f80acf5  src/WholeSquareCoreCofactorJoint.lean
+Checking WholeSquareDeterminantPaid
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.product_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.paid_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.unused_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.unused_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.discarded_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.cast_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.ratio_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.ratio_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareDeterminantPaid.0.OMA.SemiMagicCubes.WholeSquareDeterminantPaid.paid_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.divisor_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.discarded_step_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.discarded_step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.step_budget_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.weighted_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.quartic_unused' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.ratio_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.normalized_product_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.normalized_remainder_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.discarded_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.discarded_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.required_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.width_under_quartic_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.cutoff_of_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.opposite_unused_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.common_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.corner_common_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.product_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.unused_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDeterminantPaid.inert_unit_unused' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

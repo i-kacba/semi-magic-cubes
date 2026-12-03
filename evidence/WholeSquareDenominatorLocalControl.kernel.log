@@ -1,0 +1,24 @@
+f69f5d15bc2ab8207d14e3037d5d2cd4f4b62f382e5538500e5563eacc9beb8b  src/WholeSquareDenominatorLocalControl.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareDenominatorLocalControl
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareDenominatorLocalControl.additive' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLocalControl.value_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLocalControl.arbitrary_local_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLocalControl.inert_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareDenominatorLocalControl.split_thirty_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f69f5d15bc2ab8207d14e3037d5d2cd4f4b62f382e5538500e5563eacc9beb8b  src/WholeSquareDenominatorLocalControl.lean
+d4949e2a73659d16ef45c6e4f61621019719834b565e6318861208ac1db9ebaf  build/WholeSquareDenominatorLocalControl.olean

@@ -1,0 +1,127 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+5b976050ff80f4534fac41db5f1ab97f56007d379dc6cb37956c4b393044b5d4  src/WitnessPairClosure.lean
+76f6ecf995cf8bfe5d835e0042936827e7153c30f14ffe0973c2dd3cd8830bc6  src/WitnessPairClosureCertified.lean
+860b7ae68f7d33bdc6953e3e9b44041b212cf5b74ebcc6d64be1c0ef9d028257  src/WitnessPairClosureFresh0.lean
+7f501ed0621dce498e67aa8f138c74364859e50bd5840fc94fac61713394fb25  src/WitnessPairClosureFresh1.lean
+06529c52fc2b5051a891d1fbfa357406fb1485c4623cdfa04d2716f57c7ee88f  src/WitnessPairClosureFresh2.lean
+1e967bfa84fd81f1e9d7e9c51b578a036c268ff28c3aa9c473b1d208c753ef42  src/WitnessPairClosureFresh3.lean
+6d664fff142647abf1752846afd69047c4b54ef2cb89f0f62fc2b84615dc52d9  src/WitnessPairClosureP1930.lean
+106c20f38284d144632900e46a27cb0e058de8591d07b2e90d8c47d711d2728b  src/WitnessPairClosureP1931.lean
+34445d040c3f5348ab2425bc76a8e56f56b593153b2027564b8c833ec3239363  src/WitnessPairClosureP1932.lean
+1cd3e3c4e063f6209809a4a64984bf905e37c044064acfc0c1dca7ce0ac0265e  src/WitnessPairClosureP1933.lean
+e22c3f29ebcfa12f46bb53edce00b0c99d44de65b5d102134f1f92281e9192ab  src/WitnessPairClosureP1934.lean
+dfa24b8c1aea349d30c035ae3890d08a1bac05b86703136a499bf7ad7b39f858  src/WitnessPairClosureP1935.lean
+97dffec6e2a9cdb78bf1662dc3ddb49ce67a3ad4d52b1edfc7b5351baaf0eb32  src/WitnessPairClosureR120.lean
+85fc156f69e91a7433ffbdc429c5bbdc951f1f9f708289173b613b459830b7e2  src/WitnessPairClosureR121.lean
+e0d55a4fc3e851080a0963e1abff8de906efec769be53474da30c4615d7c84de  src/WitnessPairClosureR122.lean
+3f5c5980b3143e7f8505afe6390d6418d743b20d1aa790fd2ed660cacb2c9c76  src/WitnessPairClosureR123.lean
+248f8876e92e08fd05a9b3470cec146e610cfc8076744e45396e6252b64d64bf  src/WitnessPairClosureR124.lean
+d04d382c886202c561188890e684d7dabfdabe458ea7466929103ed451cc8126  src/WitnessPairClosureR125.lean
+Checking WitnessPairClosure
+'OMA.WitnessPairClosure.mem_knownRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.mem_orderedPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.mem_unjoined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.scaled_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.cubeMod_pow' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessPairClosure.cubeTest_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.completion_in_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.sortedGrids_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:12:45Z WitnessPairClosureFresh0
+Checking WitnessPairClosureFresh0
+'OMA.WitnessPairClosure.fresh0_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:20:11Z WitnessPairClosureFresh1
+
+2026-12-01T14:26:08Z WitnessPairClosureFresh1
+Checking WitnessPairClosureFresh1
+'OMA.WitnessPairClosure.fresh1_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:26:19Z WitnessPairClosureFresh2
+Checking WitnessPairClosureFresh2
+'OMA.WitnessPairClosure.fresh2_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:26:29Z WitnessPairClosureFresh3
+Checking WitnessPairClosureFresh3
+'OMA.WitnessPairClosure.fresh3_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:26:41Z WitnessPairClosureP1930
+Checking WitnessPairClosureP1930
+'OMA.WitnessPairClosure.p1930_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:26:48Z WitnessPairClosureP1931
+Checking WitnessPairClosureP1931
+'OMA.WitnessPairClosure.p1931_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:26:55Z WitnessPairClosureP1932
+Checking WitnessPairClosureP1932
+'OMA.WitnessPairClosure.p1932_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:27:01Z WitnessPairClosureP1933
+Checking WitnessPairClosureP1933
+'OMA.WitnessPairClosure.p1933_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:29:52Z WitnessPairClosureP1934
+Checking WitnessPairClosureP1934
+'OMA.WitnessPairClosure.p1934_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:29:59Z WitnessPairClosureP1935
+Checking WitnessPairClosureP1935
+'OMA.WitnessPairClosure.p1935_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:30:06Z WitnessPairClosureR120
+Checking WitnessPairClosureR120
+'OMA.WitnessPairClosure.r120_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:30:12Z WitnessPairClosureR121
+Checking WitnessPairClosureR121
+'OMA.WitnessPairClosure.r121_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:30:21Z WitnessPairClosureR122
+Checking WitnessPairClosureR122
+'OMA.WitnessPairClosure.r122_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:30:30Z WitnessPairClosureR123
+Checking WitnessPairClosureR123
+'OMA.WitnessPairClosure.r123_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:30:37Z WitnessPairClosureR124
+Checking WitnessPairClosureR124
+'OMA.WitnessPairClosure.r124_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-01T14:30:45Z WitnessPairClosureR125
+Checking WitnessPairClosureR125
+'OMA.WitnessPairClosure.r125_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessPairClosureCertified
+  ← List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [block, Nat.reduceMul, List.drop_zero, ← List.take_add, Nat.reduceAdd]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  ← List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [block, Nat.reduceMul, List.drop_zero, ← List.take_add, Nat.reduceAdd]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  ← List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [block, Nat.reduceMul, List.drop_zero, ← List.take_add, Nat.reduceAdd]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.WitnessPairClosure.fresh_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.p193_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.r12_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.hits_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.line_of_known_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessPairClosure.no_grid_with_known_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

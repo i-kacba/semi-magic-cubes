@@ -1,0 +1,20 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a091926863cc498c625df41520b4996d5bfa10d8932a1e669b95379c026c0ad9  src/WholeSquareScoreSexticLift.lean
+Checking WholeSquareScoreSexticLift
+'_private.WholeSquareScoreSexticLift.0.OMA.SemiMagicCubes.WholeSquareScoreSexticLift.rectangle_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareScoreSexticLift.0.OMA.SemiMagicCubes.WholeSquareScoreSexticLift.rectangle_point_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSexticLift.rectangle_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareScoreSexticLift.0.OMA.SemiMagicCubes.WholeSquareScoreSexticLift.ratios_from_oddKey' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareScoreSexticLift.transversal_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

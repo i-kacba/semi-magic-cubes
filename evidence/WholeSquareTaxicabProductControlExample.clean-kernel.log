@@ -1,0 +1,31 @@
+Checking WholeSquareTaxicabProductControlExample
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.anchor_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.from_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.pinned_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.four_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTaxicabProductControl.Example.witness_a_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

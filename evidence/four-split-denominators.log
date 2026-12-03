@@ -1,0 +1,19 @@
+$ python -B .oma/semi-magic-cubes/four_split_denominators.py
+cube span 237044008, denominator limit 3447163, exactly four split primes 3505
+spacing survivors 3079, maximum surviving denominator 3445743
+positive pairs 8959, full grids 0, witnesses []
+
+Independent squarefree prime-set/cofactor enumeration: 3505 candidates, 3079 spacing survivors, maximum 3445743.
+Independent trial factorization and monotone root search: 8959 positive pairs, 0 full grids, 0 primitive witnesses.
+Denominator sets and positive pair sets agree exactly with the primary enumerator.
+
+Independent modular check of the fixed shape
+For each p, intersect {cube - offset mod p} over all nine offsets.
+offsets = [0, 240597, 1388224, 4118877, 4359474, 5507101, 235655784, 235896381, 237044008]
+p=31, cube residues=11, starts=[]
+p=37, cube residues=13, starts=[]
+p=73, cube residues=25, starts=[]
+p=97, cube residues=33, starts=[]
+p=103, cube residues=35, starts=[]
+p=157, cube residues=53, starts=[]
+mandatory split prime product=131339358097

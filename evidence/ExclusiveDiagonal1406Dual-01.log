@@ -1,0 +1,9 @@
+Checking ExclusiveDiagonal1406Dual
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.ev_form6' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.znorm_form6' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.prod_eq11248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.nineteen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.p37_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.support11248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.cube_part11248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406Dual.pair_form11248' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+Lo Shu (first powers 1 through 9) sum=15 max_root=9
+ 1,5,9 1,6,8 2,4,9 2,5,8 2,6,7 3,4,8 3,5,7 4,5,6
+  square 1,6,8 9,2,4 5,7,3
+  edges=8 core=8 core_matchings=2 trades=1
+A347362(6) sum=5401404 max_root=175
+ 9,51,174 15,117,156 21,32,175 57,60,171 71,82,165 78,91,161
+  edges=6 core=0 core_matchings=0 trades=0
+Boyer sum=241801435 max_root=622
+ 51,165,619 51,178,618 72,162,619 115,162,618
+  edges=4 core=0 core_matchings=0 trades=0

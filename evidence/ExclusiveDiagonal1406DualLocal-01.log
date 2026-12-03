@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 255, in __str__
+    return self._str
+           ^^^^^^^^^
+AttributeError: 'pathlib.PosixPath' object has no attribute '_str'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 345, in drive
+    return self._drv
+           ^^^^^^^^^
+AttributeError: 'pathlib.PosixPath' object has no attribute '_drv'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+    build(module)
+    ~~~~~^^^^^^^^
+    newest = max(newest, build(dep))
+                         ~~~~~^^^^^
+    newest = max(newest, build(dep))
+                         ~~~~~^^^^^
+    newest = max(newest, build(dep))
+                         ~~~~~^^^^^
+  [Previous line repeated 988 more times]
+    if not source.exists():
+           ~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 671, in exists
+    return os.path.exists(self)
+           ~~~~~~~~~~~~~~^^^^^^
+  File "<frozen genericpath>", line 19, in exists
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 191, in __fspath__
+    return str(self)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 257, in __str__
+    self._str = self._format_parsed_parts(self.drive, self.root,
+                                          ^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 347, in drive
+    self._drv, self._root, self._tail_cached = self._parse_path(self._raw_path)
+                                                                ^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 337, in _raw_path
+    return self.parser.join(*paths)
+           ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen posixpath>", line 78, in join
+RecursionError: maximum recursion depth exceeded

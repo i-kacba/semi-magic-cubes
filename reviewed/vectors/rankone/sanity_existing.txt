@@ -1,0 +1,4 @@
+existing lines: 3084 (gramproof/out_0*.csv, read-only)
+  2<P_j,P_k> - A^fin - 2x_inf : [-1.54964, +1.48733]   proven band [-4.488378, 2.752168]  inside: True
+  delta_inf                  : [-0.71377, +0.99012]   proven [-2.87252, 1.66105]
+  E = R2 + R3 + dXi_inf      : [-1.41827, +0.79439]   proven [-1.61586, 1.09112]

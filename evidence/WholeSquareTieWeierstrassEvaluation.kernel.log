@@ -1,0 +1,110 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6aee0640959743ba0322c71cf4601e6733da04a5f834b484da2d2cfafd7b8bd6  src/WholeSquareTieWeierstrassEvaluation.lean
+e153df0ae20e345106b4dc1419502ce1bb5561639fa64367f77eff36443307a2  src/WholeSquareTieWeierstrassArc.lean
+590bc9a5781f7f88c63a3ba52dcc2d738551185d703ea17ac908010ad11e4d45  src/WholeSquareTieCosetGeometry.lean
+Checking WholeSquareTieWeierstrassArc
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.arcEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_zsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.origin_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.identityArc_infinity_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.constantPoint_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.arc_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_infinity_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.translate_near_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_affine_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_affine_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_affine_at_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_away_at_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.pole_abscissae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassArc.line_pole_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareTieWeierstrassEvaluation
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.mapPoint_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.mapPoint_y' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.coordinate_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.ringEval_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.evalField_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.evalField_y' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.generic_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.arcAt_not_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.arc_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.expand_genericPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.expand_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.expand_yPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.yPullback_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.yPullback_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.expand_yPullback_at_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.reflected_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.pole_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.lineExpansions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTieWeierstrassEvaluation.no_three_surfaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

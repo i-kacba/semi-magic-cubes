@@ -1,0 +1,125 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+e4093b61c51e473327acfce29d1f55b4bf39cbfbdea98d0612ffff607a6e2afb  src/WholeSquareGlobalCyclotomic.lean
+e7a7f524af28b3c289228be18a66c42eb0506877e24632e86d73c429248d9fc9  src/WholeSquareMatchedClassFibre.lean
+7c1d160f6d2957542d1090bf9ab079a9f34988276b265250146f618e3fe50cc7  src/WholeSquareCyclotomicPrivatePlaces.lean
+Checking WholeSquareGlobalCyclotomic
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.reciprocal_norm' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.reciprocal_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.chart_ninth_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.matched_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.matched_ties' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.four_root_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.row_tie' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.col_tie' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.shared_variation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.pivot_slope' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.oriented_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.cell_moment' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.physical_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.supported_pair_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.three_cells_insufficient' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.direction_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareGlobalCyclotomic.conic_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMatchedClassFibre
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.matched_stars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.matched_axial_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.fourLevel_in_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.physical_horizontal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.ordered_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.finite_physical_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.physical_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.score_units' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.scalar_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.boundary_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.rational_boundary_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.branch_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.same_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.horizontal_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.diagonal_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.finite_matched_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedClassFibre.private_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCyclotomicPrivatePlaces
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.bezout_samples' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.leading_degrees' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.determinant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.flag_count' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCyclotomicPrivatePlaces.private_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

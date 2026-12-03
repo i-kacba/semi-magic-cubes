@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+fe9fa0eab7dc67c1f259d2a51f9f92715d9cccbba8353654c3f296ce175ea3e2  src/WholeSquareSplitCofactorBinary.lean
+Checking WholeSquareSplitCofactorBinary
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorBinary.marker_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorBinary.marker_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorBinary.overlap_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitCofactorBinary.binary_survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

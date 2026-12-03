@@ -1,0 +1,40 @@
+Formal Conjectures pin and Lean toolchain, followed by source SHA-256 and kernel output
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+8264938428fc4b6b00227565d56db19895e7e0a359e543ec44c0167c1f4e0e5d  src/WholeSquareMomentRank.lean
+9dd9a595c3da3e6da50786c22923bc73333fdad69fa4790ee4247570665a67d5  src/WholeSquareMomentResultant.lean
+6c9c7b604a1d60e2ef90277205121ea10d8ce62f8907eeb2bcf9ffe50c0e1b98  src/WholeSquareMomentWidth.lean
+54fb6f1fe2bbdb1ac4893cc9ab7bad58383ec016614fa0e8bd89108fdc426b03  src/WholeSquareMomentPrimeWidth.lean
+Checking WholeSquareMomentRank
+'OMA.SemiMagicCubes.WholeSquareMomentRank.no_quadratic_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentRank.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareMomentResultant
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.wedge_shift' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.defect_transfer' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.single_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.pair_resultant_shift' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.pair_resultant_defect' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.one_missing_rank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.content_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.content_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.prime_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.prime_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.inert_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentResultant.inert_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareMomentWidth
+'OMA.SemiMagicCubes.WholeSquareMomentWidth.width_of_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMomentWidth.fifth_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareMomentPrimeWidth
+'OMA.SemiMagicCubes.WholeSquareMomentPrimeWidth.large_prime_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

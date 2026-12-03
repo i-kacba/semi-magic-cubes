@@ -1,0 +1,43 @@
+== ExclusiveDiagonalTranslation
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalTranslation.lean 34c9ccf504794c4ca67f00d4db29f19834c838ecbf7fe7c75745b8dbedaf4c60
+sha256 ExclusiveDiagonalExactness.lean 61d4e907e302a9df1ea5b75123a796f6bd1671b8566fcbe3b1d3c5592f238cfb
+sha256 ExclusiveDiagonalSelmer.lean e81302bc2d802756c1e0308ee24cc080c5103ee42ccc3f1d5359fe1076b5f9c3
+sha256 ExclusiveDiagonalPhi.lean d605f4886cf481e1b1498eae845a2e4ff97916e6f3886507bc14063ecc4579d7
+sha256 ExclusiveDiagonalKummer.lean aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85
+sha256 ExclusiveDiagonalTorsion.lean b476226645d1456bdf5d837cf07903cf8043954deefd9aa11cef092e0e379922
+sha256 ExclusiveDiagonalMW.lean 2fc11a5981814bede3f8ce5a2f67ee14ade8a968d904db2ee41d56d9dfb44a57
+sha256 RectangleQuotientRankDual.lean af38775e7caabcc8aa5d30c137a985f416d699ff4dbc76523395ba73018a4aff
+sha256 RectangleQuotientRankFactorization.lean f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445
+sha256 exclusive_diagonal_translation_cofactor.gp 51fbd03406352865469c61e98b451473b5714510baa4d589c7bfb07b5e5ca0e6
+-- (from .oma/formal-conjectures; mw/final: MW/Torsion/Kummer; phi/deps: RectangleQuotientRankDual/Factorization; phi/final: Phi/Selmer; exact/final: Exactness — see their logs)
+  mul_zero
+
+
+  add_zero
+
+
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.transl_pi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.transl_pi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.kernel_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.weak3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.not_781_of_weak2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0; peak anonymous memory (RssAnon+VmSwap) 1181 MB
+
+real	0m28.707s
+user	0m33.361s
+sys	0m6.150s
+-- cofactor script rerun (PARI; remainders must be 0):
+  F(R) rem: 0  quotient: 512*t^3 + (-384*v - 5376*w)*t^2 + (96*v^2 + 2688*w*v + 18816*w^2)*t + (-8*v^3 - 336*w*v^2 - 4704*w^2*v - 21952*w^3)
+  E rem: 0
+  K rem: 0
+  z rem: 0
+  F(R) rem: 0  quotient: 8*t^3 + (-96*v - 336*w)*t^2 + (384*v^2 + 2688*w*v + 4704*w^2)*t + (-512*v^3 - 5376*w*v^2 - 18816*w^2*v - 21952*w^3)
+  E rem: 0
+  K rem: 0
+  z rem: 0
+rem: 0

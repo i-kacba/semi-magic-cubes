@@ -1,0 +1,59 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+4d9600ea856d0e83f3fd4a848cd2b50478e276f15ec1b81e5a1f56166a67bce1  src/WholeSquareProjectiveSupportFiniteness.lean
+Checking WholeSquareProjectiveSupportFiniteness
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportFiniteness.reduced_section_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportFiniteness.finite_supported_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportFiniteness.grid_to_supported_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportFiniteness.every_inversion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportFiniteness.ratio_den_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportFiniteness.finite_shape_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportFiniteness.finite_supported_nonidentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+204f095c24d72eab2949617e7c0b7e5b2bd08b3d58b4e100cff5c0682ea3d579  src/WholeSquareProjectiveSupportRatioMenu.lean
+Checking WholeSquareProjectiveSupportRatioMenu
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.square_class_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.twist_to_mordell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.finite_square_ratio_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.finite_supported_squareclasses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.norm_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.phase_unit_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.finite_norm_ratio_menu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareProjectiveSupportRatioMenu.finite_supported_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

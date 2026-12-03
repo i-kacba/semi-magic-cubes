@@ -1,0 +1,2 @@
+t^3 - 543202659: 6 irreducible relative line cubics and Cardano identities, 9 shared-arm equalities and distinct products, 18 completion identities on each curve
+t^2 + t + 1: 6 irreducible relative line cubics and Cardano identities, 9 shared-arm equalities and distinct products, 18 completion identities on each curve

@@ -1,0 +1,30 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+ef99b00ebada5af8c18362c1c611bb72a1330edc42835b9af341993ae1612c12  src/WholeSquarePaidPacketCone.lean
+892ca52fa768d19f5583d11a83f6661d98e26388c49923032b94e1d11ca4eb5b  src/WholeSquareAffineJointCollision.lean
+f6f51906779e62456e6812b48e4f93cad488b465cb072ebe72d1da908ae172c5  src/WholeSquareRectangleCofactorCover.lean
+4aa37a341fb4f5ceafdcb6cadcf47a7efed5967e704bb7657865a714a650f2dc  src/WholeSquareInertSecantCofactor.lean
+bc6636cd803b573c3403cf614451e5cb8b6e79b5c243433810c7cab6ce593d7b  src/WholeSquareDeterminantPaid.lean
+2b9f21ceb564b0a4afe23abe2020debdcf63ffaa875fdff9c8bf2af73cbc306b  src/WholeSquareAdjugateCofactorBudget.lean
+510b74ff85ebbb73ddcd060dd3c94e82572eae85f38e957047809e5da7ee4699  src/WholeSquareCrossNormSparse.lean
+Checking WholeSquarePaidPacketCone
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.exact_zero_masks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.remaining_seed_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.exact_leading_affine_and_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.line_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.local_budgets' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.all_entries' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.perpendicular_contents' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.gap_contents' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.paid_totals' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.ratio_obstruction' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePaidPacketCone.comparable_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

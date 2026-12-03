@@ -1,0 +1,36 @@
+74ec625349568e3c3479a97cf62a67b44177e5f467e79bb2cf6f443d537d764b  src/WholeSquareCommonDecompositions.lean
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCommonDecompositions
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.common_decompositions_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.second_fiber_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.sum_polar' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.difference_polar' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.polar_pair_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.shared_sum_step_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.shared_difference_step_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCommonDecompositions.marked_fiber_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeightCorner.corner_rectangles_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeightCorner.layer_le_divisor_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSumsetAmplification.gap_step_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.AxialSearch.rectangle' depends on axioms: [propext, Quot.sound]

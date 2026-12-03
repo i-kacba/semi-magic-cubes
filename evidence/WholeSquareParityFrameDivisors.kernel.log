@@ -1,0 +1,20 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareParityFrameDivisors
+Try this:
+  [apply] abel_nf
+'OMA.SemiMagicCubes.WholeSquareParityFrameDivisors.signed_intersection_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDivisors.top_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDivisors.level_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDivisors.orbit_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityFrameDivisors.orbit_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+56fc44bfeef2ac5c4b401da462a99d866d7e8724a94ff92092c9858035cc0e39  src/WholeSquareParityFrameDivisors.lean

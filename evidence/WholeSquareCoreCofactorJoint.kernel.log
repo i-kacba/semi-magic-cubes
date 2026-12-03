@@ -1,0 +1,112 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2a481e9962233c4ed53253112dd66be576bd4cae166a31b0b87e8aca1f80acf5  src/WholeSquareCoreCofactorJoint.lean
+Checking WholeSquareCoreCofactorJoint
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.opposite_rank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.opposite_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.repeated_pair_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.determinant_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.gap_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.corner_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.after_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.after_opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.after_corner_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.corner_remainder_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.corner_cap_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.opposite_remainder_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.ordered' depends on axioms: [propext]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.line_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.dvd_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.lcm_dvd_triple' depends on axioms: [propext,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.triple_eq' depends on axioms: [propext,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.primitive_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.repeated_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.other_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.total_factor' depends on axioms: [propext,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.determinant_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.minor_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.gap_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.raw_opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.shared_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.projected_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.projection_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.remainder_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.remainder_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.eq_of_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.common_factor' depends on axioms: [propext]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.trim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.shared_dvd_content' depends on axioms: [propext,
+ Quot.sound]
+'_private.WholeSquareCoreCofactorJoint.0.OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.content_dvd_lcm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.local_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.local_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCoreCofactorJoint.local_credits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

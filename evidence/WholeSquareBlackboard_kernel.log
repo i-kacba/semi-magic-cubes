@@ -1,0 +1,14 @@
+source sha256: 937468a3926f0488b249c21a0c54c3d51eed3f35eeb66cdc897d3b862dd6340c
+Checking WholeSquareBlackboard
+'OMA.SemiMagicCubes.WholeSquareBlackboard.inert_scale_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBlackboard.same_scale_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBlackboard.tangent_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBlackboard.tangent_point_not_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBlackboard.twisted_starts' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareBlackboard.twisted_configuration' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareBlackboard.index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

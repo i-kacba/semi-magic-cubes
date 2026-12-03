@@ -1,0 +1,13 @@
+Checking WholeSquareTrades
+'OMA.SemiMagicCubes.WholeSquareTrades.support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTrades.intersection_card_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTrades.trade_to_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTrades.grid_to_trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTrades.semiMagic_iff_trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareTradesControls
+'OMA.SemiMagicCubes.WholeSquareTrades.loShu_trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTrades.exactly_six_disjoint_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTrades.no_trade_at_5401404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareTrades.boyer_missing_not_cube' depends on axioms: [propext, Classical.choice, Quot.sound]

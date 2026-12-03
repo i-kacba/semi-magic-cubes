@@ -1,0 +1,16 @@
+progress 0
+progress 500
+progress 1000
+progress 1500
+progress 2000
+progress 2500
+progress 3000
+progress 3500
+progress 4000
+progress 4500
+progress 5000
+progress 5500
+progress 6000
+pairs tested: 6355
+smallest relative regulators: [0.491, 0.491, 0.491, 0.491, 0.491, 0.565, 0.565, 0.5727, 0.5727, 0.5922]
+flagged: 0

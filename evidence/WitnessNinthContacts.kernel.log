@@ -1,0 +1,32 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+2a1544b1f9e8e77e60134cbd92b036453234ea9e040b52d008940742d2d94596  WitnessNinthContacts.lean
+a83e63eb9879c1e39dedf84fc6392d1bb53ae5cbcc16e21b8d88373df15c7b44  WitnessNinthContactsCertified.lean
+583780d9e6eec3fd10d3d589b2bdf869a19e9b410e0e4ed6fedc5927728780e7  WitnessNinthContacts.py
+6e00623c89aa3168b2d908e5535b8212f50d1f4085f84c81fd8184417f691bcb  WitnessNinthContacts.scan.jsonl
+2d407d7c41dc5ce238390ae10299a7a9f8db29ba1009cf46f791f837021bbb93  WitnessProjectiveShiftCertified.lean
+af3d4f1f774ebeed3f6551286884f6e6499ad8584b9df5efcdb1629d02244c4f  WitnessProjectiveShiftControl.lean
+5c1e91c0f7cee47d5b82f9e279475da7d656c1de2f2f10c68d86d6a4ff389fdb  WitnessProjectiveShift.scan.jsonl
+73654388c19876c1be4c1f0b67c783615edac6964cb91fdd4d71af8767922e44  WholeSquareShiftLift.lean
+a2806e8296645f054a9bb434359dd37dfb9b5578a735cdab0828d70d9202c218  WholeSquareShiftCurve.lean
+09add08150a43e49abf0eeef8abc8b1841a0af8d42bee22c1d42db1f598792c2  WitnessCommonProduct.lean
+
+Lean kernel and #print axioms
+Checking WitnessNinthContacts
+'OMA.WitnessNinthContacts.factor_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.contact_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.roots_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.all_other_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessNinthContactsCertified
+'OMA.WitnessNinthContacts.checked_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.checked_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.contact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.marked_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.input_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.no_residual_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.no_ninth_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessNinthContacts.no_complete_line' depends on axioms: [propext, Classical.choice, Quot.sound]

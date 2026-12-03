@@ -1,0 +1,8 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+bb766d390f394a64f2b9d14ae7c4cee7b28331462343a326632a6bf6f07103a4  src/WholeSquareExceptionalLocus.lean
+c6e2359f5baa7aac8209cecc7a374f2573d5ea4ccccaad9d92532aa4774fefa0  build/WholeSquareExceptionalLocus.olean
+'OMA.SemiMagicCubes.WholeSquareExceptionalLocus.finite_of_hereditary_nondensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

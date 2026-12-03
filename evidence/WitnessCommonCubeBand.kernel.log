@@ -1,0 +1,48 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+0fd42f4aa021e992b20dcc9266c84ccddc1099df7ec17ea533914c62d827c35a  WitnessCommonCubeBand.lean
+f336087e9f01deeda2089dead011befd9b753d666dc2d5b45a101a3f965bb14b  WitnessCommonCubeBandCertified.lean
+e8de1bf04157e881c9a2b0369f2e8f68f6503b820bb2e58735084c6bd4f47996  WitnessCommonCubeBandFirst.lean
+6bd247baec952727aa3fe27ead6ebd397dd341de82f62afabe68259371421048  WitnessCommonCubeBandLast.lean
+c98828e4fc67db8d69ff82590fe453565e601e8d2df77e415c3a393264792569  WitnessCommonCubeBand.py
+9a52e41261085f087bdfe463e35c428661a9f890fa214c87e27c898b75c88dea  WitnessCommonCubeBand.scan.jsonl
+208e68e9e60cbb32fa62a3ce5591d1a8e81d7d7b87e16fb9a67768afb0eb1d2b  WitnessTwoShiftBandControl.lean
+a5339cd93e40c88f9931b9f2ab8cf940a5d353df44290591407517ecca87e614  WitnessTwoShiftBandHigh.lean
+140856a29f3c933a854b2395318d585a03f9b7c11fb29896ac735be221839bcc  WitnessTwoShiftBand.kernel.log
+b3a0efb9a5a156abab35f337e419e8bca7966a373e4954a432a83cb4b79ccbe3  complete.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+
+Lean kernel and #print axioms
+Checking WitnessCommonCubeBand
+'OMA.WitnessCommonCubeBand.rows_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonCubeBand.join_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonCubeBand.scale_to_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonCubeBand.scaled_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonCubeBand.rational_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonCubeBand.forced_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonCubeBand.repeats_of_joined_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonCubeBandFirst
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessCommonCubeBand.first1' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.first2' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.joined1' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.joined2' depends on axioms: [propext]
+Checking WitnessCommonCubeBandLast
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.WitnessCommonCubeBand.first3' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.first4' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.joined3' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.joined4' depends on axioms: [propext]
+Checking WitnessCommonCubeBandCertified
+'OMA.WitnessCommonCubeBand.exact_gaps' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.joined_band' depends on axioms: [propext]
+'OMA.WitnessCommonCubeBand.repeats_in_band' depends on axioms: [propext, Classical.choice, Quot.sound]

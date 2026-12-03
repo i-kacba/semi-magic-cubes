@@ -1,0 +1,81 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+8f36f1233e2b00852b31862e8499eddf68d6860d35c1baaa116e959e8355b633  WitnessCommonScaleJoin.lean
+acf4e6317c1cb19a466a4ea9e3d1b8d1907fdda96a36ceba8cc745808684c454  WitnessCommonScaleJoinCertified.lean
+aaa76a195fc355ee114b77ffd60aa298625519949abc31b0cdbe65b6e36ae226  WitnessCommonScaleJoinH13.lean
+6d40b2b9b93227fcf1ca59bda30dc94ffb6e7e6888961b5230507551a251fc78  WitnessCommonScaleJoinH14.lean
+20094a0acf10d097dd40c2af37b927654ae973a55bcb32bfa390a7a08dc93f56  WitnessCommonScaleJoinV13.lean
+797f38570b831b1cec2d4148343ae309731598e3ee4d6824d31a98c4ebff1adf  WitnessCommonScaleJoinV14.lean
+20741881ab3778898bbc202df408ebdc715bdf32c88af9e5f706d531d554eac2  WitnessCommonScaleJoin.py
+92db8405200b165372734de28f8ea7cf99aa277b94e5dc05592dd1c5f0255728  WitnessCommonScaleJoin.13.scan.jsonl
+0ac95f8a05c48ac16b682e31e5399cf595142fbe635ce44f6c8f73676fb5c9b1  WitnessCommonScaleJoin.14.scan.jsonl
+1b1034ae55368037ac5c4be963c53637697da1957b78642b38fba06831fdbaa8  WitnessCoupledStepRatios.lean
+1cc85f38d87da7a64b537f3d485f8feb5a94159963164727b45e4c35854b51b1  WitnessCoupledStepRatios13.lean
+52ae7745d9d2603aa46e047963a8c18df86a92e3646643d6cb471a6a4ed19f09  WitnessCoupledStepRatios14.lean
+5e22eebfe748298d38e0552d929b3145698da94600b856d7df6021720f6712d8  WitnessCoupledStepRatios.py
+d08fb71498fc545d4b8a8d8d6af2c2d9dcf3e500ef879498708bce0ac9124b97  WitnessParabolicResidual.lean
+32fafaa856a2650e3660c8ffbd611b2d5f3233741f62491999bd6c40602e8b43  WitnessParabolicResidual13.lean
+2f3bd5d457db4fa4b74960d7af66c806a88cea438ca42216f3e6852336209a0d  WitnessParabolicResidual14.lean
+5361cf0eb4e81acf7615c6803a7b44e82bed95a73be1ea970167299c4ed4a0e2  WitnessParabolicResidual.py
+4e1f5076220598fc2ae6ab5ebbb5040410553b0cb13416dc131de4b06e4772bf  WitnessParabolicResidual.13.scan.jsonl
+9a7bf247e6cc238c934fea728af61300e377b9d9a5a55572853e1df2a5d577f8  WitnessParabolicResidual.14.scan.jsonl
+d254d682dedc6253c13d5cad05f77b03b5afab5f2dbeb8808620c93bd7e6e041  WitnessThreePointParabolas.lean
+3aefc3eec6c0854a6385251126f29e2594aaf69245f458fa77c8aa59ed2dd3dd  WitnessThreePointParabolasCertified.lean
+7bc5a1a300b4c05ea6be8ebf3bcc6fd0fe0a87f7258cb2dc6f36da6afec54554  WitnessThreePointParabolasH13.lean
+d514cf0003c47aa952bacc7db8b7238fa6e334ec3cd558df07ee3446375fca5e  WitnessThreePointParabolasH14.lean
+cf52e933b55a0f71b97b83ba239da91aaf29b7c9bc4ab647dbe0aefab4a31823  WitnessThreePointParabolasV13.lean
+83e205bca0010be1aaa5343b509a2072b022eba16fa912634af6414d178c3b82  WitnessThreePointParabolasV14.lean
+2df0091ed5fe572cbe6e674e6e4fd942ec7d61caac4a0f756dd3360372aca201  WitnessThreePointParabolas.13.scan.jsonl
+caf9c3bc24941bdf0cb9c4b2b9cf6e9c655ca18e0e1e86322f472af86dc1d4a4  WitnessThreePointParabolas.14.scan.jsonl
+b90237b34c5bfc0c3f3e0269b019df6d8fe2745b45420a19dd3237f7ed6bfd8d  WitnessThreePointParabolas.kernel.log
+b3a0efb9a5a156abab35f337e419e8bca7966a373e4954a432a83cb4b79ccbe3  complete.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+
+Lean kernel and #print axioms
+Checking WitnessCommonScaleJoin
+'OMA.WitnessCommonScaleJoin.profile_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.start_of_scaled_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.line_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.common_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.arm_normalizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.join_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessCommonScaleJoin.every_scaled_grid_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.normalized_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.previous_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.normalized_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.no_scaled_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonScaleJoinH13
+'OMA.WitnessCommonScaleJoin.H13.exact_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H13.keys_from_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H13.profile_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H13.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H13.label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonScaleJoinV13
+'OMA.WitnessCommonScaleJoin.V13.exact_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V13.keys_from_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V13.profile_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V13.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V13.label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonScaleJoinH14
+'OMA.WitnessCommonScaleJoin.H14.exact_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H14.keys_from_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H14.profile_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H14.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.H14.label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonScaleJoinV14
+'OMA.WitnessCommonScaleJoin.V14.exact_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V14.keys_from_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V14.profile_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V14.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.V14.label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCommonScaleJoinCertified
+'OMA.WitnessCommonScaleJoin.Seed13.join_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.Seed13.normalized_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.Seed13.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.Seed14.join_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.Seed14.normalized_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCommonScaleJoin.Seed14.no_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+1640fc5e2cf82b5fd722eb8191a2a67b9c458d07e56023e3e553885b3b1a6d67  src/WholeSquareLineResidualSupport.lean
+Checking WholeSquareLineResidualSupport
+'OMA.SemiMagicCubes.WholeSquareLineResidualSupport.min_gap_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidualSupport.remaining_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidualSupport.factor_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidualSupport.three_not_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidualSupport.away_three_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineResidualSupport.required_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

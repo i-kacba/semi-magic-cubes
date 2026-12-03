@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d8abe647841cdf14895e626c00c74522b90b5e45a6fa4b1e43062e357d91153d  src/WholeSquareHeronAbelOrbit.lean
+Checking WholeSquareHeronAbelOrbit
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.read_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.read_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.line_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.recover_dilation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.recover_field_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.trace_nonzero_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.trace_coefficient_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.full_orbit_sum' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.exceptional_real_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.projective_inverse_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.height_monomial_dilate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronAbelOrbit.primitive_abscissa_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

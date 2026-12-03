@@ -1,0 +1,32 @@
+Exit status: 0
+Pinned Lean: 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+SHA-256 of checked sources (local and remote match)
+c695b1d58520b5cfe8dc33ec81b668c4ba7102b2a9fc7c0e3bc85566d5dff083  src/WholeSquareBrauerManin.lean
+d39bbc9403787ddea305b2684fff6be104a4166dbb7d8e2bb96f04373ace73af  src/WholeSquareJointReciprocityPadic.lean
+e882af99f04e3aa2fe5c4821edcb348aa0d9533d770f6badf9b556e6c9d84584  src/WitnessSearch.lean
+Checking WholeSquareBrauerManin
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.local_primitive_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.deformation_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.deformation_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.deformation_preserves_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.deformation_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.real_path_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.local_power_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareBrauerManin.primitive_grid_of_local_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

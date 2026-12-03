@@ -1,0 +1,7 @@
+source: gap has 7 digits, good part 1147627, minors needed True
+elliptic seed: gap has 81 digits, good part 61530060346427182469942301618244391221112906877185863804108148468831938286447683, minors needed True
+d=7: gap has 13 digits, good part 7, minors needed False
+source: d=[43, 13, 1], M=[-6159, -26502, -7869], Q=[18477, 827316, 599463], factor(gap)={13: 1, 43: 1, 2053: 1}
+gap limit 1000000000000: 7539 gaps with three positive pairs
+{'triples': 8328, 'prime powers': 30735, 'inert': 289, 'above cube root': 776, 'three distinct phases': 8308, 'minor needed': 8143}
+all assertions passed

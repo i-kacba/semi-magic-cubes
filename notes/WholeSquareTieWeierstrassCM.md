@@ -1,0 +1,13 @@
+# Complex multiplication for the Plane pole argument
+
+`rationalInclusion` embeds the fixed rational Mordell group into the complex curve \(Y^2=X^3+9\). Mathlib's `Affine.Point.map` preserves addition and is injective. The same map construction over the rational model applies complex conjugation to both coordinates. It fixes the range of `rationalInclusion`, which is `rationalSubgroup`.
+
+For a root of \(\zeta^2+\zeta+1=0\), `rotation` maps \((x,y)\) to \((\zeta x,y)\). Inverse pairs remain inverse pairs, and both secant and tangent slopes scale by \(\zeta^2\). The abscissa in the addition formula therefore scales by \(\zeta\), and the ordinate is unchanged. The horizontal secant through the three rotations gives \(w^2+w+1=0\). At \(x=0\), the horizontal tangent gives the relation with the three points coinciding.
+
+The rational base \(B=(3,6)\) maps to `polePoint ζ root 0`, and its nontorsion follows from the existing rational height calculation and injectivity. Rotation sends it to the marked pole \((3\zeta,6)\). Conjugation sends that point to \(w^2B=(3\zeta^2,6)\). `marked_independence_mod_torsion` rules out any nonzero integer multiple of the marked pole lying in the rational subgroup modulo torsion. [Lean source](../lean/WholeSquareTieWeierstrassCM.lean) · [Earlier local proof](WholeSquareTieWeierstrassEvaluation.md)
+
+`no_three_surfaces_of_complex_surjectivity` applies the concrete pole argument to the rational base points, with the strict chamber inequalities on their rational ordinates. General complex multiplication-by-integer surjectivity is the remaining group-theoretic input, used to choose pole preimages. The dyadic height proof has its own doubling argument over \(\overline{\mathbb Q}\).
+
+To supply `WholeSquareTieEllipticPairDyadic.Geometry`, formalize the projective translated elliptic image and identify its generic readings with the function-field pullbacks. The no-line result then needs to imply isolation at the strict point in the intersection with the padded quadric. The remaining fields require the normalized quadratic height and comparison with projective point heights, the image degree bound, torsion density for the minimum estimate, Zhang's upper inequality, the quadric height budget and isolated arithmetic Bézout. [Dyadic inputs](../lean/WholeSquareTieEllipticPairDyadic.lean) · [Written projective argument](WholeSquareTieEllipticPairEffectiveReview.md)
+
+The pinned kernel check in the original environment uses `nice -n 10 bin/slot bin/build-module WholeSquareTieWeierstrassCM`. The audit includes the Lean, Formal Conjectures and Mathlib pins, SHA-256 values and the `#print axioms` output. [Kernel log](../evidence/WholeSquareTieWeierstrassCM.kernel.log)

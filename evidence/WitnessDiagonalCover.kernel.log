@@ -1,0 +1,43 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+6f8bbf39f6f182473308b84a7fe84baebcbb5edf75e07d33142c0b0e51d04236  WitnessDiagonalCover.lean
+9bf23bbe328ceb8acc7b95da1701d03ac2ea32b4f579e2ca442d40939cceed57  WitnessDiagonalCoverCertified.lean
+bf607532fdc2ba7967b01c4e31e6a3ec4994d6fdbca53e61e42a5a38c684f488  WitnessDiagonalCover.py
+f5f02548442f9906705065cb82383d7bb0cb3c54bded2d2d243da3cd2e8bf5e5  WitnessDiagonalCover.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDiagonalCover
+'OMA.WitnessDiagonalCover.centered_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.signed_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.physical_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.chart_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.slope_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.chart_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.form_identity' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalCover.chart_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.int_cube_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalCoverCertified
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.WitnessDiagonalCover.passes_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.row_exact' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessDiagonalCover.all_checked' depends on axioms: [propext]
+'OMA.WitnessDiagonalCover.parameter_counts' depends on axioms: [propext]
+'OMA.WitnessDiagonalCover.no_bounded_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.no_infinite_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.no_grid_in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.reduction_data' depends on axioms: [propext]
+'OMA.WitnessDiagonalCover.bad_prime_classes_nonempty' depends on axioms: [propext]
+'OMA.WitnessDiagonalCover.sample_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.sample_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.sample_class' depends on axioms: [propext]
+'OMA.WitnessDiagonalCover.sample_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalCover.sample_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+selmer|-23|class group=[]|S=[2, 3, 23]|extra primes=[]|generators=10|dim before local conditions (mod Q^*)=4|local [p,k,reached,scalars,tests,tries]=[[2, 3, 3, 2, 24, 4], [3, 0, 0, 1, 23, 0], [23, 1, 1, 2, 25, 19]]|dim after local conditions=1|class of a-theta is an S-unit class=0|inside the Selmer space=0|nontrivial modulo squares and Q^*=0
+selmer|-107|class group=[]|S=[2, 3, 11, 107]|extra primes=[]|generators=12|dim before local conditions (mod Q^*)=4|local [p,k,reached,scalars,tests,tries]=[[2, 2, 2, 3, 24, 8], [3, 0, 0, 1, 23, 0], [11, 1, 1, 1, 24, 3], [107, 1, 1, 2, 25, 17]]|dim after local conditions=1|class of a-theta is an S-unit class=0|inside the Selmer space=0|nontrivial modulo squares and Q^*=0
+selmer|96|class group=[2]|S=[2, 3, 5]|extra primes=[37]|generators=13|dim before local conditions (mod Q^*)=3|local [p,k,reached,scalars,tests,tries]=[[2, 2, 2, 2, 23, 8], [3, 0, 0, 2, 24, 0], [5, 1, 1, 1, 24, 11]]|dim after local conditions=1|class of a-theta is an S-unit class=1|inside the Selmer space=1|nontrivial modulo squares and Q^*=1
+
+real	0m0.877s
+user	0m0.870s
+sys	0m0.024s

@@ -1,0 +1,105 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+237d6c5c6557d7638aaa0cbf90371da270a5898bdfaf3d7765876b7d7aaa59ca  src/WholeSquareMarkedUniformCount.lean
+68d1318d5e92ed493e76ca0243bafe159e145ec2f44dc2ec3754bbc090ac0ec7  src/WholeSquareMarkedUniformHeight.lean
+2f99112ba08f899e9e25d64e53d0c3dae3e5303da97b75069be70ca07b8f3dd0  src/WholeSquareMarkedUniformAmplification.lean
+059eadc6ea2144149f748fe191cd9aba966d6de7c52aa4fd5d15f3c6787e0e2e  src/WholeSquareMarkedPhaseIndex.lean
+Checking WholeSquareMarkedUniformCount
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.sextic_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.same_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.encodeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.recoverStart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.pair_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.model_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformCount.polar_count' depends on axioms: [propext, Quot.sound]
+Checking WholeSquareMarkedUniformHeight
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.individual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.grid_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.missing_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.elliptic_matrix' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.elliptic_j' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.cube_chart' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.phase_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.phase_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.phase_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformHeight.isolated_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareMarkedUniformAmplification
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.joint_fiber_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.prime_weight_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.line_count_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.all_grid_count_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.primitive_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.finite_duplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.doubling_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.conjugate_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.positive_sum_free' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.doubling_points' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.six_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedUniformAmplification.prime_count' depends on axioms: [propext]
+Checking WholeSquareMarkedPhaseIndex
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.specialized_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.real_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.real_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.fill_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.specialized_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.phase_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.band_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.difference_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.isolated_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.triple_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.lattice_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.check_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMarkedPhaseIndex.index_729' depends on axioms: [propext, Classical.choice, Quot.sound]

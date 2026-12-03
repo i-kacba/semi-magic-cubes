@@ -1,0 +1,24 @@
+Order 2, H <= 8, 87 parameters, 84 after degenerate/torsion exclusion, 2051 cases each
+  p=17: 84 parameters, 31549 cases retained
+  p=19: 84 parameters, 7845 cases retained
+  p=23: 73 parameters, 1216 cases retained
+  p=29: 38 parameters, 196 cases retained
+  p=31: 19 parameters, 54 cases retained
+  p=37: 10 parameters, 19 cases retained
+  p=41: 3 parameters, 6 cases retained
+  p=43: 0 parameters, 0 cases retained
+Order 3, H <= 38, 1799 parameters, 1794 after degenerate/torsion exclusion, 7618 cases each
+  p=17: 1794 parameters, 5478204 cases retained
+  p=19: 1794 parameters, 2317766 cases retained
+  p=23: 1794 parameters, 693870 cases retained
+  p=29: 1712 parameters, 146490 cases retained
+  p=31: 1210 parameters, 32612 cases retained
+  p=37: 842 parameters, 13170 cases retained
+  p=41: 322 parameters, 2354 cases retained
+  p=43: 92 parameters, 646 cases retained
+  p=47: 24 parameters, 78 cases retained
+  p=53: 10 parameters, 40 cases retained
+  p=59: 4 parameters, 8 cases retained
+  p=61: 2 parameters, 4 cases retained
+  p=67: 0 parameters, 0 cases retained
+Survivors for exact rational verification 0

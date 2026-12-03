@@ -1,0 +1,18 @@
+3x3 semi-magic: dim 5, smallest relation support 4, 9 supports
+3x3 semi-magic + main diagonal: dim 4, smallest relation support 3, 3 supports
+    2*m[0][0] + -1*m[1][2] + -1*m[2][1] = 0
+    1*m[0][1] + 1*m[1][0] + -2*m[2][2] = 0
+    1*m[0][2] + -2*m[1][1] + 1*m[2][0] = 0
+3x3 magic: dim 3, smallest relation support 3, 8 supports
+    1*m[0][0] + -2*m[1][1] + 1*m[2][2] = 0
+    2*m[0][0] + -1*m[1][2] + -1*m[2][1] = 0
+    1*m[0][1] + 1*m[1][0] + -2*m[2][2] = 0
+    1*m[0][1] + -2*m[1][1] + 1*m[2][1] = 0
+    1*m[0][1] + 1*m[1][2] + -2*m[2][0] = 0
+    2*m[0][2] + -1*m[1][0] + -1*m[2][1] = 0
+    1*m[0][2] + -2*m[1][1] + 1*m[2][0] = 0
+    1*m[1][0] + -2*m[1][1] + 1*m[1][2] = 0
+4x4 semi-magic: dim 10, no relation on <= 4 cells
+4x4 magic: dim 8, smallest relation support 4, 10 supports
+5x5 magic: dim 15, no relation on <= 4 cells
+additive 3x3 grid: 9 four-cell relations, all rectangles: True

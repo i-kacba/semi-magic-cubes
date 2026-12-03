@@ -1,0 +1,3 @@
+Positive inputs meeting f <= 27 D0: 274/275
+Inputs with fewer than three candidate signed divisors: 400/400
+Inputs with zero candidates: 400/400, total candidates: 0

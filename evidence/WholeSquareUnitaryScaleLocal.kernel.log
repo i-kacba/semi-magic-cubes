@@ -1,0 +1,47 @@
+Local source SHA-256 0649cb8f29dbdb9690295e9ffc2d055f1264adb9c9cc7a79eef858903ce71032
+1796215338
+{"beat": 1796215040, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+0649cb8f29dbdb9690295e9ffc2d055f1264adb9c9cc7a79eef858903ce71032  src/WholeSquareUnitaryScaleLocal.lean
+7dd2349d3c9b9965ebe1172d546bc8afb748a279c98daba84110f7dc7692cffa  src/WholeSquareUnitaryCubes.lean
+Checking WholeSquareUnitaryScaleLocal
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.near_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.disjoint_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.permutation_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.heron_unique_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.hidden_minimum' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.near_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.near_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.corner_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.trace_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.local_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.unit_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.fixed_twist_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.visible_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.visible_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.visible_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareUnitaryScaleLocal.visible_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+0649cb8f29dbdb9690295e9ffc2d055f1264adb9c9cc7a79eef858903ce71032  src/WholeSquareUnitaryScaleLocal.lean
+Exact local source matched before and after the forced build

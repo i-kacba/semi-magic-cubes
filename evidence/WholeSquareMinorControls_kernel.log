@@ -1,0 +1,16 @@
+Lean: 4.33.1 (slot toolchain)
+Exit status: 0
+Source SHA-256 (matches local): 86f24d5feafdf9f99c684e020281458a6be1bef4072610d7d34ca0f0f3838fef  src/WholeSquareMinorControls.lean
+
+Checking WholeSquareMinorControls
+'OMA.SemiMagicCubes.WholeSquareMinorControls.outer_controls_of_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMinorControls.outer_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMinorControls.cubic_minor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMinorControls.minor_eq_gapProduct_mod_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMinorControls.five_dvd_minor_sub_gapProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+p=1009, four-bitangent conic condition ranks: {5: 9, 6: 117}
+The nine defects are precisely the nine sets of cell arms.

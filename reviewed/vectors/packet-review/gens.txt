@@ -1,0 +1,1 @@
+checked 116 classes, problems 0, min hhat(G) 0.076820017506647239049538495331486405832, largest index bound 11

@@ -1,0 +1,48 @@
+Final toolchain, revision, source digests, and rank module:
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+a2806e8296645f054a9bb434359dd37dfb9b5578a735cdab0828d70d9202c218  src/WholeSquareShiftCurve.lean
+345764b7b916e47b2c146a01c5753d10022293fc0445d9bbb927c12f4e73efc5  src/WholeSquareShiftRank.lean
+Checking WholeSquareShiftRank
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.affine_count5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.coleman_forces_rank_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.branch_unit_scaling5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.some_gap_product_noncube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.same_elliptic_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.three_division_cardano' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.trace_three' depends on axioms: [propext]
+Earlier clean check of the unchanged shift-curve module (same SHA-256):
+Checking WholeSquareShiftCurve
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.sextic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.reflect_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.reflect_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.reflect_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.partner_chambers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.re_branch_coordinate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.reciprocal_requires_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.partner_not_cubical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.extreme_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.one_more_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.elliptic_map_identity' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.trace_differentials' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.two_differentials_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.integral_j_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftCurve.nonintegral_one_extreme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

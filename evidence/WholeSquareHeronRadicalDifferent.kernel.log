@@ -1,0 +1,36 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+d6bc2ff11c62b082aff923e4e9656bfb4084c4307bdf8fa785edd55ba4e9cc1f  src/WholeSquareHeronRadicalDifferent.lean
+416a862c28541f64145b2d573672f226720976e4daa2339210282d219ef7eb6c  build/WholeSquareHeronRadicalDifferent.olean
+Checking WholeSquareHeronRadicalDifferent
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.finite_of_field_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.weighted_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.weight_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.signed_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.physical_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.physical_class_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.radical_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.sixth_free_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.integral_radical_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronRadicalDifferent.integral_trace_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

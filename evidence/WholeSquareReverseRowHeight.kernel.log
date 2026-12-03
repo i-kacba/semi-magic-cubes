@@ -1,0 +1,16 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+4b7244bd9178a0a5ca4f9107dc2453b3c78f900355d5c26f5a8775486192e438  src/WholeSquareReverseRowHeight.lean
+'OMA.SemiMagicCubes.WholeSquareReverseRowHeight.reduced_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowHeight.grid_content_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowHeight.endpoint_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareReverseRowHeight.0.OMA.SemiMagicCubes.WholeSquareReverseRowHeight.normalized_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowHeight.grid_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,44 @@
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Exit statuses: 0, 0
+
+SHA-256 of sources and dependencies
+2fd296129fa771be598f81a5feade098cf0355fff7120d385d16df0b82762a57  src/WholeSquareInertFourArms.lean
+ccc2d11763d03561bb001a923e089497b9316b03850f23edfb645c7c227e98e5  src/WholeSquareInertFourArmsResidual.lean
+242b8b7cf9b09e8e98ca3b06ce2215ea7096b1d9d639d221998a1e1b3bcfba16  src/WholeSquareCombinedPairResidual.lean
+d64eceec44404e3bd8b702d65bbc3896015eb3a7b304e43ac1515f9199e753cf  src/WholeSquareRamifiedNonunitsFour.lean
+ab5abdda44552d50cd5a8984583e477d05997a5ce4151286ad02dc736d48c4b9  src/WholeSquarePairContentHeightIncidences.lean
+
+Checking WholeSquareInertFourArms
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.layout_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.arm_incidences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.residual_valuation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareInertFourArmsResidual
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.mem_armsPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.old_factor_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.extracted_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.extracted_dvd_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.extracted_le_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.remaining_avoids_arms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.extracted_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.extracted_height_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.remaining_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareInertFourArms.remaining_lower_eighteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

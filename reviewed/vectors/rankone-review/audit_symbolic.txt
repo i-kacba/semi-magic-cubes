@@ -1,0 +1,9 @@
+  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).
+Symbolic identities from the chord law verified
+3-orbit over Q: [[12, 48], [-8, -8], [24, -120]], k=576, ordinate-product sum=-5184
+Line (1,1,2), k=512: [[8, -32], [8, -32], [4, 24]], [6]P!=O, equation holds
+Line (1,-2,-3), k=6912: [[24, 144], [-12, 72], [-8, -80]], [6]P!=O, equation holds
+Order 2: 1148 symbolic cases, 248 rational root occurrences, only t in [0, 8]
+Order 3: 4264 symbolic cases, 3462 rational root occurrences, only t in [-1, 0, 8]
+Pure word (1,+/-2,+/-3), signs and nontorsion rational roots [[-1, -1, []], [-1, 1, []], [1, -1, []], [1, 1, [2]]]
+PASS

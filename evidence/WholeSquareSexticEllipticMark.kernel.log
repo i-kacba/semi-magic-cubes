@@ -1,0 +1,104 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+786c99b2bfc1187837158c0811c75f28c00e1df6b5fea66e9e8334ff7b1ba508  src/WholeSquareSexticEllipticMark.lean
+0240cb2bc700b9657921c5ce21a51d3bf89c1c55e308f2062f28d548f5e93da6  src/WholeSquareSexticFormalPullback.lean
+070913a8d15d1666efc8d3851f2c8c54d45a233b80d691fa34101762b72f9e08  src/WholeSquareSexticProjectiveCredit.lean
+d53c3351163019bf23b25dbcdfa390e3e7e1ac23e82bac3444b738161497cce7  src/WholeSquareSexticDivisorLog.lean
+Checking WholeSquareSexticEllipticMark
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.base_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.conjugate_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.raw_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.reciprocal_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.rescale_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.involution_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.formal_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.ofRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.translated_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticEllipticMark.differential_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticFormalPullback
+'OMA.SemiMagicCubes.WholeSquareSexticFormalPullback.param_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFormalPullback.disc_change' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFormalPullback.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFormalPullback.coeffs_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFormalPullback.physical_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticFormalPullback.three_coeffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticProjectiveCredit
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.beg_exponent_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.width_of_mordell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.height_of_supported_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.numerator_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.height_of_projective_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.cross_num' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.row_pair_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.common_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.common_cube_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.selected_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.mordell_transform' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticProjectiveCredit.ordinate_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticDivisorLog
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.ambient_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.modelOfLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.split_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.reciprocal_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.divisor_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.identification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.atRoot_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.fromRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.divisorMap_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticDivisorLog.physical_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

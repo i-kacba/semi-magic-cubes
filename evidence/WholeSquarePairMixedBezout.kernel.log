@@ -1,0 +1,49 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+50a3f3de255865e853a6dabc79c47bb1d6d23959b3963b6924d2785798899960  src/WholeSquarePairMixedBezout.lean
+219907de46aeee75e841f4b9b73a2813bed438e491067561bdb8fe076856e7e6  src/WholeSquareEllipticPhaseControl.lean
+e992fda4b041c210974a999ba4ab56465eadeb7cd5944a67ed226ea5573e1d0e  src/WholeSquareFullEllipticProduct.lean
+Checking WholeSquarePairMixedBezout
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.edge_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.axis_color_safe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.away_safe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.phase_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.three_labels_needed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.horizontal_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.common_start_binomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.triangle_binomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.recover_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.projection_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.incidence_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.signed_slot_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.absorption_constants' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePairMixedBezout.spectral_absorption' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,21 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+4527e898b316af601d831d9a2ddd1e1143863bfd2bb1beaa8aa6e134d799e51c  src/WholeSquareSingleLineHeight.lean
+Checking WholeSquareSingleLineHeight
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.two_split_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.two_split_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.cubed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.same_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.scale_eq_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.height_from_widths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.raw_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSingleLineHeight.normalized_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

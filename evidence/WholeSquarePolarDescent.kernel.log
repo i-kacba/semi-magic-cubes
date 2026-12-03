@@ -1,0 +1,38 @@
+415874ecdfca2f3cae26291fb32842be61fc0124252ae85a0817727a6d86e38d  src/WholeSquarePolarDescent.lean
+b68cc3dbc0e7a4551e4aa3434402b7d1c9c8a9650830670c898affb70972531f  src/WholeSquarePolarDescentLocal.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquarePolarDescent
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.no_positive_polar_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.row_polar_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.row_polar_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.row_scale_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.abs_repair_repeats_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.polar_twice_rigid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.positive_same_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquarePolarDescentLocal
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.local_open_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.exact_local_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

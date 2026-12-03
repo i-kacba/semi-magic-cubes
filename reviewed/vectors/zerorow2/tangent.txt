@@ -1,0 +1,10 @@
+-23 5 6 [10, 0, 1, 13] (1, 0) exceptional abscissa 0
+-23 17 9 [187, 221, 1, 256] (3, 1) exceptional abscissa 6
+-107 5 6 [10, 15, 1, 2] (3, 4) exceptional abscissa 3
+-107 17 18 [68, 204, 1, 232] (5, 15) exceptional abscissa 3
+-107 19 6 [228, 304, 1, 123] (16, 3) exceptional abscissa 18
+96 7 39 [14, 14, 1, 36] (0, 6) exceptional abscissa infinity
+96 11 39 [66, 99, 1, 111] (4, 0) exceptional abscissa 0
+96 17 18 [255, 136, 1, 30] (12, 15) exceptional abscissa 14
+96 19 6 [171, 152, 1, 259] (15, 8) exceptional abscissa 17
+96 29 36 [319, 667, 1, 799] (5, 28) exceptional abscissa 23

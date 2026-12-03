@@ -1,0 +1,18 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a89b4eeae9d64bdf9240fb0bf50a96ae4f950444bd696c0cfd255c898fe86d67  src/WholeSquareAxialSecantTransverse.lean
+6d6d0e44ba652b7302de50514ac0df9c428e652932dd1ee76389602b59f12b3e  src/WholeSquareAxialSecantLattice.lean
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  src/ResearchClaims.lean
+Checking WholeSquareAxialSecantTransverse
+'OMA.SemiMagicCubes.WholeSquareAxialSecantTransverse.reflected_cubic_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantTransverse.chord_residual_deriv_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareAxialSecantTransverse.distinct_real_two_secants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ exit: 0

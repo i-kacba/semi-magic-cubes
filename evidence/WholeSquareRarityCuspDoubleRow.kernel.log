@@ -1,0 +1,55 @@
+Local source SHA-256 59c274201fe518646a2223d8b77ca09ac9ad2d7bf457f7cf5fa833b80db849e2
+1796218724
+{"beat": 1796218405, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+59c274201fe518646a2223d8b77ca09ac9ad2d7bf457f7cf5fa833b80db849e2  src/WholeSquareRarityCuspDoubleRow.lean
+756500eac6506e8b59c25fd6ebb31f69f95bbb9c16701da898c5cf725cbda5dd  src/WholeSquareRarityCuspSteps.lean
+Checking WholeSquareRarityCuspDoubleRow
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.offset_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.offset_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.steps_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.translated_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.divisor_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.reconstruction_any_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.count_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.middle_root_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.span_label_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.label_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.square_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.square_offset_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.upper_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.separated_rearrangement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCuspDoubleRow.cross_axis_gap_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+59c274201fe518646a2223d8b77ca09ac9ad2d7bf457f7cf5fa833b80db849e2  src/WholeSquareRarityCuspDoubleRow.lean
+Exact local source matched before and after the forced build

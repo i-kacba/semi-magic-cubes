@@ -1,0 +1,69 @@
+5c45f293eafb046927ff927bef4fb513274d8b16368de639b3ffb158e63a6b7b  src/WholeSquareMixedColumnCarrier.lean (queued source replaced before compilation, remote and local SHA-256 match)
+d53184fa899c6825a9b0f2b03d7dc5911df058f2b43405e9f94c0e23901490cd  src/WholeSquarePartialPencil.lean
+93160a2f8ff2799cc402b2fabd6438a52e97f412175e89445b30bca5d0dec5cc  src/WholeSquareRepeatedPhaseHeight.lean
+f299b65553c05c1f223678eedcafe47b833569bca0d9a28439b75f27735902d6  src/WholeSquareCoupledSecants.lean
+3430033067eb263674ce656a0f63e3fae28af4bc61b8937b3737609cfb3cb2b7  src/WholeSquareDoubleLineCofactorAspect.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareMixedColumnCarrier
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [A, B, detRows, w, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [A, B, detRows, w, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.expand' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.cancel_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.joint_power_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.actual_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.actual_joint_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.joint_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.content_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.both_axes_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.fixed_column_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.column_vandermonde_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.both_axes_step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.after_inert_dvd_gapProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMixedColumnCarrier.after_inert_not_fixed_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+14202871790257211fff846f933e1888372a7efd6f4080283be4cbf01a2af8d4  build/WholeSquareMixedColumnCarrier.olean

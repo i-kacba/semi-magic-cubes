@@ -1,0 +1,7 @@
+# lake env lean ../semi-magic-cubes/WitnessEightCubeCertificate.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 4f603e7d48198851577a7d31d0524390e38b3d17e7f6bca3aa4d5aed0fce2474)
+'OMA.WitnessEightCubeCertificate.eight_cubes' depends on axioms: [propext]
+'OMA.WitnessEightCubeCertificate.ninth_not_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessEightCubeCertificate.columns_share_gaps' depends on axioms: [propext]
+'OMA.WitnessEightCubeCertificate.obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=170

@@ -1,0 +1,91 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+d917b669bb65a00b158b9c18b60cb3d45138b30b122c9e904ad08cbf9e992aab  WitnessCubeClassJoin.lean
+8735e7a05d67aa7c78c57c05e576ba2d8c59edbe6d523c6e9050bcbee0cd1d33  WitnessCubeClassJoinScope.lean
+3e97237b3f5118f4ee8c3efe44813e0cb29563e0e95470245820db02cc09af4d  WitnessCubeClassJoinControls.lean
+ab95008c6d5559d3bccb24b4200f7763d2460c79238e9ee9fad4b27d19464b98  WitnessCubeClassJoinBlock0.lean
+efaa05ad312fa9cf30d25e901102c41a1900e30e6147bf769638e1d4258b0f20  WitnessCubeClassJoinBlock1.lean
+cbe8e962fa7d69af91f2c53659312b9d28d5fee552c0061352a1dfee5063f079  WitnessCubeClassJoinBlock10.lean
+026edf3e25ee10c4d61d2987b85eac78718d3cf485e9e4fad8eece88ff468897  WitnessCubeClassJoinBlock11.lean
+a738171845212cc291e4e63775a600a969117b4aff7c629e8818859610193882  WitnessCubeClassJoinBlock12.lean
+96de96b6617ae8a066da79bf0930dbc4c93b1d3d796eb2ea3825089065b09f43  WitnessCubeClassJoinBlock13.lean
+d18b087f82ce99f1737e67f516aabdc87ad7a0e5050afb0b813afa958c9119b3  WitnessCubeClassJoinBlock2.lean
+b4d7907dd83f7e2668d14a861da764f1fa7b90e9c68922b2e86b1fec36058612  WitnessCubeClassJoinBlock3.lean
+02c26632a049fc76f00f3f24ac1cd5f5e884a09c49a174f208b41e8b96cb6a84  WitnessCubeClassJoinBlock4.lean
+48049fa1f97cd818c0f61bb4fab7790511de3c2691bf5d5e462058433d4aaf6a  WitnessCubeClassJoinBlock5.lean
+44bacad57a25d3302ab29e74c46fdc1fed87cbc31d7b4ddfa341df1ed4fa42ca  WitnessCubeClassJoinBlock6.lean
+d4c4416faf407ff219b8ff55751250547a46b9d38565adb61e0b1fe8d062deae  WitnessCubeClassJoinBlock7.lean
+cb1eec59e70d42b1d724e33f3cb77747dc9336de983c7f4c25bda3cffebaa5a2  WitnessCubeClassJoinBlock8.lean
+e7b83bd6b8522cdf88b891f9cac65cfa3d634d73cab87d6844b0c2efae9d87d1  WitnessCubeClassJoinBlock9.lean
+9aa0b0aeea617af664a465d1d949a7cbc94838c4b1f819b56abc07ce5ac2d30b  WitnessCubeClassJoinCertified.lean
+e861a81c138f60dcf8505bf98bd3bb4cf2ace6e55a99e99529b119907acf4248  WitnessCubeClassJoin.py
+5b7aacef3561960e6be81a62fe004833a0ef7a2074a9f900e0e0b855f1f547e8  WitnessCubeClassJoinEmit.py
+1886852e66a595d7f53f733148380cccb501ae8aa6535a8699c4021b573fa5aa  WitnessCubeClassJoin.scan.jsonl
+669e9bfa1bf64bd5ae3120e278fa144af7edb72d556e61546d13c536ca2fff9c  WitnessCubeClassJoin.groups.jsonl
+46155dd332267e0ebee639e52ca9b1ac5ce80370ab845a94fedffbccde0bd279  WitnessAnchoredOrbit.py
+9f91479af7dca4a07bba7320be6b39655859bd76bf9a1015f406c3c9eba202f4  WitnessAnchoredOrbitData.lean
+4e1cb411c5c53319a6c2de4caad385f5fcf395d898392ba81256371bd742c36e  WitnessAnchoredOrbitGeometry.lean
+15196af43fea0cf5ec263cfa3488463a139bacc49e5b4e9ffcacdb0996d4a411  WitnessIndependentAxesData.lean
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+92db8405200b165372734de28f8ea7cf99aa277b94e5dc05592dd1c5f0255728  WitnessCommonScaleJoin.13.scan.jsonl
+0ac95f8a05c48ac16b682e31e5399cf595142fbe635ce44f6c8f73676fb5c9b1  WitnessCommonScaleJoin.14.scan.jsonl
+6cf5fe60f3b7ac5f71875ec59075bb6245c6d1ea8bdc5ca12dd69cfc9c07dee4  WitnessFixedColumnTranslate.py
+a9e774b784532ebf54dadf20f281d2643db3906e595640b03701a56d6b42deb4  WitnessFixedColumnTranslate.data.json
+98c021195525d745a5017e2e24e9fb4b990be3e20a01c0ab9094564757734fc1  WitnessTransposedSecants.controls.jsonl
+7307a8e06f6a56b11e25d113b7c71523c5ce887529a4b99ec2e75b3490f2536f  witness_search_eight_cube_examples.jsonl
+5e22eebfe748298d38e0552d929b3145698da94600b856d7df6021720f6712d8  WitnessCoupledStepRatios.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+
+Lean kernel and #print axioms
+Checking WitnessCubeClassJoin
+'OMA.WitnessCubeClassJoin.class_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.cubeRat_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.root_of_positive_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinScope
+'OMA.WitnessCubeClassJoin.same_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.distinct_has_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.reflected_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.chord_enumerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.returned_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock0
+'OMA.WitnessCubeClassJoin.Data.checked0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock1
+'OMA.WitnessCubeClassJoin.Data.checked1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock2
+'OMA.WitnessCubeClassJoin.Data.checked2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock3
+'OMA.WitnessCubeClassJoin.Data.checked3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock4
+'OMA.WitnessCubeClassJoin.Data.checked4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock5
+'OMA.WitnessCubeClassJoin.Data.checked5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock6
+'OMA.WitnessCubeClassJoin.Data.checked6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock7
+'OMA.WitnessCubeClassJoin.Data.checked7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock8
+'OMA.WitnessCubeClassJoin.Data.checked8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock9
+'OMA.WitnessCubeClassJoin.Data.checked9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock10
+'OMA.WitnessCubeClassJoin.Data.checked10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock11
+'OMA.WitnessCubeClassJoin.Data.checked11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock12
+'OMA.WitnessCubeClassJoin.Data.checked12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinBlock13
+'OMA.WitnessCubeClassJoin.Data.checked13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessCubeClassJoinCertified
+'OMA.WitnessCubeClassJoin.Certified.all_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.Certified.archive_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.Certified.controls_count' depends on axioms: [propext]
+'OMA.WitnessCubeClassJoin.Certified.key_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.Certified.index_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.Certified.equivalent_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.Certified.normalized_on_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.Certified.chord_on_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessCubeClassJoin.Certified.only_saved_lines' depends on axioms: [propext, Classical.choice, Quot.sound]

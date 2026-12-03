@@ -1,0 +1,9 @@
+b9e9e25c53f054f10840ec50595e00be7f70758760b986ca6b3c4830fdd4cd10  src/WholeSquareReverseRowConjugateGrid.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareReverseRowConjugateGrid
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.grid_conjugate_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareReverseRowConjugate.conjugate_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

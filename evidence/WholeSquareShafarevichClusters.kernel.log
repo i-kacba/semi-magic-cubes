@@ -1,0 +1,60 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+080ec83559080efc2a82e92c0f9292b6d29a03861c296c0b8764a90d42ae5e56  src/WholeSquareShafarevichClusters.lean
+Checking WholeSquareShafarevichClusters
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.mark_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.perturb_contact' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.unit_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.cube_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.base_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.base_norm_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.local_word_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.local_perturbed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.mixed_depth_multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.monochrome_local_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.inverse_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.two_cover_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.two_cover_distinct_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.two_cover_exact_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.two_cover_distinct_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.neutral_tail_partition' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.neutral_tail_rank' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.common_tree_charges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.single_tree_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.four_tree_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShafarevichClusters.fresh_split_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

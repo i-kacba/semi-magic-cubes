@@ -1,0 +1,20 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f4b0e775baae7c020704cf44313a64ec1b492fd8a38c5d039d95fadce5ade0fc  src/WholeSquareShiftFinitenessBridge.lean
+Checking WholeSquareShiftFinitenessBridge
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.SemiMagicCubes.WholeSquareShiftFinitenessBridge.exact_shifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftFinitenessBridge.no_multiple_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftFinitenessBridge.shift_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftFinitenessBridge.finite_iff_one_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

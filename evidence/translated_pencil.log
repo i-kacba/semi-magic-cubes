@@ -1,0 +1,5 @@
+distinct gaps 135 6120 roots 11 16 79 21 24 81 67 68 103
+repeated gaps 165 480 roots 2 13 22 14 19 26 26 29 34
+squares N=120: 671 differences with >=3 starts, 37230 row candidates, 2519 gap pairs with >=2 rows, 120 gap pairs with >=3 rows, 120 grids, 88 with nine distinct values
+signed cubes N=6000: 126297 differences with >=3 starts, 20498314 row candidates, 245465 gap pairs with >=2 rows, 0 gap pairs with >=3 rows, 0 grids, 0 with nine distinct values, source pair (4118877,235655784) seen with two rows
+elapsed 8.248 s

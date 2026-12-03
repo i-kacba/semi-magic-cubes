@@ -1,0 +1,60 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+0441127682a09ad5b3d376012f5ca6cc6b7137d3e9270d69f6b33253b4a164bb  src/WholeSquareHeronCofactorSupport.lean
+Checking WholeSquareHeronCofactorSupport
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.map_rawD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.row_constant_rawD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.fourier_rawD_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.constant_cube_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.common_gap_raw_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.sorted_common_gap_raw_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.common_gap_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.additive_reading_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.normalized_zero_trace_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.zero_trace_gap_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.zero_chart_gap_product' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.zero_chart_single_nonunit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.mixed_rawD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.mixed_axialProduct' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.mixed_depths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.mixed_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronCofactorSupport.mixed_local_ledger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean exit status: 0
+
+Python 3.12.16
+1.14.0
+acf488348555d9ed4f33f66f06fbfb4d83d7dbf4877475423af0378cca3407bd  ./WholeSquareHeronCofactorSupport.py
+94bf6621efdd24ca4fca5a226d9b5c424d7928facfc48ea97d823f0731679d81  ./WholeSquareRarityCofactorBudget.py
+raw Heron polynomial degree: 24
+verified integral norm/raw-Heron identities: 6
+identity constants in bits: [355, 691, 553, 402, 613, 475]
+extra progression modulus: 1186 bits
+Symbolic exit status: 0

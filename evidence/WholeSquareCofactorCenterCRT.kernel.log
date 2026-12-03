@@ -1,0 +1,87 @@
+Formal Conjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+c05075d2f387fe709fa765f8861abff24c5678bdb480381f4ce6f897936260ec  src/WholeSquareCofactorCenterCRT.lean
+729d14801d4ce8dd12157a2761d8c38e1a82f2ace01b3acff28fc327771c040f  src/WholeSquareCofactorCenterWeights.lean
+814bd68f03dd1018144c8a903b49192aa06a1925bd14ffa377c100d421d0fe4e  src/WholeSquareCofactorCenterLocal.lean
+Checking WholeSquareCofactorCenterProofAudit
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.total_gt_three_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.total_le_nine_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.three_dvd_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.zero_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.centered_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.modulus_dvd_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.crt_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.full_crt_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.modulus_le_of_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.small_representative_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.modulus_le_center_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.covers_from_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.full_depth_survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.no_physical_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.no_common_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterCRT.missing_depth_or_multiple_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterWeights.cancels_of_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterWeights.one_center_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterWeights.two_centers_small_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.values_additive' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.values_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.value_gap_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.value_gap_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.flat_at_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.flat_at_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.determinants_at_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.determinants_at_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCofactorCenterLocal.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

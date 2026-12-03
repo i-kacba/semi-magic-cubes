@@ -1,0 +1,27 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Module produced its .olean. The grouped invocation continued to the independent height module.
+
+SHA-256 of checked sources (local and remote match)
+812cfaca1ea6ba4d8cea56a1b54343e799fb830d8faad461bbe2046859424cf2  src/WholeSquarePerpendicularLabelFields.lean
+e17ace4794f1a24fa33b6390019b26842ed6b0fc00114a1827372511b5d1e27e  src/WholeSquareLineDifference.lean
+3ce352da43e30301d22f3a3d410f35667539ecea65d115a0b20b4e108b71be0e  src/WholeSquarePellRectangle.lean
+
+Kernel output
+Checking WholeSquarePerpendicularLabelFields
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.coordinate_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.normalized_label_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.gap_valuations_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.pell_gap_formula' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquarePerpendicularLabel.pell_gap_class_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

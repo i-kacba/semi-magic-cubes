@@ -1,0 +1,58 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2170d8223647b12c71f90b83cec883f8f482ab5845be01fcbd2ba45faa3fc7a9  src/WholeSquareShiftDisk.lean
+2f39fa3b4b8e1c65df93fd70610977c83c496f0d20d9c421a63d270be853a8f3  src/WholeSquareSelmerRankTransfer.lean
+f07bbd1b45050a7c266b7430c2ab97ae51d278beb1e071ed2060f9d1c46f09df  src/WholeSquareShiftNinthTrace.lean
+Checking WholeSquareShiftDisk
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.reciprocal_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.reciprocal_cycle' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.legendre_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.twist_point' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.crossing' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.signed_independent' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.regulator_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.trace_squareclass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.coordinate_trace' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.trace_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.trace_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.two_full_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.plus_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.plus_simple' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.full_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.elliptic_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.translate_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.other_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.coefficient_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.disk_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.independent_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftDisk.reverse_limit' depends on axioms: [propext, Quot.sound]
+Checking WholeSquareSelmerRankTransfer
+'OMA.SemiMagicCubes.WholeSquareSelmerRankTransfer.inverted_keys' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerRankTransfer.even_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerRankTransfer.neutral_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSelmerRankTransfer.positive_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareShiftNinthTrace
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.inverse_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.coordinate_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.cubic_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.unique_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.pure_radicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.no_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareShiftNinthTrace.ninth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

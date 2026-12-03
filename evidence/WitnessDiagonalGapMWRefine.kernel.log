@@ -1,0 +1,36 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+53771b3999fa49be2ddc38937e120b22ced006d835f26e930a37f940c0bbc91f  WitnessDiagonalGapMWRefine.lean
+615b176dca3e7e8f27a7cc4dae287f148c8c98b2f9e374788392790d875328ba  WitnessDiagonalGapMWRefineCertified.lean
+9a001733cd9468942c4af245f164b6ec818e735444aa404006f4e4388845e060  WitnessDiagonalGapMWRefineControls.lean
+000bde90e1ccb77761ca0fa7354069e1e3faa6e22b3e5198aeb518d61bd475af  WitnessDiagonalGapMWRefine.py
+00f988eea79cf2a62b911f3e9a6139a175e47d6b9ab26c4413729a769782c68a  WitnessDiagonalGapMWRefine.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDiagonalGapMWRefine
+'OMA.WitnessDiagonalGapMWRefine.centered_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.centered_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.least_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.small_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalGapMWRefineCertified
+'OMA.WitnessDiagonalGapMWRefine.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.profiles_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.nearest_high_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.high_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.high_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.bounded_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.low_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.low_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.roster_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.bounded_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.low_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalGapMWRefineControls
+'OMA.WitnessDiagonalGapMWRefine.plain_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.translated_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.ninth_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.controls_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalGapMWRefine.controls_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]

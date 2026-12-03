@@ -1,0 +1,16 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+ce9d9f97e07472c97feedaa6d71a1aaef900752cf364a1147494adaf43f9ae5c  src/WholeSquareResidualCutoffs.lean
+Checking WholeSquareResidualCutoffs
+'OMA.SemiMagicCubes.WholeSquareResidualCutoffs.after_inert_quartic_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareResidualCutoffs.rectangle_gap_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareResidualCutoffs.rectangle_gap_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareResidualCutoffs.after_inert_cubic_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

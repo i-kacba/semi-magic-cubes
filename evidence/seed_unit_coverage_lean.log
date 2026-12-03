@@ -1,0 +1,7 @@
+Lean 4.33.1 (819816b2e0a3), checked oleans and kernel axiom reports
+8aa3731fc8a53f35e4862f7e28adac1a61ed0745a5de9d5b175907b54660e271  SeedUnitCoverage.lean
+de4a10cb7e3aff3ba15032b667b7eaa034887cf318c8dd077aeb55ace364ff97  SeedUnitCoverageCount.lean
+2f34e17e4ff4957a1ab66b9006d343a5d0143ec027a525f814a6731ffa0805d9  seeds-20000.txt
+'OMA.SemiMagicCubes.SeedUnitCoverage.passes_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SeedUnitCoverage.counts_eq_prefix' depends on axioms: [propext]
+'OMA.SemiMagicCubes.SeedUnitCoverage.saved_counts' depends on axioms: [propext]

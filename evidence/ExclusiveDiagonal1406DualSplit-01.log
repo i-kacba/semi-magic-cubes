@@ -1,0 +1,112 @@
+Checking ExclusiveDiagonal1406DualSplit
+a b w s : ℤ
+k n1 n2 n3 n4 n5 n6 : ℕ
+d : ℤ × ℤ
+hp : Primitive a b w
+hH : a ^ 3 - b ^ 3 = 11248 * w ^ 3
+hw : w ≠ 0
+hs : s = 1 ∨ s = -1
+h : LX a b = form6 s k n1 n2 n3 n4 n5 n6 d
+hb : ↑b ≠ 0
+h3 : ↑a ^ 3 = ↑b ^ 3
+en : a ^ 2 - a * -b + (-b) ^ 2 = 4 ^ n1 * 3 ^ n2 * 19 ^ (n3 + n4) * 37 ^ (n5 + n6) * (d.1 ^ 2 - d.1 * d.2 + d.2 ^ 2) ^ 3
+hs2 : s ^ 2 = 1
+⊢ a * znorm d ^ 3 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 +
+                                  a * d.1 * d.2 ^ 5 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 3 -
+                                a * d.1 ^ 2 * d.2 ^ 4 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 6 +
+                              a * d.1 ^ 3 * d.2 ^ 3 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 7 -
+                            a * d.1 ^ 4 * d.2 ^ 2 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 6 +
+                          a * d.1 ^ 5 * d.2 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 3 -
+                        a * d.1 ^ 6 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 -
+                      a * d.2 ^ 6 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 -
+                    b * znorm d ^ 3 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 -
+                  b * d.1 * d.2 ^ 5 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 3 +
+                b * d.1 ^ 2 * d.2 ^ 4 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 6 -
+              b * d.1 ^ 3 * d.2 ^ 3 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 7 +
+            b * d.1 ^ 4 * d.2 ^ 2 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 6 -
+          b * d.1 ^ 5 * d.2 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 * 3 +
+        b * d.1 ^ 6 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 +
+      b * d.2 ^ 6 * 3 ^ n2 * 4 ^ n1 * 19 ^ n3 * 19 ^ n4 * 37 ^ n5 * 37 ^ n6 =
+    0
+a b w s : ℤ
+k n1 n2 n3 n4 n5 n6 : ℕ
+d : ℤ × ℤ
+hp : Primitive a b w
+hH : a ^ 3 - b ^ 3 = 11248 * w ^ 3
+hw : w ≠ 0
+hs : s = 1 ∨ s = -1
+h : LX a b = form6 s k n1 n2 n3 n4 n5 n6 d
+hb : ↑b ≠ 0
+h3 : ↑a ^ 3 = ↑b ^ 3
+hNorm : (a - b) * (4 ^ n1 * 3 ^ n2 * 37 ^ (n5 + n6) * 19 ^ (n3 + n4) * znorm d ^ 3) = 11248 * w ^ 3
+hd : znorm d ≠ 0
+nz : ∀ {t r : ZMod 19}, ↑a = t * ↑b → t - r ≠ 0 → ↑a - ↑b * r ≠ 0
+char : ∀ {t r : ZMod 19}, ↑a = t * ↑b → t - r ≠ 0 → cc (t - r) = 1 → cc (↑a - ↑b * r) = 1 + cc ↑b
+val : ∀ {t : ZMod 19}, ↑a = t * ↑b → t - 1 ≠ 0 → cc (t - 1) = 1 → (n3 + n4) % 3 = 1 ∧ 1 + cc ↑b + ↑n1 + 2 * ↑n2 = 2
+mod3 : ∀ {m n : ℕ}, ↑m = ↑n → m % 3 = n % 3
+ha : ↑a = ↑b
+ha' : ↑a = 1 * ↑b
+e3 : n3 = 0
+c11 : 1 + cc ↑b = 2 * ↑n1 + ↑n2 + ↑n5 + 2 * ↑n6
+e4 : n4 = 0
+c7 : 1 + cc ↑b = 2 * ↑n1 + ↑n2 + 2 * ↑n5 + ↑n6
+⊢ ↑n5 * 3 = 0
+a b w s : ℤ
+k n1 n2 n3 n4 n5 n6 : ℕ
+d : ℤ × ℤ
+hp : Primitive a b w
+hH : a ^ 3 - b ^ 3 = 11248 * w ^ 3
+hw : w ≠ 0
+hs : s = 1 ∨ s = -1
+h : LX a b = form6 s k n1 n2 n3 n4 n5 n6 d
+hb : ↑b ≠ 0
+h3 : ↑a ^ 3 = ↑b ^ 3
+hNorm : (a - b) * (4 ^ n1 * 3 ^ n2 * 37 ^ (n5 + n6) * 19 ^ (n3 + n4) * znorm d ^ 3) = 11248 * w ^ 3
+hd : znorm d ≠ 0
+nz : ∀ {t r : ZMod 19}, ↑a = t * ↑b → t - r ≠ 0 → ↑a - ↑b * r ≠ 0
+char : ∀ {t r : ZMod 19}, ↑a = t * ↑b → t - r ≠ 0 → cc (t - r) = 1 → cc (↑a - ↑b * r) = 1 + cc ↑b
+val : ∀ {t : ZMod 19}, ↑a = t * ↑b → t - 1 ≠ 0 → cc (t - 1) = 1 → (n3 + n4) % 3 = 1 ∧ 1 + cc ↑b + ↑n1 + 2 * ↑n2 = 2
+mod3 : ∀ {m n : ℕ}, ↑m = ↑n → m % 3 = n % 3
+ha : ↑a = 11 * ↑b
+e4 : n4 = 0
+c7 : 1 + cc ↑b = 2 * ↑n1 + ↑n2 + 2 * ↑n5 + ↑n6
+hm : (n3 + n4) % 3 = 1
+ec : 1 + cc ↑b + ↑n1 + 2 * ↑n2 = 2
+⊢ -(↑n1 * 3) - ↑n2 * 3 = 0
+a b w s : ℤ
+k n1 n2 n3 n4 n5 n6 : ℕ
+d : ℤ × ℤ
+hp : Primitive a b w
+hH : a ^ 3 - b ^ 3 = 11248 * w ^ 3
+hw : w ≠ 0
+hs : s = 1 ∨ s = -1
+h : LX a b = form6 s k n1 n2 n3 n4 n5 n6 d
+hb : ↑b ≠ 0
+h3 : ↑a ^ 3 = ↑b ^ 3
+hNorm : (a - b) * (4 ^ n1 * 3 ^ n2 * 37 ^ (n5 + n6) * 19 ^ (n3 + n4) * znorm d ^ 3) = 11248 * w ^ 3
+hd : znorm d ≠ 0
+nz : ∀ {t r : ZMod 19}, ↑a = t * ↑b → t - r ≠ 0 → ↑a - ↑b * r ≠ 0
+char : ∀ {t r : ZMod 19}, ↑a = t * ↑b → t - r ≠ 0 → cc (t - r) = 1 → cc (↑a - ↑b * r) = 1 + cc ↑b
+val : ∀ {t : ZMod 19}, ↑a = t * ↑b → t - 1 ≠ 0 → cc (t - 1) = 1 → (n3 + n4) % 3 = 1 ∧ 1 + cc ↑b + ↑n1 + 2 * ↑n2 = 2
+mod3 : ∀ {m n : ℕ}, ↑m = ↑n → m % 3 = n % 3
+ha : ↑a = 7 * ↑b
+e3 : n3 = 0
+c11 : 1 + cc ↑b = 2 * ↑n1 + ↑n2 + ↑n5 + 2 * ↑n6
+hm : (n3 + n4) % 3 = 1
+ec : 1 + cc ↑b + ↑n1 + 2 * ↑n2 = 2
+⊢ 3 - ↑n6 * 3 - ↑n1 * 6 - ↑n2 * 6 = 0
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualSplit.val19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonal1406DualSplit.local19' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Traceback (most recent call last):
+    build(module)
+    ~~~~~^^^^^^^^
+    subprocess.run(["lean","-j","1","-s","65536","-R",str(base),"-o",str(output),str(source)],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   cwd=fc,env=env,check=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)

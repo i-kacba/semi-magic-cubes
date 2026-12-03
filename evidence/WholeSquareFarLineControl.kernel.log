@@ -1,0 +1,15 @@
+Toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256: ea0932de316aea85ce34e0f0c6ce1b3a88cab2ff66fe76d3c5897dad23919e05
+Exit status: 0
+
+Checking WholeSquareFarLineControl
+WholeSquareFarLineControl.lean:225:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+WholeSquareFarLineControl.lean:210:4: warning: Unused tactic linter: `push_cast` does nothing
+'OMA.SemiMagicCubes.WholeSquareFarLineControl.padic_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarLineControl.real_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFarLineControl.no_separate_place_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

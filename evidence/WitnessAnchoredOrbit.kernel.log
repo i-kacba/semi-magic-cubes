@@ -1,0 +1,45 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256
+20baa61e416540d5d6c5b1c5d4d044b794c6deb14f739166657393a3a9dc07f2  WitnessAnchoredOrbit.lean
+935343b32fb2fb1d39841f0e89d8f2e5d1e0bc8129b99828a1719653b9a3cb74  WitnessAnchoredOrbitCertified.lean
+9f91479af7dca4a07bba7320be6b39655859bd76bf9a1015f406c3c9eba202f4  WitnessAnchoredOrbitData.lean
+4e1cb411c5c53319a6c2de4caad385f5fcf395d898392ba81256371bd742c36e  WitnessAnchoredOrbitGeometry.lean
+46155dd332267e0ebee639e52ca9b1ac5ce80370ab845a94fedffbccde0bd279  WitnessAnchoredOrbit.py
+82ea17493ae2e5819eaf274ba5050950f98aa2ba630e634a685531c157ab63a1  WitnessAnchoredOrbit.scan.jsonl
+31c279adfac9ec7f14847f31d845b370f6436c6859fb720cbd9d465132297d68  WitnessIndependentAxes.lean
+15196af43fea0cf5ec263cfa3488463a139bacc49e5b4e9ffcacdb0996d4a411  WitnessIndependentAxesData.lean
+143ab8da9c2a74d316138999faee843bcf943239948285974544f5b9e08d1672  WitnessIndependentAxes.py
+04c45f6c71d635d76447d53148db64ed0f426fa6cfc8d4fa521cdac97e893b2e  WitnessRankTwoGap.lean
+8799f941f31baa3935bfa5958db076c0b9866a9ad24f5f77895bbccea1f5d0bc  WitnessTwistedCubic.lean
+92db8405200b165372734de28f8ea7cf99aa277b94e5dc05592dd1c5f0255728  WitnessCommonScaleJoin.13.scan.jsonl
+0ac95f8a05c48ac16b682e31e5399cf595142fbe635ce44f6c8f73676fb5c9b1  WitnessCommonScaleJoin.14.scan.jsonl
+5e22eebfe748298d38e0552d929b3145698da94600b856d7df6021720f6712d8  WitnessCoupledStepRatios.py
+b272749ab8f8a386d4fb3831f98ff95d00e03d124acd7519df4eb43d4911be30  WitnessGapJoin.py
+a688c2ab3c2d64f6eb5dc2075726d74e240dc61237303dda07c57a8c4dd9d4e4  WitnessRationalSupport.py
+8503716fbf31d3846d7206f54eacab4d680328a1f3858eee994f052a5075f55b  WitnessFermatCycle.py
+
+Lean kernel and #print axioms
+Checking WitnessAnchoredOrbit
+'OMA.WitnessAnchoredOrbit.map_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.missing_num_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.passes_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.no_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessAnchoredOrbitGeometry
+'OMA.WitnessAnchoredOrbit.flip_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.tangent_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.secant_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.secant_rescale' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessAnchoredOrbit.affine_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessAnchoredOrbitData
+'OMA.WitnessAnchoredOrbit.Data.clear_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.Data.rows_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.Data.row_count' does not depend on any axioms
+'OMA.WitnessAnchoredOrbit.Data.good_masks' depends on axioms: [propext, Quot.sound]
+Checking WitnessAnchoredOrbitCertified
+'OMA.WitnessAnchoredOrbit.Certified.all_rejected' depends on axioms: [propext, Quot.sound]
+'OMA.WitnessAnchoredOrbit.Certified.no_catalogue_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessAnchoredOrbit.Certified.columns_exact' depends on axioms: [propext]
+'OMA.WitnessAnchoredOrbit.Certified.no_translated_row' depends on axioms: [propext, Classical.choice, Quot.sound]

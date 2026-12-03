@@ -1,0 +1,17 @@
+# lake env lean ../semi-magic-cubes/WitnessTwistedCubic.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 8799f941f31baa3935bfa5958db076c0b9866a9ad24f5f77895bbccea1f5d0bc)
+'OMA.WitnessTwistedCubic.euler_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.euler_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.pencil_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.pencil_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.pencil_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.third_row_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.third_row_grid' depends on axioms: [propext]
+'OMA.WitnessTwistedCubic.third_row_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.line_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.family_T13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.ninth_T13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.degenerate_T13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.GT_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessTwistedCubic.box_T13' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit=0
+# seconds=72

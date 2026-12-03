@@ -1,0 +1,71 @@
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f2fbc85109434705805dc5d93a1132b763dcb3c80f1138fbb214844f22a7f69a  src/WholeSquareQuarticNumeratorWidth.lean
+85ed5681481bcfe002ff1bfe475a265cef9247b0c48483dfc622a15ac69a9e77  src/WholeSquareQuarticWidthCover.lean
+1954295cd178ca2712c288a127212993c733e25968933b1fed961533c76e6e5d  src/WholeSquareUnramifiedWidthCover.lean
+1d990fdb27095cf6c8fff0ff6ff89e8ffe1e9e8e60cea6e62ba2590736707f27  src/WholeSquareRamifiedNumerator.lean
+Checking WholeSquareUnramifiedWidthCover
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.height_of_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.finite_of_uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.remove_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.exact_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.uncovered_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.uncovered_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.comparable_uncovered_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.uncovered_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.global_misses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.all_three_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.comparable_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.cofactor_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.comparable_cofactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.cover_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.width_of_cubic_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.comparable_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.comparable_misses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.comparable_three_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.steps_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.determinants_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQuarticNumeratorWidth.numerator_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

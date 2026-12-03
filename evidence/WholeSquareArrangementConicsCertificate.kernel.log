@@ -1,0 +1,52 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+539c30a3405689ee7bc156bc7b94057eb1077c58e952150e377465bbab7ad4d8  src/WholeSquareArrangementConics.lean
+8696daec72567f66423f0ee498cc7d408b4d8937abac75d68a1e7b1da4a88e6d  src/WholeSquareArrangementLines.lean
+c32c12b6a6e63b7211f9eb61acd805625828b43556ed502b73546bf6f9ec6889  src/WholeSquareArrangementConicsData.lean
+1bdf58b44abccfa75e2805016e8873e19430acb49f9affb6f8e3c14866627cd9  src/WholeSquareArrangementConicsCertificate.lean
+Checking WholeSquareArrangementConics
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.holds_combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareArrangementConics.0.OMA.SemiMagicCubes.WholeSquareArrangementConics.witness_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.all_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.holds_row_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.conflict_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.normalized_conic_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.third_contact_chart' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.six_forms' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.low_genus_conic_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.branch_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.conic_normal_form_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareArrangementConicsData
+Checking WholeSquareArrangementConicsCertificate
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.complete' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.no_physical_conic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.cellReindex_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.reindexMask_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.smaller_or_representative' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArrangementConics.minimum_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

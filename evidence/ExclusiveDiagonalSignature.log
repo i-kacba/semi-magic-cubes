@@ -1,0 +1,22 @@
+== ExclusiveDiagonalSignature and ExclusiveDiagonalSignatureRow
+toolchain: leanprover/lean4:v4.33.1; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+sha256 ExclusiveDiagonalSignature.lean 9d6e7f2cb9e1c38045785ffc2bf84252e1a4a5879757038c63f12a713ddf48c1
+sha256 ExclusiveDiagonalSignatureRow.lean 3ae3d2c5767cac315e3d31dffa2cbc1303c4fef5ce08026a5969513ee1e1719b
+sha256 ExclusiveDiagonalSieve.lean 84c486d2c750bb8298d8e2871f5760276491a2c722e3044af5baed0014748b97
+sha256 ExclusiveDiagonalSieveRow.lean e1cf8cdd9057147527a37c3ca3119426466052a1bf290da0c9d9fe1e1c6b21da
+sha256 RowDifferenceLabelHeight.lean 0740a9b9f76efbe5486cb9dd798f38a1836927916b71e42c5120c986988c41cf
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignature.row67' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignature.final' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignature.seven_of_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.249s
+user	0m18.927s
+sys	0m4.194s
+exit 0
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignatureRow.row_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.207s
+user	0m5.038s
+sys	0m4.586s
+exit 0
+-- python3 -B exclusive_diagonal_signature.py (from .oma/semi-magic-cubes) reproduces the certificate lists: see exclusive_diagonal_signature.log

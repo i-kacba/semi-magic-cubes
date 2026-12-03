@@ -1,0 +1,7 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+c6354cb69655f6ada9f767e079019f8f034265d40915f8c7f0a9bc2ffdf9c094  src/WholeSquareArrangementMovingCensusCorner.lean
+4cb97dbe5530f2d99531b09321e485dbfcf46729eafcc6c38be6ebeb6a59e975  src/WholeSquareArrangementMovingCensus.lean
+9bbd7d3d8d61118a5a9bfd56fa665f3f35fcf5b9838d03706b096c1a8450747c  src/WholeSquareArrangementMovingCensusData.lean

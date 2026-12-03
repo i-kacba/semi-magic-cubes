@@ -1,0 +1,64 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+2d815b5af1d86dfd73101e4418ec0808eabb0ef32d174b3f6c3a1c0d0618d52a  src/WholeSquareIdentitySteps.lean
+10fbaca5583282d97b025e93bb9e7cb08c459f8c3d63fd7332a789fbe24f301d  src/WholeSquareIdentityHesse.lean
+114de38026c49a7ad000fb978afdb80ffd49fc813baeabe3216c37d0e743c779  src/WholeSquareIdentityBoundary.lean
+b5ef02254a14753e655de5cace2692ad887e9cd55e8275d477e1d41008b7c9de  src/WholeSquareIdentityPowers.lean
+'OMA.SemiMagicCubes.WholeSquareIdentitySteps.content_dvd_steps' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentitySteps.centre_and_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentitySteps.primitive_step_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.key_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.binary_relation' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.binary_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.sum_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.quartic_critical_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.finite_integral_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.genus_companion' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.archimedean_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.fermat_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityHesse.uniform_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.exceptional_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.pole_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.common_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.four_centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.common_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.bounded_identity_den' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.bounded_identity_integrality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityBoundary.bounded_identity_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.resultant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.cleared_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.common_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.numerator_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.sextic_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.hyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.hesse_tangent' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.twist_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.finite_power_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIdentityPowers.power_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+{"exact_max": 1, "exact_tests": 0, "final": 62, "first": 24, "initial": 6, "local_max": 1, "local_triples": 0, "name": "taxicab-3", "positive": 26, "total": "87539319", "weight": "1"}
+{"exact_max": 2, "exact_tests": 1, "final": 18, "first": 9, "initial": 3, "local_max": 2, "local_triples": 0, "name": "published-columns", "positive": 12, "total": "1388224/1147627", "weight": "240597/1147627"}
+{"exact_max": 2, "exact_tests": 1, "final": 18, "first": 9, "initial": 3, "local_max": 2, "local_triples": 0, "name": "published-complete-rows", "positive": 7, "total": "65624/64477", "weight": "1147/64477"}
+{"exact_max": 2, "exact_tests": 1, "final": 18, "first": 9, "initial": 3, "local_max": 2, "local_triples": 0, "name": "published-secant-columns", "positive": 8, "total": "307173627/306026000", "weight": "1147627/306026000"}
+{"exact_max": 2, "exact_tests": 1, "final": 18, "first": 9, "initial": 3, "local_max": 2, "local_triples": 0, "name": "first-pencil-complete-rows", "positive": 9, "total": "474977251891/228811827024", "weight": "246165424867/228811827024"}

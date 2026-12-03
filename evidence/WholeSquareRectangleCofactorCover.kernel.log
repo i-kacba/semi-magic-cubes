@@ -1,0 +1,120 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f6f51906779e62456e6812b48e4f93cad488b465cb072ebe72d1da908ae172c5  src/WholeSquareRectangleCofactorCover.lean
+f6adc5bd436048276e08d7ac24618dfbda4944148ffe5789a9f896e9dac18c0c  src/WholeSquareEisensteinRectangleBlocks.lean
+11696cf8500491c44ed4e4cb2c830998fef18ce9578954ea37c71d4b034349d7  src/WholeSquareCrossNormHeight.lean
+c6a2be91d9eb1718ec5bcff10a1582b186c8e30373619d881a84c1797d5da100  src/WholeSquareCrossNormRectangle.lean
+510b74ff85ebbb73ddcd060dd3c94e82572eae85f38e957047809e5da7ee4699  src/WholeSquareCrossNormSparse.lean
+bc6636cd803b573c3403cf614451e5cb8b6e79b5c243433810c7cab6ce593d7b  src/WholeSquareDeterminantPaid.lean
+Checking WholeSquareRectangleCofactorCover
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.one_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.uncovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.uncovered_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.full_remainder_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.pairStep' depends on axioms: [propext]
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.pairNorm' depends on axioms: [propext]
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.pair_norm_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.medianNorm' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.median_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.pair_steps_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.median_step_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.uncovered_dvd_medians' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.all_minor_unit_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.equalResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareRectangleCofactorCover.0.OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.tangentSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.equal_phase_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.equal_phase_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.oneStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.equalPhase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.repeatedPhase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.ordinaryMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.parallelNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.removed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.coveredPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.passes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRectangleCofactorCover.Profile.other_capacities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

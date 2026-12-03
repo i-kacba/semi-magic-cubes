@@ -1,0 +1,38 @@
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+leanprover/lean4:v4.33.1
+
+SHA-256
+3d013836078dfaf98b0c9668e70b83bfba5dff914b754169149af190be3673fa  WitnessDiagonalSumQuotient.lean
+b3aa859c83d0ff8642d97e7018214a5f28a997b151faef3c1fe97c386ae9ed19  WitnessDiagonalSumQuotientCertified.lean
+143e01fbd9efc2387d8643ea8edce2535c61328faf82c35f35e7893f221de37b  WitnessDiagonalSumQuotient.py
+9b33adeaf92a37ca95bde14c3ead89425e1519bdae487e3114f7f8222dd4a993  WitnessDiagonalSumQuotient.scan.jsonl
+
+Lean kernel and #print axioms
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WitnessDiagonalSumQuotient
+'OMA.WitnessDiagonalSumQuotient.rectangle_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.product_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.square_of_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.low_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.quotient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.quotient_lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WitnessDiagonalSumQuotientCertified
+'OMA.WitnessDiagonalSumQuotient.quotient_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.leading_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.line_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.tangent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.secant_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.tangent_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.secant_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.level_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.tested_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.checked_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.full_round_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.final_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.no_rectangle_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.control_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.control_noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.control_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.control_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.WitnessDiagonalSumQuotient.branch_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]

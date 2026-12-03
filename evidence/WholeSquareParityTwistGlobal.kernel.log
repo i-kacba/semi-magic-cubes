@@ -1,0 +1,46 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+ac9ec90765bb78b8af24d97752dc4b7749c827a55d4c5851613c98435beca596  src/WholeSquareParityTwistGlobal.lean
+e4bcdfd436e6bc2202f5838b15fd8eb1d3ae209f417732a73238304cb638d19b  src/WholeSquareParityJointDescent.lean
+75bbfb71a82423733a421c379e878ce200b6064dcc7073ef9910c5126a604ab6  src/WholeSquareParityCubeSum.lean
+f353f6a9fba55f459e98da6964a1a05ee419c947b4d068ded9b992b3c7e78dec  src/WholeSquareMordellSquareTorsion.lean
+Checking WholeSquareParityTwistGlobal
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.finite_menu_iff_prime_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.finite_menu_iff_integral_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.scale_twists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.grid_classes_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.branch_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.branch_height_absorption' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.norm_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.norm_of_mark_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.grid_shared_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.all_grid_shared_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.norm_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.hasClassTwo_nontorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.one_twist_escapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParityTwistGlobal.pair_escapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

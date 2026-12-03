@@ -1,0 +1,30 @@
+== CubeRectangle
+'OMA.SemiMagicCubes.six_dvd_mixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.mixed_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.mixed_square_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.edge_product_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.product_nine_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.primitive_pair_residue_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SixGapProduct
+'OMA.SemiMagicCubes.SixGaps.six_gap_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SixGaps.weight_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SixGaps.weight_product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SixGaps.of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SixGaps.covers_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SixGaps.covers_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SixGaps.covers_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SixGaps.covers_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ResearchClaims
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_certificate' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ResearchClaims.eightCube_missing_cell' depends on axioms: [propext, Quot.sound]
+== RootDeterminantUpper
+'OMA.SemiMagicCubes.RootDeterminantUpper.det_newton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RootDeterminantUpper.entry_bounds0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RootDeterminantUpper.entry_bounds1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RootDeterminantUpper.entry_bounds2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RootDeterminantUpper.det_le_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RootDeterminantUpper.det_upper_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.RootDeterminantUpper.det_upper_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+== done

@@ -1,0 +1,22 @@
+Final build exit status: 0 for each command
+Source SHA-256 (matches local):
+fd13a5bd0d6ac62908baa0ba32cd969b733b56d1607113ee6216b7c8c886fdd8  src/WholeSquarePhaseSize.lean
+2142b95dd946d486ee3775110187c4338a09df10c20345ef2eb1ec16fb27821b  src/WholeSquarePhaseSizePartition.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquarePhaseSize
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.norm_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.norm_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.pair_step_square_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.step_square_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.all_steps_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.step_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.step_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.norm_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.step_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquarePhaseSizePartition
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.norm_certificate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.step_certificate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquarePhaseSize.partition_size_axial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

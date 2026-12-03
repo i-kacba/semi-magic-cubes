@@ -1,0 +1,39 @@
+The two Git revisions are formal-conjectures and mathlib, respectively.
+
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+63c99e0e3cdb3f4403fdb29ab75bbb61da622b0af9e2d577d96166e50006c616  src/ResearchClaims.lean
+47bb1eeb40ee358a2015294a1b86829eb47da07ee88bb436f20ae6f6cfe82e07  build/ResearchClaims.olean
+63ab773e479500461da617e67ecc04694bda62302b40fe37194f9531d578c873  src/AxialGapSearch.lean
+71598d7d72085297de0fa80ecff02b7af2d5ccf98d7ab01d8da3f6381b8bd692  build/AxialGapSearch.olean
+1be2c502a3dea160a70f9e191ce1017b6b0e9703ec2ceb9f66aac1aee092a160  src/WholeSquarePrimitiveFiniteness.lean
+a0b5dd4f038e793f58b574defda8174391937982f161007352bf452073b9aaa3  build/WholeSquarePrimitiveFiniteness.olean
+
+Final module output.
+e809464f7fb772893c9a490fc816c4a3dcdcc5bade130ebaab21d50a1e762c20  src/WholeSquareSharpAxialGap.lean
+Checking WholeSquareSharpAxialGap
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.nine_le_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.horizontal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.axial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.height_of_linear_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.shifted_height_of_linear_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.cutoff_560' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.shifted_height_of_quadratic_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.height_of_quadratic_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSharpAxialGap.height_of_quadratic_gap_38400' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6db3c16a9ca0e8ad04e8e3029abd121d24c4f5ba62b37289953c473370611943  build/WholeSquareSharpAxialGap.olean

@@ -1,0 +1,12 @@
+# witness_search_rectangle_product.py --max-root 4000 --points 2000 (3 shards), 2026-11-30T15:11:41Z
+rectangles 4017 pairs 16023374784 survivors 0 hits 0 incomplete-rank rectangles 36
+depth histogram: not recorded in this run (added to the script afterwards; see the seed batch)
+curve ranks (lower bound used) [(1, 4), (2, 2674), (3, 3483), (4, 1612), (5, 249), (6, 12)]
+points per curve min/median 1916 1998 min height bound 32.91 median 323.75
+cpu s pari 3984 sieve 1250
+# positive controls (--control): trivial survivors == expected, nontrivial 0 (see witness_search.md §4)
+# witness_search_rectangle_product.py --seeds seeds-20000.txt --skip-max-root 4000 --points 2000 (3 shards)
+seed rectangles 2519 largest-root range 4005 19998 pairs 10043771128 survivors 0 hits 0 incomplete-rank 103 extra marked points 2656
+depth after 3,5,8,12,16,20,25,30 primes [372353587, 41401380, 1535153, 18823, 238, 5, 0, 0]
+random model pairs/3^k [371991523.3, 41332391.5, 1530829.3, 18899.1, 233.3, 2.9, 0.0, 0.0]
+curve ranks [(2, 1739), (3, 1589), (4, 1370), (5, 279), (6, 58), (7, 3)] min height bound 32.54 median 204.54 cpu pari 4540 sieve 770

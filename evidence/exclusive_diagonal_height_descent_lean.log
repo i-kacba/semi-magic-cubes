@@ -1,0 +1,10 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/ExclusiveDiagonalHeightDescent.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 b44c8fe162e069cee4a4c2c535bb1f4df192b38428bf4e1d35f791bf2e4e2d2e; imports: ExclusiveDiagonalKummer.lean sha256 aea5704f2b57969147f03bb4f5e6f206b30c5a76ddd944d7ca02f79d069bdf85; import closures built from this folder into an independent scratch olean directory, all 50 dependency oleans newer than their sources; run under a 4 GiB cgroup cap without swap)
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightDescent.weak3_reps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightDescent.finiteIndex_of_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0
+# seconds=4
+# cgroup_memory_peak_MB=731

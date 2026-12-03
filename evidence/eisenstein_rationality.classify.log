@@ -1,0 +1,104 @@
+norm<=1500: 480 grid records, 11 classes under permutations, transpose, conjugation and K*-homothety
+class:
+    (-10-6w)^3  (-16-1w)^3  (-12-10w)^3
+    (-6-10w)^3  (-15+1w)^3  (-10-12w)^3
+    (-10)^3  (-17)^3  (-2-2w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist a: Galois fixes one axis pointwise, swaps two lines of the other; fixed cells [(2, 0), (2, 1), (2, 2)]; cocycle mu=1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['-8000', '-39304', '64']
+    normalized gaps: ['5760+11520w', '-6912+5760w', '-31304', '8064']
+    magic sum (any grid transversal): -27656
+class:
+    (-13-20w)^3  (-25-7w)^3  (-19-5w)^3
+    (-18-25w)^3  (-20-7w)^3  (-11-11w)^3
+    (-10-5w)^3  (-29-9w)^3  (-25-8w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    not conjugation-invariant up to symmetry
+class:
+    (-13-20w)^3  (-25-8w)^3  (-19-5w)^3
+    (-11)^3  (-29-9w)^3  (-25-7w)^3
+    (-17-25w)^3  (-20-7w)^3  (-5-10w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    not conjugation-invariant up to symmetry
+class:
+    (-13-20w)^3  (-19-5w)^3  (-20-29w)^3
+    (-11)^3  (-25-7w)^3  (-17-25w)^3
+    (-10-5w)^3  (-25-8w)^3  (-18-25w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    not conjugation-invariant up to symmetry
+class:
+    (-22-14w)^3  (-16-7w)^3  (-14-16w)^3
+    (-28-26w)^3  (-25-25w)^3  (-26-28w)^3
+    (-16-14w)^3  (-9+7w)^3  (-14-22w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist b: Galois swaps two rows and two columns; fixed cells [(1, 1)]; cocycle mu=1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['125000']
+    normalized gaps: ['141696+24192w', '24192+48384w', '-13048+34944w', '34944+69888w']
+    magic sum (any grid transversal): 176840
+class:
+    (-27-6w)^3  (-28-1w)^3  (-6-3w)^3
+    (-30-15w)^3  (-27-8w)^3  (-27-21w)^3
+    (-27-19w)^3  (-18-9w)^3  (-28-27w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist c: Galois swaps the two axes; fixed cells [(0, 2), (1, 0), (2, 1)]; cocycle mu=-1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['-729', '-91125', '-19683']
+    normalized gaps: ['-80838-71280w', '-71682-124410w', '62286+53130w', '9558-71280w']
+    magic sum (any grid transversal): -111537
+class:
+    (-24-3w)^3  (-33-12w)^3  (-27-14w)^3
+    (-21+6w)^3  (-27-6w)^3  (-5)^3
+    (-21+12w)^3  (-21+3w)^3  (-14-27w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist b: Galois swaps two rows and two columns; fixed cells [(1, 2)]; cocycle mu=1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['-1000']
+    normalized gaps: ['51408+117936w', '117936+235872w', '-81648-163296w', '53216-81648w']
+    magic sum (any grid transversal): -175960
+class:
+    (-6-12w)^3  (-30)^3  (-24-3w)^3
+    (-30-30w)^3  (-12-6w)^3  (-27-24w)^3
+    (-24-21w)^3  (-27-3w)^3  (-24-12w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist c: Galois swaps the two axes; fixed cells [(0, 0), (1, 1), (2, 2)]; cocycle mu=-1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['5832', '-5832', '-46656']
+    normalized gaps: ['-86832-162000w', '-59049-65610w', '75168+162000w', '6561+65610w']
+    magic sum (any grid transversal): -46656
+class:
+    (-6-12w)^3  (-24-3w)^3  (-24-12w)^3
+    (-24+3w)^3  (-30)^3  (-27-3w)^3
+    (-12-24w)^3  (-21+3w)^3  (-12-6w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist b: Galois swaps two rows and two columns; fixed cells [(1, 1)]; cocycle mu=1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['-216000']
+    normalized gaps: ['-110376+36288w', '36288+72576w', '-110808-46656w', '-46656-93312w']
+    magic sum (any grid transversal): -216000
+class:
+    (-6-12w)^3  (-24-3w)^3  (-24-27w)^3
+    (-24+3w)^3  (-30)^3  (-12-24w)^3
+    (-24-21w)^3  (-24-12w)^3  (-30-30w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist c: Galois swaps the two axes; fixed cells [(0, 0), (1, 2), (2, 1)]; cocycle mu=-1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['5832', '46656', '-46656']
+    normalized gaps: ['68607+96390w', '-59049-65610w', '6561+65610w', '-27783-96390w']
+    magic sum (any grid transversal): 5832
+class:
+    (-38-38w)^3  (-22)^3  (-17-17w)^3
+    (-34-40w)^3  (-24+10w)^3  (-17+15w)^3
+    (-40-34w)^3  (-34-10w)^3  (-32-15w)^3
+    stabilizer without conj: trivial
+    all four axial gaps proportional over Q: False
+    twist a: Galois fixes one axis pointwise, swaps two lines of the other; fixed cells [(0, 0), (0, 1), (0, 2)]; cocycle mu=1 is a cube
+    normalized so that conj(v) = s(v) exactly; rational cells: ['438976', '-85184', '39304']
+    normalized gaps: ['40192+195840w', '-155648-195840w', '-524160', '-399672']
+    magic sum (any grid transversal): 277640
+tally by twist type: {'a': 2, 'none': 3, 'b': 3, 'c': 3}
+beta = -1584-720w: c with |c| <= 60 and c^3 + beta = r^3, |r coords| <= 60: [-2, 10, 17]

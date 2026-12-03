@@ -1,0 +1,28 @@
+Final build exit status: 0
+Source SHA-256 (matches local):
+13a9754e933d140fb633f9c1e0efec1a40a9d4c100dc93dfedf6d1c8059267e4  src/WholeSquareArchimedeanCap.lean
+c9be8de19b965134dc92b66335e8e42c149c8b103044800c2c43ee3b12e3b48c  src/WholeSquareArchimedeanCapControl.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareArchimedeanCap
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.cross_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.scale_dvd_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.height_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.span_at_least_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.height_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareArchimedeanCapControl
+'OMA.SemiMagicCubes.WholeSquareArchimedeanCap.rectangle_fixed_normalized_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.periodic_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEightGapContent.control_corner_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,98 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a821c40e728bea9ca0651b9d58fffbaefe02892e7194eb5ad8c8b1fea5f0a9ff  src/WholeSquareSexticWeightedLocal.lean
+f4787a5da4113d3cc3e4de715c9438842e045d64413ccf3f6aa8c54d52ce5365  src/WholeSquareSexticWeightedProfile.lean
+548b615b4685859a6c35d84288ab29aabad1628aa3d60f2ef8152e27b44227ea  src/WholeSquareSexticWeightedGrid.lean
+1759efa1b3578481a9054d61f01393b6a94852d446da8a3066d657ddd53e6c71  src/WholeSquareSexticActualAverage.lean
+5daaf375c0dd6c67d8460cb328ce21f3ba2df2a35b8e0d8d00896633e90f2a70  src/WholeSquareSexticPhaseNorm.lean
+a2320309e065440a1af6907145c0ed40181a3cd27fe75a5c13cb74f84b9c3d62  src/WholeSquareSexticCorePhase.lean
+1a04b50fcf507f655d08e9396326f16f1f199f10945bae326a66dec5e20ef582  src/WholeSquareSexticMatchParts.lean
+Checking WholeSquareSexticWeightedLocal
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedLocal.strip_dvd_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedLocal.strips_dvd_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedLocal.ordinary_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedLocal.pair_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedLocal.one_power_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticWeightedProfile
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedProfile.power_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedProfile.exists_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticWeightedGrid
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedGrid.sharedProduct_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedGrid.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedGrid.supportedPart_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedGrid.weighted_divides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticWeightedGrid.weighted_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticActualAverage
+'OMA.SemiMagicCubes.WholeSquareSexticActualAverage.axisA_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticActualAverage.scores_exist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticActualAverage.actual_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticPhaseNorm
+'OMA.SemiMagicCubes.WholeSquareSexticPhaseNorm.twist_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPhaseNorm.carrier_conjugate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPhaseNorm.carrier_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPhaseNorm.carrier_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPhaseNorm.carrier_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPhaseNorm.substitute_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticCorePhase
+'OMA.SemiMagicCubes.WholeSquareSexticCorePhase.core_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticCorePhase.difference_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticCorePhase.agrees_on_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticCorePhase.matched_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticCorePhase.norm_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WholeSquareSexticMatchParts
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.phase_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.supported_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.matched_divides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.full_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.j_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.norm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.full_norm_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMatchParts.cutoff_of_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

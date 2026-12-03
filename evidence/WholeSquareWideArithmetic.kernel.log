@@ -1,0 +1,69 @@
+0ff27b8ab38294d01dba2fca53257dc72ec15c957b6509997d25a15cf9fa2975  src/WholeSquareWideArithmetic.lean
+e56e90cceb922864d7e7c16b67602fd32bed258ad2e146a0c8c2265bd966bf79  src/WholeSquareParallelExplicit.lean
+ba206c9aa67c0a6254d8728d7616a791c963e58eb365b3db7d490fdb84747787  src/WholeSquareWideArithmeticExplicit.lean
+e078c86464207788dc79c9b31c4ca60b438172f298262661fbe3bd4ec141c6e6  src/WholeSquareWideArithmeticContrast.lean
+629cb18d56a153b1968bc8d2de763097a5d59923e1504f845792fc8bda69c6ad  src/WholeSquareWideArithmeticControl.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareWideArithmetic
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.critical_span_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.vertical_critical_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.height_of_critical_gap_of_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.height_of_critical_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.finite_of_critical_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.squared_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.height_of_critical_surplus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.height_of_critical_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareParallelExplicit
+'OMA.SemiMagicCubes.WholeSquareParallelExplicit.rational_field_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelExplicit.stepPolynomial_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelExplicit.stepPolynomial_separable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelExplicit.stepPolynomial_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelExplicit.stepPolynomial_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareParallelExplicit.height_of_parallel_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareWideArithmeticExplicit
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.parallel_cap_of_beg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.height_of_critical_gap_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareWideArithmeticContrast
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.contrast_eq' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.contrast_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.height_of_linear_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.height_of_square_resonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareWideArithmeticControl
+'OMA.SemiMagicCubes.WholeSquareWideArithmetic.five_cube_critical_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0

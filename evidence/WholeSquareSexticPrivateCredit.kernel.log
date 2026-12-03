@@ -1,0 +1,69 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+bf6a2de69ec84499f9f73957287dc1490162cd0870bbbbf4bb0a4352554c70e2  src/WholeSquareSexticPrivateCredit.lean
+a969db1e31aeb797f72f68a4211a174781d89a6cbc1040e61bbb6dfe6f26eb4f  src/WholeSquareSexticMarkingObstruction.lean
+Checking WholeSquareSexticPrivateCredit
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.exact_cross_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.remove_shared_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.remove_nonsplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.private_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.factor_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.private_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.private_compensated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.private_compensated_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.averaged_phase_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.averaged_phase_cancel_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.nine_crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticPrivateCredit.marking_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareSexticMarkingObstruction
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.deep_minors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.deep_residue_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.equal_depth_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.local_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.affine_crt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.all_markings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.unbounded_marking_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.active_unique' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.three_phase_sum' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.three_phase_endpoint_product' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSexticMarkingObstruction.marking_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

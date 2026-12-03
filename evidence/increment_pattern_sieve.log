@@ -1,0 +1,104 @@
+7140 triples, 17 after valuations, 17 after residues
+(1, 7, 13) elliptic
+(2, 8, 14) []
+(1, 7, 19) elliptic
+(1, 13, 19) elliptic
+(7, 13, 19) elliptic
+(3, 9, 21) elliptic
+(6, 18, 24) []
+(2, 8, 26) []
+(2, 14, 26) elliptic
+(8, 14, 26) elliptic
+(4, 16, 28) []
+(1, 7, 31) elliptic
+(1, 13, 31) elliptic
+(1, 19, 31) elliptic
+(7, 13, 31) elliptic
+(7, 19, 31) elliptic
+(13, 19, 31) elliptic
+{'max_time': '60', 'max_input': '50000', 'seed': '2617071615', 'version': '2.29-10', 'time': '3.109', 'memory': '85.16MB'}
+Start [ 1, 7, 13 ]
+[ 91, 10374, 66612 ]
+Rank and saturation prime bound 2 5
+Done [ 1, 7, 13 ]
+8 [
+    <3367, [ 33, 9, 2 ]>,
+    <43697017, [ 3816, 1439, 1052 ]>
+]
+Start [ 1, 7, 19 ]
+[ 133, 15162, 304038 ]
+Rank and saturation prime bound 2 12
+Done [ 1, 7, 19 ]
+3 []
+Start [ 1, 13, 19 ]
+[ 247, 180804, 564642 ]
+Rank and saturation prime bound 2 6
+Done [ 1, 13, 19 ]
+3 []
+Start [ 7, 13, 19 ]
+[ 12103, 1068522, 3755388 ]
+Rank and saturation prime bound 2 8
+Done [ 7, 13, 19 ]
+3 []
+Start [ 3, 9, 21 ]
+[ 21, 1638, 21546 ]
+Rank and saturation prime bound 2 7
+Done [ 3, 9, 21 ]
+7 []
+Start [ 2, 14, 26 ]
+[ 91, 41496, 266448 ]
+Rank and saturation prime bound 2 5
+Done [ 2, 14, 26 ]
+8 [
+    <26936, [ 66, 18, 4 ]>,
+    <349576136, [ 7632, 2878, 2104 ]>
+]
+Start [ 8, 14, 26 ]
+[ 91, 8463, 64701 ]
+Rank and saturation prime bound 2 8
+Done [ 8, 14, 26 ]
+3 []
+Start [ 1, 7, 31 ]
+[ 217, 24738, 2154810 ]
+Rank and saturation prime bound 1 3
+Done [ 1, 7, 31 ]
+3 []
+Start [ 1, 13, 31 ]
+[ 403, 294996, 4001790 ]
+Rank and saturation prime bound 1 3
+Done [ 1, 13, 31 ]
+3 []
+Start [ 1, 19, 31 ]
+[ 589, 1346454, 5848770 ]
+Done [ 1, 19, 31 ]
+3 []
+Start [ 7, 13, 31 ]
+[ 19747, 1743378, 27690936 ]
+Rank and saturation prime bound 2 6
+Done [ 7, 13, 31 ]
+3 []
+Start [ 7, 19, 31 ]
+[ 28861, 8955156, 40471368 ]
+Rank and saturation prime bound 2 9
+Done [ 7, 19, 31 ]
+3 []
+Start [ 13, 19, 31 ]
+[ 99541, 11898978, 70429086 ]
+Rank and saturation prime bound 1 2
+Done [ 13, 19, 31 ]
+3 []
+
+{'max_time': '60', 'max_input': '50000', 'seed': '2515753456', 'version': '2.29-10', 'time': '0.610', 'memory': '85.16MB'}
+Start [ 1, 13, 43 ]
+[ 559, 409188, 14814618 ]
+Rank and saturation prime bound 3 29
+Done [ 1, 13, 43 ]
+7 [
+    <1147627, [ 618, 165, 72 ]>
+]
+
+(1, 7, 13) 3367 (33, 9, 2) all columns [(8, 729, 35937), (3375, 4096, 39304)]
+(1, 7, 13) 43697017 (3816, 1439, 1052) all columns [(1164252608, 2979767519, 55568042496), (1207949625, 3023464536, 55611739513)]
+(2, 14, 26) 26936 (66, 18, 4) all columns [(64, 5832, 287496), (27000, 32768, 314432)]
+(2, 14, 26) 349576136 (7632, 2878, 2104) all columns [(9314020864, 23838140152, 444544339968), (9663597000, 24187716288, 444893916104)]
+(1, 13, 43) 1147627 (618, 165, 72) all columns [(373248, 4492125, 236029032), (1520875, 5639752, 237176659)]

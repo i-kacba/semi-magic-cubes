@@ -1,0 +1,71 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+79ade896649421f2718590b92611cd04733b7168cf3fb2771a2408a97e922ee1  src/WholeSquareEisensteinFermatThree.lean
+310fac8d172580ff41177856e969effa06714c6dfee02bc34a6dfe00e60ec1b9  src/WholeSquareHeronFixedTwist.lean
+Checking WholeSquareEisensteinFermatThree
+'OMA.SemiMagicCubes.WholeSquareEisensteinFermatThree.integer_cube_sum_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinFermatThree.field_cube_sum_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEisensteinFermatThree.eisenstein_cube_sum_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareHeronFixedTwist
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.trace_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.factored_relation' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.three_pole_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.three_pole_coefficient_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.pole_ordinate_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.three_poles_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.two_poles_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.one_pole_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.ramified_ordinate_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.invariant_derivative_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.one_pole_zero_abscissae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.constant_pair_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.recover_product_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.column_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.model_twist_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.row_packet_allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.row_packets_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.col_packet_allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronFixedTwist.finite_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

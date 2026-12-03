@@ -1,0 +1,12 @@
+[2, 3, 4]|D=-23|d=-23|v=1|scalene=1|irreducible=1|field=y^3 - 6*y - 3|field matches certificate=1|zero cell classes (per coefficient)=[0, 1, 0]
+[3, 11, 12]|D=-6848|d=-107|v=2|scalene=1|irreducible=1|field=y^3 - y^2 - 4*y + 1|field matches certificate=1|zero cell classes (per coefficient)=[0, 0, 1]
+[1, 9, 10]|D=69984|d=96|v=3|scalene=1|irreducible=1|field=y^3 - 3*y - 10|field matches certificate=1|zero cell classes (per coefficient)=[0, 1, 0]
+[1, -8, 9]|D=1539648|d=33|v=6|scalene=1|irreducible=1|field=y^3 + 6*y - 1|field matches certificate=1|zero cell classes (per coefficient)=[0, 0, 1]
+[2, -1, 1]|D=68|d=68|v=1|scalene=0|irreducible=1|field=y^3 - y^2 + y - 3|field matches certificate=1|zero cell classes (per coefficient)=[0, 0, 0]
+27 witnesses on C over their fields, irrational and with [18]G != O: 1
+W^3 = B^6+l B^3+u^3 from bc=u, a^3-b^3-c^3=l: 1
+h^2 = a^6-2 l a^3+d with h=b^3-c^3, d=l^2-4u^3: 1
+d = n^2 (t^2-4u): 1
+phi maps a^3=s^3-3us+l to Y^2=X^3-432d: 1
+disc of B^6+l B^3+u^3 in B: [u, 6; 4*u^3 - l^2, 3]
+disc of a^6-2 l a^3+d in a (d free): [d, 2; l^2 - d, 3]

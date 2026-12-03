@@ -1,0 +1,12 @@
+d=181 off=0 m=12 start 110592
+  m=12 primes<= 400 (+[]): [(5, 41472), (11, 4864), (13, 1792), (17, 480), (23, 400), (37, 91), (47, 87), (59, 83), (71, 79), (179, 73), (193, 62)]
+  m=12 survivors 62
+  m=12 equals boundary formula: False; boundary size 48; non-boundary survivors 14; missing boundary 0
+d=181 off=0 m=36 start 45198
+  m=36 primes<= 4000 (+[]): [(53, 35154), (71, 6642), (107, 5940), (251, 3924), (269, 2684), (359, 2344), (523, 1234), (757, 1136), (1439, 1126), (1801, 932), (2251, 504), (2591, 488), (3907, 432)]
+  m=36 survivors 432
+  m=36 equals boundary formula: True; boundary size 432; non-boundary survivors 0; missing boundary 0
+d=181 off=0 m=72 start 27648
+  m=72 primes<= 5200 (+[]): [(23, 8640), (47, 3240), (193, 1782), (479, 1746), (2591, 1734), (5113, 1728)]
+  m=72 survivors 1728
+  m=72 equals boundary formula: True; boundary size 1728; non-boundary survivors 0; missing boundary 0

@@ -1,0 +1,32 @@
+Project: MagicSquares.exists_semi_magic_square_cubes
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+
+Exit status: 0
+
+SHA-256 of checked sources (local and remote match)
+e17ace4794f1a24fa33b6390019b26842ed6b0fc00114a1827372511b5d1e27e  src/WholeSquareLineDifference.lean
+677ae2a3f06f76ceeec50e71d2143af89b0d77c9a71d6acf67de117f32e9be5b  src/WholeSquareProjectiveUniform.lean
+
+Kernel output
+Checking WholeSquareLineDifference
+'OMA.SemiMagicCubes.WholeSquareLineDifference.fixed_mordell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.cube_of_three_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.two_torsion_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.pair_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.image_coincidence_fixes_marks' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.positive_scale_is_not_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.matched_image_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WholeSquareLineDifference.0.OMA.SemiMagicCubes.WholeSquareLineDifference.scaled_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareLineDifference.code_injective' depends on axioms: [propext, Classical.choice, Quot.sound]

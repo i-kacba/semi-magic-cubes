@@ -1,0 +1,11 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+9845071f7ec7956270fa09ae2e7c8f84daf99b1878c7b99326bde19bb189bf0e  src/WholeSquareFlats.lean
+47ec2309e53c08d9a6cc83c57f2dc20a5feab654419f1986ee3f094b93198a61  build/WholeSquareFlats.olean
+Checking WholeSquareFlats
+'OMA.SemiMagicCubes.WholeSquareFlats.cube_grid_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFlats.cells_eq_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFlats.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFlats.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFlats.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFlats.two_by_three_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

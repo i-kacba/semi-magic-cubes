@@ -1,0 +1,10 @@
+S4|p=19|split regular control lines: 120|arms with unit derivative: 357|non-unit: 3|of the non-unit arms, those whose J contains a coefficient divisible by p: 0|unit arms with such a coefficient: 0|violations of v=delta+v_p(m), m<=p+2: 0|lines with unequal depths in the three embeddings: 12
+S4|p=31|split regular control lines: 171|arms with unit derivative: 322|non-unit: 191|of the non-unit arms, those whose J contains a coefficient divisible by p: 174|unit arms with such a coefficient: 0|violations of v=delta+v_p(m), m<=p+2: 0|lines with unequal depths in the three embeddings: 4
+S4|p=37|split regular control lines: 2|arms with unit derivative: 6|non-unit: 0|of the non-unit arms, those whose J contains a coefficient divisible by p: 0|unit arms with such a coefficient: 0|violations of v=delta+v_p(m), m<=p+2: 0|lines with unequal depths in the three embeddings: 0
+S4|p=43|split regular control lines: 120|arms with unit derivative: 360|non-unit: 0|of the non-unit arms, those whose J contains a coefficient divisible by p: 0|unit arms with such a coefficient: 0|violations of v=delta+v_p(m), m<=p+2: 0|lines with unequal depths in the three embeddings: 7
+S4|p=61|split regular control lines: 86|arms with unit derivative: 242|non-unit: 16|of the non-unit arms, those whose J contains a coefficient divisible by p: 6|unit arms with such a coefficient: 0|violations of v=delta+v_p(m), m<=p+2: 0|lines with unequal depths in the three embeddings: 10
+S4|p=67|split regular control lines: 84|arms with unit derivative: 191|non-unit: 61|of the non-unit arms, those whose J contains a coefficient divisible by p: 60|unit arms with such a coefficient: 0|violations of v=delta+v_p(m), m<=p+2: 0|lines with unequal depths in the three embeddings: 1
+
+real	0m3.740s
+user	0m3.728s
+sys	0m0.003s

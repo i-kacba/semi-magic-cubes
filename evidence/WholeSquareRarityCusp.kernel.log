@@ -1,0 +1,12 @@
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+6622562a12cc8d28d6b59f31e534810f9094a4746f072b834721cadd47421c62  src/WholeSquareRarityCusp.lean
+dbc52ad267848cdeb996634a36e8496cf3d5a75a72c33ae086ddcc872730d385  build/WholeSquareRarityCusp.olean
+Checking WholeSquareRarityCusp
+'OMA.SemiMagicCubes.WholeSquareRarityCusp.dyadic_model_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCusp.spacing_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCusp.real_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCusp.outer_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCusp.inert_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityCusp.joint_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

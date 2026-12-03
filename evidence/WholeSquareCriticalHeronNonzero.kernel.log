@@ -1,0 +1,34 @@
+Both modules compiled successfully at their recorded source hashes.
+Audited declarations: 8
+
+73a2449bff2272c4cf169da421c97301f0dfbc221003d5d1ec08f5727b062e40  src/WholeSquareCriticalHeronNonzeroBounds.lean
+26ca40936c458ac184912129dcb4ecc6318318c48658d632de6ce58d2a93a88d  src/WholeSquareCriticalHeronNonzero.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareCriticalHeronNonzeroBounds
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.heron_scale' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.cube_gap_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.cube_gap_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.heron_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.heron_small_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking WholeSquareCriticalHeronNonzero
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.disc_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.grid_height_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCriticalHeronNonzero.grid_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

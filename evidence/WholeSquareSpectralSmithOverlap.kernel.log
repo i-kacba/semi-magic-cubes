@@ -1,0 +1,51 @@
+The revisions following the Lean version are Formal Conjectures and mathlib.
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+cdc17b36367b3d0800e3c38a7433b9a63c3879daa6acfb6680289cb4ab17daf8  src/WholeSquareSpectralSmithOverlap.lean
+Checking WholeSquareSpectralSmithOverlap
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.line_resultant' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.common_dvd_resultant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.cancellation_budget' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.resultant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.cubic_characteristics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.grid_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.shape_scaling' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.smith_dvd_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.score_cofactors' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.smith_dvd_scores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.delta_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.cofactor_after_smith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.primitive_smith_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.shape_denominator_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.grid_denominator_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.alternative_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.spectral_den_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralSmithOverlap.finite_combined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

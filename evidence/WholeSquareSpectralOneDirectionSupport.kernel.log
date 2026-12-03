@@ -1,0 +1,50 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+de04121553293ec2b1711305cd6507ebfa67435ec698c17cf830c86bb1d576d2  src/WholeSquareSpectralOneDirectionSupport.lean
+c6196e2fa5ab635b2b2e5cd6d58ce76a13a2ca68bb112c40d1c0dc1eda1e71d3  src/WholeSquareSpectralEscape.lean
+Checking WholeSquareSpectralOneDirectionSupport
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.finite_cubeMenu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.cubeMenu_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.cube_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.prime_allPrimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.direction_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.deep_of_cubic_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.deep_vandermonde_of_cubic_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.physical_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.physical_digit_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.eligible_from_prime_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.eligible_from_common_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.finite_from_common_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.eligible_from_vandermonde_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSpectralOneDirectionSupport.finite_from_vandermonde_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

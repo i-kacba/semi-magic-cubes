@@ -1,0 +1,27 @@
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a63abb4c88cb139827204f9e7cc241fa914bed5985c1ad48b351a1dba2b79ae2  src/WholeSquareIncrementSplitBudget.lean
+Checking WholeSquareIncrementSplitBudget
+'OMA.SemiMagicCubes.WholeSquareIncrementSplitBudget.nonsplit_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementSplitBudget.numerator_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementSplitBudget.pair_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementSplitBudget.crossing_split_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementSplitBudget.pivot_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementSplitBudget.pivot_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareIncrementSplitBudget.all_pivot_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

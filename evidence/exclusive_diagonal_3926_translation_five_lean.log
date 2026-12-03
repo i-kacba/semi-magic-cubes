@@ -1,0 +1,154 @@
+Checking ExclusiveDiagonalHeightDescent
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightDescent.weak3_reps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightDescent.finiteIndex_of_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalHeight
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.hx_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.trans_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.triple_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.triple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeight.heightDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalExactness
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.triple_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.exact_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.exact_class0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalExactness.kernel_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalTranslation
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Affine.addX, curve_a₁, curve_a₂, add_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Affine.addX, curve_a₁, curve_a₂, mul_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.transl_pi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.transl_pi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.kernel_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.weak3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTranslation.not_781_of_weak2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalSieve
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieve.enumeration' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieve.mem_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalSieveRow
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieveRow.three_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSieveRow.row_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalTorsionRow
+'OMA.SemiMagicCubes.ExclusiveDiagonalTorsionRow.row_not_781' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalWeakTwoRow
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoRow.row_not_781_of_weak2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalReductionRow
+'OMA.SemiMagicCubes.ExclusiveDiagonalReductionRow.row_not_781_of_weak2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalReductionRow.row_not_781_of_finiteIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalHeightRow
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightRow.finiteIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalHeightRow.row_not_781' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalWeakTwo
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwo.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalWeakTwoTranslation
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.dval_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.exact_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.weak2_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoTranslation.not_781_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalWeakTwoSupportRow
+'OMA.SemiMagicCubes.ExclusiveDiagonalWeakTwoSupportRow.row_not_781_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalImageCriterion
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.doubles_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.square_iff_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.weak2_iff_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalImageCriterion.row_not_781' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalTwoIdealNonsquare
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.cubeRoot5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.residue_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.two_not_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.residue_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.dval_G_not_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalTwoIdealNonsquare.G_not_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExclusiveDiagonalSignature
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignature.row67' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignature.final' depends on axioms: [propext]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignature.seven_of_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalSignatureRow
+'OMA.SemiMagicCubes.ExclusiveDiagonalSignatureRow.row_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonalSix
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.weak2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.image_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.ExclusiveDiagonalSix.row_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExclusiveDiagonal3926TranslationFive
+'OMA.SemiMagicCubes.ExclusiveDiagonal3926TranslationFive.row_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+      125.93 real        82.84 user        41.19 sys
+          9011953664  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             9010049  page reclaims
+               15469  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                4799  voluntary context switches
+              113876  involuntary context switches
+           557223248  instructions retired
+           257995521  cycles elapsed
+            10633672  peak memory footprint

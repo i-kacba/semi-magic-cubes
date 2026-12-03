@@ -1,0 +1,18 @@
+[1] 1477 primitive two-row configurations, 1477 distinct ratios q/p
+    ratios carrying two configurations (two twists with two rows each): 0
+[2] source ratio q/p = 8727992/152551 on D: 64477X^3 -65624Y^3 +1147Z^3 = 0
+    A + 3(A): class of Y^3-X^3 differs from the class of p at l = 7 (point not positive, 69 digits)
+    A + 6(A): class of Y^3-X^3 differs from the class of p at l = 7 (point not positive, 229 digits)
+    A + 3(B): class of Y^3-X^3 differs from the class of p at l = 7 (point not positive, 72 digits)
+    A + 6(B): class of Y^3-X^3 differs from the class of p at l = 7 (point positive, 274 digits)
+    A + 3(A+B): class of Y^3-X^3 differs from the class of p at l = 7 (point positive, 190 digits)
+    A + 6(A+B): class of Y^3-X^3 differs from the class of p at l = 13 (point not positive, 708 digits)
+    A + 3(A-B): class of Y^3-X^3 differs from the class of p at l = 7 (point not positive, 83 digits)
+    A + 6(A-B): class of Y^3-X^3 differs from the class of p at l = 7 (point not positive, 286 digits)
+    so the twist class is not a function on E(Q)/3E(Q), nor on <A,B>/3<A,B>
+[3] distinct positive points mA+nB: 214635 over 1477 configurations (|m|,|n| <= 12; <= 30 for the source ratio)
+    classes with two or more positive points: 1477; the seed pair {A, B} in the class of p: 1477
+    no other class contains two positive points, and no class contains three
+[4] source ratio, all of D(Q): basis of 5 points checked on D, A = -P1, B = -P1 + P4; 105520 positive points with coefficients in [-6, 6]^5
+    class of p: 2 positive points, coefficients [(-1, 0, 0, 0, 0), (-1, 0, 0, 1, 0)]
+    the only class with two positive points is the seed twist {A, B}

@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+b6bb9443ac125b9767c70bd0fbde5f6fea68e20455c63da7f2cad6df68d801a3  src/FixedFibreGRHArithmetic.lean
+Checking FixedFibreGRHArithmetic
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.sextic_data' depends on axioms: [propext]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.sextic_factor' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.discriminants' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.sextic_coeffs' depends on axioms: [propext]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.elliptic_cubic_witnesses' depends on axioms: [propext]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.depressed_cubic' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.elliptic_change' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.elliptic_j_nonintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.pair_search_cubic' depends on axioms: [propext]
+'OMA.SemiMagicCubes.FixedFibreGRHArithmetic.minkowski_comparison' depends on axioms: [propext]

@@ -1,0 +1,52 @@
+5d69755d6d6df8cb84701d57af41f2f66db213882a64ae6c5a482b136fcf0597  WholeSquareHeronTorsionCatalogue.lean
+1796228226
+{"beat": 1796228076, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+5d69755d6d6df8cb84701d57af41f2f66db213882a64ae6c5a482b136fcf0597  src/WholeSquareHeronTorsionCatalogue.lean
+72630d9853951a57efeabba1a5488fd302ec891d66c95710be6a5f32dd5ddd4a  src/WholeSquareHeronOffsetDescent.lean
+f28df20590fbd64ee428170549a2285ab148eb1933288faac99d3d077f33c578  src/WholeSquareHeronBoundaryDegree.lean
+f353f6a9fba55f459e98da6964a1a05ee419c947b4d068ded9b992b3c7e78dec  src/WholeSquareMordellSquareTorsion.lean
+Checking WholeSquareHeronTorsionCatalogue
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.torsion_offset_full_intersection' does not depend on any axioms
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.split_conjugate_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.minus_four_two_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.minus_four_normalized_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.raw_torsion_killed_by_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.rational_two_cube_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.rational_nonflex_three_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.rational_cube_and_square_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.offset_menu_count' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.rational_flex_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.binary_gram' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.reduced_degree_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.plucker_square_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.low_genus_plucker_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareHeronTorsionCatalogue.boundary_plucker_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+5d69755d6d6df8cb84701d57af41f2f66db213882a64ae6c5a482b136fcf0597  src/WholeSquareHeronTorsionCatalogue.lean
+Exact local source matched before and after the forced build

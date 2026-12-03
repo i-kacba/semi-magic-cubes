@@ -1,0 +1,48 @@
+{"beat": 1796217985, "ok": true}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+86021420d221c8d8d68cb82c8877c5ad885a9a0b03f271145d9a4517a0d6c0f4  src/WholeSquareRarityFreeAnchors.lean
+Checking WholeSquareRarityFreeAnchors
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.gap_polynomial' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.gap_divisor' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.gap_start_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.mixed_deficit' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.deficit_error' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.mixed_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.mixed_rectangle_secants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.four_completions_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.value_to_root_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.rounded_rectangle_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.kernel_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.kernel_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.kernel_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.kernel_close_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.count_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareRarityFreeAnchors.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

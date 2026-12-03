@@ -1,0 +1,23 @@
+4ed9f9132a95940e2be05e9ea12e82862feb360c6c119eba5d269a3144ce193f  src/WholeSquareSplitGauge.lean
+87390ebeea6ebb40f2e97eac93a86ad87c7223d64c6bd6cc1ec43147920ef655  src/WholeSquareSplitGaugeInterpolation.lean
+2d16cc988f9844f8701ebb34a494053b3c171c7a3ab8ea155391a98d4cb98ab6  build/WholeSquareSplitGaugeInterpolation.olean
+7b679a99751530b61c76a10bae82441f2203007183e36f850f82c3f6d503e246  src/CompatibleGapDeterminant.lean
+d0e64f080b98cb4ae7e302b0f8ca541e45b53bfa0eab0a4217b6d3908c7ef6e0  src/DeterminantCredit.lean
+b0d55cceda3a530ea49a53707ca40248081f21c87ee23eadccb362780879d531  src/ResidualGapProduct.lean
+484d04bb8acbf10d11028443d7b97df9428defa89748ec3398c5a98374835819  src/WholeSquareUniformGap.lean
+e809464f7fb772893c9a490fc816c4a3dcdcc5bade130ebaab21d50a1e762c20  src/WholeSquareSharpAxialGap.lean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareSplitGauge
+'OMA.SemiMagicCubes.WholeSquareSplitGauge.det_credit_of_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitGauge.credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitGauge.prime_product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareSplitGauge.prime_product_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+65ab6683ed82d328dd0848aa7c349f846f2daad82c51da4b227bbb756465eabe  build/WholeSquareSplitGauge.olean

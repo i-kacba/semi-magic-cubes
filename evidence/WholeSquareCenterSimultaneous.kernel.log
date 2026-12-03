@@ -1,0 +1,24 @@
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking WholeSquareCenterSimultaneous
+'OMA.SemiMagicCubes.WholeSquareCenterSimultaneous.key_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterSimultaneous.key_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterSimultaneous.key_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterSimultaneous.error_difference_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterSimultaneous.error_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterSimultaneous.simultaneous_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenterSimultaneous.grid_simultaneous_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+682c910620c5dc5c10772808bcf9777c36b00b7fffcd4ac089320787fab90f48  src/WholeSquareCenterSimultaneous.lean

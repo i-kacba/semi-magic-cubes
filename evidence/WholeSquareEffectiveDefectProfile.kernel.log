@@ -1,0 +1,88 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+292abf197a123a2ccf3941cca79e9bc9cae0441c8bd97701d252c56df348163c  src/WholeSquareEffectiveDefectProfile.lean
+Checking WholeSquareEffectiveDefectProfile
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.corner_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.fixed_ninth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.reciprocal_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.trace_quartics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.trace_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.rational_trace_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.ninth_trace_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.parameter_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.trace_weierstrass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.trace_three_isogeny_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.trace_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.quadratic_root_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.adjacent_to_anchored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.anchor_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.separated_at_good_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.branch_determinant_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.cube_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.parameter_height_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.trace_reduced_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.trace_grid_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.ninth_determinant' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.integral_trace_discriminants' depends on axioms: [propext,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.modular_base_degree' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.modular_branch_count_two' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.modular_branch_count_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.half_not_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.half_not_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.crossed_harmonic_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.reciprocal_harmonic_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareEffectiveDefectProfile.integral_axis_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,47 @@
+1330f54b4f4ee13b1cfade8aa3f012c28fd72ea38c70d8d78634263430f48097  src/WholeSquareCenteredRatio.lean
+Checking WholeSquareCenteredRatio
+'OMA.SemiMagicCubes.WholeSquareCenteredRatio.normalized_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenteredRatio.centered_quadratic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0
+
+Remote checkout pins, source and real proof object SHA-256
+Darwin 27.2.0 arm64
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+1330f54b4f4ee13b1cfade8aa3f012c28fd72ea38c70d8d78634263430f48097  src/WholeSquareCenteredRatio.lean
+5c3cc2c3d0e43bf8a4723d95bb9b5bf244aa9bc94a0cc0e9b2ee397203d22935  src/WholeSquareCenteredRatioAverages.lean
+fc8fd30dcbc3dc6ebcb1bf924d2af6f242153950f0227197074f9f724de9230e  src/WholeSquareCenteredRatioDet.lean
+04acb413a5fa9c94bdfb764cc062b3e2b77a5ce695ff2b1e6ea3d39130d481fb  src/WholeSquareCenteredRatioGrid.lean
+e1419fa531eab8f2ff18f0f5aec9ab94d222b1deecc6a0a5e651ccb4ce6f9db3  src/WholeSquareCenteredRatioRange.lean
+a1acb4fbb3ed569d41a7bd0d370d2dcc5f61a5e84cfe9d27d3a974670ff5ee51  src/WholeSquareCenteredRatioTaylor.lean
+7c0a629fc43a414f3dde622e9e4bde3d2847ff47babafb0f1062daf777ec28b6  build/WholeSquareCenteredRatio.olean
+
+Matching local real source SHA-256
+1330f54b4f4ee13b1cfade8aa3f012c28fd72ea38c70d8d78634263430f48097  .oma/semi-magic-cubes/WholeSquareCenteredRatio.lean
+5c3cc2c3d0e43bf8a4723d95bb9b5bf244aa9bc94a0cc0e9b2ee397203d22935  .oma/semi-magic-cubes/WholeSquareCenteredRatioAverages.lean
+fc8fd30dcbc3dc6ebcb1bf924d2af6f242153950f0227197074f9f724de9230e  .oma/semi-magic-cubes/WholeSquareCenteredRatioDet.lean
+04acb413a5fa9c94bdfb764cc062b3e2b77a5ce695ff2b1e6ea3d39130d481fb  .oma/semi-magic-cubes/WholeSquareCenteredRatioGrid.lean
+e1419fa531eab8f2ff18f0f5aec9ab94d222b1deecc6a0a5e651ccb4ce6f9db3  .oma/semi-magic-cubes/WholeSquareCenteredRatioRange.lean
+a1acb4fbb3ed569d41a7bd0d370d2dcc5f61a5e84cfe9d27d3a974670ff5ee51  .oma/semi-magic-cubes/WholeSquareCenteredRatioTaylor.lean
+
+9850d6c4aef8e6d299e3333377c21e8274caa4f222be69c913da76e2036d46c3  src/WholeSquareCenteredRatioIntegral.lean
+Checking WholeSquareCenteredRatioIntegral
+'OMA.SemiMagicCubes.WholeSquareCenteredRatio.centered_modulus_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCenteredRatio.centered_modulus_shallow_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0
+
+Remote integral source and proof object SHA-256
+9850d6c4aef8e6d299e3333377c21e8274caa4f222be69c913da76e2036d46c3  src/WholeSquareCenteredRatioIntegral.lean
+f084da7832e6d43de133f38b590d6649f2ae979ca1a90d3f32b67462610f0ce5  build/WholeSquareCenteredRatioIntegral.olean
+
+Matching local integral source SHA-256
+9850d6c4aef8e6d299e3333377c21e8274caa4f222be69c913da76e2036d46c3  .oma/semi-magic-cubes/WholeSquareCenteredRatioIntegral.lean

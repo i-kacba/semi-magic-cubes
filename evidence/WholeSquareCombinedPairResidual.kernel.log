@@ -1,0 +1,40 @@
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Toolchain: leanprover/lean4:v4.33.1
+Exit status: 0
+
+SHA-256 of source and direct dependencies
+242b8b7cf9b09e8e98ca3b06ce2215ea7096b1d9d639d221998a1e1b3bcfba16  src/WholeSquareCombinedPairResidual.lean
+91569c85d30afc382f791aed4ed9a3889109ddb6219b3fb711e103fa3e7dd9d8  src/WholeSquareLineResidual.lean
+ea2d84db161ad76d41a411da3ecee7f6e9afd89d7da1b8fc7f1485e4b9e28e0b  src/WholeSquareNonunitPair.lean
+c45ca60d73ffc07bf7c3c24540c7add01c07272b7b11a4751a19a89bd461976f  src/WholeSquarePairContentHeight.lean
+ab5abdda44552d50cd5a8984583e477d05997a5ce4151286ad02dc736d48c4b9  src/WholeSquarePairContentHeightIncidences.lean
+
+Checking WholeSquareCombinedPairResidual
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.mem_eligiblePairPrimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.column_pair_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.extracted_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.remaining_avoids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.extracted_le_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.extracted_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.extracted_height_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.remaining_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareCombinedPairResidual.remaining_lower_eighteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

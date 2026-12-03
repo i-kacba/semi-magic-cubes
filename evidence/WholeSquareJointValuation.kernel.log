@@ -1,0 +1,27 @@
+5d49fa969469d586efcd490ac0dc7a1db6796698c9939dc674ffaed3f5e6c80f  src/WholeSquareJointValuation.lean
+32d8be2344a6c3ea2b30174f67253e39f53a009e5d357924bb8c29334ec8062d  src/WholeSquareJointResidual.lean
+8cb6255c445107547b36c7f29390415c826d2d09f453b162125f8f932a5c97f7  build/WholeSquareJointResidual.olean
+4ed9f9132a95940e2be05e9ea12e82862feb360c6c119eba5d269a3144ce193f  src/WholeSquareSplitGauge.lean
+65ab6683ed82d328dd0848aa7c349f846f2daad82c51da4b227bbb756465eabe  build/WholeSquareSplitGauge.olean
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+Checking WholeSquareJointValuation
+'OMA.SemiMagicCubes.WholeSquareJointValuation.beyond_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointValuation.extracted_valuation_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointValuation.beyond_valuation_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointValuation.beyond_avoids_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareJointValuation.split_rowCross_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8fbc16d382a71902e089fd28205ad4675ac5f6587dd39c6d724cfd2897fac60c  build/WholeSquareJointValuation.olean

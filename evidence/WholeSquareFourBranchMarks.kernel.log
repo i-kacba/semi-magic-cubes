@@ -1,0 +1,41 @@
+Exit status 0
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fe3f52e8e45414104b4b22c9173b03e8d588c0ff1078adb07f1f43ea3e9109d9  src/WholeSquareFourBranchMarks.lean
+Checking WholeSquareFourBranchMarks
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.three_order_elimination' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.three_division' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.three_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.common_affine_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.four_fibre_three_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.cubed_pair_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.cubed_fibre_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.reciprocal_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.plus_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.neutral_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.negative_complement_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.unit_product_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.mark_abscissa_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.large_ratios_force_cells' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareFourBranchMarks.two_pairs_gap_credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+# lake env lean -R ../semi-magic-cubes ../semi-magic-cubes/SlopeQuarticUnitDigit.lean  (Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; file sha256 1c698826a27f0a2662d0379bb15b7c6504f8dc40c777019abd083054cd23ac2e; imports: SlopeQuarticScale133Lift.lean sha256 4617888e54ad5803c2e1998549b8e1550aa2426b56f428609e10ccec3bd3d2bf; SlopeQuarticRamification.lean sha256 7f4423dd0c93b9ead1dccfa2aa5e7c4357584005d0491c3b381d6a412838fe88; SlopeQuarticLocalClasses.lean sha256 01f0ac35302276dcb51231e4668101322948b379262b4d753c575cb939493427; SlopeQuarticIntegral.lean sha256 3317119d26ddff67c456e38fdeb7262195697ac234f5558362aad4660f95a76a; their import closures built from this folder into an independent scratch olean directory; run under a 3 GiB cgroup cap without swap)
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.affine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.infinity_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.affine_counts' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.infinity_counts' depends on axioms: [propext, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.class_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.local_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.sign_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.scaled_cand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.unit_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.known_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.SlopeQuarticUnitDigit.excludes_one_over_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+# exit=0
+# seconds=15
+# cgroup_memory_peak_MB=2086

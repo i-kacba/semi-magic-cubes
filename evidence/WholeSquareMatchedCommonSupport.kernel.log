@@ -1,0 +1,59 @@
+Each listed module compiled successfully at its recorded source hash.
+Audited declarations: 16
+
+d2f66972a3413c40b304a97745294dec034e4e3d92f6341e58ab760adc5d812f  src/WholeSquareMatchedCommonSupport.lean
+2310975775849d9b1216cb432cc9c2b3b4ddae17c1b89348bb0197d041939277  src/WholeSquareMatchedCommonStep.lean
+1f324e76eeb5bbddba4f6cf257ea2cff24213fb3be69f65959f84db47d4d2264  src/WholeSquareMatchedCommonArc.lean
+
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+
+Checking WholeSquareMatchedCommonSupport
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonSupport.common_root_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonSupport.prime_le_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonSupport.common_product_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonSupport.inert_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonSupport.inert_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareMatchedCommonStep
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonStep.step_prime_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonStep.step_product_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonStep.joint_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonStep.marked_common_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Checking WholeSquareMatchedCommonArc
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonArc.fixed_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonArc.boundary_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonArc.matched_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonArc.boundary_gap_coprime' depends on axioms: [propext]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonArc.integral_axis_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonArc.primitive_cube_gap_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareMatchedCommonArc.simultaneous_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

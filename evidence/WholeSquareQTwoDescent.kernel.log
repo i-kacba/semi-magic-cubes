@@ -1,0 +1,35 @@
+The two Git revisions are formal-conjectures and mathlib, respectively.
+
+Darwin 27.2.0 arm64
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+leanprover/lean4:v4.33.1
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+485e90be59ffedf5d787b92d98e40e444efc3a0c795594ef6512ce9dc2c44d21  src/WholeSquareShapeQuotients.lean
+80e7857fb2d229c6c80444dec209536da738febd8a9d27480c1a102d414461a9  build/WholeSquareShapeQuotients.olean
+f29261abe65dd90ae0126f51e5b0ec2713ce13ad671d098ef1e8989649d40445  src/RectangleQuotientRankFactorization.lean
+43ec0da793040fba6e71d30a5ec8ca0d060f83650c0091b2b140cafe8ac30276  build/RectangleQuotientRankFactorization.olean
+c4c958441d76e516ec745249d2e46783a978447fd90f03bf7975c6a9ea04b48f  src/WholeSquareQTwoDescentBase.lean
+8d8891577c73806db4a41d48f5569af4afc8837c218f75dabcad366366835ba3  build/WholeSquareQTwoDescentBase.olean
+15213df10a5791dd000241f52fd7c18b6f9dec686bccca7d3fcacac444fe4344  src/WholeSquareQTwoDescentEisenstein.lean
+27d1c083b7fb29c3a7110eb42bcd25738922c737b9775fd70d9ad0fd02ca9990  build/WholeSquareQTwoDescentEisenstein.olean
+c8530c22f190c2623569d58fa6a9485eba4ffb184e7c57b04effb0dfcb294cb8  src/WholeSquareQTwoDescentRational.lean
+984e0a17e0bf6a21d01a3b0aa9d7dc361d50a2fc473871b433619bb030b094c1  build/WholeSquareQTwoDescentRational.olean
+
+Axiom output from the three successfully compiled dependency modules.
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.excludes_shape_of_tate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.nine_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.eisenstein_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.tate_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.lift_tate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Final module output.
+2cfd8aea04037a2b92f4aa3ee49571ed98fad99adac2bbb413b2728e74c39480  src/WholeSquareQTwoDescent.lean
+Checking WholeSquareQTwoDescent
+'_private.WholeSquareQTwoDescent.0.OMA.SemiMagicCubes.WholeSquareQTwoDescent.descent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.hesse_w_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.minus_only_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SemiMagicCubes.WholeSquareQTwoDescent.no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+bbd9aeeae97a7a2258dcf5a2596bdf82eb7243b8ef8932af44f23702249b9871  build/WholeSquareQTwoDescent.olean

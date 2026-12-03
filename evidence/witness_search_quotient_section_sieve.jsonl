@@ -1,0 +1,4 @@
+{"section": 1, "deg_num": 33, "deg_den": 30, "x_max": 2000, "tested": 4866351, "hits": [{"mu": "1", "w": "1/2", "grid": null}], "n_hits": 1, "seconds": 16.5}
+{"section": -1, "deg_num": 153, "deg_den": 150, "x_max": 2000, "tested": 4866351, "hits": [{"mu": "1", "w": "1/2", "grid": null}], "n_hits": 1, "seconds": 72.9}
+{"section": 2, "deg_num": 243, "deg_den": 240, "x_max": 2000, "tested": 4866351, "hits": [{"mu": "1", "w": "1/2", "grid": null}], "n_hits": 1, "seconds": 129.6}
+{"section": -2, "deg_num": 483, "deg_den": 480, "x_max": 2000, "tested": 4866351, "hits": [{"mu": "1", "w": "1/2", "grid": null}], "n_hits": 1, "seconds": 246.0}

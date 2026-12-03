@@ -1,0 +1,3 @@
+{"name": "rank_two", "sum": "549215659", "seeds": 4, "round1": 15, "round2": 48, "core": 0, "matchings": 0, "seed_cycles": 1, "cycles": 1, "new_eight": []}
+{"name": "boyer", "sum": "241801435", "seeds": 4, "round1": 12, "round2": 32, "core": 0, "matchings": 0, "seed_cycles": 1, "cycles": 1, "new_eight": []}
+{"name": "fermat", "sum": "1", "seeds": 3, "round1": 25, "round2": 245, "core": 0, "matchings": 0, "seed_cycles": 0, "cycles": 0, "new_eight": []}

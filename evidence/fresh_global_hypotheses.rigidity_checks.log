@@ -1,0 +1,23 @@
+cell permutations preserving the nine rectangles: 72
+minimal support of a nonzero cubic in the ideal: 4
+dimension of diagonal scalings preserving the cubic span: 1
+
+zero patterns of additive grids (size, row counts, col counts, dim K_Z, r):
+  |Z|=0 rows=(0, 0, 0) cols=(0, 0, 0) dimK=0 r=None -> smooth; 1 patterns, e.g. []
+  |Z|=1 rows=(0, 0, 1) cols=(0, 0, 1) dimK=0 r=None -> smooth; 9 patterns, e.g. [(0, 0)]
+  |Z|=2 rows=(0, 0, 2) cols=(0, 1, 1) dimK=0 r=None -> smooth; 9 patterns, e.g. [(0, 0), (0, 1)]
+  |Z|=2 rows=(0, 1, 1) cols=(0, 0, 2) dimK=0 r=None -> smooth; 9 patterns, e.g. [(0, 0), (1, 0)]
+  |Z|=2 rows=(0, 1, 1) cols=(0, 1, 1) dimK=0 r=None -> smooth; 18 patterns, e.g. [(0, 0), (1, 1)]
+  |Z|=3 rows=(0, 0, 3) cols=(1, 1, 1) dimK=0 r=None -> smooth; 3 patterns, e.g. [(0, 0), (0, 1), (0, 2)]
+  |Z|=3 rows=(0, 1, 2) cols=(1, 1, 1) dimK=0 r=None -> smooth; 18 patterns, e.g. [(0, 0), (0, 1), (1, 2)]
+  |Z|=3 rows=(1, 1, 1) cols=(0, 0, 3) dimK=0 r=None -> smooth; 3 patterns, e.g. [(0, 0), (1, 0), (2, 0)]
+  |Z|=3 rows=(1, 1, 1) cols=(0, 1, 2) dimK=0 r=None -> smooth; 18 patterns, e.g. [(0, 0), (1, 0), (2, 1)]
+  |Z|=3 rows=(1, 1, 1) cols=(1, 1, 1) dimK=0 r=None -> smooth; 6 patterns, e.g. [(0, 0), (1, 1), (2, 2)]
+  |Z|=4 rows=(0, 2, 2) cols=(0, 2, 2) dimK=1 r=1 -> canonical; 9 patterns, e.g. [(0, 0), (0, 1), (1, 0), (1, 1)]
+  |Z|=4 rows=(1, 1, 2) cols=(1, 1, 2) dimK=0 r=None -> smooth; 9 patterns, e.g. [(0, 0), (0, 1), (1, 2), (2, 2)]
+  |Z|=5 rows=(1, 2, 2) cols=(1, 2, 2) dimK=1 r=1 -> canonical; 9 patterns, e.g. [(0, 0), (0, 1), (1, 0), (1, 1), (2, 2)]
+  |Z|=6 rows=(0, 3, 3) cols=(2, 2, 2) dimK=2 r=0 -> log canonical, not klt; 3 patterns, e.g. [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2)]
+  |Z|=6 rows=(2, 2, 2) cols=(0, 3, 3) dimK=2 r=0 -> log canonical, not klt; 3 patterns, e.g. [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (2, 1)]
+
+log canonical points: 54; (3H)^4 = 6561; correction 486; P_m >= 6075/24 m^4 + O(m^3)
+all checks passed
