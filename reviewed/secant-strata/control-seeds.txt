@@ -1,0 +1,2 @@
+seeds with exactly two triples: 6355 skipped: 0
+perpendicular gap triple is a secant triple: 4019 share 0.632

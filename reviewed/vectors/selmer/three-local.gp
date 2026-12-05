@@ -1,0 +1,65 @@
+/* Character exponent with an explicitly chosen rational cube root of unity. */
+cc(z,w,n)={my(c=z^((n-1)/3));if(c==1,0,if(c==w,1,if(c==w^2,2,error("cube character"))))};
+dchar(P,b,w,n)={if(#P==1,return(0));my(k=if(b==16,-4*w^0,12*(1+2*w)),z=P[2]+k);if(z==0,z=-1/(2*k));cc(z,w,n)};
+phi(P,b,s)={if(#P==1 || P[1]==0,return([0]));my(X=P[1],Y=P[2]);[(X^3+4*b)/(s^2*X^2),Y*(X^3-8*b)/(s^3*X^3)]};
+inphi(Q,b,s,t)={if(#Q==1,return(1));my(rs=polrootsff(t^0*(x^3-s^2*Q[1]*x^2+4*b)));for(i=1,#rs,if(issquare(rs[i]^3+b),return(1)));0};
+digits3(n,len)=vector(len,i,n\3^(i-1)%3);
+power3(F,q,a,wr)=cc(redunit(F,q,a,3),wr,q.p^q.f);
+tauword()={my(n=3^#sm,kan=vector(n,i,i-1),tau=12*(1+2*w3)+36);
+ forprime(p=7,1200,if(p%3!=1,next);my(qs=idealprimedec(U,p));if(vecmax(apply(q->q.e,qs))!=1,next);
+   for(j=1,#qs,my(q=qs[j],wr=nfmodpr(U,w3,q),v=vector(#sm,i,power3(U,q,sm[i],wr)),a=power3(U,q,tau,wr));kan=select(m->(digits3(m,#sm)*v~-a)%3==0,kan));
+   if(#kan==1,return(digits3(kan[1],#sm))));
+ error("unseparated torsion image")};
+canonicalminus(v,tau)={my(c=List());for(i=1,2,for(j=0,2,listput(c,lift(Mod(1,3)*(i*v+j*tau)))));Set(Vec(c))[1]};
+branches(tau)={my(ms=Set(apply(i->canonicalminus(digits3(i,#sm),tau),vector(3^#sm,i,i-1))),ps=Set(apply(i->my(v=digits3(i,#sp));Set([v,lift(Mod(2,3)*v)])[1],vector(3^#sp,i,i-1))));
+ concat(apply(v->[0,v],select(v->vecsum(v)>0,ms)),apply(v->[1,v],select(v->vecsum(v)>0,ps)))};
+tripadd(E,A,B)=vector(3,i,elladd(E,A[i],B[i]));
+normlift(E,t,p,f,T)={if(f<3,return([T,[0],[0]]));my(gs=ellgroup(E,,1)[3],nr=apply(P->elladd(E,P,elladd(E,frob(P,p),frob(frob(P,p),p))),gs),ns=apply(P->ellorder(E,P),nr),m=Map());
+ for(i=0,ns[1]-1,mapput(m,ellmul(E,nr[1],i),i));
+ for(j=0,if(#gs==2,ns[2]-1,0),my(z=if(#gs==2,ellsub(E,T,ellmul(E,nr[2],j)),T),i);
+  if(mapisdefined(m,z,&i),my(P=ellmul(E,gs[1],i));if(#gs==2,P=elladd(E,P,ellmul(E,gs[2],j)));return([P,frob(P,p),frob(frob(P,p),p)])));
+ error("finite field norm not onto")};
+key3(E,V,T)={my(Z=[T,T,T]);Set([V,tripadd(E,V,Z),tripadd(E,V,apply(P->ellneg(E,P),Z))])[1]};
+splitloc(K,p)={my(pv=idealprimedec(K,p),qw=idealprimedec(U,p),wr=lift(polrootsmod(x^2+x+1,p)[1]),tab=List(),f=vecmax(apply(v->v.f,pv)),t=ffgen([p,f],'a),rs=Vec(polrootsff(t^0*subst(g,y,x))));if(f==2,rs=concat(select(a->a^p==a,rs),select(a->a^p!=a,rs)));
+ for(i=1,#pv,my(v=pv[i],a=lift(nfbasistoalg(K,v.gen[2])),q=select(j->nfeltval(U,liftK(a,b3),qw[j])>0 && nfmodpr(U,w3,qw[j])==wr,vector(#qw,j,j)));
+  if(#q!=1,error("orientation"));my(ix=select(j->subst(a,y,rs[j])==0,vector(3,j,j))[1],n=p^v.f,mv=apply(z->power3(U,qw[q[1]],z,wr),sm),pp=apply(z->power3(K,v,z,wr),sp));
+  listput(tab,[ix,n,mv,pp,power3(U,qw[q[1]],36+12*(1+2*w3),wr)]));
+ [pv,wr,f,t,Vec(tab)]};
+/* Corestriction of the minus class is the Kummer class of the rational trace.
+   On finite-field characters the norm is the sum with one entry per place. */
+tracewords(K,bs)={
+ forprime(p=7,1200,if(p%3!=1 || poldisc(g)%p==0,next);
+  my(w=polrootsmod(x^2+x+1,p)[1],v=cc(36+12*(1+2*w),w,p));if(!v,next);
+  my(tab=splitloc(K,p)[5]);return(apply(b->if(b[1],0,lift(Mod(sum(i=1,#tab,b[2]*tab[i][3]~),3)/v)),bs)));
+ error("rational torsion character not separated")};
+observedtrace(K,W,loc,p)={my(t=loc[4],E=ellinit([0,-432],t),S=[0],T=[12*t^0,36*t^0]);
+ for(i=1,#loc[1],my(v=loc[1][i],Q=pointred(K,v,W));if(#Q==1,next);
+  Q=ffmap(ffembed(Q[1],t),Q);for(j=1,v.f,S=elladd(E,S,Q);Q=frob(Q,p)));
+ for(j=0,2,if(S==ellmul(E,T,j),return(j)));error("unexpected rational trace")};
+row3(d,p,loc,bs,ht=[])={my(f=loc[3],t=loc[4],tab=loc[5],wr=loc[2],E=ellinit([0,-432],t),T=[12*t^0,36*t^0],ex=ellgroup(E)[1],e=valuation(ex,3),co=ex/3^e*lift(1/Mod(ex/3^e,3^e)),target=Map(),vs=tuples(E,t,p,f),res=vector(#bs));
+ for(i=1,#vs,my(key=key3(E,apply(P->ellmul(E,P,co),vs[i]),T));if(!mapisdefined(target,key) && physical(vs[i],d,p),mapput(target,key,1)));
+ for(side=0,1,my(ind=select(i->bs[i][1]==side,vector(#bs,i,i)));if(!#ind,next);
+  my(b=if(side,16,-432),L=if(side,ellinit([0,16],t),E),S=if(side,[0*t^0,4*t^0],T),v0=if(side,tuples(L,t,p,f),vs),sh=normlift(L,t,p,f,S),base3=Map(),exl=ellgroup(L)[1],k=valuation(exl,3),m=exl/3^k*lift(1/Mod(exl/3^k,3^k)));
+  for(i=1,#v0,mapput(base3,apply(P->ellmul(L,P,m),v0[i]),1));my(keys=Vec(base3));
+  sh=apply(P->ellmul(L,P,m),sh);
+  for(i=1,#keys,my(W=keys[i]);for(j=0,2,
+   my(chars=apply(a->dchar(W[a[1]],b,wr*t^0,a[2]),tab),which=select(i->(side || !#ht || ht[i]==j) && sum(k=1,#tab,(bs[i][2]*tab[k][3+side]~-chars[k])%3!=0)==0,ind));
+   if(#which,my(Z=if(side,apply(P->phi(P,16,1),W),W));for(h=0,e,if(mapisdefined(target,key3(E,Z,T)),for(l=1,#which,res[which[l]]=bitor(res[which[l]],2^h)));Z=apply(P->ellmul(E,P,3),Z)));
+   W=tripadd(L,W,sh))));
+ if(vecmin(apply(z->bittest(z,e),res))!=1,error("three escape missing",d," ",p," ",res));[e,res]};
+preplus(K,W)={my(X=W[1],Y=W[2],rs=nfroots(K,x^3-X*x^2+64));if(!#rs,return([]));my(a=rs[1],P=[a,Y*a^3/(a^3-128)]);if(phi(P,16,1)!=W,error("preimage"));P};
+go3(d,pt,primes,probes)={my(K=nfinit(g),tau=tauword(),bs=branches(tau),ht=tracewords(K,bs),at=-1,W=[],Q=[],side=-1,divs=0,choices=List());
+ if(pt!=[],my(E=ellinit([0,0,1,0,-7],K),W0=apply(z->Mod(z,g),pt),T=[3,4],R,hit=1);
+  while(hit,hit=0;for(j=0,2,if(ellisdivisible(E,elladd(E,W0,ellmul(E,T,j)),3,&R),W0=R;divs++;hit=1;break)));
+  W=[4*W0[1],8*W0[2]+4];side=0;Q=W;
+  for(j=0,2,my(V=elladd(E,W0,ellmul(E,T,j)),Z=preplus(K,[4*V[1],8*V[2]+4]));if(#Z,side=1;Q=Z;break));
+  for(i=1,#bs,if(bs[i][1]==side,for(s=1,2,for(h=0,if(side,0,2),listput(choices,[i,s,h]))))));
+ print("basis|",tau,"|",bs,"|",ht);
+ for(i=1,#primes,my(p=primes[i]);if(d%p==0 || poldisc(g)%p==0,next);
+  my(loc=splitloc(K,p),pv=loc[1],wr=loc[2],tab=loc[5],obs=List(),actual=List());
+  if(side>=0,my(tt=observedtrace(K,W,loc,p));if(at>=0 && at!=tt,error("trace disagree"));at=tt;for(j=1,#pv,my(v=pv[j],qq=pointred(K,v,Q),t=ffgen(nfmodpr(K,1,v)),b=if(side,16,-432),ch=dchar(qq,b,wr*t^0,p^v.f),ok=inphi(qq,if(side,-432,16),if(side,3,1),t));
+    if((ch==0)!=ok,error("independent isogeny fibre mismatch",d," ",p));listput(obs,ch);listput(actual,ok));
+    choices=select(c->(c[2]*ht[c[1]]-at)%3==0 && sum(k=1,#tab,(c[2]*bs[c[1]][2]*tab[k][3+side]~+c[3]*tab[k][5]-obs[k])%3!=0)==0,Vec(choices));
+    if(!#choices,error("global 3 word inconsistent ",d," ",p)));
+  my(row=if(setsearch(probes,p),row3(d,p,loc,bs,ht),[]));print("p|",p,"|",tab,"|",Vec(obs),"|",Vec(actual),"|",row));
+ print("witness|",side,"|",divs,"|",at,"|",Vec(choices));};

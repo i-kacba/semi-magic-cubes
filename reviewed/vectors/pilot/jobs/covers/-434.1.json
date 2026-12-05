@@ -1,0 +1,1 @@
+{"stdout": "-434|1|[21671, 5214, 852]|[2321063, -279822, 356628]", "stderr": "  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n", "wall": 0.16144071897724643, "cpu": 0.15139, "returncode": 0, "ok": true}

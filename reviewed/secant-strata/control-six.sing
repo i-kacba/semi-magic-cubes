@@ -1,0 +1,18 @@
+
+ring r=0,(x00,x01,x02,x10,x11,x12),dp;
+LIB "elim.lib";
+ideal I=x11^3+x00^3-x10^3-x01^3,
+        x12^3+x00^3-x10^3-x02^3,
+        (x02-x01)*(x00+x11)-(x12-x11)*(x10+x01);
+ideal boundary=x00,x01,x02,x10,x11,x12,x00^3-x01^3,x00^3-x02^3,x00^3-x10^3,x00^3-x11^3,x00^3-x12^3,x01^3-x02^3,x01^3-x10^3,x01^3-x11^3,x01^3-x12^3,x02^3-x10^3,x02^3-x11^3,x02^3-x12^3,x10^3-x11^3,x10^3-x12^3,x11^3-x12^3;
+map seed=r,2,9,33,15,16,34;
+"SEED_EQS",seed(I);
+"SEED_BOUNDARY",seed(boundary);
+ideal G=std(I);
+for (int i=1;i<=size(boundary);i++)
+{
+    G=sat(G,ideal(boundary[i]));
+}
+"RESULT",dim(G)-1,mult(G),size(G);
+"SEED_SATURATED",seed(G);
+quit;

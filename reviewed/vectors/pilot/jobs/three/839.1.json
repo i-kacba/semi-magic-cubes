@@ -1,0 +1,1 @@
+{"stdout": "839|1|y^3 - y^2 - 24*y - 42|-10068|[1, 2]|[[1, 1, 1, 1, 9], [2, 1, 1, 1, 27]]|[0, 2]|1|152", "stderr": "  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n", "wall": 0.11104681500000879, "cpu": 0.105309, "returncode": 0, "ok": true}

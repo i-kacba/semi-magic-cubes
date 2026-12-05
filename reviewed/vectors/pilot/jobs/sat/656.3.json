@@ -1,0 +1,1 @@
+{"stdout": "point|saturated at 2 3 5 7|[y^2 - 3*y + 3, -y^2 + 3*y - 11]", "stderr": "", "wall": 0.030423347023315728, "cpu": 0.022415, "returncode": 0, "ok": true}

@@ -1,0 +1,1 @@
+{"stdout": "point|isogenous box|[-3/4*y^2 + 5/12*y + 85/12, 21/8*y^2 - 35/24*y - 153/8]", "stderr": "", "wall": 0.12101276498287916, "cpu": 0.12129399999999999, "returncode": 0, "ok": true}

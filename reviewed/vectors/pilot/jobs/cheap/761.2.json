@@ -1,0 +1,1 @@
+{"stdout": "point|line [-5, -4, -2]|[-y^2 + 13, 6*y^2 - 38]", "stderr": "", "wall": 0.02039210801012814, "cpu": 0.019709, "returncode": 0, "ok": true}

@@ -1,0 +1,1 @@
+{"stdout": "miss|846", "stderr": "  ***   Warning: new maximum stack size = 180002816 (171.664 Mbytes).\n", "wall": 3.474449923960492, "cpu": 3.463561, "returncode": 0, "ok": true}

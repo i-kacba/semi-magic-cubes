@@ -1,0 +1,1 @@
+{"stdout": "cm_error|0|error(\"user error: ambiguous character\")\ncm_error|1|error(\"user error: ambiguous character\")\ncm_error|2|error(\"user error: ambiguous character\")", "stderr": "  ***   Warning: new maximum stack size = 180002816 (171.664 Mbytes).\n", "wall": 0.020376015978399664, "cpu": 0.01943, "returncode": 0, "ok": true}

@@ -1,0 +1,10 @@
+limit 10000000000 pairs 4014596 gaps>=3 1037 triples 1148
+triples with a secant relation P_k = P_i + P_j: 791
+height ratio max h / (log D0 / 3): median 1.362  90% 1.664  max 4.780
+share of triples with ratio <= 1.5: 0.7613  ratio <= 4: 0.9861
+secant example: (3367, 3367, 1, ((33, 34), (9, 16), (2, 15)))
+secant example: (625177, 625177, 1, ((456, 457), (66, 97), (47, 90)))
+secant example: (15072967, 15072967, 1, ((2241, 2242), (225, 298), (188, 279)))
+secant example: (32088511, 32088511, 1, ((3270, 3271), (72, 319), (41, 318)))
+secant example: (147357217, 147357217, 1, ((7008, 7009), (540, 673), (479, 636)))
+secant example: (214435711, 625177, 7, ((3192, 3199), (462, 679), (329, 630)))

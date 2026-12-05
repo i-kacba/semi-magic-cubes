@@ -1,0 +1,1 @@
+{"stdout": "663|1|y^3 - 3*y - 206|-71604|-1|3|0", "stderr": "  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n", "wall": 0.5036862450069748, "cpu": 0.49280799999999997, "returncode": 0, "ok": true}

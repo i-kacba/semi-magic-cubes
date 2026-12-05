@@ -1,0 +1,45 @@
+
+ring r=0,(x11,x12,x21,x22,x01,x02,x10,x20,x00),dp;
+LIB "customstd.lib";
+LIB "elim.lib";
+option(redSB);
+option(noredefine);
+ideal I=x11^3+x00^3-x10^3-x01^3,x12^3+x00^3-x10^3-x02^3,x21^3+x00^3-x20^3-x01^3,x22^3+x00^3-x20^3-x02^3,(x02-x01)*(x00+x11)-(x12-x11)*(x10+x01),(x02-x01)*(x00+x21)-(x22-x21)*(x20+x01),(x11-x10)*(x22-x20)-(x21-x20)*(x12-x10),(x20-x10)*(x00+x11)-(x21-x11)*(x01+x10),(x20-x00)*(x10+x02)-(x22-x02)*(x12+x00),(x11-x01)*(x21+x02)-(x12-x02)*(x22+x01);
+ideal boundary=x00^3-x01^3,x00^3-x02^3,x00^3-x10^3,x00^3-x20^3,x01^3-x02^3,x10^3-x20^3,x00^3-x11^3,x00^3-x12^3,x00^3-x21^3,x00^3-x22^3,x01^3-x10^3,x01^3-x12^3,x01^3-x20^3,x01^3-x22^3,x02^3-x10^3,x02^3-x11^3,x02^3-x20^3,x02^3-x21^3,x10^3-x21^3,x10^3-x22^3,x11^3-x20^3,x11^3-x22^3,x12^3-x20^3,x12^3-x21^3,x00,x01,x02,x10,x11,x12,x20,x21,x22;
+
+list branches=facstd(I,boundary);
+"BRANCHES",size(branches),timer;
+
+ideal G=1;
+ideal H;
+poly b;
+for (int j=1;j<=size(branches);j++)
+{
+    H=branches[j];
+    attrib(H,"isSB",1);
+    for (int i=1;i<=size(boundary);i++)
+    {
+        if (H[1]==1) { break; }
+        b=reduce(boundary[i],H);
+        if (b==0) { H=ideal(1); break; }
+        H=sat(H,ideal(b));
+    }
+    if (H[1]!=1) { G=std(intersect(G,H)); }
+}
+if (G[1]==1) { "RESULT",-1,0,1,timer; }
+else { "RESULT",dim(G)-1,mult(G),size(G),timer; }
+LIB "primdec.lib";
+
+if (dim(G)==1)
+{
+    // All nondegenerate points lie in x00=1.
+    ideal A=std(G+ideal(x00-1));
+    list P=minAssGTZ(A);
+    for (int j=1;j<=size(P);j++)
+    {
+        ideal H=std(P[j]);
+        "FIELD_DEGREE",mult(H);
+        "CLOSED_POINT_BASIS"; H;
+    }
+}
+quit;

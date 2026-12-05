@@ -1,0 +1,1 @@
+{"stdout": "point|direct box|[5/4*y^2 - y, -5/8*y^2 + 1/2*y + 3/4]", "stderr": "", "wall": 0.04051933705341071, "cpu": 0.036633, "returncode": 0, "ok": true}

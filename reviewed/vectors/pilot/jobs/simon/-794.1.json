@@ -1,0 +1,1 @@
+{"stdout": "", "stderr": "  ***   Warning: new maximum stack size = 180002816 (171.664 Mbytes).\n  *** _RgM_ZM_mul_worker: Warning: increasing stack size to 16000000.\n  *** bnfsunit: Warning: increasing stack size to 32000000.\n", "wall": 8.007500551990233, "cpu": 7.984374, "returncode": -9, "ok": false}

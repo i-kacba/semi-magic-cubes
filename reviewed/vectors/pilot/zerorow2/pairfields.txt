@@ -1,0 +1,1 @@
+pairs|400|same field|0|shared zero class|0|both|0

@@ -1,6 +1,6 @@
 # Semi-magic squares of cubes — reviewed results
 
-This collection accompanies Kacper (`i-kacba`)'s semi-magic cubes project. It contains written proofs, independent referee reports, exact computational certificates, and numerical checks from the project's December 2026 mathematical review. The referee reports record independent agent reviews within the project. Individual sections state their mathematical and software inputs.
+This collection accompanies Kacper (`i-kacba`)'s semi-magic cubes project. It contains written proofs, independent referee reports, exact computational certificates, and numerical checks from the project's December 2026 mathematical review. The referee reports record independent agent reviews within the project. The collection also keeps the unrefereed investigations of that review, including censuses and negative results, so that the full trail of the attack is available. Individual sections state their mathematical and software inputs.
 
 A semi-magic square here has nine distinct positive rational cube values, with all three row sums and all three column sums equal to one common sum. Clearing denominators and dividing the roots by their common gcd gives a primitive integral representative. Reindexing the nine values gives the equivalent additive grid $M_{ij}=P_i-Q_j=c_{ij}^3$. For example, with indices modulo three, $A_{rs}=M_{1+r+2s,r+s}$ converts an additive grid into the semi-magic layout.
 
@@ -32,6 +32,24 @@ The associated marks on $y^2=x^3+16D$ are $P_a=(4bc,4(a^3-b^3-c^3))$ and its cyc
 
 The line discriminant is the classical dual of the Fermat cubic. The associated transversal sections and quasi-toric relation have a precedent in Cogolludo-Agustín and Libgober, Example 6.1 and equation (69). The sources below also credit the canonical-height and uniform-count inputs. The archived 800 rational line sections come in pairs from 400 *incomplete* eight-cube controls assembled by the cube project. They provide no full positive rational solution. Morgenstern's independent exhaustive bound was reported by Christian Boyer and is separate from the sextic-class exclusions. [Cogolludo-Agustín–Libgober](https://arxiv.org/abs/1008.2018v2) · [Voutier–Yabuta](https://arxiv.org/abs/1305.6560v4) · [Gao–Ge–Kühne](https://arxiv.org/abs/2105.15085) · [Morgenstern's report](http://www.multimagie.com/English/Morgenstern21.htm) · [Archived controls](vectors/lines/control_results.csv)
 
-Classes 68, 181 and 199 remain open, and the census covers only the stated range. The three-mark formula applies to pairs on a common transversal. The separate same-axis extension, rank-two height analysis and function-field multiplicity report are supplementary investigations without an independent referee verdict in this collection. The rank-two analysis did not establish a height cap. [Same-axis formula](vectors/sameaxis/REPORT.md) · [Rank-two analysis](vectors/gramrank2/REPORT.md) · [Function-field multiplicity](vectors/multiplicity/REPORT.md)
+Classes 68, 181 and 199 remain open, and the census covers only the stated range. The three-mark formula applies to pairs on a common transversal. Its same-axis extension is one of the supplementary investigations below.
+
+## Supplementary investigations
+
+None of the following has an independent referee verdict in this collection. The status words inside each report (PROVEN, CHECKED, OPEN) are its author's. Several items are censuses or negative results, and nothing in this section settles the existence question.
+
+| Investigation | Content and status |
+| --- | --- |
+| [Secant strata](secant-strata/REPORT.md) | The report proves that a grid with nine distinct positive real roots has secant relations on at most two of its six gap triples, at most one on each axis. It also computes determinantal strata over $\mathbb Q$ and finite fields outside the positive region. Most mixed-sign and complex systems are left open there. |
+| [Same-axis formula](vectors/sameaxis/REPORT.md) · [Rank-two analysis](vectors/gramrank2/REPORT.md) · [Function-field multiplicity](vectors/multiplicity/REPORT.md) | Same-axis Néron–Tate pairings, the rank-two height analysis and the function-field Mordell–Weil and Albanese calculation. The rank-two analysis did not establish a height cap. |
+| [Sextic-class census to 5,000](vectors/extend/REPORT.md) | Census of the 9,832 signed sixth-power-free classes with $0<\lvert d\rvert\le5000$, reproducing the 394 rows through 200. It leaves 1,468 certified higher-rank candidate classes and 89 unresolved classes. These are necessary conditions on a grid. |
+| [Cubic Fermat-field pilot](vectors/pilot/REPORT.md) | Census of the 222 classes with $200<\lvert d\rvert\le1000$ using descents, point searches and the one- and two-line sieves. It excludes 137 classes and leaves 85 candidates, with a cost projection to 5,000. |
+| [Generator-free descent](vectors/selmer/REPORT.md) | Negative result. The proposed good-prime exclusion sieve keeps a surviving branch at every prime. It recovers none of the 25 earlier or 89 pilot rank-one exclusions and excludes none of the 36 pilot classes without a known point. A one-dimensional certified 2-Selmer bound can still force divisibility of the index. |
+| [Ramified Hecke neighbour](vectors/hecke/REPORT.md) | Negative result for iteration. A rational smooth nine-cube grid has a rational polarized isogeny of degree $3^5$. A count of real lines rules out iterating through it for individual rational grids. The even displacement direction is left open. |
+| [Theta constants and cusp depth](vectors/theta/REPORT.md) | Cusp-depth bounds in terms of $Z$, the hyperbolic volume of the positive chamber, and finiteness of positive grids with a CM fivefold. The report leaves existence open. |
+| [Grid Mordell curve](vectors/GRID_MORDELL.md) · [Line-picture index](vectors/ideal/NOTE.md) | Working notes from 2 December. Their status labels predate the reviews above, and the grid-curve gap lemma carries its own correction. [Curve script](vectors/mordell.py) · [Seed congruence script](vectors/congr.py) |
+| [fieldmap](vectors/fieldmap/) · [gram](vectors/gram/) · [lattice](vectors/lattice/) · [local](vectors/local/) | Exploratory scripts and raw outputs without a written report. They state no result. |
+
+Compiled programs, Python caches and the local Singular installation of the secant-strata report are omitted. The C++ sources are included, and the secant-strata folder contains its installation script.
 
 Replay commands, dependencies, and distinctions between exact certificates and numerical controls are in [Reproduction](REPRODUCE.md).

@@ -1,0 +1,6 @@
+// ** Could not find dynamic library: p_Procs_FieldQ.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+initial 2 33 54 0
+// ** redefining i (int i=1;) runs/0-dims/000000.sing:22
+RESULT -2 0 1 2

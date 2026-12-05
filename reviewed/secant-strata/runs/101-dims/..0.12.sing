@@ -1,0 +1,26 @@
+
+ring r=101,(x00,x01,x02,x10,x11,x12,x20,x21,x22),dp;
+LIB "customstd.lib";
+LIB "elim.lib";
+option(redSB);
+ideal I=x11^3+x00^3-x10^3-x01^3,x12^3+x00^3-x10^3-x02^3,x21^3+x00^3-x20^3-x01^3,x22^3+x00^3-x20^3-x02^3,(x12-x11)*(x10+x21)-(x22-x21)*(x20+x11),(x20-x00)*(x10+x02)-(x22-x02)*(x12+x00),(x11-x01)*(x21+x02)-(x12-x02)*(x22+x01);
+ideal G=satstd(I,maxideal(1));
+"initial",dim(G)-1,mult(G),size(G),timer;
+ideal boundary=x00^3-x01^3,x00^3-x02^3,x00^3-x10^3,x00^3-x11^3,x00^3-x12^3,x00^3-x20^3,x00^3-x21^3,x00^3-x22^3,x01^3-x02^3,x01^3-x10^3,x01^3-x12^3,x01^3-x20^3,x01^3-x22^3,x02^3-x10^3,x02^3-x11^3,x02^3-x20^3,x02^3-x21^3,x10^3-x20^3,x10^3-x21^3,x10^3-x22^3,x11^3-x20^3,x11^3-x22^3,x12^3-x20^3,x12^3-x21^3;
+poly b;
+for (int i=1;i<=size(boundary);i++)
+{
+    if (G[1]==1) { break; }
+    b=reduce(boundary[i],G);
+    if (b==0) { G=ideal(1); break; }
+    G=sat(G,ideal(b));
+}
+for (int i=1;i<=nvars(basering);i++)
+{
+    if (G[1]==1) { break; }
+    b=reduce(var(i),G);
+    if (b==0) { G=ideal(1); break; }
+    G=sat(G,ideal(b));
+}
+"RESULT",dim(G)-1,mult(G),size(G),timer;
+quit;

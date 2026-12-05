@@ -1,0 +1,1 @@
+{"stdout": "333|2|y^3 + 9*y - 15|-8991|[1, 2]|[[3, 1, 1, 9, 9]]|[1, 1]|1|67", "stderr": "  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n  ***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n", "wall": 0.08079469297081232, "cpu": 0.07641999999999999, "returncode": 0, "ok": true}

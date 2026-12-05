@@ -1,0 +1,1 @@
+{"out": "three|y^3 - 12*y - 19|x^6 - 12*x^4 + 36*x^2 + 3|-x^2 + 4|-1/2*x^3 + 3*x - 1/2|[2*y^2 - 4*y - 17]|[-1/2*x^3 + 3*x + 1/2]|[[3, 1, 1, 9, 9]]", "err": "***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n  ***   Warning: new maximum stack size = 480002048 (457.766 Mbytes).", "cpu": 0.050224, "wall": 0.10050950798904523, "ok": true}

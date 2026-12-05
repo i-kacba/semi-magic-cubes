@@ -1,0 +1,1 @@
+{"stdout": "point|line [-9, -7, 2]|[9/2*y + 3, 27/2*y + 89/2]", "stderr": "", "wall": 0.030549541988875717, "cpu": 0.025098, "returncode": 0, "ok": true}

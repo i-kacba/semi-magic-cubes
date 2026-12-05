@@ -1,0 +1,4 @@
+d,direction,field_polynomial,rank_lower,rank_upper_3,rank_upper_2,status,decisive_primes,probes,v2,v3,by_word_or_branch
+-814,1,y^3 - 75*y - 102,0,1,,survives generator-free sieve,,7 13 19 31 43,uncomputed,>=0,>=0
+-949,1,y^3 - 75*y - 42,0,,1,survives generator-free sieve,,7 19 31 37 43,>=0,uncomputed,>=0
+978,1,y^3 + 69*y - 118,0,1,,survives generator-free sieve,,7 13 19 31 37 43,uncomputed,>=0,>=0

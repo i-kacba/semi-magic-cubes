@@ -1,0 +1,1 @@
+{"stdout": "point|isogenous fraction box|[191/2400*y^2 - 181/2400*y + 223/100, -3629/16000*y^2 + 3439/16000*y - 4327/1500]", "stderr": "", "wall": 0.6649453929858282, "cpu": 0.662362, "returncode": 0, "ok": true}

@@ -1,0 +1,1 @@
+{"stdout": "point|direct box|[-1/4*y^2 + y + 9/4, -3/8*y^2 + 3/2*y - 17/8]\npoint|isogenous box|[3/16*y^2 + 9/16, -27/64*y^2 - 5/64]\npoint|isogenous fraction box|[3/16*y^2 + 9/16, -27/64*y^2 - 5/64]", "stderr": "", "wall": 0.050675067002885044, "cpu": 0.046051, "returncode": 0, "ok": true}

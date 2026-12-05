@@ -1,0 +1,4 @@
+forced 183 Counter({'excluded by one-line sieve': 86, 'excluded by rank zero': 42, 'rank one expected but no point found': 36, 'rank interval unresolved': 10, 'rank two or more': 3, 'excluded by two-line sieve': 3, 'bound not certified': 3})
+non-forced 39 Counter({'non-forced directions remain': 33, 'excluded by all directions': 6})
+directions 348 Counter({'excluded by one-line sieve': 129, 'excluded by rank zero': 103, 'rank one expected but no point found': 53, 'rank interval unresolved': 33, 'rank one but sieve inconclusive': 9, 'excluded by square twist': 8, 'rank two or more': 6, 'bound not certified': 4, 'excluded by two-line sieve': 3})
+Exact rank sign disagreements []

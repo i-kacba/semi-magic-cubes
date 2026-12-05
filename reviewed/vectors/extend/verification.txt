@@ -1,0 +1,4 @@
+116 historical rank-one certificates and 607 directions verified
+Python sieve control: 5 1000000021 1000100051 20 0
+Python sieve control: 49 1000000007 1000100051 24 0
+Python sieve control: 432 1000000007 1000100051 14 2

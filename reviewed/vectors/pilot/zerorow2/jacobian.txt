@@ -1,0 +1,19 @@
+global|-23|[2, 3, 23]|197448192|4
+local|2|3|3|4|1
+local|3|0|0|1|1
+local|23|1|1|1|1
+upper|-23|1|0|1
+lower|-23|5|nonzero mod two
+global|-107|[2, 3, 11, 107]|6583083408|4
+local|2|2|2|4|2
+local|3|0|0|2|2
+local|11|1|1|2|2
+local|107|1|1|2|1
+upper|-107|1|0|1
+lower|-107|5|nonzero mod two
+global|96|[2, 3, 5]|1679616000|3
+local|2|2|2|3|1
+local|3|0|0|1|1
+local|5|1|1|1|1
+upper|96|1|0|1
+lower|96|17|nonzero mod two

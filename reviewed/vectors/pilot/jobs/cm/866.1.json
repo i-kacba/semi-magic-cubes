@@ -1,0 +1,1 @@
+{"stdout": "cm_error|0|error(\"user error: Fourier budget\")\ncm_error|1|error(\"user error: Fourier budget\")\ncm_error|2|error(\"user error: Fourier budget\")", "stderr": "  ***   Warning: new maximum stack size = 180002816 (171.664 Mbytes).\n", "wall": 0.08073912397958338, "cpu": 0.07072599999999998, "returncode": 0, "ok": true}

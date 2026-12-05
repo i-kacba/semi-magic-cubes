@@ -1,0 +1,90 @@
+d,rank_lo,rank_hi,gp_rank_lo,gp_rank_hi,E_rank_lo,E_rank_hi,F_rank_lo,F_rank_hi,a_E_lo,a_E_hi,a_F_lo,a_F_hi,local_class_possible,rank_floor_if_3_coprime,multiplier_primes,requires_v_gt_1,forces_full_zero_axis,prepacket_status,status
+-4970,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 13 19,0,0,survives,rank unresolved
+-4934,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 19,0,0,survives,rank unresolved
+-4884,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-4646,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-4618,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-4614,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-4442,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-4190,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-4110,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-4086,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-4078,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-4029,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-4005,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-4002,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-3946,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 19,0,0,survives,rank unresolved
+-3813,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-3794,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 13 19,0,0,survives,rank unresolved
+-3574,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-3534,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 13,0,0,survives,rank unresolved
+-3465,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 19,0,0,survives,rank unresolved
+-3449,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-3210,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-3134,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-3106,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-3066,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 13 19,0,0,survives,rank unresolved
+-3053,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-2965,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 19,0,0,survives,rank unresolved
+-2962,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-2926,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3,0,0,survives,rank unresolved
+-2769,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-2602,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-2589,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 13,0,0,survives,rank unresolved
+-2585,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 13 19,0,0,survives,rank unresolved
+-2521,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-2497,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7,0,0,survives,rank unresolved
+-2385,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-2314,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-2182,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 13,0,0,survives,rank unresolved
+-1845,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-1629,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-1590,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-1342,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-1257,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-1181,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-1153,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-1117,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 19,0,0,survives,rank unresolved
+-938,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 13 19,0,0,survives,rank unresolved
+-873,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+-789,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-690,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+-505,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+-285,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7,0,0,survives,rank unresolved
+1158,0,2,0,2,0,2,0,2,0,2,0,2,1,3,2 3 7 19,0,0,survives,rank unresolved
+1234,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 19,0,0,survives,rank unresolved
+1766,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+2222,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 19,1,1,survives,rank unresolved
+2355,0,2,0,2,0,2,0,2,0,2,0,2,1,3,2 3 7 13 19,0,0,survives,rank unresolved
+2383,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13 19,1,1,survives,rank unresolved
+2474,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13 19,1,1,survives,rank unresolved
+2494,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 13,0,0,survives,rank unresolved
+2663,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13,1,1,survives,rank unresolved
+2739,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13,1,1,survives,rank unresolved
+2802,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 19,1,1,survives,rank unresolved
+2859,0,2,0,2,0,2,0,2,0,2,0,2,1,3,2 3 7 19,0,0,survives,rank unresolved
+2887,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 19,1,1,survives,rank unresolved
+2942,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13,1,1,survives,rank unresolved
+3090,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13 19,1,1,survives,rank unresolved
+3306,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13,1,1,survives,rank unresolved
+3342,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7,1,1,survives,rank unresolved
+3355,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7,1,1,survives,rank unresolved
+3495,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13 19,1,1,survives,rank unresolved
+3635,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 19,1,1,survives,rank unresolved
+3642,0,2,0,2,0,2,0,2,0,2,0,2,1,3,2 3 7 13,0,0,survives,rank unresolved
+3790,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 19,0,0,survives,rank unresolved
+3810,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7,1,1,survives,rank unresolved
+3818,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13 19,0,0,survives,rank unresolved
+4006,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 13,0,0,survives,rank unresolved
+4182,0,2,0,2,0,2,0,2,0,2,0,2,1,3,2 3 7 13,0,0,survives,rank unresolved
+4223,0,2,0,2,0,2,0,2,0,2,0,2,1,,2 3 7 13,0,0,survives,rank unresolved
+4427,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7,1,1,survives,rank unresolved
+4458,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 19,1,1,survives,rank unresolved
+4483,0,2,0,2,0,2,0,2,0,2,0,2,1,2,2 7 13 19,0,0,survives,rank unresolved
+4490,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 19,1,1,survives,rank unresolved
+4539,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13,1,1,survives,rank unresolved
+4578,0,2,0,2,0,2,0,2,0,2,0,2,1,3,2 3 13 19,0,0,survives,rank unresolved
+4615,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7,1,1,survives,rank unresolved
+4678,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13 19,1,1,survives,rank unresolved
+4679,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7,1,1,survives,rank unresolved
+4899,0,1,1,1,1,1,1,1,0,1,0,1,1,,2 3 7 13,1,1,survives,rank unresolved

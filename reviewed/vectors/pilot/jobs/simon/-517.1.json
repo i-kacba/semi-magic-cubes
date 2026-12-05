@@ -1,0 +1,1 @@
+{"stdout": "", "stderr": "  ***   Warning: new maximum stack size = 180002816 (171.664 Mbytes).\n  *** idealfactor: Warning: increasing stack size to 16000000.\n  *** bnfsunit: Warning: increasing stack size to 32000000.\n", "wall": 8.007642485026736, "cpu": 7.9853760000000005, "returncode": -9, "ok": false}

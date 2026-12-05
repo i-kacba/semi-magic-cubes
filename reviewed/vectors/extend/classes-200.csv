@@ -1,0 +1,395 @@
+d,rank_lo,rank_hi,E_rank_lo,E_rank_hi,F_rank_lo,F_rank_hi,a_E_lo,a_E_hi,a_F_lo,a_F_hi,local_class_possible,rank_floor_if_3_coprime,multiplier_primes,prepacket_status,status
+-200,1,1,1,1,1,1,0,0,1,1,1,,2 3 7 19,E image zero,E image zero
+-199,2,2,2,2,2,2,1,1,1,1,1,,3 7 13,survives,survives
+-198,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-197,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 13 19,E image zero,E image zero
+-196,1,1,1,1,1,1,0,0,1,1,1,,2 3,E image zero,E image zero
+-195,0,0,0,0,0,0,,,,,1,,3,rank zero,rank zero
+-194,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-193,0,0,0,0,0,0,,,,,1,2,2 3 7 13,rank zero,rank zero
+-191,0,0,0,0,0,0,,,,,1,,3 13 19,rank zero,rank zero
+-190,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-189,1,1,1,1,1,1,0,0,1,1,1,,2 3,E image zero,E image zero
+-188,2,2,2,2,2,2,1,1,1,1,1,2,2,survives,survives
+-187,1,1,1,1,1,1,0,0,1,1,1,,3 7,E image zero,E image zero
+-186,0,0,0,0,0,0,,,,,1,,2 3 7 13 19,rank zero,rank zero
+-185,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-184,0,0,0,0,0,0,,,,,1,2,2 3 13 19,rank zero,rank zero
+-183,1,1,1,1,1,1,0,0,1,1,1,3,3 7,E image zero,E image zero
+-182,2,2,2,2,2,2,1,1,1,1,1,,2 3 19,survives,survives
+-181,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+-180,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+-179,1,1,1,1,1,1,0,0,1,1,1,2,3 7,E image zero,E image zero
+-178,1,1,1,1,1,1,0,0,1,1,1,,2 3 7 13 19,E image zero,E image zero
+-177,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-176,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero
+-175,1,1,1,1,1,1,0,0,1,1,1,2,3,E image zero,E image zero
+-174,1,1,1,1,1,1,0,0,1,1,1,3,2 3,E image zero,E image zero
+-173,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-172,1,1,1,1,1,1,0,0,1,1,1,,2 3 7 19,E image zero,E image zero
+-171,0,0,0,0,0,0,,,,,1,,3 7 13,rank zero,rank zero
+-170,1,1,1,1,1,1,0,0,1,1,1,2,2 3,E image zero,E image zero
+-169,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero
+-168,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-167,0,0,0,0,0,0,,,,,1,,3 13 19,rank zero,rank zero
+-166,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+-165,1,1,1,1,1,1,0,0,1,1,1,3,2 3 7 13 19,E image zero,E image zero
+-164,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-163,0,0,0,0,0,0,,,,,1,,3 19,rank zero,rank zero
+-162,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-161,1,1,1,1,1,1,0,0,1,1,1,2,2 3,E image zero,E image zero
+-160,1,1,1,1,1,1,0,0,1,1,1,,2 3 13,E image zero,E image zero
+-159,0,0,0,0,0,0,,,,,1,,3 7 19,rank zero,rank zero
+-158,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-157,2,2,2,2,2,2,1,1,1,1,1,2,2 3 7,survives,survives
+-156,2,2,2,2,2,2,1,1,1,1,1,3,2 3,survives,survives
+-155,0,0,0,0,0,0,,,,,1,,3 7,rank zero,rank zero
+-154,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-153,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+-152,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 13,E image zero,E image zero
+-151,1,1,1,1,1,1,0,0,1,1,1,,3 7,E image zero,E image zero
+-150,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+-149,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-148,0,0,0,0,0,0,,,,,1,2,2 3 7 19,rank zero,rank zero
+-147,1,1,1,1,1,1,1,1,1,1,1,2,3 13,cyclic line field,cyclic line field
+-146,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+-145,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-144,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-143,1,1,1,1,1,1,0,0,1,1,1,2,3 7 19,E image zero,E image zero
+-142,1,1,1,1,1,1,0,0,1,1,1,,2 3,E image zero,E image zero
+-141,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-140,1,1,1,1,1,1,0,0,1,1,1,,2 3 19,E image zero,E image zero
+-139,2,2,2,2,2,2,1,1,1,1,1,2,3 13,survives,survives
+-138,1,1,1,1,1,1,0,0,1,1,1,3,2 3 7,E image zero,E image zero
+-137,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-136,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-135,1,1,1,1,1,1,0,0,1,1,1,,3,E image zero,E image zero
+-134,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 13 19,E image zero,E image zero
+-133,1,1,1,1,1,1,0,0,1,1,1,,2 3,E image zero,E image zero
+-132,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-131,0,0,0,0,0,0,,,,,1,,3 7,rank zero,rank zero
+-130,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+-129,1,1,1,1,1,1,0,0,1,1,1,3,2 3 7 19,E image zero,E image zero
+-127,0,0,0,0,0,0,,,,,1,,3 7 19,rank zero,rank zero
+-126,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+-125,1,1,1,1,1,1,0,0,1,1,1,2,2 3 19,E image zero,E image zero
+-124,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-123,0,0,0,0,0,0,,,,,1,,3 7,rank zero,rank zero
+-122,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-121,1,1,1,1,1,1,0,0,1,1,1,2,2 3 13 19,E image zero,E image zero
+-120,1,1,1,1,1,1,0,0,1,1,1,3,2 3 7,E image zero,E image zero
+-119,0,0,0,0,0,0,,,,,1,,3 13,rank zero,rank zero
+-118,2,2,2,2,2,2,1,1,1,1,1,,2 3,survives,survives
+-117,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-116,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7,E image zero,E image zero
+-115,1,1,1,1,1,1,0,0,1,1,1,,3 7 13 19,E image zero,E image zero
+-114,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-113,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-112,1,1,1,1,1,1,1,1,0,0,1,2,2 3,survives,rank-one packet exclusion
+-111,1,1,1,1,1,1,0,0,1,1,1,3,3,E image zero,E image zero
+-110,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-109,2,2,2,2,2,2,1,1,1,1,1,,2 3 7,survives,survives
+-108,0,0,0,0,0,0,,,,,1,,2 3 7 13 19,rank zero,rank zero
+-107,3,3,3,3,3,3,1,1,2,2,1,2,,survives,survives
+-106,1,1,1,1,1,1,0,0,1,1,1,,2 3 7 13 19,E image zero,E image zero
+-105,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+-104,2,2,2,2,2,2,1,1,1,1,1,,2 3,survives,survives
+-103,0,0,0,0,0,0,,,,,1,2,3 7,rank zero,rank zero
+-102,1,1,1,1,1,1,0,0,1,1,1,3,2 3 7 13 19,E image zero,E image zero
+-101,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-100,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+-99,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+-98,1,1,1,1,1,1,0,0,1,1,1,2,2 3,E image zero,E image zero
+-97,1,1,1,1,1,1,0,0,1,1,1,,2 3,E image zero,E image zero
+-96,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-95,0,0,0,0,0,0,,,,,1,,3 7 13,rank zero,rank zero
+-94,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+-93,1,1,1,1,1,1,0,0,1,1,1,3,2 3 13,E image zero,E image zero
+-92,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+-91,0,0,0,0,0,0,,,,,1,,3 19,rank zero,rank zero
+-90,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-89,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 13 19,E image zero,E image zero
+-88,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero
+-87,2,2,2,2,2,2,1,1,1,1,1,,3 7 13 19,survives,survives
+-86,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+-85,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+-84,1,1,1,1,1,1,0,0,1,1,1,3,2 3,E image zero,E image zero
+-83,2,2,2,2,2,2,1,1,1,1,1,,3 19,survives,survives
+-82,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-81,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero
+-80,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 13,E image zero,E image zero
+-79,1,1,1,1,1,1,0,0,1,1,1,,3,E image zero,E image zero
+-78,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-77,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+-76,1,1,1,1,1,1,0,0,1,1,1,2,2 3 13,E image zero,E image zero
+-75,0,0,0,0,0,0,,,,,1,2,3 7,rank zero,rank zero
+-74,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-73,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-72,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+-71,1,1,1,1,1,1,0,0,1,1,1,2,3 7,E image zero,E image zero
+-70,1,1,1,1,1,1,0,0,1,1,1,,2 3 19,E image zero,E image zero
+-69,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-68,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-67,0,0,0,0,0,0,,,,,1,2,3 7 13 19,rank zero,rank zero
+-66,1,1,1,1,1,1,0,0,1,1,1,3,2 3 7,E image zero,E image zero
+-65,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-63,0,0,0,0,0,0,,,,,1,,3 13,rank zero,rank zero
+-62,1,1,1,1,1,1,0,0,1,1,1,2,2 3,E image zero,E image zero
+-61,1,1,1,1,1,1,0,0,1,1,1,,2 3 7 13,E image zero,E image zero
+-60,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+-59,2,2,2,2,2,2,1,1,1,1,1,,3 7,survives,survives
+-58,0,0,0,0,0,0,,,,,1,2,2 3 19,rank zero,rank zero
+-57,1,1,1,1,1,1,0,0,1,1,1,3,2 3 7,E image zero,E image zero
+-56,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-55,0,0,0,0,0,0,,,,,1,,3,rank zero,rank zero
+-54,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-53,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 19,E image zero,E image zero
+-52,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero
+-51,0,0,0,0,0,0,,,,,1,,3 19,rank zero,rank zero
+-50,1,1,1,1,1,1,0,0,1,1,1,,2 3 7 13,E image zero,E image zero
+-49,0,0,0,0,0,0,,,,,1,2,2 3 19,rank zero,rank zero
+-48,0,0,0,0,0,0,,,,,1,2,2 3 13 19,rank zero,rank zero
+-47,0,0,0,0,0,0,,,,,1,,3 7,rank zero,rank zero
+-46,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-45,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+-44,2,2,2,2,2,2,0,0,2,2,1,2,2,E image zero,E image zero
+-43,1,1,1,1,1,1,0,0,1,1,1,,3 7 13,E image zero,E image zero
+-42,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-41,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-40,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+-39,1,1,1,1,1,1,0,0,1,1,1,3,3 7 19,E image zero,E image zero
+-38,2,2,2,2,2,2,1,1,1,1,1,,2 3 7,survives,survives
+-37,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-36,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-35,1,1,1,1,1,1,0,0,1,1,1,2,3 13,E image zero,E image zero
+-34,1,1,1,1,1,1,0,0,1,1,1,,2 3 19,E image zero,E image zero
+-33,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-32,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-31,2,2,2,2,2,2,1,1,1,1,1,2,3 7,survives,survives
+-30,1,1,1,1,1,1,0,0,1,1,1,3,2 3 13 19,E image zero,E image zero
+-29,2,2,2,2,2,2,1,1,1,1,1,,2 3 7 19,survives,survives
+-28,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+-27,0,0,0,0,0,0,,,,,1,,3,rank zero,rank zero
+-26,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 19,E image zero,E image zero
+-25,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-24,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+-23,2,2,2,2,2,2,1,1,1,1,1,,3,survives,survives
+-22,0,0,0,0,0,0,,,,,1,2,2 3 7 13,rank zero,rank zero
+-21,1,1,1,1,1,1,0,0,1,1,1,3,2 3,E image zero,E image zero
+-20,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+-19,0,0,0,0,0,0,,,,,1,,3 7,rank zero,rank zero
+-18,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+-17,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7 13,E image zero,E image zero
+-16,1,1,1,1,1,1,0,0,1,1,1,,2 3,E image zero,E image zero
+-15,0,0,0,0,0,0,,,,,1,,3 7 13 19,rank zero,rank zero
+-14,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-13,0,0,0,0,0,0,,,,,1,2,2 3 19,rank zero,rank zero
+-12,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+-11,0,0,0,0,0,0,,,,,1,,3 7 13 19,rank zero,rank zero
+-10,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+-9,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-8,1,1,1,1,1,1,0,0,1,1,1,2,2 3 7,E image zero,E image zero
+-7,1,1,1,1,1,1,0,0,1,1,1,,3 19,E image zero,E image zero
+-6,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+-5,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+-4,0,0,0,0,0,0,,,,,1,2,2 3 7 13,rank zero,rank zero
+-3,1,1,1,1,1,1,1,1,1,1,1,2,3 7,phase obstruction,phase obstruction
+-2,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+-1,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+1,0,0,0,0,0,0,,,,,1,1,3,rank zero,rank zero
+2,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+3,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+4,0,0,0,0,0,0,,,,,1,,2 3 7 13 19,rank zero,rank zero
+5,1,1,1,1,1,1,1,1,0,0,1,2,3,survives,rank-one packet exclusion
+6,0,0,0,0,0,0,,,,,1,3,2 3 7 19,rank zero,rank zero
+7,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+8,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+9,0,0,0,0,0,0,,,,,1,,3 7 13 19,rank zero,rank zero
+10,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+11,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+12,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+13,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+14,1,1,1,1,1,1,1,1,0,0,1,2,2 3,survives,rank-one packet exclusion
+15,0,0,0,0,0,0,,,,,1,3,2 3 13,rank zero,rank zero
+16,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+17,1,1,1,1,1,1,1,1,0,0,1,,3 7 13,survives,rank-one packet exclusion
+18,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+19,0,0,0,0,0,0,,,,,1,2,2 3,rank zero,rank zero
+20,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero
+21,1,1,1,1,1,1,1,1,0,0,1,,3,survives,rank-one packet exclusion
+22,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+23,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7 19,survives,rank-one packet exclusion
+24,0,0,0,0,0,0,,,,,1,3,2 3 7 13,rank zero,rank zero
+25,0,0,0,0,0,0,,,,,1,,3 7 19,rank zero,rank zero
+26,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+27,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+28,0,0,0,0,0,0,,,,,1,2,2 3 13 19,rank zero,rank zero
+29,2,2,2,2,2,2,1,1,1,1,1,,3,survives,survives
+30,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+31,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+32,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7,survives,rank-one packet exclusion
+33,2,2,2,2,2,2,1,1,1,1,1,3,3,survives,survives
+34,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+35,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+36,1,1,1,1,1,1,2,2,0,0,1,,2 3,square line field,square line field
+37,0,0,0,0,0,0,,,,,1,2,3 7 13 19,rank zero,rank zero
+38,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+39,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+40,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+41,1,1,1,1,1,1,1,1,0,0,1,2,3 7 13,survives,rank-one packet exclusion
+42,0,0,0,0,0,0,,,,,1,3,2 3 19,rank zero,rank zero
+43,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+44,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+45,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+46,0,0,0,0,0,0,,,,,1,2,2 3 7 19,rank zero,rank zero
+47,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+48,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+49,1,1,1,1,1,1,1,1,1,1,1,,3 7,survives,rank-one packet exclusion
+50,0,0,0,0,0,0,,,,,1,2,2 3 13 19,rank zero,rank zero
+51,0,0,0,0,0,0,,,,,1,3,2 3 7,rank zero,rank zero
+52,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+53,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+54,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+55,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+56,0,0,0,0,0,0,,,,,1,,2 3 13 19,rank zero,rank zero
+57,1,1,1,1,1,1,1,1,0,0,1,,3,survives,rank-one packet exclusion
+58,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+59,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7,survives,rank-one packet exclusion
+60,2,2,2,2,2,2,1,1,1,1,1,3,2 3 7,survives,survives
+61,1,1,1,1,1,1,1,1,0,0,1,,3 13 19,survives,rank-one packet exclusion
+62,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+63,0,0,0,0,0,0,,,,,1,,2 3 13 19,rank zero,rank zero
+65,0,0,0,0,0,0,,,,,1,,3 7 19,rank zero,rank zero
+66,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+67,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+68,2,2,2,2,2,2,2,2,0,0,1,2,2,survives,survives
+69,0,0,0,0,0,0,,,,,1,3,3 7 13 19,rank zero,rank zero
+70,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+71,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+72,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+73,0,0,0,0,0,0,,,,,1,2,3 7,rank zero,rank zero
+74,2,2,2,2,2,2,1,1,1,1,1,,2 3 7 13,survives,survives
+75,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+76,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+77,1,1,1,1,1,1,1,1,0,0,1,2,3,survives,rank-one packet exclusion
+78,0,0,0,0,0,0,,,,,1,3,2 3,rank zero,rank zero
+79,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero
+80,0,0,0,0,0,0,,,,,1,,2 3 7 13 19,rank zero,rank zero
+81,1,1,1,1,1,1,1,1,1,1,1,,3 7,square line field,square line field
+82,2,2,2,2,2,2,1,1,1,1,1,2,2 13 19,survives,survives
+83,2,2,2,2,2,2,1,1,1,1,1,,2 3 7,survives,survives
+84,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+85,1,1,1,1,1,1,1,1,0,0,1,,3 19,survives,rank-one packet exclusion
+86,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7,survives,rank-one packet exclusion
+87,0,0,0,0,0,0,,,,,1,3,2 3 7 13,rank zero,rank zero
+88,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+89,1,1,1,1,1,1,1,1,0,0,1,,3 13,survives,rank-one packet exclusion
+90,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+91,0,0,0,0,0,0,,,,,1,2,2 3,rank zero,rank zero
+92,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+93,1,1,1,1,1,1,1,1,0,0,1,,3 7 13,survives,rank-one packet exclusion
+94,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+95,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7 13,survives,rank-one packet exclusion
+96,2,2,2,2,2,2,1,1,1,1,1,3,2 3,survives,survives
+97,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+98,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+99,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+100,0,0,0,0,0,0,,,,,1,1,2 3 7 13,rank zero,rank zero
+101,0,0,0,0,0,0,,,,,1,,3 7 19,rank zero,rank zero
+102,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+103,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+104,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7 19,survives,rank-one packet exclusion
+105,2,2,2,2,2,2,1,1,1,1,1,3,3,survives,survives
+106,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+107,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+108,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+109,2,2,2,2,2,2,1,1,1,1,1,2,7,survives,survives
+110,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+111,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+112,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+113,1,1,1,1,1,1,1,1,0,0,1,2,3 13 19,survives,rank-one packet exclusion
+114,0,0,0,0,0,0,,,,,1,3,2 3 7,rank zero,rank zero
+115,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+116,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+117,2,2,2,2,2,2,2,2,0,0,1,,3,survives,survives
+118,0,0,0,0,0,0,,,,,1,2,2 3 7 19,rank zero,rank zero
+119,0,0,0,0,0,0,,,,,1,,2 3 13,rank zero,rank zero
+120,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+121,0,0,0,0,0,0,,,,,1,,3 7 13,rank zero,rank zero
+122,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7 19,survives,rank-one packet exclusion
+123,0,0,0,0,0,0,,,,,1,3,2 3 7 19,rank zero,rank zero
+124,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+125,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+126,1,1,1,1,1,1,1,1,0,0,1,,2 3 13 19,survives,rank-one packet exclusion
+127,0,0,0,0,0,0,,,,,1,2,2 3,rank zero,rank zero
+129,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+130,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+131,1,1,1,1,1,1,1,1,0,0,1,2,2 3,survives,rank-one packet exclusion
+132,1,1,1,1,1,1,1,1,0,0,1,3,2 3 7 13 19,survives,rank-one packet exclusion
+133,1,1,1,1,1,1,1,1,0,0,1,,3,survives,rank-one packet exclusion
+134,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+135,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+136,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+137,2,2,2,2,2,2,1,1,1,1,1,,3 7 19,survives,survives
+138,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+139,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13 19,survives,rank-one packet exclusion
+140,1,1,1,1,1,1,1,1,0,0,1,2,2 3,survives,rank-one packet exclusion
+141,0,0,0,0,0,0,,,,,1,3,3 13 19,rank zero,rank zero
+142,1,1,1,1,1,1,0,0,1,1,1,,2 3 7 19,E image zero,E image zero
+143,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+144,1,1,1,1,1,1,2,2,0,0,1,,2 3,square line field,square line field
+145,0,0,0,0,0,0,,,,,1,2,3 13 19,rank zero,rank zero
+146,0,0,0,0,0,0,,,,,1,,2 3 7,rank zero,rank zero
+147,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+148,2,2,2,2,2,2,1,1,1,1,1,,2 3,survives,survives
+149,1,1,1,1,1,1,1,1,0,0,1,2,3 7,survives,rank-one packet exclusion
+150,1,1,1,1,1,1,1,1,0,0,1,3,2 3 7,survives,rank-one packet exclusion
+151,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+152,1,1,1,1,1,1,1,1,0,0,1,,2 3 13,survives,rank-one packet exclusion
+153,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+154,0,0,0,0,0,0,,,,,1,2,2 3 13,rank zero,rank zero
+155,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+156,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+157,1,1,1,1,1,1,1,1,0,0,1,,3 7,survives,rank-one packet exclusion
+158,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7 13 19,survives,rank-one packet exclusion
+159,0,0,0,0,0,0,,,,,1,3,2 3,rank zero,rank zero
+160,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13 19,survives,rank-one packet exclusion
+161,1,1,1,1,1,1,1,1,0,0,1,,3 19,survives,rank-one packet exclusion
+162,0,0,0,0,0,0,,,,,1,,2 3,rank zero,rank zero
+163,0,0,0,0,0,0,,,,,1,2,2 3 7,rank zero,rank zero
+164,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+165,1,1,1,1,1,1,1,1,0,0,1,,3 7 13,survives,rank-one packet exclusion
+166,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+167,1,1,1,1,1,1,1,1,0,0,1,2,2 3 7 13,survives,rank-one packet exclusion
+168,0,0,0,0,0,0,,,,,1,3,2 3,rank zero,rank zero
+169,1,1,1,1,1,1,1,1,1,1,1,,3 13,survives,rank-one packet exclusion
+170,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+171,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+172,2,2,2,2,2,2,1,1,1,1,1,2,2 7,survives,survives
+173,2,2,2,2,2,2,1,1,1,1,1,,3 13,survives,survives
+174,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+175,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+176,1,1,1,1,1,1,1,1,0,0,1,2,2 3,survives,rank-one packet exclusion
+177,0,0,0,0,0,0,,,,,1,3,3 7 19,rank zero,rank zero
+178,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+179,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 19,survives,rank-one packet exclusion
+180,0,0,0,0,0,0,,,,,1,,2 3 13 19,rank zero,rank zero
+181,2,2,2,2,2,2,1,1,1,1,1,2,7,survives,survives
+182,2,2,2,2,2,2,1,1,1,1,1,,2 3,survives,survives
+183,1,1,1,1,1,1,1,1,0,0,1,,2 3 19,survives,rank-one packet exclusion
+184,1,1,1,1,1,1,1,1,0,0,1,,2 3 7 13,survives,rank-one packet exclusion
+185,1,1,1,1,1,1,1,1,0,0,1,2,3 7,survives,rank-one packet exclusion
+186,0,0,0,0,0,0,,,,,1,3,2 3 7 13,rank zero,rank zero
+187,1,1,1,1,1,1,1,1,0,0,1,,2 3,survives,rank-one packet exclusion
+188,1,1,1,1,1,1,1,1,0,0,1,,2 3 7,survives,rank-one packet exclusion
+189,1,1,1,1,1,1,1,1,0,0,1,,3 19,survives,rank-one packet exclusion
+190,0,0,0,0,0,0,,,,,1,2,2 3,rank zero,rank zero
+191,0,0,0,0,0,0,,,,,1,,2 3 7 13,rank zero,rank zero
+193,1,1,1,1,1,1,1,1,0,0,1,,3 7 13,survives,rank-one packet exclusion
+194,1,1,1,1,1,1,1,1,0,0,1,2,2 3 19,survives,rank-one packet exclusion
+195,0,0,0,0,0,0,,,,,1,3,2 3 7,rank zero,rank zero
+196,0,0,0,0,0,0,,,,,1,,2 3 19,rank zero,rank zero
+197,1,1,1,1,1,1,1,1,0,0,1,,3 13,survives,rank-one packet exclusion
+198,0,0,0,0,0,0,,,,,1,,2 3 7 19,rank zero,rank zero
+199,2,2,2,2,2,2,1,1,1,1,1,2,2 7 13 19,survives,survives
+200,1,1,1,1,1,1,0,0,1,1,1,,2 3 7,E image zero,E image zero

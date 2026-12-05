@@ -1,0 +1,6 @@
+// ** Could not find dynamic library: p_Procs_FieldZp.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+initial 3 9 102 0
+// ** redefining i (int i=1;) runs/101-dims/..0000.sing:22
+RESULT -2 0 1 7

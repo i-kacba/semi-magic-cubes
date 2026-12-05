@@ -1,0 +1,1 @@
+{"out": "three|y^3 - 33*y - 69|x^6 + 27*x^4 + 210*x^2 + 363|x^2 + 9|-1/22*x^5 - 8/11*x^3 - 45/22*x - 1/2|[-3*y - 8]|[-1/22*x^5 - 8/11*x^3 - 45/22*x - 1/2]|[[3, 1, 1, 3, 27]]", "err": "***   Warning: new maximum stack size = 160002048 (152.590 Mbytes).\n  ***   Warning: new maximum stack size = 480002048 (457.766 Mbytes).", "cpu": 0.099136, "wall": 0.10044271498918533, "ok": true}

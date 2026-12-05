@@ -1,0 +1,1 @@
+summary d=0 B=5000 cubes=10000 pairs=25000000 gaps=98029 paths=20689098 grids=0 elapsed_s=1.79616

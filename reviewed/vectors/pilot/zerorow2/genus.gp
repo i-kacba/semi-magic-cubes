@@ -1,0 +1,12 @@
+default(nbthreads,1);
+cases=[[-23,1,3,2,4],[-107,2,12,3,11],[96,3,9,1,10]];
+genus(r,H)={
+ my(d=r[1],v=r[2],a=r[3],b=r[4],c=r[5],l=a^3-b^3-c^3,D=d*v^6,f=x^6-2*l*x^3+D);
+ my(P=hyperellratpoints(f,H),ab=Set(apply(Q->Q[1],P)));
+ print(d,"|",l/v^3,"|",b*c/v^2,"|",factor(f)[,1],"|",H,"|",ab/v);
+ for(i=1,#ab,my(t=ab[i],h=sqrtint(numerator(subst(f,x,t)))/sqrtint(denominator(subst(f,x,t))),b3=(t^3-l+h)/2,c3=(t^3-l-h)/2);
+ if(h^2!=subst(f,x,t),error("square"));
+ print("lift|",d,"|",t/v,"|",h/v^3,"|",ispower(b3,3)&&ispower(c3,3),"|",b3>0&&c3>0&&t>0));
+};
+for(i=1,#cases,genus(cases[i],50000));
+quit

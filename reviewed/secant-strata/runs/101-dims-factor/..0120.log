@@ -1,0 +1,6 @@
+BRANCHES 5 4
+// ** redefining i (int i=1;) runs/101-dims-factor/..0120.sing:19
+// ** redefining i (int i=1;) runs/101-dims-factor/..0120.sing:19
+// ** redefining i (int i=1;) runs/101-dims-factor/..0120.sing:19
+// ** redefining i (int i=1;) runs/101-dims-factor/..0120.sing:19
+RESULT 1 24 73 39

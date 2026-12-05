@@ -1,0 +1,7 @@
+7|[580, 162, 25, 515, 40]
+13|[749, 559, 77, 139, 533]
+800 lines; columns: skipped, regular inert, singular inert, regular split/mixed, double split/mixed, triple split/mixed. Rows 7,13: [262, 26, 14, 469, 0, 29; 96, 533, 0, 171, 0, 0]
+Regular maximal-exponent split checks: 67
+7|[1071, 1071, 357, 275, 256]
+13|[1809, 1809, 603, 373, 222]
+19|[1233, 1191, 411, 349, 180]
